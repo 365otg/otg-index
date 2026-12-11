@@ -1,0 +1,52 @@
+name: Refresh latest.json
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-latest
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build latest.json from the 18 O.T.G Network feeds
+        run: python3 scripts/refresh_latest.py
+
+      - name: Validate JSON
+        run: python3 -c "import json;d=json.load(open('latest.json'));assert d['v']==1 and d['count']==len(d['items'])>=24, 'bad latest.json';print('ok',d['count'],d['generated'])"
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- latest.json; then
+            echo "latest.json unchanged - no commit"
+            exit 0
+          fi
+          git config user.name "OTG Index Bot"
+          git config user.email "noreply@users.noreply.github.com"
+          git add latest.json
+          GEN=$(python3 -c "import json;print(json.load(open('latest.json'))['generated'])")
+          git commit -q -m "latest $GEN (actions)"
+          for i in 1 2 3 4 5; do
+            if git push -q origin HEAD:main; then echo "pushed latest.json"; exit 0; fi
+            echo "push rejected, rebasing (try $i)"
+            git fetch -q origin main
+            git rebase -X theirs origin/main || { git rebase --abort; git reset -q --soft origin/main; git commit -q -m "latest $GEN (actions)"; }
+            sleep 3
+          done
+          echo "push failed after 5 tries"; exit 1
