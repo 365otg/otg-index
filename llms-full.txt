@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T13:02:45Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T13:58:36Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 36.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 35.
 
+- [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html) | 2026-12-12 | Labels: Graffiti
 - [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
 - [Bushwick Bill Was Born December 8, 1966 — The Geto Boys' Voice From Kingston to Houston](https://www.pariseighty.blog/2026/12/bushwick-bill-born-december-8-1966-geto-boys.html) | 2026-12-08 | Labels: Bushwick Bill, Geto Boys, HIP HOP, Scarface
 - [Easy Mo Bee Turns 61 — The Brooklyn Producer Behind Biggie's Ready to Die](https://www.pariseighty.blog/2026/12/easy-mo-bee-turns-61-brooklyn-producer-ready-to-die.html) | 2026-12-08 | Labels: Bad Boy Records, Easy Mo Bee, HIP HOP, The Notorious B.I.G.
@@ -102,8 +103,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Nicki Minaj Turns 44 — Born December 8, 1982 in Trinidad, Raised in Queens](https://www.pariseighty.blog/2026/12/nicki-minaj-turns-44-born-december-8-1982.html) | 2026-12-08 | Labels: Birthdays, Hip-Hop, Nicki Minaj
 - [Shishani Vranckx Born December 7, 1987 — The Namibian Jazz Singer Turns 39](https://www.pariseighty.blog/2026/12/shishani-vranckx-born-december-7-1987-windhoek.html) | 2026-12-08 | Labels: Birthday, Jazz, Namibian Tales, Shishani Vranckx
 - [Asian Doll Born December 7, 1996 — The Dallas Rapper Turns 30](https://www.pariseighty.blog/2026/12/asian-doll-born-december-7-1996-dallas.html) | 2026-12-08 | Labels: 1017 Records, Asian Doll, Birthday, Dallas
-- [Denaun Porter Born December 7, 1978 — Mr. Porter of D12 Turns 48](https://www.pariseighty.blog/2026/12/denaun-porter-born-december-7-1978-mr-porter.html) | 2026-12-08 | Labels: Birthday, D12, Denaun Porter, Mr. Porter
-- [Jay McShann Died December 7, 2006 — The Kansas City Piano Man Behind Charlie Parker](https://www.pariseighty.blog/2026/12/jay-mcshann-died-december-7-2006-kansas-city.html) | 2026-12-08 | Labels: Charlie Parker, In Memoriam, Jay McShann, Kansas City Jazz
 
 ## Supply The Work (House blog)
 
@@ -184,8 +183,9 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 4.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 5.
 
+- [New Delhi: Founded December 12, 1911](https://travel.theotgnetwork.com/2026/12/new-delhi-founded-december-12-1911.html) | 2026-12-12 | Labels: India, New Delhi, Travel
 - [Indiana: Admitted December 11, 1816 as the 19th State](https://travel.theotgnetwork.com/2026/12/indiana-admitted-december-11-1816-as.html) | 2026-12-11 | Labels: Indiana, Statehood, Travel
 - [Mississippi: Admitted to the Union December 10, 1817](https://travel.theotgnetwork.com/2026/12/mississippi-admitted-to-union-december.html) | 2026-12-11 | Labels: Mississippi, Statehood, Travel
 - [Cuba — Treaty of Paris Signed December 10, 1898](https://travel.theotgnetwork.com/2026/12/cuba-treaty-of-paris-signed-december-10.html) | 2026-12-10 | Labels: Cuba, Havana, Travel
@@ -327,6 +327,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Charley Pride: Died December 12, 2020](https://music.theotgnetwork.com/2026/12/charley-pride-died-december-12-2020.html) | 2026-12-12
 - [Prince: 'Dance 4 Me' Remix Single Released December 12, 2011](https://music.theotgnetwork.com/2026/12/prince-dance-4-me-remix-single-released.html) | 2026-12-12 | Labels: Single Anniversary
 - [Johnny Mathis, Live It Up!: Released December 11, 1961](https://music.theotgnetwork.com/2026/12/johnny-mathis-live-it-up-released.html) | 2026-12-12 | Labels: Album Anniversary, Columbia Records, Jazz, Johnny Mathis, Live It Up!
 - [Bow Wow & Omarion, Face Off: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/bow-wow-omarion-face-off-released.html) | 2026-12-12 | Labels: Album Anniversary, Hip-Hop, r&b
@@ -376,7 +377,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [NLE Choppa, "Famous Hoes": Released December 10, 2019](https://music.theotgnetwork.com/2026/12/nle-choppa-famous-hoes-released.html) | 2026-12-11 | Labels: CashMoneyAP, Famous Hoes, NLE Choppa, Single Anniversary
 - [Sinatra–Basie: An Historic Musical First: Released December 10, 1962](https://music.theotgnetwork.com/2026/12/sinatrabasie-historic-musical-first.html) | 2026-12-11 | Labels: Album Anniversary, Count Basie, Frank Sinatra, Sinatra–Basie
 - [YG, Left, Right: Released December 10, 2013](https://music.theotgnetwork.com/2026/12/yg-left-right-released-december-10-2013.html) | 2026-12-11 | Labels: DJ Mustard, My Krazy Life, Single Anniversary, YG
-- [Common, Electric Circus: Released December 10, 2002](https://music.theotgnetwork.com/2026/12/common-electric-circus-released.html) | 2026-12-11 | Labels: Album Anniversary, Come Close, Common, Electric Circus, MCA Records
 
 ## O.T.G Shoes (Lane blog)
 
