@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T19:06:46Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T20:01:57Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,7 +11,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 49.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 48.
 
 - [Gabe Amo: Born December 11, 1987](https://www.otgdailynews.com/2026/12/gabe-amo-born-december-11-1987.html) | 2026-12-11 | Labels: Birthday
 - [Car Bomb in Central Kyiv Kills Four, Including Brig. Gen. Serhii Sirchenko — Ukraine Calls It Terrorism](https://www.otgdailynews.com/2026/12/car-bomb-in-central-kyiv-kills-four.html) | 2026-12-11 | Labels: Breaking News, News, Ukraine
@@ -61,11 +61,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Greg Lake Died December 7, 2016 — The Voice of King Crimson and Emerson, Lake and Palmer](https://www.otgdailynews.com/2026/12/greg-lake-died-december-7-2016-london.html) | 2026-12-08 | Labels: Emerson Lake and Palmer, Greg Lake, In Memoriam, King Crimson
 - [Arrowsmith at 95: John Ford's Film With Ronald Colman and Helen Hayes Premiered in New York December 7, 1931](https://www.otgdailynews.com/2026/12/arrowsmith-1931-anniversary-john-ford-ronald-colman-helen-hayes.html) | 2026-12-08 | Labels: Arrowsmith, Film, Helen Hayes, John Ford, Ronald Colman, Sinclair Lewis
 - [Yosemite — Granite Cliffs and Waterfalls](https://www.otgdailynews.com/2026/12/yosemite-granite-cliffs-and-waterfalls.html) | 2026-12-08
-- [Kingdom Come #1 — When the Old Guard Returns](https://www.otgdailynews.com/2026/12/kingdom-come-1-when-old-guard-returns.html) | 2026-12-08
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 35.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 34.
 
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html) | 2026-12-12 | Labels: Graffiti
 - [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
@@ -101,7 +100,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Juice WRLD Died December 8, 2019 — Seven Years Gone at 21](https://www.pariseighty.blog/2026/12/juice-wrld-died-december-8-2019-seven-years-gone.html) | 2026-12-08 | Labels: chicago, Hip-Hop, Juice WRLD
 - [Nicki Minaj Turns 44 — Born December 8, 1982 in Trinidad, Raised in Queens](https://www.pariseighty.blog/2026/12/nicki-minaj-turns-44-born-december-8-1982.html) | 2026-12-08 | Labels: Birthdays, Hip-Hop, Nicki Minaj
 - [Shishani Vranckx Born December 7, 1987 — The Namibian Jazz Singer Turns 39](https://www.pariseighty.blog/2026/12/shishani-vranckx-born-december-7-1987-windhoek.html) | 2026-12-08 | Labels: Birthday, Jazz, Namibian Tales, Shishani Vranckx
-- [Asian Doll Born December 7, 1996 — The Dallas Rapper Turns 30](https://www.pariseighty.blog/2026/12/asian-doll-born-december-7-1996-dallas.html) | 2026-12-08 | Labels: 1017 Records, Asian Doll, Birthday, Dallas
 
 ## Supply The Work (House blog)
 
@@ -128,8 +126,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 7.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 9.
 
+- [Robert Morris: Died December 12, 1882](https://history.theotgnetwork.com/2026/12/robert-morris-died-december-12-1882.html) | 2026-12-12 | Labels: Abolition, Black History, Boston, History
+- [Daughters of Union Veterans of the Civil War: Incorporated December 12, 1885](https://history.theotgnetwork.com/2026/12/daughters-of-union-veterans-of-civil.html) | 2026-12-12 | Labels: History
 - [Benedict College: Opened December 12, 1870](https://history.theotgnetwork.com/2026/12/benedict-college-opened-december-12-1870.html) | 2026-12-12 | Labels: Black History, South Carolina
 - [Joseph Rainey: Seated in the U.S. House December 12, 1870](https://history.theotgnetwork.com/2026/12/joseph-rainey-seated-in-us-house.html) | 2026-12-12 | Labels: Black History, History, South Carolina
 - [Garner v. Louisiana: Decided December 11, 1961](https://history.theotgnetwork.com/2026/12/garner-v-louisiana-decided-december-11.html) | 2026-12-11 | Labels: History
@@ -327,6 +327,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Grover Washington Jr.: Born December 12, 1943](https://music.theotgnetwork.com/2026/12/grover-washington-jr-born-december-12.html) | 2026-12-12 | Labels: Birthday, Saxophone
 - [Fantasia Barrino, Fantasia: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/fantasia-barrino-fantasia-released.html) | 2026-12-12 | Labels: Album Anniversary, r&b
 - [Janet Jackson, Feedback: Released December 12, 2007](https://music.theotgnetwork.com/2026/12/janet-jackson-feedback-released.html) | 2026-12-12 | Labels: Janet Jackson, Single Anniversary
 - [Etta James, Matriarch of the Blues: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/etta-james-matriarch-of-blues-released.html) | 2026-12-12 | Labels: Album Anniversary, Blues, Etta James
@@ -376,7 +377,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Diana Ross, Mirror, Mirror: Released December 11, 1981](https://music.theotgnetwork.com/2026/12/diana-ross-mirror-mirror-released.html) | 2026-12-11 | Labels: Dennis Matkosky, Diana Ross, RCA Records, Single Anniversary, Why Do Fools Fall in Love
 - [Janet Jackson, Janet Megamix 04: Released December 11, 2003](https://music.theotgnetwork.com/2026/12/janet-jackson-janet-megamix-04-released.html) | 2026-12-11 | Labels: Chris Cox, Janet Jackson, Janet Megamix 04, Single Anniversary, That's the Way Love Goes
 - [Janet Jackson, With U: Released December 11, 2006](https://music.theotgnetwork.com/2026/12/janet-jackson-with-u-released-december.html) | 2026-12-11 | Labels: 20 Y.O., Janet Jackson, Single Anniversary, Virgin Records, With U
-- [XXXTentacion, A Ghetto Christmas Carol: Released December 11, 2017](https://music.theotgnetwork.com/2026/12/xxxtentacion-ghetto-christmas-carol.html) | 2026-12-11 | Labels: A Ghetto Christmas Carol, Album Anniversary, Bad Vibes Forever, Ronny J, XXXTentacion
 
 ## O.T.G Shoes (Lane blog)
 

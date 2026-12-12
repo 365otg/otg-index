@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-12T19:06:46Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-12T20:01:57Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Robert Morris: Died December 12, 1882](https://history.theotgnetwork.com/2026/12/robert-morris-died-december-12-1882.html): O.T.G History, 2026-12-12. Labels: Abolition, Black History, Boston, History
+- [Grover Washington Jr.: Born December 12, 1943](https://music.theotgnetwork.com/2026/12/grover-washington-jr-born-december-12.html): O.T.G Music, 2026-12-12. Labels: Birthday, Saxophone
+- [Daughters of Union Veterans of the Civil War: Incorporated December 12, 1885](https://history.theotgnetwork.com/2026/12/daughters-of-union-veterans-of-civil.html): O.T.G History, 2026-12-12. Labels: History
 - [Joe Louis Arena: Opened December 12, 1979](https://sports.theotgnetwork.com/2026/12/joe-louis-arena-opened-december-12-1979.html): O.T.G Sports, 2026-12-12. Labels: Detroit Red Wings, Joe Louis Arena, NHL, Sports History
 - [Prêt-à-Porter: Premiered December 12, 1994](https://movies.theotgnetwork.com/2026/12/pret-porter-premiered-december-12-1994.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Fashion, Film, Robert Altman
 - [Stuck on You: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/stuck-on-you-released-december-12-2003.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Film, Matt Damon
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html): PARIS EIGHTY, 2026-12-12. Labels: Graffiti
 - [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html): O.T.G Culture, 2026-12-12. Labels: Culture, History, Media History, Newspapers
 - [Benedict College: Opened December 12, 1870](https://history.theotgnetwork.com/2026/12/benedict-college-opened-december-12-1870.html): O.T.G History, 2026-12-12. Labels: Black History, South Carolina
-- [Turning Point: Premiered December 12, 2012](https://movies.theotgnetwork.com/2026/12/turning-point-premiered-december-12-2012.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Drama, Film, Nollywood
-- [We Bought a Zoo: Premiered December 12, 2011](https://movies.theotgnetwork.com/2026/12/we-bought-zoo-premiered-december-12-2011.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Drama, Film, Matt Damon
-- [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Film, Gene Wilder, Richard Pryor
 
 ## Optional
 
