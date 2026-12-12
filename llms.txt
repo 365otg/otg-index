@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-12T13:58:36Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-12T15:01:50Z.
 
 ## The O.T.G Network blogs
 
@@ -57,10 +57,15 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Chief Keef, Hate Bein' Sober: Released December 12, 2012](https://music.theotgnetwork.com/2026/12/chief-keef-hate-bein-sober-released.html): O.T.G Music, 2026-12-12. Labels: Drill, Single Anniversary
+- [Snoop Dogg, Candy (Drippin' Like Water): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/snoop-dogg-candy-drippin-like-water.html): O.T.G Music, 2026-12-12. Labels: Snoop Dogg
+- [Prince, Hit n Run Phase Two: Released December 12, 2015](https://music.theotgnetwork.com/2026/12/prince-hit-n-run-phase-two-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Funk
+- [Jimi Hendrix, Burning Desire: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/jimi-hendrix-burning-desire-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Rock
+- [Freud: The Secret Passion: Released December 12, 1962](https://movies.theotgnetwork.com/2026/12/freud-secret-passion-released-december.html): O.T.G Movies, 2026-12-12
 - [New Delhi: Founded December 12, 1911](https://travel.theotgnetwork.com/2026/12/new-delhi-founded-december-12-1911.html): O.T.G Travel, 2026-12-12. Labels: India, New Delhi, Travel
 - [Charley Pride: Died December 12, 2020](https://music.theotgnetwork.com/2026/12/charley-pride-died-december-12-2020.html): O.T.G Music, 2026-12-12
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html): PARIS EIGHTY, 2026-12-12. Labels: Graffiti
-- [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html): O.T.G Culture, 2026-12-12. Labels: Newspapers
+- [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html): O.T.G Culture, 2026-12-12. Labels: Culture, History, Media History, Newspapers
 - [Benedict College: Opened December 12, 1870](https://history.theotgnetwork.com/2026/12/benedict-college-opened-december-12-1870.html): O.T.G History, 2026-12-12. Labels: Black History, South Carolina
 - [Turning Point: Premiered December 12, 2012](https://movies.theotgnetwork.com/2026/12/turning-point-premiered-december-12-2012.html): O.T.G Movies, 2026-12-12. Labels: Comedy
 - [We Bought a Zoo: Premiered December 12, 2011](https://movies.theotgnetwork.com/2026/12/we-bought-zoo-premiered-december-12-2011.html): O.T.G Movies, 2026-12-12. Labels: Comedy
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Thomas Favors: Died December 11, 2001](https://sports.theotgnetwork.com/2026/12/thomas-favors-died-december-11-2001.html): O.T.G Sports, 2026-12-12. Labels: Negro Leagues, Sports History
 - [Willie Gisentaner: Born December 11, 1899](https://sports.theotgnetwork.com/2026/12/willie-gisentaner-born-december-11-1899.html): O.T.G Sports, 2026-12-12. Labels: Baseball, Homestead Grays, Negro Leagues, Sports History, Willie Gisentaner
 - [Benny Spellman: Born December 11, 1931](https://music.theotgnetwork.com/2026/12/benny-spellman-born-december-11-1931.html): O.T.G Music, 2026-12-12. Labels: Benny Spellman, Birthday, Birthdays, Fortune Teller, Lipstick Traces (on a Cigarette)
-- [Lou Stein: Died December 11, 2002](https://music.theotgnetwork.com/2026/12/lou-stein-died-december-11-2002.html): O.T.G Music, 2026-12-12. Labels: Almost Paradise, Jazz, Lou Stein, Remembering
-- [Andy Kirk: Died December 11, 1992](https://music.theotgnetwork.com/2026/12/andy-kirk-died-december-11-1992.html): O.T.G Music, 2026-12-11. Labels: Andy Kirk, Brunswick Records, Jazz, Remembering, Take It and Git
-- [Ravi Shankar: Died December 11, 2012](https://music.theotgnetwork.com/2026/12/ravi-shankar-died-december-11-2012.html): O.T.G Music, 2026-12-11. Labels: Apu Trilogy, Indian classical music, Ravi Shankar, Remembering
-- [DJ Yella: Born December 11, 1961](https://music.theotgnetwork.com/2026/12/dj-yella-born-december-11-1961.html): O.T.G Music, 2026-12-11. Labels: Birthday, Birthdays, DJ Yella, N.W.A, One Mo Nigga ta Go
-- [Brenda Lee: Born December 11, 1944](https://music.theotgnetwork.com/2026/12/brenda-lee-born-december-11-1944.html): O.T.G Music, 2026-12-11. Labels: Birthday, Birthdays, Brenda Lee, Decca Records, I'm Sorry
 
 ## Optional
 

@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T13:58:36Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T15:01:50Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -205,6 +205,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Freud: The Secret Passion: Released December 12, 1962](https://movies.theotgnetwork.com/2026/12/freud-secret-passion-released-december.html) | 2026-12-12
 - [Turning Point: Premiered December 12, 2012](https://movies.theotgnetwork.com/2026/12/turning-point-premiered-december-12-2012.html) | 2026-12-12 | Labels: Comedy
 - [We Bought a Zoo: Premiered December 12, 2011](https://movies.theotgnetwork.com/2026/12/we-bought-zoo-premiered-december-12-2011.html) | 2026-12-12 | Labels: Comedy
 - [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html) | 2026-12-12 | Labels: Comedy
@@ -254,7 +255,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Alice in Wonderland — First Broadcast December 9, 1985](https://movies.theotgnetwork.com/2026/12/alice-in-wonderland-first-broadcast.html) | 2026-12-09 | Labels: Actor, Actress, Columbia Pictures, Film
 - [The Sitter — Released December 9, 2011](https://movies.theotgnetwork.com/2026/12/the-sitter-released-december-9-2011.html) | 2026-12-09 | Labels: Actor, Actress, Comedy, Film
 - [Smokin' Aces — Premiered December 9, 2006](https://movies.theotgnetwork.com/2026/12/smokin-aces-premiered-december-9-2006.html) | 2026-12-09 | Labels: Actor, Actress, Film
-- [Rockin' Through the Decades — Premiered December 9, 1990](https://movies.theotgnetwork.com/2026/12/rockin-through-decades-premiered.html) | 2026-12-09 | Labels: Actor, Animation, Film, NBC
 
 ## The Journeyman Guild (Lane blog)
 
@@ -276,7 +276,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 32.
 
-- [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html) | 2026-12-12 | Labels: Newspapers
+- [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html) | 2026-12-12 | Labels: Culture, History, Media History, Newspapers
 - [Hailee Steinfeld: Born December 11, 1996](https://culture.theotgnetwork.com/2026/12/hailee-steinfeld-born-december-11-1996.html) | 2026-12-11 | Labels: Birthday, Culture, History
 - [Roy Wood Jr.: Born December 11, 1978](https://culture.theotgnetwork.com/2026/12/roy-wood-jr-born-december-11-1978.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
 - [James B. Knighten: Born December 11, 1919](https://culture.theotgnetwork.com/2026/12/james-b-knighten-born-december-11-1919.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
@@ -327,6 +327,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Chief Keef, Hate Bein' Sober: Released December 12, 2012](https://music.theotgnetwork.com/2026/12/chief-keef-hate-bein-sober-released.html) | 2026-12-12 | Labels: Drill, Single Anniversary
+- [Snoop Dogg, Candy (Drippin' Like Water): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/snoop-dogg-candy-drippin-like-water.html) | 2026-12-12 | Labels: Snoop Dogg
+- [Prince, Hit n Run Phase Two: Released December 12, 2015](https://music.theotgnetwork.com/2026/12/prince-hit-n-run-phase-two-released.html) | 2026-12-12 | Labels: Album Anniversary, Funk
+- [Jimi Hendrix, Burning Desire: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/jimi-hendrix-burning-desire-released.html) | 2026-12-12 | Labels: Album Anniversary, Rock
 - [Charley Pride: Died December 12, 2020](https://music.theotgnetwork.com/2026/12/charley-pride-died-december-12-2020.html) | 2026-12-12
 - [Prince: 'Dance 4 Me' Remix Single Released December 12, 2011](https://music.theotgnetwork.com/2026/12/prince-dance-4-me-remix-single-released.html) | 2026-12-12 | Labels: Single Anniversary
 - [Johnny Mathis, Live It Up!: Released December 11, 1961](https://music.theotgnetwork.com/2026/12/johnny-mathis-live-it-up-released.html) | 2026-12-12 | Labels: Album Anniversary, Columbia Records, Jazz, Johnny Mathis, Live It Up!
@@ -373,10 +377,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Skylar Grey, C'mon Let Me Ride: Released December 11, 2012](https://music.theotgnetwork.com/2026/12/skylar-grey-cmon-let-me-ride-released.html) | 2026-12-11 | Labels: C'mon Let Me Ride, Don't Look Down, Eminem, Single Anniversary, Skylar Grey
 - [Mos Def (Yasiin Bey): Born December 11, 1973](https://music.theotgnetwork.com/2026/12/mos-def-yasiin-bey-born-december-11-1973.html) | 2026-12-11 | Labels: Birthdays, Black on Both Sides, Black Star, Mos Def, Yasiin Bey
 - [Sam Cooke: Died December 11, 1964](https://music.theotgnetwork.com/2026/12/sam-cooke-died-december-11-1964.html) | 2026-12-11 | Labels: A Change Is Gonna Come, Remembering, Sam Cooke, SAR Records, You Send Me
-- [Glasses Malone: Born December 10, 1978](https://music.theotgnetwork.com/2026/12/glasses-malone-born-december-10-1978.html) | 2026-12-11 | Labels: Beach Cruiser, Birthday, Cash Money Records, Glasses Malone
-- [NLE Choppa, "Famous Hoes": Released December 10, 2019](https://music.theotgnetwork.com/2026/12/nle-choppa-famous-hoes-released.html) | 2026-12-11 | Labels: CashMoneyAP, Famous Hoes, NLE Choppa, Single Anniversary
-- [Sinatra–Basie: An Historic Musical First: Released December 10, 1962](https://music.theotgnetwork.com/2026/12/sinatrabasie-historic-musical-first.html) | 2026-12-11 | Labels: Album Anniversary, Count Basie, Frank Sinatra, Sinatra–Basie
-- [YG, Left, Right: Released December 10, 2013](https://music.theotgnetwork.com/2026/12/yg-left-right-released-december-10-2013.html) | 2026-12-11 | Labels: DJ Mustard, My Krazy Life, Single Anniversary, YG
 
 ## O.T.G Shoes (Lane blog)
 
