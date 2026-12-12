@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T16:08:25Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T17:05:23Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -205,18 +205,18 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
-- [Freud: The Secret Passion: Released December 12, 1962](https://movies.theotgnetwork.com/2026/12/freud-secret-passion-released-december.html) | 2026-12-12
-- [Turning Point: Premiered December 12, 2012](https://movies.theotgnetwork.com/2026/12/turning-point-premiered-december-12-2012.html) | 2026-12-12 | Labels: Comedy
-- [We Bought a Zoo: Premiered December 12, 2011](https://movies.theotgnetwork.com/2026/12/we-bought-zoo-premiered-december-12-2011.html) | 2026-12-12 | Labels: Comedy
-- [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html) | 2026-12-12 | Labels: Comedy
-- [The Golden Child: Released December 12, 1986](https://movies.theotgnetwork.com/2026/12/the-golden-child-released-december-12.html) | 2026-12-12 | Labels: Comedy, Eddie Murphy
-- [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html) | 2026-12-12
-- [The Perfect Holiday: Released December 12, 2007](https://movies.theotgnetwork.com/2026/12/the-perfect-holiday-released-december.html) | 2026-12-12 | Labels: Comedy
-- [Lennon or McCartney: Released December 12, 2014](https://movies.theotgnetwork.com/2026/12/lennon-or-mccartney-released-december.html) | 2026-12-12
-- [Love Don't Cost a Thing: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/love-dont-cost-thing-released-december.html) | 2026-12-12 | Labels: Comedy, Nick Cannon
-- [General Spanky: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/general-spanky-released-december-11-1936.html) | 2026-12-12 | Labels: Comedy
-- [Banjo on My Knee: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/banjo-on-my-knee-released-december-11.html) | 2026-12-12 | Labels: Comedy
-- [Safety: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/safety-released-december-11-2020.html) | 2026-12-12 | Labels: Walt Disney
+- [Freud: The Secret Passion: Released December 12, 1962](https://movies.theotgnetwork.com/2026/12/freud-secret-passion-released-december.html) | 2026-12-12 | Labels: Biography, Drama, Film
+- [Turning Point: Premiered December 12, 2012](https://movies.theotgnetwork.com/2026/12/turning-point-premiered-december-12-2012.html) | 2026-12-12 | Labels: Comedy, Drama, Film, Nollywood
+- [We Bought a Zoo: Premiered December 12, 2011](https://movies.theotgnetwork.com/2026/12/we-bought-zoo-premiered-december-12-2011.html) | 2026-12-12 | Labels: Comedy, Drama, Film, Matt Damon
+- [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html) | 2026-12-12 | Labels: Comedy, Film, Gene Wilder, Richard Pryor
+- [The Golden Child: Released December 12, 1986](https://movies.theotgnetwork.com/2026/12/the-golden-child-released-december-12.html) | 2026-12-12 | Labels: Comedy, Eddie Murphy, Fantasy, Film
+- [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html) | 2026-12-12 | Labels: Film, Keanu Reeves, Science Fiction
+- [The Perfect Holiday: Released December 12, 2007](https://movies.theotgnetwork.com/2026/12/the-perfect-holiday-released-december.html) | 2026-12-12 | Labels: Christmas Movies, Comedy, Film, Gabrielle Union
+- [Lennon or McCartney: Released December 12, 2014](https://movies.theotgnetwork.com/2026/12/lennon-or-mccartney-released-december.html) | 2026-12-12 | Labels: Documentary, Film, Music
+- [Love Don't Cost a Thing: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/love-dont-cost-thing-released-december.html) | 2026-12-12 | Labels: Comedy, Film, Nick Cannon, Romance
+- [General Spanky: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/general-spanky-released-december-11-1936.html) | 2026-12-12 | Labels: Comedy, Film, Hal Roach, Our Gang
+- [Banjo on My Knee: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/banjo-on-my-knee-released-december-11.html) | 2026-12-12 | Labels: Barbara Stanwyck, Comedy, Film, Musical
+- [Safety: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/safety-released-december-11-2020.html) | 2026-12-12 | Labels: Disney+, Film, Sports, Walt Disney
 - [Barry Lyndon: Premiered December 11, 1975](https://movies.theotgnetwork.com/2026/12/barry-lyndon-premiered-december-11-1975.html) | 2026-12-12
 - [The Interview: Premiered December 11, 2014](https://movies.theotgnetwork.com/2026/12/the-interview-premiered-december-11-2014.html) | 2026-12-11 | Labels: Actor, Columbia Pictures, Comedy, Film, Movie Anniversary
 - [A Woman Called Moses: First Aired December 11, 1978](https://movies.theotgnetwork.com/2026/12/a-woman-called-moses-first-aired.html) | 2026-12-11 | Labels: Actress, Film, Movie Anniversary, NBC
@@ -327,6 +327,11 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Mystikal, Danger (Been So Long): Released December 12, 2000](https://music.theotgnetwork.com/2026/12/mystikal-danger-been-so-long-released.html) | 2026-12-12 | Labels: Hip-Hop, Mystikal, New Orleans, The Neptunes
+- [Little Simz, No Thank You: Released December 12, 2022](https://music.theotgnetwork.com/2026/12/little-simz-no-thank-you-released.html) | 2026-12-12 | Labels: Album Anniversary
+- [Happy Birthday Dionne Warwick — The Voice Bacharach Wrote For Turns 86](https://music.theotgnetwork.com/2026/12/happy-birthday-dionne-warwick-voice.html) | 2026-12-12 | Labels: Birthdays
+- [Conway the Machine, You Can't Kill God with Bullets: Released December 12, 2025](https://music.theotgnetwork.com/2026/12/conway-machine-you-cant-kill-god-with.html) | 2026-12-12 | Labels: Album Anniversary, Hip-Hop
+- [Jeezy, It's tha World: Released December 12, 2012](https://music.theotgnetwork.com/2026/12/jeezy-its-tha-world-released-december.html) | 2026-12-12
 - [Jeezy, Thug Motivation 102: The Inspiration: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/jeezy-thug-motivation-102-inspiration.html) | 2026-12-12 | Labels: Album Anniversary, Def Jam, Hip-Hop
 - [T.I., Top Back: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/ti-top-back-released-december-12-2006.html) | 2026-12-12
 - [Nas & DJ Premier, Light-Years: Released December 12, 2025](https://music.theotgnetwork.com/2026/12/nas-dj-premier-light-years-released.html) | 2026-12-12 | Labels: Album Anniversary, Hip-Hop, Nas
@@ -372,11 +377,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Mariah Carey, Never Too Far/Hero Medley: Released December 11, 2001](https://music.theotgnetwork.com/2026/12/mariah-carey-never-too-farhero-medley.html) | 2026-12-11 | Labels: Jimmy Jam, Mariah Carey, Never Too Far/Hero Medley, Single Anniversary, Virgin Records
 - [Only the Family, Family over Everything: Released December 11, 2019](https://music.theotgnetwork.com/2026/12/only-family-family-over-everything.html) | 2026-12-11 | Labels: Album Anniversary, Compilation, Family over Everything, Lil Durk, Only the Family
 - [Beanie Sigel, The Solution: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/beanie-sigel-solution-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Beanie Sigel, Dre & Vidal, Jay-Z, The Solution
-- [B. Smyth, Leggo: Released December 11, 2012](https://music.theotgnetwork.com/2026/12/b-smyth-leggo-released-december-11-2012.html) | 2026-12-11 | Labels: 2 Chainz, B. Smyth, Def Jam, Leggo, Single Anniversary
-- [CeeLo Green, Anyway: Released December 11, 2011](https://music.theotgnetwork.com/2026/12/ceelo-green-anyway-released-december-11.html) | 2026-12-11 | Labels: Anyway, CeeLo Green, Rivers Cuomo, Single Anniversary, The Lady Killer
-- [Kid Cudi, Man on the Moon III: The Chosen: Released December 11, 2020](https://music.theotgnetwork.com/2026/12/kid-cudi-man-on-moon-iii-chosen.html) | 2026-12-11 | Labels: Album Anniversary, Kid Cudi, Man on the Moon III: The Chosen, Republic Records, Wicked Awesome Records
-- [Big Boi, Vicious Lies and Dangerous Rumors: Released December 11, 2012](https://music.theotgnetwork.com/2026/12/big-boi-vicious-lies-and-dangerous.html) | 2026-12-11 | Labels: Album Anniversary, Big Boi, Def Jam, Purple Ribbon Records, Vicious Lies and Dangerous Rumors
-- [Jeezy, My Hood: Released December 11, 2005](https://music.theotgnetwork.com/2026/12/jeezy-my-hood-released-december-11-2005.html) | 2026-12-11 | Labels: Def Jam, Jeezy, Let's Get It: Thug Motivation 101, My Hood, Single Anniversary
 
 ## O.T.G Shoes (Lane blog)
 

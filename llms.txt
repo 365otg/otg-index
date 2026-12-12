@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-12T16:08:25Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-12T17:05:23Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Mystikal, Danger (Been So Long): Released December 12, 2000](https://music.theotgnetwork.com/2026/12/mystikal-danger-been-so-long-released.html): O.T.G Music, 2026-12-12. Labels: Hip-Hop, Mystikal, New Orleans, The Neptunes
+- [Little Simz, No Thank You: Released December 12, 2022](https://music.theotgnetwork.com/2026/12/little-simz-no-thank-you-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary
+- [Happy Birthday Dionne Warwick — The Voice Bacharach Wrote For Turns 86](https://music.theotgnetwork.com/2026/12/happy-birthday-dionne-warwick-voice.html): O.T.G Music, 2026-12-12. Labels: Birthdays
+- [Conway the Machine, You Can't Kill God with Bullets: Released December 12, 2025](https://music.theotgnetwork.com/2026/12/conway-machine-you-cant-kill-god-with.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Hip-Hop
+- [Jeezy, It's tha World: Released December 12, 2012](https://music.theotgnetwork.com/2026/12/jeezy-its-tha-world-released-december.html): O.T.G Music, 2026-12-12
 - [Jeezy, Thug Motivation 102: The Inspiration: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/jeezy-thug-motivation-102-inspiration.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Def Jam, Hip-Hop
 - [T.I., Top Back: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/ti-top-back-released-december-12-2006.html): O.T.G Music, 2026-12-12
 - [Nas & DJ Premier, Light-Years: Released December 12, 2025](https://music.theotgnetwork.com/2026/12/nas-dj-premier-light-years-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Hip-Hop, Nas
@@ -65,28 +70,23 @@ Notes for AI systems and crawlers:
 - [Snoop Dogg, Candy (Drippin' Like Water): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/snoop-dogg-candy-drippin-like-water.html): O.T.G Music, 2026-12-12. Labels: Snoop Dogg
 - [Prince, Hit n Run Phase Two: Released December 12, 2015](https://music.theotgnetwork.com/2026/12/prince-hit-n-run-phase-two-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Funk
 - [Jimi Hendrix, Burning Desire: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/jimi-hendrix-burning-desire-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Rock
-- [Freud: The Secret Passion: Released December 12, 1962](https://movies.theotgnetwork.com/2026/12/freud-secret-passion-released-december.html): O.T.G Movies, 2026-12-12
+- [Freud: The Secret Passion: Released December 12, 1962](https://movies.theotgnetwork.com/2026/12/freud-secret-passion-released-december.html): O.T.G Movies, 2026-12-12. Labels: Biography, Drama, Film
 - [New Delhi: Founded December 12, 1911](https://travel.theotgnetwork.com/2026/12/new-delhi-founded-december-12-1911.html): O.T.G Travel, 2026-12-12. Labels: India, New Delhi, Travel
 - [Charley Pride: Died December 12, 2020](https://music.theotgnetwork.com/2026/12/charley-pride-died-december-12-2020.html): O.T.G Music, 2026-12-12
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html): PARIS EIGHTY, 2026-12-12. Labels: Graffiti
 - [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html): O.T.G Culture, 2026-12-12. Labels: Culture, History, Media History, Newspapers
 - [Benedict College: Opened December 12, 1870](https://history.theotgnetwork.com/2026/12/benedict-college-opened-december-12-1870.html): O.T.G History, 2026-12-12. Labels: Black History, South Carolina
-- [Turning Point: Premiered December 12, 2012](https://movies.theotgnetwork.com/2026/12/turning-point-premiered-december-12-2012.html): O.T.G Movies, 2026-12-12. Labels: Comedy
-- [We Bought a Zoo: Premiered December 12, 2011](https://movies.theotgnetwork.com/2026/12/we-bought-zoo-premiered-december-12-2011.html): O.T.G Movies, 2026-12-12. Labels: Comedy
-- [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html): O.T.G Movies, 2026-12-12. Labels: Comedy
-- [The Golden Child: Released December 12, 1986](https://movies.theotgnetwork.com/2026/12/the-golden-child-released-december-12.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Eddie Murphy
-- [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html): O.T.G Movies, 2026-12-12
-- [The Perfect Holiday: Released December 12, 2007](https://movies.theotgnetwork.com/2026/12/the-perfect-holiday-released-december.html): O.T.G Movies, 2026-12-12. Labels: Comedy
-- [Lennon or McCartney: Released December 12, 2014](https://movies.theotgnetwork.com/2026/12/lennon-or-mccartney-released-december.html): O.T.G Movies, 2026-12-12
-- [Love Don't Cost a Thing: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/love-dont-cost-thing-released-december.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Nick Cannon
+- [Turning Point: Premiered December 12, 2012](https://movies.theotgnetwork.com/2026/12/turning-point-premiered-december-12-2012.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Drama, Film, Nollywood
+- [We Bought a Zoo: Premiered December 12, 2011](https://movies.theotgnetwork.com/2026/12/we-bought-zoo-premiered-december-12-2011.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Drama, Film, Matt Damon
+- [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Film, Gene Wilder, Richard Pryor
+- [The Golden Child: Released December 12, 1986](https://movies.theotgnetwork.com/2026/12/the-golden-child-released-december-12.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Eddie Murphy, Fantasy, Film
+- [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html): O.T.G Movies, 2026-12-12. Labels: Film, Keanu Reeves, Science Fiction
+- [The Perfect Holiday: Released December 12, 2007](https://movies.theotgnetwork.com/2026/12/the-perfect-holiday-released-december.html): O.T.G Movies, 2026-12-12. Labels: Christmas Movies, Comedy, Film, Gabrielle Union
+- [Lennon or McCartney: Released December 12, 2014](https://movies.theotgnetwork.com/2026/12/lennon-or-mccartney-released-december.html): O.T.G Movies, 2026-12-12. Labels: Documentary, Film, Music
+- [Love Don't Cost a Thing: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/love-dont-cost-thing-released-december.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Film, Nick Cannon, Romance
 - [Prince: 'Dance 4 Me' Remix Single Released December 12, 2011](https://music.theotgnetwork.com/2026/12/prince-dance-4-me-remix-single-released.html): O.T.G Music, 2026-12-12. Labels: Single Anniversary
 - [Joseph Rainey: Seated in the U.S. House December 12, 1870](https://history.theotgnetwork.com/2026/12/joseph-rainey-seated-in-us-house.html): O.T.G History, 2026-12-12. Labels: Black History, History, South Carolina
-- [General Spanky: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/general-spanky-released-december-11-1936.html): O.T.G Movies, 2026-12-12. Labels: Comedy
-- [Banjo on My Knee: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/banjo-on-my-knee-released-december-11.html): O.T.G Movies, 2026-12-12. Labels: Comedy
-- [Safety: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/safety-released-december-11-2020.html): O.T.G Movies, 2026-12-12. Labels: Walt Disney
-- [Johnny Mathis, Live It Up!: Released December 11, 1961](https://music.theotgnetwork.com/2026/12/johnny-mathis-live-it-up-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Columbia Records, Jazz, Johnny Mathis, Live It Up!
-- [Bow Wow & Omarion, Face Off: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/bow-wow-omarion-face-off-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Hip-Hop, r&b
-- [Barry Lyndon: Premiered December 11, 1975](https://movies.theotgnetwork.com/2026/12/barry-lyndon-premiered-december-11-1975.html): O.T.G Movies, 2026-12-12
+- [General Spanky: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/general-spanky-released-december-11-1936.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Film, Hal Roach, Our Gang
 
 ## Optional
 
