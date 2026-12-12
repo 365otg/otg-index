@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-12T21:00:52Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-12T22:01:33Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Xzibit, Restless: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/xzibit-restless-released-december-12.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Dr. Dre, Hip-Hop
+- [Tyrese, Alter Ego: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/tyrese-alter-ego-released-december-12.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, r&b
+- [Emmett Jay Scott: Died December 12, 1957](https://history.theotgnetwork.com/2026/12/emmett-jay-scott-died-december-12-1957.html): O.T.G History, 2026-12-12. Labels: Black History, History
+- [Ike Turner: Died December 12, 2007](https://music.theotgnetwork.com/2026/12/ike-turner-died-december-12-2007.html): O.T.G Music, 2026-12-12. Labels: r&b, Remembering
 - [Henry Armstrong: Born December 12, 1912](https://sports.theotgnetwork.com/2026/12/henry-armstrong-born-december-12-1912.html): O.T.G Sports, 2026-12-12. Labels: Boxing, Henry Armstrong, Sports History
 - [Colleen J. McElroy: Died December 12, 2023](https://history.theotgnetwork.com/2026/12/colleen-j-mcelroy-died-december-12-2023.html): O.T.G History, 2026-12-12. Labels: Black History, History, Poetry
 - [Brenda Marie Osbey: Born December 12, 1957](https://history.theotgnetwork.com/2026/12/brenda-marie-osbey-born-december-12-1957.html): O.T.G History, 2026-12-12. Labels: Black History, History, Poetry
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Ghostface Killah, More Fish: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/ghostface-killah-more-fish-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Def Jam, Ghostface Killah
 - [Chief Keef, Hate Bein' Sober: Released December 12, 2012](https://music.theotgnetwork.com/2026/12/chief-keef-hate-bein-sober-released.html): O.T.G Music, 2026-12-12. Labels: Drill, Single Anniversary
 - [Snoop Dogg, Candy (Drippin' Like Water): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/snoop-dogg-candy-drippin-like-water.html): O.T.G Music, 2026-12-12. Labels: Snoop Dogg
-- [Prince, Hit n Run Phase Two: Released December 12, 2015](https://music.theotgnetwork.com/2026/12/prince-hit-n-run-phase-two-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Funk
-- [Jimi Hendrix, Burning Desire: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/jimi-hendrix-burning-desire-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Rock
-- [Freud: The Secret Passion: Released December 12, 1962](https://movies.theotgnetwork.com/2026/12/freud-secret-passion-released-december.html): O.T.G Movies, 2026-12-12. Labels: Biography, Drama, Film
-- [New Delhi: Founded December 12, 1911](https://travel.theotgnetwork.com/2026/12/new-delhi-founded-december-12-1911.html): O.T.G Travel, 2026-12-12. Labels: India, New Delhi, Travel
 
 ## Optional
 
