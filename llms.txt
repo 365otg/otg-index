@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-12T09:03:16Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-12T10:04:17Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Joseph Rainey: Seated in the U.S. House December 12, 1870](https://history.theotgnetwork.com/2026/12/joseph-rainey-seated-in-us-house.html): O.T.G History, 2026-12-12. Labels: Black History, History, South Carolina
 - [General Spanky: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/general-spanky-released-december-11-1936.html): O.T.G Movies, 2026-12-12. Labels: Comedy
 - [Banjo on My Knee: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/banjo-on-my-knee-released-december-11.html): O.T.G Movies, 2026-12-12. Labels: Comedy
 - [Safety: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/safety-released-december-11-2020.html): O.T.G Movies, 2026-12-12. Labels: Walt Disney
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Wong JingLun, OK Man: Released December 11, 2009](https://music.theotgnetwork.com/2026/12/wong-jinglun-ok-man-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Momo Love, OK Man, Warner Music Taiwan, Wong JingLun
 - [Willow, Ardipithecus: Released December 11, 2015](https://music.theotgnetwork.com/2026/12/willow-ardipithecus-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Ardipithecus, Interscope Records, Roc Nation, Willow
 - [Mobb Deep, Infamy: Released December 11, 2001](https://music.theotgnetwork.com/2026/12/mobb-deep-infamy-released-december-11.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Havoc, Infamy, Loud Records, Mobb Deep
-- [Big Mama Thornton: Born December 11, 1926](https://music.theotgnetwork.com/2026/12/big-mama-thornton-born-december-11-1926.html): O.T.G Music, 2026-12-11. Labels: Ball and Chain, Big Mama Thornton, Birthday, Hound Dog, Rock and Roll Hall of Fame
 
 ## Optional
 

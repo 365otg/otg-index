@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T09:03:16Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T10:04:17Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -132,8 +132,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 5.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 6.
 
+- [Joseph Rainey: Seated in the U.S. House December 12, 1870](https://history.theotgnetwork.com/2026/12/joseph-rainey-seated-in-us-house.html) | 2026-12-12 | Labels: Black History, History, South Carolina
 - [Garner v. Louisiana: Decided December 11, 1961](https://history.theotgnetwork.com/2026/12/garner-v-louisiana-decided-december-11.html) | 2026-12-11 | Labels: History
 - [Commonwealth of Nations: The Statute of Westminster, December 11, 1931](https://history.theotgnetwork.com/2026/12/commonwealth-of-nations-statute-of.html) | 2026-12-11 | Labels: History
 - [UNICEF: Founded December 11, 1946](https://history.theotgnetwork.com/2026/12/unicef-founded-december-11-1946.html) | 2026-12-11 | Labels: History
@@ -142,7 +143,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 38.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
 - [Sam Holmes: Born December 11, 1915](https://sports.theotgnetwork.com/2026/12/sam-holmes-born-december-11-1915.html) | 2026-12-12 | Labels: Negro Leagues, Sports History
 - [Thomas Favors: Died December 11, 2001](https://sports.theotgnetwork.com/2026/12/thomas-favors-died-december-11-2001.html) | 2026-12-12 | Labels: Negro Leagues, Sports History
@@ -181,7 +182,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Remembering Lacy Dock — Died December 8, 1963](https://sports.theotgnetwork.com/2026/12/remembering-lacy-dock-died-december-8.html) | 2026-12-08 | Labels: Baseball, Dayton Marcos, Lacy Dock, Negro Leagues, Sports History
 - [Remembering Bill Gatewood — The Negro Leagues Pitcher Who Died December 8, 1962](https://sports.theotgnetwork.com/2026/12/remembering-bill-gatewood-negro-leagues.html) | 2026-12-08 | Labels: Baseball, Bill Gatewood, Negro Leagues, Sports History, St. Louis Giants
 - [Hank Thompson Born December 8, 1925 — The Man Who Broke the Barrier Twice](https://sports.theotgnetwork.com/2026/12/hank-thompson-born-december-8-1925-man.html) | 2026-12-08 | Labels: Baseball, Hank Thompson, Kansas City Monarchs, Negro Leagues, Sports History
-- [Happy Birthday Larry Bird — The Forward From French Lick Turns 70](https://sports.theotgnetwork.com/2026/12/happy-birthday-larry-bird-forward-from.html) | 2026-12-07 | Labels: Boston Celtics, Larry Bird, NBA, Olympics, Sports History
 
 ## O.T.G Travel (Lane blog)
 
