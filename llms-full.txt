@@ -1,0 +1,395 @@
+# The O.T.G Network: Full Story Catalog
+
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T05:07:52Z.
+
+Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
+
+## The O.T.G Network (House blog)
+
+The network home: the front page, search and the latest stories from every O.T.G Network blog. Home: [https://www.theotgnetwork.com/](https://www.theotgnetwork.com/). [sitemap.xml](https://www.theotgnetwork.com/sitemap.xml) | [atom.xml](https://www.theotgnetwork.com/atom.xml). Stories listed here: 0.
+
+
+## O.T.G Daily News (House blog)
+
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
+
+- [Gabe Amo: Born December 11, 1987](https://www.otgdailynews.com/2026/12/gabe-amo-born-december-11-1987.html) | 2026-12-11 | Labels: Birthday
+- [Car Bomb in Central Kyiv Kills Four, Including Brig. Gen. Serhii Sirchenko — Ukraine Calls It Terrorism](https://www.otgdailynews.com/2026/12/car-bomb-in-central-kyiv-kills-four.html) | 2026-12-11 | Labels: Breaking News, News, Ukraine
+- [Howard 'Pappy' Mason: Convicted December 11, 1989](https://www.otgdailynews.com/2026/12/howard-pappy-mason-convicted-december.html) | 2026-12-11
+- [Jean-Michel Basquiat: The Village Voice Tells the SAMO Story, December 11, 1978](https://www.otgdailynews.com/2026/12/jean-michel-basquiat-village-voice.html) | 2026-12-11
+- [Lewis Howard Latimer: Died December 11, 1928](https://www.otgdailynews.com/2026/12/lewis-howard-latimer-died-december-11.html) | 2026-12-11 | Labels: Remembering
+- [Symone Sanders-Townsend: Born December 10, 1989](https://www.otgdailynews.com/2026/12/symone-sanders-townsend-born-december.html) | 2026-12-10 | Labels: Birthday
+- [El Dorado International Airport — Opened December 10, 1959](https://www.otgdailynews.com/2026/12/el-dorado-international-airport-opened.html) | 2026-12-10
+- [Hamas — Founded December 10, 1987](https://www.otgdailynews.com/2026/12/hamas-founded-december-10-1987.html) | 2026-12-10
+- [Richard Pryor — Died December 10, 2005](https://www.otgdailynews.com/2026/12/richard-pryor-died-december-10-2005.html) | 2026-12-10 | Labels: Remembering
+- [James Baldwin — Completed Another Country December 10, 1961](https://www.otgdailynews.com/2026/12/james-baldwin-completed-another-country.html) | 2026-12-10
+- [Roy Jones Jr. — Beat Max Alexander on December 10, 2011](https://www.otgdailynews.com/2026/12/roy-jones-jr-beat-max-alexander-on.html) | 2026-12-10
+- [Martin Luther King Jr. — Nobel Peace Prize December 10, 1964](https://www.otgdailynews.com/2026/12/martin-luther-king-jr-nobel-peace-prize.html) | 2026-12-10
+- [Mabel Houze Hubbard — Died December 9, 2006](https://www.otgdailynews.com/2026/12/mabel-houze-hubbard-died-december-9-2006.html) | 2026-12-10 | Labels: Remembering
+- [Toni Cade Bambara — Died December 9, 1995](https://www.otgdailynews.com/2026/12/toni-cade-bambara-died-december-9-1995.html) | 2026-12-10 | Labels: Remembering
+- [Rod Paige — Died December 9, 2025](https://www.otgdailynews.com/2026/12/rod-paige-died-december-9-2025.html) | 2026-12-10 | Labels: Remembering
+- [Rube Foster — Died December 9, 1930](https://www.otgdailynews.com/2026/12/rube-foster-died-december-9-1930.html) | 2026-12-10 | Labels: Remembering
+- [Charles Price Jones — Born December 9, 1865](https://www.otgdailynews.com/2026/12/charles-price-jones-born-december-9-1865.html) | 2026-12-09 | Labels: Birthday
+- [Donald Byrd — Born December 9, 1932](https://www.otgdailynews.com/2026/12/donald-byrd-born-december-9-1932.html) | 2026-12-09 | Labels: Birthday
+- [Nikki Giovanni — Died December 9, 2024](https://www.otgdailynews.com/2026/12/nikki-giovanni-died-december-9-2024.html) | 2026-12-09 | Labels: Remembering
+- [Ralph Bunche — Died December 9, 1971](https://www.otgdailynews.com/2026/12/ralph-bunche-died-december-9-1971.html) | 2026-12-09 | Labels: Remembering
+- [Stacey Abrams — Born December 9, 1973](https://www.otgdailynews.com/2026/12/stacey-abrams-born-december-9-1973.html) | 2026-12-09 | Labels: Birthday
+- [Bill Gatewood Died December 8, 1962 — The Spitball Ace Who Taught Satchel Paige and Cool Papa Bell](https://www.otgdailynews.com/2026/12/bill-gatewood-died-december-8-1962-spitball-ace.html) | 2026-12-08 | Labels: Baseball, Bill Gatewood, Negro Leagues, St. Louis Stars
+- [Hank Thompson Was Born December 8, 1925 — The Monarchs Star Who Broke Two Color Lines](https://www.otgdailynews.com/2026/12/hank-thompson-born-december-8-1925-monarchs-giants.html) | 2026-12-08 | Labels: Baseball, Hank Thompson, Kansas City Monarchs, New York Giants
+- [John Lennon Was Killed December 8, 1980 — 46 Years After the Night at the Dakota](https://www.otgdailynews.com/2026/12/john-lennon-killed-december-8-1980-dakota.html) | 2026-12-08 | Labels: John Lennon, Music, New York, The Beatles
+- [Juice WRLD Died December 8, 2019 — Six Days After He Turned 21](https://www.otgdailynews.com/2026/12/juice-wrld-died-december-8-2019-six.html) | 2026-12-08
+- [The L Word: Generation Q Premiered December 8, 2019 — Bette, Shane and Alice Return to Showtime](https://www.otgdailynews.com/2026/12/the-l-word-generation-q-premiered-december-8-2019.html) | 2026-12-08 | Labels: Jennifer Beals, Katherine Moennig, Showtime, The L Word: Generation Q
+- [Bonnie Lou Died December 8, 2015 — The Country Singer Who Crossed Over to Rock and Roll](https://www.otgdailynews.com/2026/12/bonnie-lou-died-december-8-2015-country-rock-and-roll.html) | 2026-12-08 | Labels: Bonnie Lou, Country Music, Music, Rockabilly
+- [The 9 to 5 Soundtrack Arrived December 8, 1980 — Dolly Parton's Theme Song Rode With It](https://www.otgdailynews.com/2026/12/9-to-5-soundtrack-december-8-1980-dolly-parton.html) | 2026-12-08 | Labels: 20th Century Fox, 9 to 5, Dolly Parton, Soundtrack
+- [Unaccompanied Minors Opened December 8, 2006 — Six Kids, One Snowbound Airport, Christmas Eve](https://www.otgdailynews.com/2026/12/unaccompanied-minors-december-8-2006-lewis-black.html) | 2026-12-08 | Labels: Film, Lewis Black, Paul Feig, Unaccompanied Minors
+- [Happy Birthday Chrisette Michele — The Voice Hip Hop Borrowed First](https://www.otgdailynews.com/2026/12/happy-birthday-chrisette-michele-voice.html) | 2026-12-08
+- [Lucy Addison Was Born December 8, 1861 — The Teacher Who Built Roanoke's First Black High School](https://www.otgdailynews.com/2026/12/lucy-addison-born-december-8-1861.html) | 2026-12-08 | Labels: Black History, education, Lucy Addison, Roanoke
+- [Dungeons & Dragons Hit Theaters December 8, 2000 — Jeremy Irons, Marlon Wayans and a $45 Million Flop](https://www.otgdailynews.com/2026/12/dungeons-and-dragons-december-8-2000-jeremy-irons.html) | 2026-12-08 | Labels: Dungeons & Dragons, Film, Jeremy Irons, Marlon Wayans
+- [The Bisbee Massacre, December 8, 1883 — Five Outlaws, Four Dead in an Arizona Mining Town](https://www.otgdailynews.com/2026/12/bisbee-massacre-december-8-1883.html) | 2026-12-08 | Labels: Arizona, Bisbee, Bisbee Massacre
+- [Happy Birthday Jerry Butler — The Iceman of Chicago Soul](https://www.otgdailynews.com/2026/12/happy-birthday-jerry-butler-iceman-of.html) | 2026-12-08
+- [Keep Punching Premiered December 8, 1939 — Henry Armstrong and an All-Black Cast at the Apollo](https://www.otgdailynews.com/2026/12/keep-punching-premiered-december-8-1939-henry-armstrong.html) | 2026-12-08 | Labels: Apollo Theater, Film, Henry Armstrong, Keep Punching
+- [Gucci Mane's "The State vs. Radric Davis" Turns 17 — The Courtroom Album That Made a Mixtape Run Bankable](https://www.otgdailynews.com/2026/12/gucci-manes-state-vs-radric-davis-turns.html) | 2026-12-08
+- [You Said a Mouthful Arrived December 8, 1932 — Joe E. Brown and Ginger Rogers in a Pre-Code Mix-Up](https://www.otgdailynews.com/2026/12/you-said-a-mouthful-december-8-1932-joe-e-brown.html) | 2026-12-08 | Labels: Film, Ginger Rogers, Joe E. Brown, You Said a Mouthful
+- [Happy Birthday Nicki Minaj — From Port of Spain to the Top of Rap](https://www.otgdailynews.com/2026/12/happy-birthday-nicki-minaj-from-port-of.html) | 2026-12-08
+- [Just Getting Started Opened December 8, 2017 — Morgan Freeman and Tommy Lee Jones at the Villa Capri](https://www.otgdailynews.com/2026/12/just-getting-started-december-8-2017-morgan-freeman.html) | 2026-12-08 | Labels: Film, Just Getting Started, Morgan Freeman, Tommy Lee Jones
+- [Towson University Was Founded December 8, 1866 — Maryland's First School for Teachers](https://www.otgdailynews.com/2026/12/towson-university-founded-december-8-1866.html) | 2026-12-08 | Labels: History, Maryland, Towson University
+- [Conception Abbey Was Founded December 8, 1873 — Swiss Monks on a Missouri Ridge](https://www.otgdailynews.com/2026/12/conception-abbey-founded-december-8-1873.html) | 2026-12-08 | Labels: Conception Abbey, History, Missouri
+- [Jackie Brown Premiered December 8, 1997 — Pam Grier's Comeback in Quentin Tarantino's Crime Classic](https://www.otgdailynews.com/2026/12/jackie-brown-premiered-december-8-1997-pam-grier.html) | 2026-12-08 | Labels: Film, Jackie Brown, Pam Grier, Quentin Tarantino
+- [Sammy Davis Jr. Was Born December 8, 1925 — Harlem's Child Star Who Became Mr. Entertainment](https://www.otgdailynews.com/2026/12/sammy-davis-jr-born-december-8-1925.html) | 2026-12-08 | Labels: Entertainment, Rat Pack, Sammy Davis Jr.
+- [Flip Wilson Was Born December 8, 1933 — The First Black Star of the TV Variety Show](https://www.otgdailynews.com/2026/12/flip-wilson-born-december-8-1933.html) | 2026-12-08 | Labels: Comedy, Flip Wilson, Television
+- [48 Hrs. Opened December 8, 1982 — Eddie Murphy's Film Debut With Nick Nolte](https://www.otgdailynews.com/2026/12/48-hrs-opened-december-8-1982-eddie-murphy-film-debut.html) | 2026-12-08 | Labels: 48 Hrs., Eddie Murphy, Film, Nick Nolte
+- [Greg Lake Died December 7, 2016 — The Voice of King Crimson and Emerson, Lake and Palmer](https://www.otgdailynews.com/2026/12/greg-lake-died-december-7-2016-london.html) | 2026-12-08 | Labels: Emerson Lake and Palmer, Greg Lake, In Memoriam, King Crimson
+- [Arrowsmith at 95: John Ford's Film With Ronald Colman and Helen Hayes Premiered in New York December 7, 1931](https://www.otgdailynews.com/2026/12/arrowsmith-1931-anniversary-john-ford-ronald-colman-helen-hayes.html) | 2026-12-08 | Labels: Arrowsmith, Film, Helen Hayes, John Ford, Ronald Colman, Sinclair Lewis
+- [Yosemite — Granite Cliffs and Waterfalls](https://www.otgdailynews.com/2026/12/yosemite-granite-cliffs-and-waterfalls.html) | 2026-12-08
+- [Kingdom Come #1 — When the Old Guard Returns](https://www.otgdailynews.com/2026/12/kingdom-come-1-when-old-guard-returns.html) | 2026-12-08
+- [Across the Line: The Exodus of Charlie Wright at 16: Aidan Quinn's Tijuana Thriller Released December 7, 2010](https://www.otgdailynews.com/2026/12/across-the-line-exodus-of-charlie-wright-2010-anniversary-aidan-quinn.html) | 2026-12-08 | Labels: Across the Line: The Exodus of Charlie Wright, Aidan Quinn, Andy Garcia, Film, Mario Van Peebles
+
+## Paris Eighty (House blog)
+
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 39.
+
+- [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
+- [Bushwick Bill Was Born December 8, 1966 — The Geto Boys' Voice From Kingston to Houston](https://www.pariseighty.blog/2026/12/bushwick-bill-born-december-8-1966-geto-boys.html) | 2026-12-08 | Labels: Bushwick Bill, Geto Boys, HIP HOP, Scarface
+- [Easy Mo Bee Turns 61 — The Brooklyn Producer Behind Biggie's Ready to Die](https://www.pariseighty.blog/2026/12/easy-mo-bee-turns-61-brooklyn-producer-ready-to-die.html) | 2026-12-08 | Labels: Bad Boy Records, Easy Mo Bee, HIP HOP, The Notorious B.I.G.
+- [Big Walter Horton Died December 8, 1981 — The Harmonica Master Who Taught the Blues to Play](https://www.pariseighty.blog/2026/12/big-walter-horton-died-december-8-1981.html) | 2026-12-08 | Labels: Big Walter Horton, Blues, Chicago Blues, Harmonica
+- [María Becerra's La Nena de Argentina Turns 4 — Released December 8, 2022](https://www.pariseighty.blog/2026/12/maria-becerra-la-nena-de-argentina-turns-4.html) | 2026-12-08 | Labels: 300 Entertainment, La Nena de Argentina, María Becerra, Reggaeton
+- [Dreamville's Revenge of the Dreamers II Turns 11 — Released December 8, 2015](https://www.pariseighty.blog/2026/12/dreamville-revenge-of-the-dreamers-ii-turns-11.html) | 2026-12-08 | Labels: Ari Lennox, Dreamville, J. Cole, Lute
+- [Clipse's Til the Casket Drops Turns 17 — Released December 8, 2009](https://www.pariseighty.blog/2026/12/clipse-til-the-casket-drops-turns-17.html) | 2026-12-08 | Labels: Clipse, Kanye West, No Malice, Pusha T
+- [Peanut Butter Wolf's Styles, Crews, Flows, Beats Turns 28 — Released December 8, 1998](https://www.pariseighty.blog/2026/12/peanut-butter-wolf-styles-crews-flows-beats-turns-28.html) | 2026-12-08 | Labels: Lootpack, Peanut Butter Wolf, Quasimoto, Stones Throw
+- [No Limit's We Can't Be Stopped Turns 28 — The Compilation That Hit December 8, 1998](https://www.pariseighty.blog/2026/12/no-limit-we-cant-be-stopped-turns-28.html) | 2026-12-08 | Labels: Master P, Mystikal, No Limit Records, Snoop Dogg
+- [Johnny Mathis's The Voice of Romance Box Set Arrived December 8, 2017 — 68 Discs of Columbia History](https://www.pariseighty.blog/2026/12/johnny-mathis-voice-of-romance-box-set-december-8-2017.html) | 2026-12-08 | Labels: Box Set, Johnny Mathis, Legacy Recordings, The Voice of Romance
+- [Chris Brown's Graffiti Turns 17 — Released December 8, 2009](https://www.pariseighty.blog/2026/12/chris-brown-graffiti-turns-17.html) | 2026-12-08 | Labels: Chris Brown, Graffiti, I Can Transform Ya, r&b
+- [Rihanna's Consideration Remix EP Arrived December 8, 2017 — The Anti Opener, Nine Years On](https://www.pariseighty.blog/2026/12/rihanna-consideration-remix-ep-december-8-2017.html) | 2026-12-08 | Labels: Anti, Consideration, Rihanna, SZA
+- [Toni Braxton and Shaggy's Christmas in Jamaica Turns 25 — Released December 8, 2001](https://www.pariseighty.blog/2026/12/toni-braxton-shaggy-christmas-in-jamaica-turns-25.html) | 2026-12-08 | Labels: Christmas in Jamaica, Shaggy, Snowflakes, Toni Braxton
+- [Diana Ross's Remember Me Turns 56 — The Ashford and Simpson Single, December 8, 1970](https://www.pariseighty.blog/2026/12/diana-rosss-remember-me-turns-56-december-8-1970.html) | 2026-12-08 | Labels: Diana Ross, Motown, Remember Me, Soul
+- [Mary J. Blige's I Am Turns 17 — The Stronger with Each Tear Single](https://www.pariseighty.blog/2026/12/mary-j-bliges-i-am-turns-17-december-8-2009.html) | 2026-12-08 | Labels: I Am, Mary J. Blige, r&b, Stronger with Each Tear
+- [Marvin Gaye's Trouble Man Turns 54 — The Soundtrack That Scored the Film](https://www.pariseighty.blog/2026/12/marvin-gayes-trouble-man-turns-54-december-8-1972.html) | 2026-12-08 | Labels: Marvin Gaye, Soul, Soundtrack, Trouble Man
+- [Tee Grizzley and Lil Durk's Bloodas Turns 9 — The Joint Mixtape, December 8, 2017](https://www.pariseighty.blog/2026/12/tee-grizzley-lil-durk-bloodas-turns-9-december-8-2017.html) | 2026-12-08 | Labels: Bloodas, Hip-Hop, Lil Durk, Tee Grizzley
+- [Juicy J's Rubba Band Business Turns 9 — The Fourth Album, December 8, 2017](https://www.pariseighty.blog/2026/12/juicy-js-rubba-band-business-turns-9-december-8-2017.html) | 2026-12-08 | Labels: Hip-Hop, Juicy J, Rubba Band Business
+- [Salt-N-Pepa's Hot, Cool and Vicious Turns 40 — The Debut That Made Female Rap Platinum](https://www.pariseighty.blog/2026/12/salt-n-pepas-hot-cool-vicious-turns-40-december-8-1986.html) | 2026-12-08 | Labels: Cool & Vicious, Hip-Hop, Hot, Salt-N-Pepa
+- [Gucci Mane's The State vs. Radric Davis Turns 17 — The Major-Label Breakthrough](https://www.pariseighty.blog/2026/12/gucci-manes-the-state-vs-radric-davis-turns-17.html) | 2026-12-08 | Labels: Gucci Mane, Hip-Hop, The State vs. Radric Davis, Trap
+- [Nicki Minaj's Pink Friday 2 Turns 3 — The Birthday Album That Debuted at No. 1](https://www.pariseighty.blog/2026/12/nicki-minajs-pink-friday-2-turns-3-december-8-2023.html) | 2026-12-08 | Labels: Hip-Hop, Nicki Minaj, Pink Friday 2
+- [Ludacris's How Low Turns 17 — The Battle of the Sexes Lead Single That Hit No. 6](https://www.pariseighty.blog/2026/12/ludacriss-how-low-turns-17-december-8-2009.html) | 2026-12-08 | Labels: Battle of the Sexes, Hip-Hop, How Low, Ludacris
+- [John Legend's So High Turns 21 — The Final Get Lifted Single, December 8, 2005](https://www.pariseighty.blog/2026/12/john-legends-so-high-turns-21-december-8-2005.html) | 2026-12-08 | Labels: Get Lifted, John Legend, r&b, So High
+- [Eminem's Untouchable Turns 9 — The Political Promo Single That Opened Revival](https://www.pariseighty.blog/2026/12/eminems-untouchable-turns-9-revival-promo-single.html) | 2026-12-08 | Labels: Eminem, Hip-Hop, Revival, Untouchable
+- [LL Cool J's All World 2 Turns 17 — The Def Jam 25 Compilation, December 8, 2009](https://www.pariseighty.blog/2026/12/ll-cool-j-all-world-2-turns-17-december-8-2009.html) | 2026-12-08 | Labels: All World 2, Def Jam, Hip-Hop, LL Cool J
+- [Snoop Dogg's Malice n Wonderland Dropped December 8, 2009 — His Tenth Album](https://www.pariseighty.blog/2026/12/snoop-dogg-malice-n-wonderland-december-8-2009.html) | 2026-12-08 | Labels: Malice n Wonderland, Snoop Dogg, West Coast
+- [Big Sean and Metro Boomin's Double or Nothing Dropped December 8, 2017](https://www.pariseighty.blog/2026/12/big-sean-metro-boomin-double-or-nothing-december-.html) | 2026-12-08 | Labels: Big Sean, Double or Nothing, Metro Boomin
+- [Pops, We Love You Came Out December 8, 1978 — Four Motown Stars for Berry Gordy Sr.](https://www.pariseighty.blog/2026/12/pops-we-love-you-dec.html) | 2026-12-08 | Labels: Diana Ross, Motown, Pops We Love You
+- [Nephew Tommy's Prank Phone Calls: Volume 2 Dropped December 8, 2012](https://www.pariseighty.blog/2026/12/nephew-tommy-prank-phone-calls-volume-2-december-8-201.html) | 2026-12-08 | Labels: Comedy, Nephew Tommy, Steve Harvey Morning Show
+- [Jerry Butler Was Born December 8, 1939 — The Iceman From Sunflower to Chicago](https://www.pariseighty.blog/2026/12/jerry-butler-born-december.html) | 2026-12-08 | Labels: Jerry Butler, Soul, The Impressions
+- [Juice WRLD Died December 8, 2019 — Seven Years Gone at 21](https://www.pariseighty.blog/2026/12/juice-wrld-died-december-8-2019-seven-years-gone.html) | 2026-12-08 | Labels: chicago, Hip-Hop, Juice WRLD
+- [Nicki Minaj Turns 44 — Born December 8, 1982 in Trinidad, Raised in Queens](https://www.pariseighty.blog/2026/12/nicki-minaj-turns-44-born-december-8-1982.html) | 2026-12-08 | Labels: Birthdays, Hip-Hop, Nicki Minaj
+- [Shishani Vranckx Born December 7, 1987 — The Namibian Jazz Singer Turns 39](https://www.pariseighty.blog/2026/12/shishani-vranckx-born-december-7-1987-windhoek.html) | 2026-12-08 | Labels: Birthday, Jazz, Namibian Tales, Shishani Vranckx
+- [Asian Doll Born December 7, 1996 — The Dallas Rapper Turns 30](https://www.pariseighty.blog/2026/12/asian-doll-born-december-7-1996-dallas.html) | 2026-12-08 | Labels: 1017 Records, Asian Doll, Birthday, Dallas
+- [Denaun Porter Born December 7, 1978 — Mr. Porter of D12 Turns 48](https://www.pariseighty.blog/2026/12/denaun-porter-born-december-7-1978-mr-porter.html) | 2026-12-08 | Labels: Birthday, D12, Denaun Porter, Mr. Porter
+- [Jay McShann Died December 7, 2006 — The Kansas City Piano Man Behind Charlie Parker](https://www.pariseighty.blog/2026/12/jay-mcshann-died-december-7-2006-kansas-city.html) | 2026-12-08 | Labels: Charlie Parker, In Memoriam, Jay McShann, Kansas City Jazz
+- [ATL RMX Released December 7, 2009 — Adult Swim's Free Remix Album of Atlanta Rap](https://www.pariseighty.blog/2026/12/atl-rmx-adult-swim-released-december-7-2009.html) | 2026-12-08 | Labels: Adult Swim, ATL RMX, Atlanta Hip Hop, Remix Album
+- [Turning Point Released December 7, 2004 — Mario and the Nine-Week No. 1 Let Me Love You](https://www.pariseighty.blog/2026/12/turning-point-mario-released-december-7-2004.html) | 2026-12-07 | Labels: Let Me Love You, Mario, r&b, Turning Point
+- [Love Is a Losing Game Released December 7, 2007 — Amy Winehouse's Final Single in Her Lifetime](https://www.pariseighty.blog/2026/12/love-is-a-losing-game-amy-winehouse-released-december-7-2007.html) | 2026-12-07 | Labels: Amy Winehouse, Back to Black, Love Is a Losing Game, Single Anniversary
+
+## Supply The Work (House blog)
+
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 12.
+
+- [Dr. Dre on Who Created Gangsta Rap: Ice-T and Schoolly D](https://www.supplythework.xyz/2026/12/dr-dre-on-who-created-gangsta-rap-ice-t.html) | 2026-12-10 | Labels: Interviews
+- [50 Cent's Dangerous Early Days: Bimmy Antney Remembers the Young 50](https://www.supplythework.xyz/2026/12/50-cents-dangerous-early-days-bimmy.html) | 2026-12-10 | Labels: Interviews
+- [DJ Premier Was a Nas Fan First: "Barbeque Just Had You Hooked Immediately"](https://www.supplythework.xyz/2026/12/dj-premier-was-nas-fan-first-barbeque.html) | 2026-12-10 | Labels: Interviews
+- [Bun B on "Get Throwed": Jay-Z Wrote His Verse in the Room — and Aimed Part of It at His Own Camp](https://www.supplythework.xyz/2026/12/bun-b-on-get-throwed-jay-z-wrote-his.html) | 2026-12-10 | Labels: Interviews
+- [Grindin': The Clipse Beat Pharrell Almost Gave to Jay-Z](https://www.supplythework.xyz/2026/12/grindin-clipse-beat-pharrell-almost.html) | 2026-12-10 | Labels: Interviews
+- [Kanye West and the Name 'Yeezy': Beanie Sigel's Nickname at Baseline](https://www.supplythework.xyz/2026/12/kanye-west-and-name-yeezy-beanie-sigels.html) | 2026-12-10 | Labels: Interviews
+- [Lord Jamar Asks Whether Kendrick Lamar Is Revolutionary](https://www.supplythework.xyz/2026/12/lord-jamar-asks-whether-kendrick-lamar.html) | 2026-12-10 | Labels: Interviews
+- [Jim Jones, Cam'ron and the 15-Minute Session Behind 'Welcome to New York City'](https://www.supplythework.xyz/2026/12/jim-jones-camron-and-15-minute-session.html) | 2026-12-10
+- [The Bell 47 First Flew December 8, 1945 — The Helicopter That Became the First Certified for Civilian Use](https://www.supplythework.xyz/2026/12/bell-47-first-flight-december-8-1945.html) | 2026-12-09 | Labels: Bell 47, cars, Helicopters
+- [The Bell 206 JetRanger First Flew December 8, 1962 — From Army Reject to the World's Workhorse Helicopter](https://www.supplythework.xyz/2026/12/bell-206-jetranger-first-flight-december-8-1962.html) | 2026-12-09 | Labels: Bell 206 JetRanger, cars, Helicopters
+- [The December 1946 Total Lunar Eclipse — A Blood Moon on December 8, 1946, 80 Years On](https://www.supplythework.xyz/2026/12/december-1946-total-lunar-eclipse-december-8-1946.html) | 2026-12-08 | Labels: Astronomy, December 1946 Lunar Eclipse, Lunar Eclipse
+- [Akai MPC60: The 1988 Machine That Started the MPC Era](https://www.supplythework.xyz/2026/12/akai-mpc60-first-mpc.html) | 2026-12-08 | Labels: Gear
+
+## O.T.G Deals (House blog)
+
+Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](https://deals.theotgnetwork.com/). [sitemap.xml](https://deals.theotgnetwork.com/sitemap.xml) | [atom.xml](https://deals.theotgnetwork.com/atom.xml). Stories listed here: 1.
+
+- [The Akai MPC60 Debuted December 8, 1988 — The $5,000 Machine That Changed Hip-Hop](https://deals.theotgnetwork.com/2026/12/akai-mpc60-debuted-december-8-1988-roger-linn.html) | 2026-12-08 | Labels: Akai MPC60, Gear, Roger Linn
+
+## O.T.G History (Lane blog)
+
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 5.
+
+- [Garner v. Louisiana: Decided December 11, 1961](https://history.theotgnetwork.com/2026/12/garner-v-louisiana-decided-december-11.html) | 2026-12-11 | Labels: History
+- [Commonwealth of Nations: The Statute of Westminster, December 11, 1931](https://history.theotgnetwork.com/2026/12/commonwealth-of-nations-statute-of.html) | 2026-12-11 | Labels: History
+- [UNICEF: Founded December 11, 1946](https://history.theotgnetwork.com/2026/12/unicef-founded-december-11-1946.html) | 2026-12-11 | Labels: History
+- [University of North Carolina at Chapel Hill: Chartered December 11, 1789](https://history.theotgnetwork.com/2026/12/university-of-north-carolina-at-chapel.html) | 2026-12-11 | Labels: History
+- [Martin Luther King Jr. Receives the Nobel Peace Prize — December 10, 1964](https://history.theotgnetwork.com/2026/12/martin-luther-king-jr-receives-nobel.html) | 2026-12-10 | Labels: History, Martin Luther King Jr.
+
+## O.T.G Sports (Lane blog)
+
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 35.
+
+- [Malcolm Brogdon: Born December 11, 1992](https://sports.theotgnetwork.com/2026/12/malcolm-brogdon-born-december-11-1992.html) | 2026-12-11
+- [LeBron James: First Game Off the Bench, December 11, 2007](https://sports.theotgnetwork.com/2026/12/lebron-james-first-game-off-bench.html) | 2026-12-11 | Labels: Sports History
+- [Jim Carter: Born December 10, 1928](https://sports.theotgnetwork.com/2026/12/jim-carter-born-december-10-1928.html) | 2026-12-10 | Labels: Negro Leagues
+- [Dell Matthews: Died December 10, 1938](https://sports.theotgnetwork.com/2026/12/dell-matthews-died-december-10-1938.html) | 2026-12-10 | Labels: Negro Leagues
+- [Luis Tiant Sr.: Died December 10, 1976](https://sports.theotgnetwork.com/2026/12/luis-tiant-sr-died-december-10-1976.html) | 2026-12-10 | Labels: Negro Leagues
+- [Arthur Thomas: Born December 10, 1864](https://sports.theotgnetwork.com/2026/12/arthur-thomas-born-december-10-1864.html) | 2026-12-10 | Labels: Negro Leagues
+- [Mint Jones: Born December 10, 1910](https://sports.theotgnetwork.com/2026/12/mint-jones-born-december-10-1910.html) | 2026-12-10 | Labels: Negro Leagues
+- [Ollie West: Died December 10, 1987](https://sports.theotgnetwork.com/2026/12/ollie-west-died-december-10-1987.html) | 2026-12-10 | Labels: Negro Leagues
+- [Riley Stewart: Died December 10, 2000](https://sports.theotgnetwork.com/2026/12/riley-stewart-died-december-10-2000.html) | 2026-12-10 | Labels: Negro Leagues
+- [Dave Wyatt: Died December 10, 1950](https://sports.theotgnetwork.com/2026/12/dave-wyatt-died-december-10-1950.html) | 2026-12-10 | Labels: Negro Leagues
+- [Henry Hannon: Died December 10, 1958](https://sports.theotgnetwork.com/2026/12/henry-hannon-died-december-10-1958.html) | 2026-12-10 | Labels: Negro Leagues
+- [Bob Scott: Born December 10, 1892](https://sports.theotgnetwork.com/2026/12/bob-scott-born-december-10-1892.html) | 2026-12-10 | Labels: Negro Leagues
+- [Jules Thomas: Died December 10, 1943](https://sports.theotgnetwork.com/2026/12/jules-thomas-died-december-10-1943.html) | 2026-12-10 | Labels: Negro Leagues
+- [Emanuel Sampson: Died December 10, 1966](https://sports.theotgnetwork.com/2026/12/emanuel-sampson-died-december-10-1966.html) | 2026-12-10 | Labels: Negro Leagues
+- [Ray Sheppard: Born December 10, 1902](https://sports.theotgnetwork.com/2026/12/ray-sheppard-born-december-10-1902.html) | 2026-12-10 | Labels: Negro Leagues
+- [Cliff Carter: Born December 10, 1898](https://sports.theotgnetwork.com/2026/12/cliff-carter-born-december-10-1898.html) | 2026-12-10 | Labels: Negro Leagues
+- [Six Baseball Players Died on the Same Day — Across 33 Years](https://sports.theotgnetwork.com/2026/12/six-negro-league-players-died-on.html) | 2026-12-10 | Labels: Negro Leagues, Sports History
+- [Tincy Jamerson — Died December 9, 1975](https://sports.theotgnetwork.com/2026/12/tincy-jamerson-died-december-9-1975.html) | 2026-12-10 | Labels: Negro Leagues
+- [Benny Felder — Born December 9, 1926](https://sports.theotgnetwork.com/2026/12/benny-felder-born-december-9-1926.html) | 2026-12-10 | Labels: Negro Leagues
+- [Eddie Ducy — Died December 9, 2008](https://sports.theotgnetwork.com/2026/12/eddie-ducy-died-december-9-2008.html) | 2026-12-10 | Labels: Negro Leagues
+- [Pepper Sharpe — Born December 9, 1918](https://sports.theotgnetwork.com/2026/12/pepper-sharpe-born-december-9-1918.html) | 2026-12-10 | Labels: Negro Leagues
+- [Red Haley — Died December 9, 1976](https://sports.theotgnetwork.com/2026/12/red-haley-died-december-9-1976.html) | 2026-12-10 | Labels: Negro Leagues
+- [Luke Archer — Died December 9, 1988](https://sports.theotgnetwork.com/2026/12/luke-archer-died-december-9-1988.html) | 2026-12-10 | Labels: Negro Leagues
+- [Goldie Cephus — Died December 9, 1983](https://sports.theotgnetwork.com/2026/12/goldie-cephus-died-december-9-1983.html) | 2026-12-10 | Labels: Negro Leagues
+- [Charles Dunklin — Died December 9, 1975](https://sports.theotgnetwork.com/2026/12/charles-dunklin-died-december-9-1975.html) | 2026-12-10 | Labels: Negro Leagues
+- [LeBron James — The Scoring Record and the Longest Prime in Basketball](https://sports.theotgnetwork.com/2026/12/lebron-james-scoring-record-and-longest.html) | 2026-12-08 | Labels: Kareem Abdul-Jabbar, LeBron James, Los Angeles Lakers, NBA, Sports History
+- [Happy Birthday Ramón Couto — Born December 8, 1906](https://sports.theotgnetwork.com/2026/12/happy-birthday-ramon-couto-born.html) | 2026-12-08 | Labels: Negro Leagues, Sports History
+- [Remembering Eugene Williams — Died December 8, 2008](https://sports.theotgnetwork.com/2026/12/remembering-eugene-williams-died.html) | 2026-12-08 | Labels: Negro Leagues, Sports History
+- [Happy Birthday Orlando Varona — Born December 8, 1925](https://sports.theotgnetwork.com/2026/12/happy-birthday-orlando-varona-born.html) | 2026-12-08 | Labels: Negro Leagues, Sports History
+- [Remembering Robert Sloan — Died December 8, 1951](https://sports.theotgnetwork.com/2026/12/remembering-robert-sloan-died-december.html) | 2026-12-08 | Labels: Negro Leagues, Sports History
+- [Happy Birthday Spoon Carter — Born December 8, 1902](https://sports.theotgnetwork.com/2026/12/happy-birthday-spoon-carter-born.html) | 2026-12-08 | Labels: Negro Leagues, Sports History
+- [Remembering Lacy Dock — Died December 8, 1963](https://sports.theotgnetwork.com/2026/12/remembering-lacy-dock-died-december-8.html) | 2026-12-08 | Labels: Negro Leagues, Sports History
+- [Remembering Bill Gatewood — The Negro Leagues Pitcher Who Died December 8, 1962](https://sports.theotgnetwork.com/2026/12/remembering-bill-gatewood-negro-leagues.html) | 2026-12-08 | Labels: Negro Leagues, Sports History
+- [Hank Thompson Born December 8, 1925 — The Man Who Broke the Barrier Twice](https://sports.theotgnetwork.com/2026/12/hank-thompson-born-december-8-1925-man.html) | 2026-12-08 | Labels: Negro Leagues, Sports History
+- [Happy Birthday Larry Bird — The Forward From French Lick Turns 70](https://sports.theotgnetwork.com/2026/12/happy-birthday-larry-bird-forward-from.html) | 2026-12-07 | Labels: Boston Celtics, Larry Bird, NBA, Olympics, Sports History
+
+## O.T.G Travel (Lane blog)
+
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 4.
+
+- [Indiana: Admitted December 11, 1816 as the 19th State](https://travel.theotgnetwork.com/2026/12/indiana-admitted-december-11-1816-as.html) | 2026-12-11 | Labels: Statehood, Travel
+- [Mississippi: Admitted to the Union December 10, 1817](https://travel.theotgnetwork.com/2026/12/mississippi-admitted-to-union-december.html) | 2026-12-11 | Labels: Statehood, Travel
+- [Cuba — Treaty of Paris Signed December 10, 1898](https://travel.theotgnetwork.com/2026/12/cuba-treaty-of-paris-signed-december-10.html) | 2026-12-10 | Labels: Travel
+- [Philadelphia — Boathouses, Markets, Old Walls](https://travel.theotgnetwork.com/2026/12/philadelphia-boathouses-markets-old.html) | 2026-12-08 | Labels: Travel
+
+## O.T.G Cars (Lane blog)
+
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 5.
+
+- [Ram 1500 TRX](https://cars.theotgnetwork.com/2026/12/ram-1500-trx.html) | 2026-12-10
+- [Dodge Ram 2500 / 3500 Cummins](https://cars.theotgnetwork.com/2026/12/dodge-ram-2500-3500-cummins.html) | 2026-12-10
+- [Bell 47 — First Flight December 8, 1945](https://cars.theotgnetwork.com/2026/12/bell-47-first-flight-december-8-1945.html) | 2026-12-08
+- [Bell 206 JetRanger — First Prototype Flight December 8, 1962](https://cars.theotgnetwork.com/2026/12/bell-206-jetranger-first-prototype.html) | 2026-12-08
+- [Dodge Viper — The V10 With No Safety Net](https://cars.theotgnetwork.com/2026/12/dodge-viper-v10-with-no-safety-net.html) | 2026-12-08 | Labels: Classic Cars
+
+## O.T.G Movies (Lane blog)
+
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
+
+- [The Interview: Premiered December 11, 2014](https://movies.theotgnetwork.com/2026/12/the-interview-premiered-december-11-2014.html) | 2026-12-11 | Labels: Actor, Columbia Pictures, Comedy, Film, Movie Anniversary
+- [A Woman Called Moses: First Aired December 11, 1978](https://movies.theotgnetwork.com/2026/12/a-woman-called-moses-first-aired.html) | 2026-12-11 | Labels: Actress, Film, Movie Anniversary, NBC
+- [The Great Debaters: Premiered December 11, 2007](https://movies.theotgnetwork.com/2026/12/the-great-debaters-premiered-december.html) | 2026-12-11 | Labels: Actor, Actress, Film, Movie Anniversary
+- [Throw Momma from the Train: Released December 11, 1987](https://movies.theotgnetwork.com/2026/12/throw-momma-from-train-released.html) | 2026-12-11 | Labels: Actor, Actress, Comedy, Film, Movie Anniversary
+- [Furnace: Released December 11, 2007](https://movies.theotgnetwork.com/2026/12/furnace-released-december-11-2007.html) | 2026-12-11 | Labels: Actor, Film, Movie Anniversary
+- [Guess Who's Coming to Dinner: Premiered December 11, 1967](https://movies.theotgnetwork.com/2026/12/guess-whos-coming-to-dinner-premiered.html) | 2026-12-11 | Labels: Columbia Pictures, Comedy, Film, Movie Anniversary
+- [Vice: Premiered December 11, 2018](https://movies.theotgnetwork.com/2026/12/vice-premiered-december-11-2018.html) | 2026-12-11 | Labels: Actor, Actress, Film, Movie Anniversary
+- [The Prom: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/the-prom-released-december-11-2020.html) | 2026-12-11 | Labels: Actress, Comedy, Film, Netflix
+- [Booky and the Secret Santa: Premiered December 11, 2007](https://movies.theotgnetwork.com/2026/12/booky-and-secret-santa-premiered.html) | 2026-12-11 | Labels: Actress, Christmas Movies, Film, Movie Anniversary
+- [Trouble in Mind: Released December 11, 1985](https://movies.theotgnetwork.com/2026/12/trouble-in-mind-released-december-11.html) | 2026-12-11 | Labels: Actor, Actress, Film, Movie Anniversary
+- [Invictus: Released December 11, 2009](https://movies.theotgnetwork.com/2026/12/invictus-released-december-11-2009.html) | 2026-12-11 | Labels: Actor, Clint Eastwood, Film, Movie Anniversary
+- [Songbird: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/songbird-released-december-11-2020.html) | 2026-12-11 | Labels: Actor, Actress, Film, Movie Anniversary
+- [Django Unchained: Premiered December 11, 2012](https://movies.theotgnetwork.com/2026/12/django-unchained-premiered-december-11.html) | 2026-12-11 | Labels: Actor, Columbia Pictures, Film, Westerns
+- [The Stand In: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/the-stand-in-released-december-11-2020.html) | 2026-12-11 | Labels: Actress, Comedy, Film, Movie Anniversary
+- [The Palm Beach Story: Released December 10, 1942](https://movies.theotgnetwork.com/2026/12/the-palm-beach-story-released-december.html) | 2026-12-11 | Labels: Actor, Actress, Comedy, Film
+- [The Mule: Premiered December 10, 2018](https://movies.theotgnetwork.com/2026/12/the-mule-premiered-december-10-2018.html) | 2026-12-11 | Labels: Actor, Clint Eastwood, Film
+- [The Lord of the Rings: The Fellowship of the Ring: Premiered December 10, 2001](https://movies.theotgnetwork.com/2026/12/the-lord-of-rings-fellowship-of-ring.html) | 2026-12-11 | Labels: Film, Peter Jackson, The Lord of the Rings, Viggo Mortensen
+- [The Green Mile: Released December 10, 1999](https://movies.theotgnetwork.com/2026/12/the-green-mile-released-december-10-1999.html) | 2026-12-11 | Labels: Actor, Actress, Film
+- [Bugsy: Premiered December 10, 1991](https://movies.theotgnetwork.com/2026/12/bugsy-premiered-december-10-1991.html) | 2026-12-11 | Labels: Actor, Actress, Film
+- [A Patch of Blue: Released December 10, 1965](https://movies.theotgnetwork.com/2026/12/a-patch-of-blue-released-december-10.html) | 2026-12-10 | Labels: Actor, Actress, Film
+- [Solomon Northup's Odyssey: First Aired December 10, 1984](https://movies.theotgnetwork.com/2026/12/solomon-northups-odyssey-first-aired.html) | 2026-12-10 | Labels: Actor, Film, Movie Anniversary
+- [Capricorn One: Released December 10, 1977](https://movies.theotgnetwork.com/2026/12/capricorn-one-released-december-10-1977.html) | 2026-12-10 | Labels: Actor, Film, Movie Anniversary
+- [Ms. Scrooge: Aired December 10, 1997](https://movies.theotgnetwork.com/2026/12/ms-scrooge-aired-december-10-1997.html) | 2026-12-10 | Labels: Actress, Christmas Movies, Film, Movie Anniversary
+- [Hidden Figures — Premiered December 10, 2016](https://movies.theotgnetwork.com/2026/12/hidden-figures-premiered-december-10.html) | 2026-12-10 | Labels: Actress, Film, Movie Anniversary
+- [Sonic the Hedgehog 3 — Premiered December 10, 2024](https://movies.theotgnetwork.com/2026/12/sonic-hedgehog-3-premiered-december-10.html) | 2026-12-10 | Labels: Actor, Animation, Film, Movie Anniversary
+- [Merv — Released December 10, 2025](https://movies.theotgnetwork.com/2026/12/merv-released-december-10-2025.html) | 2026-12-10 | Labels: Actor, Actress, Comedy, Film, Prime Video
+- [The Toy — Released December 10, 1982](https://movies.theotgnetwork.com/2026/12/the-toy-released-december-10-1982.html) | 2026-12-10 | Labels: Actor, Columbia Pictures, Comedy, Film, Movie Anniversary
+- [Words and Music — Released December 9, 1948](https://movies.theotgnetwork.com/2026/12/words-and-music-released-december-9-1948.html) | 2026-12-10 | Labels: Actor, Actress, Film, Movie Anniversary
+- [Holiday Heart — Aired December 10, 2000](https://movies.theotgnetwork.com/2026/12/holiday-heart-aired-december-10-2000.html) | 2026-12-10 | Labels: Actor, Actress, Film
+- [Livin' for Love: The Natalie Cole Story — Premiered December 10, 2000](https://movies.theotgnetwork.com/2026/12/livin-for-love-natalie-cole-story.html) | 2026-12-10 | Labels: Actor, Actress, Film, NBC
+- [Wayne's World 2 — Released December 10, 1993](https://movies.theotgnetwork.com/2026/12/waynes-world-2-released-december-10-1993.html) | 2026-12-10 | Labels: Actor, Actress, Comedy, Film
+- [National Champions — Released December 10, 2021](https://movies.theotgnetwork.com/2026/12/national-champions-released-december-10.html) | 2026-12-10 | Labels: Actor, Actress, Film
+- [Deuce Bigalow: Male Gigolo — Released December 10, 1999](https://movies.theotgnetwork.com/2026/12/deuce-bigalow-male-gigolo-released.html) | 2026-12-10 | Labels: Actor, Actress, Comedy, Film
+- ["Scarface" Turns 43 — The Remake That Outgrew Its First Reviews](https://movies.theotgnetwork.com/2026/12/scarface-turns-43-remake-that-outgrew.html) | 2026-12-09 | Labels: Actor, Actress, Al Pacino, Film, Movie Anniversary
+- [Alice in Wonderland — First Broadcast December 9, 1985](https://movies.theotgnetwork.com/2026/12/alice-in-wonderland-first-broadcast.html) | 2026-12-09 | Labels: Actor, Actress, Columbia Pictures, Film
+- [The Sitter — Released December 9, 2011](https://movies.theotgnetwork.com/2026/12/the-sitter-released-december-9-2011.html) | 2026-12-09 | Labels: Actor, Actress, Comedy, Film
+- [Smokin' Aces — Premiered December 9, 2006](https://movies.theotgnetwork.com/2026/12/smokin-aces-premiered-december-9-2006.html) | 2026-12-09 | Labels: Actor, Actress, Film
+- [Rockin' Through the Decades — Premiered December 9, 1990](https://movies.theotgnetwork.com/2026/12/rockin-through-decades-premiered.html) | 2026-12-09 | Labels: Actor, Animation, Film, NBC
+- [Passion Fish — Premiered December 9, 1992](https://movies.theotgnetwork.com/2026/12/passion-fish-premiered-december-9-1992.html) | 2026-12-09 | Labels: Actor, Actress, Film
+- [New Year's Eve — Released December 9, 2011](https://movies.theotgnetwork.com/2026/12/new-years-eve-released-december-9-2011.html) | 2026-12-09 | Labels: Actor, Actress, Comedy, Film
+- [Drop Zone — Released December 9, 1994](https://movies.theotgnetwork.com/2026/12/drop-zone-released-december-9-1994.html) | 2026-12-09 | Labels: Actor, Actress, Film
+- [Countdown — Released December 9, 2004](https://movies.theotgnetwork.com/2026/12/countdown-released-december-9-2004.html) | 2026-12-09 | Labels: Actor, Actress, Film
+- [A Journal for Jordan — Premiered December 9, 2021](https://movies.theotgnetwork.com/2026/12/a-journal-for-jordan-premiered-december.html) | 2026-12-09 | Labels: Actor, Actress, Columbia Pictures, Film
+- [Sisters — Premiered December 9, 2015](https://movies.theotgnetwork.com/2026/12/sisters-premiered-december-9-2015.html) | 2026-12-09 | Labels: Actress, Comedy, Film
+- [Daddy's Home — Premiered December 9, 2015](https://movies.theotgnetwork.com/2026/12/daddys-home-premiered-december-9-2015.html) | 2026-12-09 | Labels: Actor, Actress, Comedy, Film
+- [Bilal: A New Breed of Hero — Premiered December 9, 2015](https://movies.theotgnetwork.com/2026/12/bilal-new-breed-of-hero-premiered.html) | 2026-12-09 | Labels: Actor, Actress, Animation, Film
+- [The Bounce Back — Released December 9, 2016](https://movies.theotgnetwork.com/2026/12/the-bounce-back-released-december-9-2016.html) | 2026-12-09 | Labels: Actor, Actress, Comedy, Film
+- [Star Trek: Nemesis — Premiered December 9, 2002](https://movies.theotgnetwork.com/2026/12/star-trek-nemesis-premiered-december-9.html) | 2026-12-09 | Labels: Actor, Actress, Film
+- [Harlem on the Prairie — Released December 9, 1937](https://movies.theotgnetwork.com/2026/12/harlem-on-prairie-released-december-9.html) | 2026-12-09 | Labels: Actor, Actress, Film, Westerns
+- [Scarface — Released December 9, 1983](https://movies.theotgnetwork.com/2026/12/scarface-released-december-9-1983.html) | 2026-12-09 | Labels: Actor, Actress, Al Pacino, Film, Sidney Lumet
+
+## The Journeyman Guild (Lane blog)
+
+Producers and independent working creators. Home: [https://journeyman.theotgnetwork.com/](https://journeyman.theotgnetwork.com/). [sitemap.xml](https://journeyman.theotgnetwork.com/sitemap.xml) | [atom.xml](https://journeyman.theotgnetwork.com/atom.xml). Stories listed here: 1.
+
+- [Happy Birthday Easy Mo Bee — Born December 8, 1965](https://journeyman.theotgnetwork.com/2026/12/happy-birthday-easy-mo-bee-born.html) | 2026-12-08
+
+## O.T.G Comics (Lane blog)
+
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 5.
+
+- [Crisis on Infinite Earths — December 11, 1984, the Day DC Put Its Worlds on the Line](https://comics.theotgnetwork.com/2026/12/crisis-on-infinite-earths-december-11.html) | 2026-12-11
+- [Iron Man — First Appearance December 10, 1962](https://comics.theotgnetwork.com/2026/12/iron-man-first-appearance-december-10.html) | 2026-12-10
+- [Silver Surfer and Galactus — The First Appearance That Opened Marvel's Cosmic Age, December 9, 1965](https://comics.theotgnetwork.com/2026/12/silver-surfer-and-galactus-first.html) | 2026-12-09 | Labels: Fantastic Four, Galactus, Silver Surfer, Stan Lee
+- [Silver Surfer and Galactus — First Appearance December 9, 1965](https://comics.theotgnetwork.com/2026/12/silver-surfer-and-galactus-first_01418903360.html) | 2026-12-09 | Labels: Fantastic Four, Galactus, Silver Surfer, Stan Lee
+- [Secret Wars #1 — Every Hero, One Battleworld](https://comics.theotgnetwork.com/2026/12/secret-wars-1-every-hero-one-battleworld.html) | 2026-12-08 | Labels: Jim Shooter, Marvel, Secret Wars
+
+## O.T.G Culture (Lane blog)
+
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 31.
+
+- [Hailee Steinfeld: Born December 11, 1996](https://culture.theotgnetwork.com/2026/12/hailee-steinfeld-born-december-11-1996.html) | 2026-12-11 | Labels: Birthday, Culture, History
+- [Roy Wood Jr.: Born December 11, 1978](https://culture.theotgnetwork.com/2026/12/roy-wood-jr-born-december-11-1978.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
+- [James B. Knighten: Born December 11, 1919](https://culture.theotgnetwork.com/2026/12/james-b-knighten-born-december-11-1919.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
+- [Mo'Nique: Born December 11, 1967](https://culture.theotgnetwork.com/2026/12/monique-born-december-11-1967.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
+- [Raven-Symoné: Born December 10, 1985](https://culture.theotgnetwork.com/2026/12/raven-symone-born-december-10-1985.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
+- [Kenneth Branagh: Born December 10, 1960](https://culture.theotgnetwork.com/2026/12/kenneth-branagh-born-december-10-1960.html) | 2026-12-11 | Labels: Birthday, Culture, History
+- [Emily Dickinson: Born December 10, 1830](https://culture.theotgnetwork.com/2026/12/emily-dickinson-born-december-10-1830.html) | 2026-12-11 | Labels: Birthday, Culture, History
+- [Bobby Flay: Born December 10, 1964](https://culture.theotgnetwork.com/2026/12/bobby-flay-born-december-10-1964.html) | 2026-12-11 | Labels: Birthday, Culture, History
+- [Avatar: Premiered December 10, 2009](https://culture.theotgnetwork.com/2026/12/avatar-premiered-december-10-2009.html) | 2026-12-11 | Labels: Culture, History, London, Media History
+- [AOL "You've Got Mail" & Dial-Up Internet Enters American Homes](https://culture.theotgnetwork.com/2026/12/aol-youve-got-mail-dial-up-internet.html) | 2026-12-10 | Labels: Culture, History, Media History
+- [Comedy In Color: Volume 1: Released December 10, 2021](https://culture.theotgnetwork.com/2026/12/comedy-in-color-volume-1-released.html) | 2026-12-10 | Labels: Culture, History, Media History
+- [Gulf Times: First Published December 10, 1978](https://culture.theotgnetwork.com/2026/12/gulf-times-first-published-december-10.html) | 2026-12-10 | Labels: Culture, History, Media History, Newspapers
+- [Seattle Post-Intelligencer — Founded December 10, 1863](https://culture.theotgnetwork.com/2026/12/seattle-post-intelligencer-founded.html) | 2026-12-10 | Labels: Culture, History, Media History, Newspapers
+- [WTTG — First Broadcast December 10, 1946](https://culture.theotgnetwork.com/2026/12/wttg-first-broadcast-december-10-1946.html) | 2026-12-10 | Labels: Culture, History, Media History
+- [Kirk Douglas — Born December 9, 1916](https://culture.theotgnetwork.com/2026/12/kirk-douglas-born-december-9-1916.html) | 2026-12-10 | Labels: Birthday, Culture, History
+- [Shirley Hemphill — Died December 10, 1999](https://culture.theotgnetwork.com/2026/12/shirley-hemphill-died-december-10-1999.html) | 2026-12-10 | Labels: Black History, Culture, History
+- [Judi Dench — Born December 9, 1934](https://culture.theotgnetwork.com/2026/12/judi-dench-born-december-9-1934.html) | 2026-12-10 | Labels: Birthday, Culture, History, London
+- [John Malkovich — Born December 9, 1953](https://culture.theotgnetwork.com/2026/12/john-malkovich-born-december-9-1953.html) | 2026-12-10 | Labels: Birthday, Culture, History
+- [Grace Hopper — Born December 9, 1906](https://culture.theotgnetwork.com/2026/12/grace-hopper-born-december-9-1906.html) | 2026-12-10 | Labels: Birthday, Culture, History
+- [Archie Moore — Died December 9, 1998](https://culture.theotgnetwork.com/2026/12/archie-moore-died-december-9-1998.html) | 2026-12-10 | Labels: Black History, Culture, History
+- [Eddie Jack Jordan — Died December 9, 1999](https://culture.theotgnetwork.com/2026/12/eddie-jack-jordan-died-december-9-1999.html) | 2026-12-10 | Labels: Black History, Culture, History, Painting
+- [Executive Order 13754 — Signed December 9, 2016](https://culture.theotgnetwork.com/2026/12/executive-order-13754-signed-december-9.html) | 2026-12-09 | Labels: Culture, History
+- [Tim Moore — Born December 9, 1887](https://culture.theotgnetwork.com/2026/12/tim-moore-born-december-9-1887.html) | 2026-12-09 | Labels: Birthday, Black History, Culture, History
+- [Kountry Wayne — Born December 9, 1987](https://culture.theotgnetwork.com/2026/12/kountry-wayne-born-december-9-1987.html) | 2026-12-09 | Labels: Birthday, Black History, Culture, History
+- [Redd Foxx — Born December 9, 1922](https://culture.theotgnetwork.com/2026/12/redd-foxx-born-december-9-1922.html) | 2026-12-09 | Labels: Birthday, Black History, Culture, History
+- [Happy Birthday Teri Hatcher — Born December 8, 1964](https://culture.theotgnetwork.com/2026/12/happy-birthday-teri-hatcher-born.html) | 2026-12-08 | Labels: Birthday, Culture, History
+- [Happy Birthday Jim Morrison — Born December 8, 1943](https://culture.theotgnetwork.com/2026/12/happy-birthday-jim-morrison-born.html) | 2026-12-08 | Labels: Birthday, Culture, History
+- [Remembering Dimebag Darrell — Died December 8, 2004](https://culture.theotgnetwork.com/2026/12/remembering-dimebag-darrell-died.html) | 2026-12-08 | Labels: Culture, History
+- [Happy Birthday Sinéad O'Connor — Born December 8, 1966](https://culture.theotgnetwork.com/2026/12/happy-birthday-sinead-oconnor-born.html) | 2026-12-08 | Labels: Birthday, Culture, History
+- [Happy Birthday Wifredo Lam — Born December 8, 1902](https://culture.theotgnetwork.com/2026/12/happy-birthday-wifredo-lam-born.html) | 2026-12-08 | Labels: Birthday, Black History, Culture, History, Painting
+- [Happy Birthday Cha Cha Hogan — Born December 8, 1920](https://culture.theotgnetwork.com/2026/12/happy-birthday-cha-cha-hogan-born.html) | 2026-12-08 | Labels: Birthday, Black History, Culture, History
+
+## O.T.G Games (Lane blog)
+
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 3.
+
+- [Cyberpunk 2077 — Released December 10, 2020](https://games.theotgnetwork.com/2026/12/cyberpunk-2077-released-december-10-2020.html) | 2026-12-10
+- [Doom — Released December 10, 1993](https://games.theotgnetwork.com/2026/12/doom-released-december-10-1993.html) | 2026-12-10
+- [Castlevania: Symphony of the Night — The Castle That Redrew the Map](https://games.theotgnetwork.com/2026/12/castlevania-symphony-of-night-castle.html) | 2026-12-08 | Labels: Retro Games
+
+## O.T.G Gear (Lane blog)
+
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 1.
+
+- [LaserDisc: Launched December 11, 1978](https://gear.theotgnetwork.com/2026/12/laserdisc-launched-december-11-1978.html) | 2026-12-11
+
+## O.T.G Music (Lane blog)
+
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
+
+- [Lou Stein: Died December 11, 2002](https://music.theotgnetwork.com/2026/12/lou-stein-died-december-11-2002.html) | 2026-12-12 | Labels: Remembering
+- [Andy Kirk: Died December 11, 1992](https://music.theotgnetwork.com/2026/12/andy-kirk-died-december-11-1992.html) | 2026-12-11 | Labels: Remembering
+- [Ravi Shankar: Died December 11, 2012](https://music.theotgnetwork.com/2026/12/ravi-shankar-died-december-11-2012.html) | 2026-12-11 | Labels: Remembering
+- [DJ Yella: Born December 11, 1961](https://music.theotgnetwork.com/2026/12/dj-yella-born-december-11-1961.html) | 2026-12-11 | Labels: Birthday, Birthdays
+- [Brenda Lee: Born December 11, 1944](https://music.theotgnetwork.com/2026/12/brenda-lee-born-december-11-1944.html) | 2026-12-11 | Labels: Birthday, Birthdays
+- [Jack Purvis: Born December 11, 1906](https://music.theotgnetwork.com/2026/12/jack-purvis-born-december-11-1906.html) | 2026-12-11 | Labels: Birthday, Birthdays
+- [Fiddlin' John Carson: Died December 11, 1949](https://music.theotgnetwork.com/2026/12/fiddlin-john-carson-died-december-11.html) | 2026-12-11 | Labels: Remembering
+- [Veda Brown: Born December 11, 1949](https://music.theotgnetwork.com/2026/12/veda-brown-born-december-11-1949.html) | 2026-12-11 | Labels: Birthday, Birthdays
+- [Yoko Ono/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/yoko-onoplastic-ono-band-released.html) | 2026-12-11 | Labels: Album Anniversary
+- [John Lennon/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/john-lennonplastic-ono-band-released.html) | 2026-12-11 | Labels: Album Anniversary
+- [Health, Conflict DLC: Released December 11, 2025](https://music.theotgnetwork.com/2026/12/health-conflict-dlc-released-december.html) | 2026-12-11 | Labels: Album Anniversary
+- [Hi-Tek, Hi-Teknology 3: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/hi-tek-hi-teknology-3-released-december.html) | 2026-12-11 | Labels: Album Anniversary
+- [The Game, Jesus Piece: Released December 11, 2012](https://music.theotgnetwork.com/2026/12/the-game-jesus-piece-released-december.html) | 2026-12-11 | Labels: Album Anniversary
+- [He Is We, My Forever: Released December 11, 2010](https://music.theotgnetwork.com/2026/12/he-is-we-my-forever-released-december.html) | 2026-12-11 | Labels: Album Anniversary
+- [Wu-Tang Clan, 8 Diagrams: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/wu-tang-clan-8-diagrams-released.html) | 2026-12-11 | Labels: Album Anniversary, Wu-Tang Clan
+- [Birdman, 5 * Stunna: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/birdman-5-stunna-released-december-11.html) | 2026-12-11 | Labels: Album Anniversary
+- [Wong JingLun, OK Man: Released December 11, 2009](https://music.theotgnetwork.com/2026/12/wong-jinglun-ok-man-released-december.html) | 2026-12-11 | Labels: Album Anniversary
+- [Willow, Ardipithecus: Released December 11, 2015](https://music.theotgnetwork.com/2026/12/willow-ardipithecus-released-december.html) | 2026-12-11 | Labels: Album Anniversary
+- [Mobb Deep, Infamy: Released December 11, 2001](https://music.theotgnetwork.com/2026/12/mobb-deep-infamy-released-december-11.html) | 2026-12-11 | Labels: Album Anniversary
+- [Big Mama Thornton: Born December 11, 1926](https://music.theotgnetwork.com/2026/12/big-mama-thornton-born-december-11-1926.html) | 2026-12-11 | Labels: Birthday
+- [R. Kelly, The Buffet: Released December 11, 2015](https://music.theotgnetwork.com/2026/12/r-kelly-buffet-released-december-11-2015.html) | 2026-12-11 | Labels: Album Anniversary, R. Kelly
+- [Alicia Keys, The Element of Freedom: Released December 11, 2009](https://music.theotgnetwork.com/2026/12/alicia-keys-element-of-freedom-released.html) | 2026-12-11 | Labels: Album Anniversary
+- [Happy Birthday Mos Def — The Brooklyn Voice That Built Black Star and Black on Both Sides](https://music.theotgnetwork.com/2026/12/happy-birthday-mos-def-brooklyn-voice.html) | 2026-12-11 | Labels: Birthdays
+- [Diana Ross, Mirror, Mirror: Released December 11, 1981](https://music.theotgnetwork.com/2026/12/diana-ross-mirror-mirror-released.html) | 2026-12-11 | Labels: Diana Ross, Single Anniversary
+- [Janet Jackson, Janet Megamix 04: Released December 11, 2003](https://music.theotgnetwork.com/2026/12/janet-jackson-janet-megamix-04-released.html) | 2026-12-11 | Labels: Janet Jackson, Single Anniversary
+- [Janet Jackson, With U: Released December 11, 2006](https://music.theotgnetwork.com/2026/12/janet-jackson-with-u-released-december.html) | 2026-12-11 | Labels: Janet Jackson, Single Anniversary
+- [XXXTentacion, A Ghetto Christmas Carol: Released December 11, 2017](https://music.theotgnetwork.com/2026/12/xxxtentacion-ghetto-christmas-carol.html) | 2026-12-11 | Labels: Album Anniversary, XXXTentacion
+- [Warren G, The Return of the Regulator: Released December 11, 2001](https://music.theotgnetwork.com/2026/12/warren-g-return-of-regulator-released.html) | 2026-12-11 | Labels: Album Anniversary
+- [Mariah Carey, Here We Go Around Again: Released December 11, 2020](https://music.theotgnetwork.com/2026/12/mariah-carey-here-we-go-around-again.html) | 2026-12-11 | Labels: Single Anniversary
+- [Mariah Carey, Never Too Far/Hero Medley: Released December 11, 2001](https://music.theotgnetwork.com/2026/12/mariah-carey-never-too-farhero-medley.html) | 2026-12-11 | Labels: Single Anniversary
+- [Only the Family, Family over Everything: Released December 11, 2019](https://music.theotgnetwork.com/2026/12/only-family-family-over-everything.html) | 2026-12-11 | Labels: Album Anniversary, Compilation
+- [Beanie Sigel, The Solution: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/beanie-sigel-solution-released-december.html) | 2026-12-11 | Labels: Album Anniversary
+- [B. Smyth, Leggo: Released December 11, 2012](https://music.theotgnetwork.com/2026/12/b-smyth-leggo-released-december-11-2012.html) | 2026-12-11 | Labels: Single Anniversary
+- [CeeLo Green, Anyway: Released December 11, 2011](https://music.theotgnetwork.com/2026/12/ceelo-green-anyway-released-december-11.html) | 2026-12-11 | Labels: Single Anniversary
+- [Kid Cudi, Man on the Moon III: The Chosen: Released December 11, 2020](https://music.theotgnetwork.com/2026/12/kid-cudi-man-on-moon-iii-chosen.html) | 2026-12-11 | Labels: Album Anniversary
+- [Big Boi, Vicious Lies and Dangerous Rumors: Released December 11, 2012](https://music.theotgnetwork.com/2026/12/big-boi-vicious-lies-and-dangerous.html) | 2026-12-11 | Labels: Album Anniversary, Big Boi
+- [Jeezy, My Hood: Released December 11, 2005](https://music.theotgnetwork.com/2026/12/jeezy-my-hood-released-december-11-2005.html) | 2026-12-11 | Labels: Single Anniversary
+- [Gucci Mane, Back to the Trap House: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/gucci-mane-back-to-trap-house-released.html) | 2026-12-11 | Labels: Album Anniversary
+- [Skylar Grey, C'mon Let Me Ride: Released December 11, 2012](https://music.theotgnetwork.com/2026/12/skylar-grey-cmon-let-me-ride-released.html) | 2026-12-11 | Labels: Single Anniversary
+- [Mos Def (Yasiin Bey): Born December 11, 1973](https://music.theotgnetwork.com/2026/12/mos-def-yasiin-bey-born-december-11-1973.html) | 2026-12-11 | Labels: Birthdays
+- [Sam Cooke: Died December 11, 1964](https://music.theotgnetwork.com/2026/12/sam-cooke-died-december-11-1964.html) | 2026-12-11 | Labels: Remembering
+- [Glasses Malone: Born December 10, 1978](https://music.theotgnetwork.com/2026/12/glasses-malone-born-december-10-1978.html) | 2026-12-11 | Labels: Birthday
+- [NLE Choppa, "Famous Hoes": Released December 10, 2019](https://music.theotgnetwork.com/2026/12/nle-choppa-famous-hoes-released.html) | 2026-12-11 | Labels: Single Anniversary
+- [Sinatra–Basie: An Historic Musical First: Released December 10, 1962](https://music.theotgnetwork.com/2026/12/sinatrabasie-historic-musical-first.html) | 2026-12-11 | Labels: Album Anniversary
+- [YG, Left, Right: Released December 10, 2013](https://music.theotgnetwork.com/2026/12/yg-left-right-released-december-10-2013.html) | 2026-12-11 | Labels: Single Anniversary
+- [Common, Electric Circus: Released December 10, 2002](https://music.theotgnetwork.com/2026/12/common-electric-circus-released.html) | 2026-12-11 | Labels: Album Anniversary
+- [Jason Derulo, In My Head: Released December 10, 2009](https://music.theotgnetwork.com/2026/12/jason-derulo-in-my-head-released.html) | 2026-12-11 | Labels: Single Anniversary
+- [Swizz Beatz Presents G.H.E.T.T.O. Stories: Released December 10, 2002](https://music.theotgnetwork.com/2026/12/swizz-beatz-presents-ghetto-stories.html) | 2026-12-11 | Labels: Album Anniversary
+- [Teyana Taylor: Born December 10, 1990](https://music.theotgnetwork.com/2026/12/teyana-taylor-born-december-10-1990.html) | 2026-12-10 | Labels: Birthday
+- [Paul Hardcastle, Born December 10, 1957](https://music.theotgnetwork.com/2026/12/paul-hardcastle-born-december-10-1957.html) | 2026-12-10 | Labels: Birthday
+
+## O.T.G Shoes (Lane blog)
+
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 3.
+
+- [Air Jordan 11 'Space Jam' — Released December 10, 2016](https://shoes.theotgnetwork.com/2026/12/air-jordan-11-space-jam-released.html) | 2026-12-10
+- [Nike Cortez — Nike's First Track Shoe and a Street Staple](https://shoes.theotgnetwork.com/2026/12/nike-cortez-nikes-first-track-shoe-and.html) | 2026-12-08 | Labels: Nike
+- [Puma Suede — From the 1968 Podium to the B-Boy Floor](https://shoes.theotgnetwork.com/2026/12/puma-suede-from-1968-podium-to-b-boy.html) | 2026-12-07 | Labels: Sneakers
+
+## O.T.G Space (Lane blog)
+
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 5.
+
+- [Apollo 17: Landed on the Moon December 11, 1972](https://space.theotgnetwork.com/2026/12/apollo-17-landed-on-moon-december-11.html) | 2026-12-11 | Labels: Astronomy
+- [December 1992 Lunar Eclipse](https://space.theotgnetwork.com/2026/12/december-1992-lunar-eclipse.html) | 2026-12-10 | Labels: Astronomy
+- [December 1946 Lunar Eclipse — December 8, 1946](https://space.theotgnetwork.com/2026/12/december-1946-lunar-eclipse-december-8.html) | 2026-12-08 | Labels: Astronomy
+- [The Red Nebula — Why Ionized Hydrogen Glows Red](https://space.theotgnetwork.com/2026/12/the-red-nebula-why-ionized-hydrogen.html) | 2026-12-08 | Labels: Astronomy
+- [Apollo 17 — The Last Apollo Moon Mission Launched on December 7, 1972](https://space.theotgnetwork.com/2026/12/apollo-17-last-apollo-moon-mission.html) | 2026-12-07 | Labels: NASA, Space History

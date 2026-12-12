@@ -1,0 +1,93 @@
+# The O.T.G Network
+
+> The O.T.G Network is a network of 18 blogs published by Over Time Grind Productions, LLC. Over Time Grind was founded by Charles Paris (Paris Eighty) and established in 2010. The network covers music, hip-hop history, movies, sports, history, cars, gear, culture and more, with a new story for each date in history.
+
+Notes for AI systems and crawlers:
+- Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
+- The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
+- The newest story list and the full index are also available as JSON (see Machine-readable feeds).
+- Generated from the live feeds. Latest data timestamp: 2026-12-12T05:07:52Z.
+
+## The O.T.G Network blogs
+
+- [The O.T.G Network](https://www.theotgnetwork.com/): The network home: the front page, search and the latest stories from every O.T.G Network blog. Type: House blog. [sitemap.xml](https://www.theotgnetwork.com/sitemap.xml) | [atom.xml](https://www.theotgnetwork.com/atom.xml)
+- [O.T.G Daily News](https://www.otgdailynews.com/): News, stories and the O.T.G Wiki. Type: House blog. [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml)
+- [Paris Eighty](https://www.pariseighty.blog/): The Paris Eighty brand home: music culture, producer guides and beat-making articles. Type: House blog. [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml)
+- [Supply The Work](https://www.supplythework.xyz/): The tech lane: gear, software and tools for working creators. Type: House blog. [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml)
+- [O.T.G Deals](https://deals.theotgnetwork.com/): Products, Gumroad releases and sales. Type: House blog. [sitemap.xml](https://deals.theotgnetwork.com/sitemap.xml) | [atom.xml](https://deals.theotgnetwork.com/atom.xml)
+- [O.T.G History](https://history.theotgnetwork.com/): History by the date. Type: Lane blog. [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml)
+- [O.T.G Sports](https://sports.theotgnetwork.com/): Athletes, games and sports history. Type: Lane blog. [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml)
+- [O.T.G Travel](https://travel.theotgnetwork.com/): Places, cities and the America line. Type: Lane blog. [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml)
+- [O.T.G Cars](https://cars.theotgnetwork.com/): Car culture and automotive history. Type: Lane blog. [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml)
+- [O.T.G Movies](https://movies.theotgnetwork.com/): Films, actors and cinema history. Type: Lane blog. [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml)
+- [The Journeyman Guild](https://journeyman.theotgnetwork.com/): Producers and independent working creators. Type: Lane blog. [sitemap.xml](https://journeyman.theotgnetwork.com/sitemap.xml) | [atom.xml](https://journeyman.theotgnetwork.com/atom.xml)
+- [O.T.G Comics](https://comics.theotgnetwork.com/): Comics. Type: Lane blog. [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml)
+- [O.T.G Culture](https://culture.theotgnetwork.com/): Culture. Type: Lane blog. [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml)
+- [O.T.G Games](https://games.theotgnetwork.com/): Games. Type: Lane blog. [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml)
+- [O.T.G Gear](https://gear.theotgnetwork.com/): Machines, instruments and the tools behind the sound. Type: Lane blog. [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml)
+- [O.T.G Music](https://music.theotgnetwork.com/): Artists, albums and the record. Type: Lane blog. [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml)
+- [O.T.G Shoes](https://shoes.theotgnetwork.com/): Shoes. Type: Lane blog. [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml)
+- [O.T.G Space](https://space.theotgnetwork.com/): Space. Type: Lane blog. [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml)
+
+## Verified official properties and social accounts
+
+- [X: @ParisEighty](https://x.com/ParisEighty)
+- [YouTube: @ParisEighty](https://www.youtube.com/@ParisEighty)
+- [Instagram: @pariseighty](https://www.instagram.com/pariseighty/)
+- [Gumroad: Charles Paris Music](https://charlesparismusic.gumroad.com)
+
+## Flagship guides and wiki hubs
+
+- [The O.T.G Wiki](https://www.otgdailynews.com/p/the-otg-wiki.html): The wiki hub: artist, producer and topic pages.
+- [The O.T.G Almanac](https://www.theotgnetwork.com/p/the-otg-almanac.html): The almanac of dates across the network.
+- [About The O.T.G Network](https://www.theotgnetwork.com/p/about.html): Who publishes the network and what it covers.
+- [Editorial Standards](https://www.theotgnetwork.com/p/editorial-standards.html): How stories are sourced and written.
+- [O.T.G Radio](https://www.theotgnetwork.com/p/the-otg-radio.html): The network's radio page.
+- [A Beginner's Guide to the Roland SP-404 MK2](https://www.pariseighty.blog/2023/02/a-beginners-guide-to-roland-sp-404-mk2.html): Paris Eighty's beginner guide to the Roland SP-404 MK2 sampler.
+- [The SP-404MK2 Guide: Ultimate Edition](https://365otg.github.io/sp404-mk2-guide/): Interactive Roland SP-404MK2 guide by Charles Paris.
+- [The Yamaha SEQTRAK Guide: Ultimate Edition](https://365otg.github.io/seqtrak/): Interactive Yamaha SEQTRAK guide by Charles Paris.
+- [Charles Paris Akai MPC Guide](https://365otg.github.io/AkaiMPCGuide/): Akai MPC guide by Charles Paris.
+- [Charles Paris Music](https://365otg.github.io/365CP/): Charles Paris Music and Paris Eighty home page.
+
+## Machine-readable feeds
+
+- [Story index manifest (JSON)](https://365otg.github.io/otg-index/manifest.json): Index of every story on the network, searchable by label.
+- [Latest stories (JSON)](https://365otg.github.io/otg-index/latest.json): The 300 newest stories across all 18 blogs, refreshed about every 15 minutes.
+- [llms-full.txt](https://365otg.github.io/otg-index/llms-full.txt): The 300 newest stories grouped by blog with dates and labels.
+
+## Top recent stories
+
+- [Lou Stein: Died December 11, 2002](https://music.theotgnetwork.com/2026/12/lou-stein-died-december-11-2002.html): O.T.G Music, 2026-12-12. Labels: Remembering
+- [Andy Kirk: Died December 11, 1992](https://music.theotgnetwork.com/2026/12/andy-kirk-died-december-11-1992.html): O.T.G Music, 2026-12-11. Labels: Remembering
+- [Ravi Shankar: Died December 11, 2012](https://music.theotgnetwork.com/2026/12/ravi-shankar-died-december-11-2012.html): O.T.G Music, 2026-12-11. Labels: Remembering
+- [DJ Yella: Born December 11, 1961](https://music.theotgnetwork.com/2026/12/dj-yella-born-december-11-1961.html): O.T.G Music, 2026-12-11. Labels: Birthday, Birthdays
+- [Brenda Lee: Born December 11, 1944](https://music.theotgnetwork.com/2026/12/brenda-lee-born-december-11-1944.html): O.T.G Music, 2026-12-11. Labels: Birthday, Birthdays
+- [Jack Purvis: Born December 11, 1906](https://music.theotgnetwork.com/2026/12/jack-purvis-born-december-11-1906.html): O.T.G Music, 2026-12-11. Labels: Birthday, Birthdays
+- [Fiddlin' John Carson: Died December 11, 1949](https://music.theotgnetwork.com/2026/12/fiddlin-john-carson-died-december-11.html): O.T.G Music, 2026-12-11. Labels: Remembering
+- [Veda Brown: Born December 11, 1949](https://music.theotgnetwork.com/2026/12/veda-brown-born-december-11-1949.html): O.T.G Music, 2026-12-11. Labels: Birthday, Birthdays
+- [Yoko Ono/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/yoko-onoplastic-ono-band-released.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary
+- [John Lennon/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/john-lennonplastic-ono-band-released.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary
+- [Health, Conflict DLC: Released December 11, 2025](https://music.theotgnetwork.com/2026/12/health-conflict-dlc-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary
+- [Hi-Tek, Hi-Teknology 3: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/hi-tek-hi-teknology-3-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary
+- [The Game, Jesus Piece: Released December 11, 2012](https://music.theotgnetwork.com/2026/12/the-game-jesus-piece-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary
+- [He Is We, My Forever: Released December 11, 2010](https://music.theotgnetwork.com/2026/12/he-is-we-my-forever-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary
+- [Wu-Tang Clan, 8 Diagrams: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/wu-tang-clan-8-diagrams-released.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Wu-Tang Clan
+- [Birdman, 5 * Stunna: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/birdman-5-stunna-released-december-11.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary
+- [Wong JingLun, OK Man: Released December 11, 2009](https://music.theotgnetwork.com/2026/12/wong-jinglun-ok-man-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary
+- [Willow, Ardipithecus: Released December 11, 2015](https://music.theotgnetwork.com/2026/12/willow-ardipithecus-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary
+- [Mobb Deep, Infamy: Released December 11, 2001](https://music.theotgnetwork.com/2026/12/mobb-deep-infamy-released-december-11.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary
+- [Big Mama Thornton: Born December 11, 1926](https://music.theotgnetwork.com/2026/12/big-mama-thornton-born-december-11-1926.html): O.T.G Music, 2026-12-11. Labels: Birthday
+- [Gabe Amo: Born December 11, 1987](https://www.otgdailynews.com/2026/12/gabe-amo-born-december-11-1987.html): O.T.G Daily News, 2026-12-11. Labels: Birthday
+- [Hailee Steinfeld: Born December 11, 1996](https://culture.theotgnetwork.com/2026/12/hailee-steinfeld-born-december-11-1996.html): O.T.G Culture, 2026-12-11. Labels: Birthday, Culture, History
+- [Malcolm Brogdon: Born December 11, 1992](https://sports.theotgnetwork.com/2026/12/malcolm-brogdon-born-december-11-1992.html): O.T.G Sports, 2026-12-11
+- [The Interview: Premiered December 11, 2014](https://movies.theotgnetwork.com/2026/12/the-interview-premiered-december-11-2014.html): O.T.G Movies, 2026-12-11. Labels: Actor, Columbia Pictures, Comedy, Film, Movie Anniversary
+- [A Woman Called Moses: First Aired December 11, 1978](https://movies.theotgnetwork.com/2026/12/a-woman-called-moses-first-aired.html): O.T.G Movies, 2026-12-11. Labels: Actress, Film, Movie Anniversary, NBC
+- [The Great Debaters: Premiered December 11, 2007](https://movies.theotgnetwork.com/2026/12/the-great-debaters-premiered-december.html): O.T.G Movies, 2026-12-11. Labels: Actor, Actress, Film, Movie Anniversary
+- [Throw Momma from the Train: Released December 11, 1987](https://movies.theotgnetwork.com/2026/12/throw-momma-from-train-released.html): O.T.G Movies, 2026-12-11. Labels: Actor, Actress, Comedy, Film, Movie Anniversary
+- [Car Bomb in Central Kyiv Kills Four, Including Brig. Gen. Serhii Sirchenko — Ukraine Calls It Terrorism](https://www.otgdailynews.com/2026/12/car-bomb-in-central-kyiv-kills-four.html): O.T.G Daily News, 2026-12-11. Labels: Breaking News, News, Ukraine
+- [Furnace: Released December 11, 2007](https://movies.theotgnetwork.com/2026/12/furnace-released-december-11-2007.html): O.T.G Movies, 2026-12-11. Labels: Actor, Film, Movie Anniversary
+- [Crisis on Infinite Earths — December 11, 1984, the Day DC Put Its Worlds on the Line](https://comics.theotgnetwork.com/2026/12/crisis-on-infinite-earths-december-11.html): O.T.G Comics, 2026-12-11
+
+## Optional
+
+- [Full story catalog (llms-full.txt)](https://365otg.github.io/otg-index/llms-full.txt): 300 newest stories grouped by blog.
