@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-12T18:01:41Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-12T19:06:46Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Joe Louis Arena: Opened December 12, 1979](https://sports.theotgnetwork.com/2026/12/joe-louis-arena-opened-december-12-1979.html): O.T.G Sports, 2026-12-12. Labels: Detroit Red Wings, Joe Louis Arena, NHL, Sports History
+- [Prêt-à-Porter: Premiered December 12, 1994](https://movies.theotgnetwork.com/2026/12/pret-porter-premiered-december-12-1994.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Fashion, Film, Robert Altman
+- [Stuck on You: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/stuck-on-you-released-december-12-2003.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Film, Matt Damon
+- [Fantasia Barrino, Fantasia: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/fantasia-barrino-fantasia-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, r&b
 - [Janet Jackson, Feedback: Released December 12, 2007](https://music.theotgnetwork.com/2026/12/janet-jackson-feedback-released.html): O.T.G Music, 2026-12-12. Labels: Janet Jackson, Single Anniversary
 - [Etta James, Matriarch of the Blues: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/etta-james-matriarch-of-blues-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Blues, Etta James
 - [Mary J. Blige, Reflections (A Retrospective): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/mary-j-blige-reflections-retrospective.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Greatest Hits, r&b
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Turning Point: Premiered December 12, 2012](https://movies.theotgnetwork.com/2026/12/turning-point-premiered-december-12-2012.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Drama, Film, Nollywood
 - [We Bought a Zoo: Premiered December 12, 2011](https://movies.theotgnetwork.com/2026/12/we-bought-zoo-premiered-december-12-2011.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Drama, Film, Matt Damon
 - [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Film, Gene Wilder, Richard Pryor
-- [The Golden Child: Released December 12, 1986](https://movies.theotgnetwork.com/2026/12/the-golden-child-released-december-12.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Eddie Murphy, Fantasy, Film
-- [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html): O.T.G Movies, 2026-12-12. Labels: Film, Keanu Reeves, Science Fiction
-- [The Perfect Holiday: Released December 12, 2007](https://movies.theotgnetwork.com/2026/12/the-perfect-holiday-released-december.html): O.T.G Movies, 2026-12-12. Labels: Christmas Movies, Comedy, Film, Gabrielle Union
-- [Lennon or McCartney: Released December 12, 2014](https://movies.theotgnetwork.com/2026/12/lennon-or-mccartney-released-december.html): O.T.G Movies, 2026-12-12. Labels: Documentary, Film, Music
 
 ## Optional
 
