@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-12T12:01:51Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-12T13:02:45Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html): O.T.G Culture, 2026-12-12. Labels: Newspapers
+- [Benedict College: Opened December 12, 1870](https://history.theotgnetwork.com/2026/12/benedict-college-opened-december-12-1870.html): O.T.G History, 2026-12-12. Labels: Black History, South Carolina
+- [Turning Point: Premiered December 12, 2012](https://movies.theotgnetwork.com/2026/12/turning-point-premiered-december-12-2012.html): O.T.G Movies, 2026-12-12. Labels: Comedy
+- [We Bought a Zoo: Premiered December 12, 2011](https://movies.theotgnetwork.com/2026/12/we-bought-zoo-premiered-december-12-2011.html): O.T.G Movies, 2026-12-12. Labels: Comedy
 - [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html): O.T.G Movies, 2026-12-12. Labels: Comedy
 - [The Golden Child: Released December 12, 1986](https://movies.theotgnetwork.com/2026/12/the-golden-child-released-december-12.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Eddie Murphy
 - [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html): O.T.G Movies, 2026-12-12
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Jack Purvis: Born December 11, 1906](https://music.theotgnetwork.com/2026/12/jack-purvis-born-december-11-1906.html): O.T.G Music, 2026-12-11. Labels: Birthday, Birthdays, Dismal Dan, Jack Purvis, Okeh Records
 - [Fiddlin' John Carson: Died December 11, 1949](https://music.theotgnetwork.com/2026/12/fiddlin-john-carson-died-december-11.html): O.T.G Music, 2026-12-11. Labels: Country music, Fiddlin' John Carson, Okeh Records, Remembering, The Little Old Log Cabin in the Lane
 - [Veda Brown: Born December 11, 1949](https://music.theotgnetwork.com/2026/12/veda-brown-born-december-11-1949.html): O.T.G Music, 2026-12-11. Labels: Birthday, Birthdays, Short Stopping, Stax Records, Veda Brown
-- [Yoko Ono/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/yoko-onoplastic-ono-band-released.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Apple Records, Plastic Ono Band, Yoko Ono
-- [John Lennon/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/john-lennonplastic-ono-band-released.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Apple Records, John Lennon, Plastic Ono Band
-- [Health, Conflict DLC: Released December 11, 2025](https://music.theotgnetwork.com/2026/12/health-conflict-dlc-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Conflict DLC, Health, Loma Vista Recordings, Rat Wars
-- [Hi-Tek, Hi-Teknology 3: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/hi-tek-hi-teknology-3-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Babygrande Records, Hi-Tek, Hi-Teknology 3, Talib Kweli
 
 ## Optional
 

@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T12:01:51Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T13:02:45Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,7 +66,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 38.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 36.
 
 - [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
 - [Bushwick Bill Was Born December 8, 1966 — The Geto Boys' Voice From Kingston to Houston](https://www.pariseighty.blog/2026/12/bushwick-bill-born-december-8-1966-geto-boys.html) | 2026-12-08 | Labels: Bushwick Bill, Geto Boys, HIP HOP, Scarface
@@ -104,8 +104,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Asian Doll Born December 7, 1996 — The Dallas Rapper Turns 30](https://www.pariseighty.blog/2026/12/asian-doll-born-december-7-1996-dallas.html) | 2026-12-08 | Labels: 1017 Records, Asian Doll, Birthday, Dallas
 - [Denaun Porter Born December 7, 1978 — Mr. Porter of D12 Turns 48](https://www.pariseighty.blog/2026/12/denaun-porter-born-december-7-1978-mr-porter.html) | 2026-12-08 | Labels: Birthday, D12, Denaun Porter, Mr. Porter
 - [Jay McShann Died December 7, 2006 — The Kansas City Piano Man Behind Charlie Parker](https://www.pariseighty.blog/2026/12/jay-mcshann-died-december-7-2006-kansas-city.html) | 2026-12-08 | Labels: Charlie Parker, In Memoriam, Jay McShann, Kansas City Jazz
-- [ATL RMX Released December 7, 2009 — Adult Swim's Free Remix Album of Atlanta Rap](https://www.pariseighty.blog/2026/12/atl-rmx-adult-swim-released-december-7-2009.html) | 2026-12-08 | Labels: Adult Swim, ATL RMX, Atlanta Hip Hop, Remix Album
-- [Turning Point Released December 7, 2004 — Mario and the Nine-Week No. 1 Let Me Love You](https://www.pariseighty.blog/2026/12/turning-point-mario-released-december-7-2004.html) | 2026-12-07 | Labels: Let Me Love You, Mario, r&b, Turning Point
 
 ## Supply The Work (House blog)
 
@@ -132,8 +130,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 6.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 7.
 
+- [Benedict College: Opened December 12, 1870](https://history.theotgnetwork.com/2026/12/benedict-college-opened-december-12-1870.html) | 2026-12-12 | Labels: Black History, South Carolina
 - [Joseph Rainey: Seated in the U.S. House December 12, 1870](https://history.theotgnetwork.com/2026/12/joseph-rainey-seated-in-us-house.html) | 2026-12-12 | Labels: Black History, History, South Carolina
 - [Garner v. Louisiana: Decided December 11, 1961](https://history.theotgnetwork.com/2026/12/garner-v-louisiana-decided-december-11.html) | 2026-12-11 | Labels: History
 - [Commonwealth of Nations: The Statute of Westminster, December 11, 1931](https://history.theotgnetwork.com/2026/12/commonwealth-of-nations-statute-of.html) | 2026-12-11 | Labels: History
@@ -196,16 +195,18 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 5.
 
-- [Ram 1500 TRX](https://cars.theotgnetwork.com/2026/12/ram-1500-trx.html) | 2026-12-10
-- [Dodge Ram 2500 / 3500 Cummins](https://cars.theotgnetwork.com/2026/12/dodge-ram-2500-3500-cummins.html) | 2026-12-10
-- [Bell 47 — First Flight December 8, 1945](https://cars.theotgnetwork.com/2026/12/bell-47-first-flight-december-8-1945.html) | 2026-12-08
-- [Bell 206 JetRanger — First Prototype Flight December 8, 1962](https://cars.theotgnetwork.com/2026/12/bell-206-jetranger-first-prototype.html) | 2026-12-08
-- [Dodge Viper — The V10 With No Safety Net](https://cars.theotgnetwork.com/2026/12/dodge-viper-v10-with-no-safety-net.html) | 2026-12-08 | Labels: Classic Cars
+- [Ram 1500 TRX](https://cars.theotgnetwork.com/2026/12/ram-1500-trx.html) | 2026-12-10 | Labels: Hellcat, Ram 1500 TRX, Ram Trucks, Trucks
+- [Dodge Ram 2500 / 3500 Cummins](https://cars.theotgnetwork.com/2026/12/dodge-ram-2500-3500-cummins.html) | 2026-12-10 | Labels: Cummins, Ram 2500, Ram 3500, Trucks
+- [Bell 47 — First Flight December 8, 1945](https://cars.theotgnetwork.com/2026/12/bell-47-first-flight-december-8-1945.html) | 2026-12-08 | Labels: Bell 47, Bell Helicopter, H-13 Sioux, Helicopters
+- [Bell 206 JetRanger — First Prototype Flight December 8, 1962](https://cars.theotgnetwork.com/2026/12/bell-206-jetranger-first-prototype.html) | 2026-12-08 | Labels: Bell 206, Bell Helicopter, Helicopters, JetRanger
+- [Dodge Viper — The V10 With No Safety Net](https://cars.theotgnetwork.com/2026/12/dodge-viper-v10-with-no-safety-net.html) | 2026-12-08 | Labels: Classic Cars, Dodge, Dodge Viper, Sports Cars
 
 ## O.T.G Movies (Lane blog)
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Turning Point: Premiered December 12, 2012](https://movies.theotgnetwork.com/2026/12/turning-point-premiered-december-12-2012.html) | 2026-12-12 | Labels: Comedy
+- [We Bought a Zoo: Premiered December 12, 2011](https://movies.theotgnetwork.com/2026/12/we-bought-zoo-premiered-december-12-2011.html) | 2026-12-12 | Labels: Comedy
 - [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html) | 2026-12-12 | Labels: Comedy
 - [The Golden Child: Released December 12, 1986](https://movies.theotgnetwork.com/2026/12/the-golden-child-released-december-12.html) | 2026-12-12 | Labels: Comedy, Eddie Murphy
 - [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html) | 2026-12-12
@@ -254,8 +255,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Sitter — Released December 9, 2011](https://movies.theotgnetwork.com/2026/12/the-sitter-released-december-9-2011.html) | 2026-12-09 | Labels: Actor, Actress, Comedy, Film
 - [Smokin' Aces — Premiered December 9, 2006](https://movies.theotgnetwork.com/2026/12/smokin-aces-premiered-december-9-2006.html) | 2026-12-09 | Labels: Actor, Actress, Film
 - [Rockin' Through the Decades — Premiered December 9, 1990](https://movies.theotgnetwork.com/2026/12/rockin-through-decades-premiered.html) | 2026-12-09 | Labels: Actor, Animation, Film, NBC
-- [Passion Fish — Premiered December 9, 1992](https://movies.theotgnetwork.com/2026/12/passion-fish-premiered-december-9-1992.html) | 2026-12-09 | Labels: Actor, Actress, Film
-- [New Year's Eve — Released December 9, 2011](https://movies.theotgnetwork.com/2026/12/new-years-eve-released-december-9-2011.html) | 2026-12-09 | Labels: Actor, Actress, Comedy, Film
 
 ## The Journeyman Guild (Lane blog)
 
@@ -275,8 +274,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 32.
 
+- [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html) | 2026-12-12 | Labels: Newspapers
 - [Hailee Steinfeld: Born December 11, 1996](https://culture.theotgnetwork.com/2026/12/hailee-steinfeld-born-december-11-1996.html) | 2026-12-11 | Labels: Birthday, Culture, History
 - [Roy Wood Jr.: Born December 11, 1978](https://culture.theotgnetwork.com/2026/12/roy-wood-jr-born-december-11-1978.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
 - [James B. Knighten: Born December 11, 1919](https://culture.theotgnetwork.com/2026/12/james-b-knighten-born-december-11-1919.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
@@ -313,15 +313,15 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
-- [Cyberpunk 2077 — Released December 10, 2020](https://games.theotgnetwork.com/2026/12/cyberpunk-2077-released-december-10-2020.html) | 2026-12-10
-- [Doom — Released December 10, 1993](https://games.theotgnetwork.com/2026/12/doom-released-december-10-1993.html) | 2026-12-10
-- [Castlevania: Symphony of the Night — The Castle That Redrew the Map](https://games.theotgnetwork.com/2026/12/castlevania-symphony-of-night-castle.html) | 2026-12-08 | Labels: Retro Games
+- [Cyberpunk 2077 — Released December 10, 2020](https://games.theotgnetwork.com/2026/12/cyberpunk-2077-released-december-10-2020.html) | 2026-12-10 | Labels: CD Projekt Red, Cyberpunk 2077, RPGs, Video Games
+- [Doom — Released December 10, 1993](https://games.theotgnetwork.com/2026/12/doom-released-december-10-1993.html) | 2026-12-10 | Labels: Doom, First-Person Shooters, id Software, Retro Games
+- [Castlevania: Symphony of the Night — The Castle That Redrew the Map](https://games.theotgnetwork.com/2026/12/castlevania-symphony-of-night-castle.html) | 2026-12-08 | Labels: Castlevania, Konami, PlayStation, Retro Games
 
 ## O.T.G Gear (Lane blog)
 
 Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
-- [LaserDisc: Launched December 11, 1978](https://gear.theotgnetwork.com/2026/12/laserdisc-launched-december-11-1978.html) | 2026-12-11
+- [LaserDisc: Launched December 11, 1978](https://gear.theotgnetwork.com/2026/12/laserdisc-launched-december-11-1978.html) | 2026-12-11 | Labels: Home Video, LaserDisc, Launch, Optical Discs
 
 ## O.T.G Music (Lane blog)
 
@@ -382,8 +382,8 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 
 Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
-- [Air Jordan 11 'Space Jam' — Released December 10, 2016](https://shoes.theotgnetwork.com/2026/12/air-jordan-11-space-jam-released.html) | 2026-12-10
-- [Nike Cortez — Nike's First Track Shoe and a Street Staple](https://shoes.theotgnetwork.com/2026/12/nike-cortez-nikes-first-track-shoe-and.html) | 2026-12-08 | Labels: Nike
+- [Air Jordan 11 'Space Jam' — Released December 10, 2016](https://shoes.theotgnetwork.com/2026/12/air-jordan-11-space-jam-released.html) | 2026-12-10 | Labels: Air Jordan 11, Basketball Shoes, Nike, Space Jam
+- [Nike Cortez — Nike's First Track Shoe and a Street Staple](https://shoes.theotgnetwork.com/2026/12/nike-cortez-nikes-first-track-shoe-and.html) | 2026-12-08 | Labels: Nike, Nike Cortez, Running Shoes, Sneakers
 
 ## O.T.G Space (Lane blog)
 
