@@ -6,7 +6,7 @@ Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt).
 
 ## The O.T.G Network (House blog)
 
-The network home: the front page, search and the latest stories from every O.T.G Network blog. Home: [https://www.theotgnetwork.com/](https://www.theotgnetwork.com/). [sitemap.xml](https://www.theotgnetwork.com/sitemap.xml) | [atom.xml](https://www.theotgnetwork.com/atom.xml). Stories listed here: 0.
+The network home: the front page, search and the latest stories from every O.T.G Network blog. Home: [https://www.theotgnetwork.com/](https://www.theotgnetwork.com/). [sitemap.xml](https://www.theotgnetwork.com/sitemap.xml) | [atom.xml](https://www.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
 
 
 ## O.T.G Daily News (House blog)

@@ -140,7 +140,7 @@ def build_full(body):
         g = groups.get(k, [])
         a("## %s (%s)" % (name, lane))
         a("")
-        a("%s Home: [%s/](%s/). [sitemap.xml](%s/sitemap.xml) | [atom.xml](%s/atom.xml). Stories listed here: %d." % (desc, url, url, url, url, len(g)))
+        a("%s Home: [%s/](%s/). [sitemap.xml](%s/sitemap.xml) | [atom.xml](%s/atom.xml). %s" % (desc, url, url, url, url, ("Stories listed here: %d." % len(g)) if g else "No stories from this blog are in the current 300-story window."))
         a("")
         for it in g:
             tags = ", ".join(esc(x) for x in it.get("tags", []))
