@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T17:05:23Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T18:01:41Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -260,7 +260,7 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 
 Producers and independent working creators. Home: [https://journeyman.theotgnetwork.com/](https://journeyman.theotgnetwork.com/). [sitemap.xml](https://journeyman.theotgnetwork.com/sitemap.xml) | [atom.xml](https://journeyman.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
-- [Happy Birthday Easy Mo Bee — Born December 8, 1965](https://journeyman.theotgnetwork.com/2026/12/happy-birthday-easy-mo-bee-born.html) | 2026-12-08
+- [Happy Birthday Easy Mo Bee — Born December 8, 1965](https://journeyman.theotgnetwork.com/2026/12/happy-birthday-easy-mo-bee-born.html) | 2026-12-08 | Labels: Bad Boy Records, Easy Mo Bee, Hip Hop, Producers
 
 ## O.T.G Comics (Lane blog)
 
@@ -327,6 +327,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Janet Jackson, Feedback: Released December 12, 2007](https://music.theotgnetwork.com/2026/12/janet-jackson-feedback-released.html) | 2026-12-12 | Labels: Janet Jackson, Single Anniversary
+- [Etta James, Matriarch of the Blues: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/etta-james-matriarch-of-blues-released.html) | 2026-12-12 | Labels: Album Anniversary, Blues, Etta James
+- [Mary J. Blige, Reflections (A Retrospective): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/mary-j-blige-reflections-retrospective.html) | 2026-12-12 | Labels: Album Anniversary, Greatest Hits, r&b
+- [YoungBoy Never Broke Again, Dirty Iyanna: Released December 12, 2019](https://music.theotgnetwork.com/2026/12/youngboy-never-broke-again-dirty-iyanna.html) | 2026-12-12 | Labels: Michael Jackson
 - [Mystikal, Danger (Been So Long): Released December 12, 2000](https://music.theotgnetwork.com/2026/12/mystikal-danger-been-so-long-released.html) | 2026-12-12 | Labels: Hip-Hop, Mystikal, New Orleans, The Neptunes
 - [Little Simz, No Thank You: Released December 12, 2022](https://music.theotgnetwork.com/2026/12/little-simz-no-thank-you-released.html) | 2026-12-12 | Labels: Album Anniversary
 - [Happy Birthday Dionne Warwick — The Voice Bacharach Wrote For Turns 86](https://music.theotgnetwork.com/2026/12/happy-birthday-dionne-warwick-voice.html) | 2026-12-12 | Labels: Birthdays
@@ -373,10 +377,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Janet Jackson, With U: Released December 11, 2006](https://music.theotgnetwork.com/2026/12/janet-jackson-with-u-released-december.html) | 2026-12-11 | Labels: 20 Y.O., Janet Jackson, Single Anniversary, Virgin Records, With U
 - [XXXTentacion, A Ghetto Christmas Carol: Released December 11, 2017](https://music.theotgnetwork.com/2026/12/xxxtentacion-ghetto-christmas-carol.html) | 2026-12-11 | Labels: A Ghetto Christmas Carol, Album Anniversary, Bad Vibes Forever, Ronny J, XXXTentacion
 - [Warren G, The Return of the Regulator: Released December 11, 2001](https://music.theotgnetwork.com/2026/12/warren-g-return-of-regulator-released.html) | 2026-12-11 | Labels: Album Anniversary, Nate Dogg, The Return of the Regulator, Universal Records, Warren G
-- [Mariah Carey, Here We Go Around Again: Released December 11, 2020](https://music.theotgnetwork.com/2026/12/mariah-carey-here-we-go-around-again.html) | 2026-12-11 | Labels: Ben Margulies, Here We Go Around Again, Mariah Carey, Single Anniversary, The Rarities
-- [Mariah Carey, Never Too Far/Hero Medley: Released December 11, 2001](https://music.theotgnetwork.com/2026/12/mariah-carey-never-too-farhero-medley.html) | 2026-12-11 | Labels: Jimmy Jam, Mariah Carey, Never Too Far/Hero Medley, Single Anniversary, Virgin Records
-- [Only the Family, Family over Everything: Released December 11, 2019](https://music.theotgnetwork.com/2026/12/only-family-family-over-everything.html) | 2026-12-11 | Labels: Album Anniversary, Compilation, Family over Everything, Lil Durk, Only the Family
-- [Beanie Sigel, The Solution: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/beanie-sigel-solution-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Beanie Sigel, Dre & Vidal, Jay-Z, The Solution
 
 ## O.T.G Shoes (Lane blog)
 

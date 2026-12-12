@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-12T17:05:23Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-12T18:01:41Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Janet Jackson, Feedback: Released December 12, 2007](https://music.theotgnetwork.com/2026/12/janet-jackson-feedback-released.html): O.T.G Music, 2026-12-12. Labels: Janet Jackson, Single Anniversary
+- [Etta James, Matriarch of the Blues: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/etta-james-matriarch-of-blues-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Blues, Etta James
+- [Mary J. Blige, Reflections (A Retrospective): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/mary-j-blige-reflections-retrospective.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Greatest Hits, r&b
+- [YoungBoy Never Broke Again, Dirty Iyanna: Released December 12, 2019](https://music.theotgnetwork.com/2026/12/youngboy-never-broke-again-dirty-iyanna.html): O.T.G Music, 2026-12-12. Labels: Michael Jackson
 - [Mystikal, Danger (Been So Long): Released December 12, 2000](https://music.theotgnetwork.com/2026/12/mystikal-danger-been-so-long-released.html): O.T.G Music, 2026-12-12. Labels: Hip-Hop, Mystikal, New Orleans, The Neptunes
 - [Little Simz, No Thank You: Released December 12, 2022](https://music.theotgnetwork.com/2026/12/little-simz-no-thank-you-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary
 - [Happy Birthday Dionne Warwick — The Voice Bacharach Wrote For Turns 86](https://music.theotgnetwork.com/2026/12/happy-birthday-dionne-warwick-voice.html): O.T.G Music, 2026-12-12. Labels: Birthdays
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html): O.T.G Movies, 2026-12-12. Labels: Film, Keanu Reeves, Science Fiction
 - [The Perfect Holiday: Released December 12, 2007](https://movies.theotgnetwork.com/2026/12/the-perfect-holiday-released-december.html): O.T.G Movies, 2026-12-12. Labels: Christmas Movies, Comedy, Film, Gabrielle Union
 - [Lennon or McCartney: Released December 12, 2014](https://movies.theotgnetwork.com/2026/12/lennon-or-mccartney-released-december.html): O.T.G Movies, 2026-12-12. Labels: Documentary, Film, Music
-- [Love Don't Cost a Thing: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/love-dont-cost-thing-released-december.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Film, Nick Cannon, Romance
-- [Prince: 'Dance 4 Me' Remix Single Released December 12, 2011](https://music.theotgnetwork.com/2026/12/prince-dance-4-me-remix-single-released.html): O.T.G Music, 2026-12-12. Labels: Single Anniversary
-- [Joseph Rainey: Seated in the U.S. House December 12, 1870](https://history.theotgnetwork.com/2026/12/joseph-rainey-seated-in-us-house.html): O.T.G History, 2026-12-12. Labels: Black History, History, South Carolina
-- [General Spanky: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/general-spanky-released-december-11-1936.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Film, Hal Roach, Our Gang
 
 ## Optional
 
