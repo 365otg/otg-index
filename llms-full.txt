@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T11:01:56Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T12:01:51Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -206,6 +206,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html) | 2026-12-12 | Labels: Comedy
+- [The Golden Child: Released December 12, 1986](https://movies.theotgnetwork.com/2026/12/the-golden-child-released-december-12.html) | 2026-12-12 | Labels: Comedy, Eddie Murphy
+- [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html) | 2026-12-12
+- [The Perfect Holiday: Released December 12, 2007](https://movies.theotgnetwork.com/2026/12/the-perfect-holiday-released-december.html) | 2026-12-12 | Labels: Comedy
 - [Lennon or McCartney: Released December 12, 2014](https://movies.theotgnetwork.com/2026/12/lennon-or-mccartney-released-december.html) | 2026-12-12
 - [Love Don't Cost a Thing: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/love-dont-cost-thing-released-december.html) | 2026-12-12 | Labels: Comedy, Nick Cannon
 - [General Spanky: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/general-spanky-released-december-11-1936.html) | 2026-12-12 | Labels: Comedy
@@ -252,10 +256,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Rockin' Through the Decades — Premiered December 9, 1990](https://movies.theotgnetwork.com/2026/12/rockin-through-decades-premiered.html) | 2026-12-09 | Labels: Actor, Animation, Film, NBC
 - [Passion Fish — Premiered December 9, 1992](https://movies.theotgnetwork.com/2026/12/passion-fish-premiered-december-9-1992.html) | 2026-12-09 | Labels: Actor, Actress, Film
 - [New Year's Eve — Released December 9, 2011](https://movies.theotgnetwork.com/2026/12/new-years-eve-released-december-9-2011.html) | 2026-12-09 | Labels: Actor, Actress, Comedy, Film
-- [Drop Zone — Released December 9, 1994](https://movies.theotgnetwork.com/2026/12/drop-zone-released-december-9-1994.html) | 2026-12-09 | Labels: Actor, Actress, Film
-- [Countdown — Released December 9, 2004](https://movies.theotgnetwork.com/2026/12/countdown-released-december-9-2004.html) | 2026-12-09 | Labels: Actor, Actress, Film
-- [A Journal for Jordan — Premiered December 9, 2021](https://movies.theotgnetwork.com/2026/12/a-journal-for-jordan-premiered-december.html) | 2026-12-09 | Labels: Actor, Actress, Columbia Pictures, Film
-- [Sisters — Premiered December 9, 2015](https://movies.theotgnetwork.com/2026/12/sisters-premiered-december-9-2015.html) | 2026-12-09 | Labels: Actress, Comedy, Film
 
 ## The Journeyman Guild (Lane blog)
 

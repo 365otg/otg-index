@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-12T11:01:56Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-12T12:01:51Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html): O.T.G Movies, 2026-12-12. Labels: Comedy
+- [The Golden Child: Released December 12, 1986](https://movies.theotgnetwork.com/2026/12/the-golden-child-released-december-12.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Eddie Murphy
+- [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html): O.T.G Movies, 2026-12-12
+- [The Perfect Holiday: Released December 12, 2007](https://movies.theotgnetwork.com/2026/12/the-perfect-holiday-released-december.html): O.T.G Movies, 2026-12-12. Labels: Comedy
 - [Lennon or McCartney: Released December 12, 2014](https://movies.theotgnetwork.com/2026/12/lennon-or-mccartney-released-december.html): O.T.G Movies, 2026-12-12
 - [Love Don't Cost a Thing: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/love-dont-cost-thing-released-december.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Nick Cannon
 - [Prince: 'Dance 4 Me' Remix Single Released December 12, 2011](https://music.theotgnetwork.com/2026/12/prince-dance-4-me-remix-single-released.html): O.T.G Music, 2026-12-12. Labels: Single Anniversary
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [John Lennon/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/john-lennonplastic-ono-band-released.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Apple Records, John Lennon, Plastic Ono Band
 - [Health, Conflict DLC: Released December 11, 2025](https://music.theotgnetwork.com/2026/12/health-conflict-dlc-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Conflict DLC, Health, Loma Vista Recordings, Rat Wars
 - [Hi-Tek, Hi-Teknology 3: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/hi-tek-hi-teknology-3-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Babygrande Records, Hi-Tek, Hi-Teknology 3, Talib Kweli
-- [The Game, Jesus Piece: Released December 11, 2012](https://music.theotgnetwork.com/2026/12/the-game-jesus-piece-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Celebration, DGC Records, Jesus Piece, The Game
-- [He Is We, My Forever: Released December 11, 2010](https://music.theotgnetwork.com/2026/12/he-is-we-my-forever-released-december.html): O.T.G Music, 2026-12-11. Labels: Aaron Gillespie, Album Anniversary, He Is We, My Forever, Universal Motown Records
-- [Wu-Tang Clan, 8 Diagrams: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/wu-tang-clan-8-diagrams-released.html): O.T.G Music, 2026-12-11. Labels: 8 Diagrams, Album Anniversary, SRC Records, The Heart Gently Weeps, Wu-Tang Clan
-- [Birdman, 5 * Stunna: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/birdman-5-stunna-released-december-11.html): O.T.G Music, 2026-12-11. Labels: 5 * Stunna, Album Anniversary, Birdman, Cash Money Records, Lil Wayne
 
 ## Optional
 
