@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T10:04:17Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T11:01:56Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -206,6 +206,8 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Lennon or McCartney: Released December 12, 2014](https://movies.theotgnetwork.com/2026/12/lennon-or-mccartney-released-december.html) | 2026-12-12
+- [Love Don't Cost a Thing: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/love-dont-cost-thing-released-december.html) | 2026-12-12 | Labels: Comedy, Nick Cannon
 - [General Spanky: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/general-spanky-released-december-11-1936.html) | 2026-12-12 | Labels: Comedy
 - [Banjo on My Knee: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/banjo-on-my-knee-released-december-11.html) | 2026-12-12 | Labels: Comedy
 - [Safety: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/safety-released-december-11-2020.html) | 2026-12-12 | Labels: Walt Disney
@@ -254,8 +256,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Countdown — Released December 9, 2004](https://movies.theotgnetwork.com/2026/12/countdown-released-december-9-2004.html) | 2026-12-09 | Labels: Actor, Actress, Film
 - [A Journal for Jordan — Premiered December 9, 2021](https://movies.theotgnetwork.com/2026/12/a-journal-for-jordan-premiered-december.html) | 2026-12-09 | Labels: Actor, Actress, Columbia Pictures, Film
 - [Sisters — Premiered December 9, 2015](https://movies.theotgnetwork.com/2026/12/sisters-premiered-december-9-2015.html) | 2026-12-09 | Labels: Actress, Comedy, Film
-- [Daddy's Home — Premiered December 9, 2015](https://movies.theotgnetwork.com/2026/12/daddys-home-premiered-december-9-2015.html) | 2026-12-09 | Labels: Actor, Actress, Comedy, Film
-- [Bilal: A New Breed of Hero — Premiered December 9, 2015](https://movies.theotgnetwork.com/2026/12/bilal-new-breed-of-hero-premiered.html) | 2026-12-09 | Labels: Actor, Actress, Animation, Film
 
 ## The Journeyman Guild (Lane blog)
 
@@ -327,6 +327,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Prince: 'Dance 4 Me' Remix Single Released December 12, 2011](https://music.theotgnetwork.com/2026/12/prince-dance-4-me-remix-single-released.html) | 2026-12-12 | Labels: Single Anniversary
 - [Johnny Mathis, Live It Up!: Released December 11, 1961](https://music.theotgnetwork.com/2026/12/johnny-mathis-live-it-up-released.html) | 2026-12-12 | Labels: Album Anniversary, Columbia Records, Jazz, Johnny Mathis, Live It Up!
 - [Bow Wow & Omarion, Face Off: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/bow-wow-omarion-face-off-released.html) | 2026-12-12 | Labels: Album Anniversary, Hip-Hop, r&b
 - [Benny Spellman: Born December 11, 1931](https://music.theotgnetwork.com/2026/12/benny-spellman-born-december-11-1931.html) | 2026-12-12 | Labels: Benny Spellman, Birthday, Birthdays, Fortune Teller, Lipstick Traces (on a Cigarette)
@@ -376,7 +377,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Sinatra–Basie: An Historic Musical First: Released December 10, 1962](https://music.theotgnetwork.com/2026/12/sinatrabasie-historic-musical-first.html) | 2026-12-11 | Labels: Album Anniversary, Count Basie, Frank Sinatra, Sinatra–Basie
 - [YG, Left, Right: Released December 10, 2013](https://music.theotgnetwork.com/2026/12/yg-left-right-released-december-10-2013.html) | 2026-12-11 | Labels: DJ Mustard, My Krazy Life, Single Anniversary, YG
 - [Common, Electric Circus: Released December 10, 2002](https://music.theotgnetwork.com/2026/12/common-electric-circus-released.html) | 2026-12-11 | Labels: Album Anniversary, Come Close, Common, Electric Circus, MCA Records
-- [Jason Derulo, In My Head: Released December 10, 2009](https://music.theotgnetwork.com/2026/12/jason-derulo-in-my-head-released.html) | 2026-12-11 | Labels: In My Head, J. R. Rotem, Jason Derulo, Nicki Minaj, Single Anniversary
 
 ## O.T.G Shoes (Lane blog)
 

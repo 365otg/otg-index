@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-12T10:04:17Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-12T11:01:56Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Lennon or McCartney: Released December 12, 2014](https://movies.theotgnetwork.com/2026/12/lennon-or-mccartney-released-december.html): O.T.G Movies, 2026-12-12
+- [Love Don't Cost a Thing: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/love-dont-cost-thing-released-december.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Nick Cannon
+- [Prince: 'Dance 4 Me' Remix Single Released December 12, 2011](https://music.theotgnetwork.com/2026/12/prince-dance-4-me-remix-single-released.html): O.T.G Music, 2026-12-12. Labels: Single Anniversary
 - [Joseph Rainey: Seated in the U.S. House December 12, 1870](https://history.theotgnetwork.com/2026/12/joseph-rainey-seated-in-us-house.html): O.T.G History, 2026-12-12. Labels: Black History, History, South Carolina
 - [General Spanky: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/general-spanky-released-december-11-1936.html): O.T.G Movies, 2026-12-12. Labels: Comedy
 - [Banjo on My Knee: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/banjo-on-my-knee-released-december-11.html): O.T.G Movies, 2026-12-12. Labels: Comedy
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [He Is We, My Forever: Released December 11, 2010](https://music.theotgnetwork.com/2026/12/he-is-we-my-forever-released-december.html): O.T.G Music, 2026-12-11. Labels: Aaron Gillespie, Album Anniversary, He Is We, My Forever, Universal Motown Records
 - [Wu-Tang Clan, 8 Diagrams: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/wu-tang-clan-8-diagrams-released.html): O.T.G Music, 2026-12-11. Labels: 8 Diagrams, Album Anniversary, SRC Records, The Heart Gently Weeps, Wu-Tang Clan
 - [Birdman, 5 * Stunna: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/birdman-5-stunna-released-december-11.html): O.T.G Music, 2026-12-11. Labels: 5 * Stunna, Album Anniversary, Birdman, Cash Money Records, Lil Wayne
-- [Wong JingLun, OK Man: Released December 11, 2009](https://music.theotgnetwork.com/2026/12/wong-jinglun-ok-man-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Momo Love, OK Man, Warner Music Taiwan, Wong JingLun
-- [Willow, Ardipithecus: Released December 11, 2015](https://music.theotgnetwork.com/2026/12/willow-ardipithecus-released-december.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Ardipithecus, Interscope Records, Roc Nation, Willow
-- [Mobb Deep, Infamy: Released December 11, 2001](https://music.theotgnetwork.com/2026/12/mobb-deep-infamy-released-december-11.html): O.T.G Music, 2026-12-11. Labels: Album Anniversary, Havoc, Infamy, Loud Records, Mobb Deep
 
 ## Optional
 
