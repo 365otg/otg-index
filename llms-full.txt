@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T07:00:59Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T08:07:13Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -206,6 +206,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Safety: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/safety-released-december-11-2020.html) | 2026-12-12 | Labels: Walt Disney
 - [Barry Lyndon: Premiered December 11, 1975](https://movies.theotgnetwork.com/2026/12/barry-lyndon-premiered-december-11-1975.html) | 2026-12-12
 - [The Interview: Premiered December 11, 2014](https://movies.theotgnetwork.com/2026/12/the-interview-premiered-december-11-2014.html) | 2026-12-11 | Labels: Actor, Columbia Pictures, Comedy, Film, Movie Anniversary
 - [A Woman Called Moses: First Aired December 11, 1978](https://movies.theotgnetwork.com/2026/12/a-woman-called-moses-first-aired.html) | 2026-12-11 | Labels: Actress, Film, Movie Anniversary, NBC
@@ -255,7 +256,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Bilal: A New Breed of Hero — Premiered December 9, 2015](https://movies.theotgnetwork.com/2026/12/bilal-new-breed-of-hero-premiered.html) | 2026-12-09 | Labels: Actor, Actress, Animation, Film
 - [The Bounce Back — Released December 9, 2016](https://movies.theotgnetwork.com/2026/12/the-bounce-back-released-december-9-2016.html) | 2026-12-09 | Labels: Actor, Actress, Comedy, Film
 - [Star Trek: Nemesis — Premiered December 9, 2002](https://movies.theotgnetwork.com/2026/12/star-trek-nemesis-premiered-december-9.html) | 2026-12-09 | Labels: Actor, Actress, Film
-- [Harlem on the Prairie — Released December 9, 1937](https://movies.theotgnetwork.com/2026/12/harlem-on-prairie-released-december-9.html) | 2026-12-09 | Labels: Actor, Actress, Film, Westerns
 
 ## The Journeyman Guild (Lane blog)
 
@@ -327,28 +327,30 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Johnny Mathis, Live It Up!: Released December 11, 1961](https://music.theotgnetwork.com/2026/12/johnny-mathis-live-it-up-released.html) | 2026-12-12 | Labels: Album Anniversary, Jazz
+- [Bow Wow & Omarion, Face Off: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/bow-wow-omarion-face-off-released.html) | 2026-12-12 | Labels: Album Anniversary, Hip-Hop, r&b
 - [Benny Spellman: Born December 11, 1931](https://music.theotgnetwork.com/2026/12/benny-spellman-born-december-11-1931.html) | 2026-12-12 | Labels: Birthday, Birthdays
-- [Lou Stein: Died December 11, 2002](https://music.theotgnetwork.com/2026/12/lou-stein-died-december-11-2002.html) | 2026-12-12 | Labels: Remembering
-- [Andy Kirk: Died December 11, 1992](https://music.theotgnetwork.com/2026/12/andy-kirk-died-december-11-1992.html) | 2026-12-11 | Labels: Remembering
-- [Ravi Shankar: Died December 11, 2012](https://music.theotgnetwork.com/2026/12/ravi-shankar-died-december-11-2012.html) | 2026-12-11 | Labels: Remembering
-- [DJ Yella: Born December 11, 1961](https://music.theotgnetwork.com/2026/12/dj-yella-born-december-11-1961.html) | 2026-12-11 | Labels: Birthday, Birthdays
-- [Brenda Lee: Born December 11, 1944](https://music.theotgnetwork.com/2026/12/brenda-lee-born-december-11-1944.html) | 2026-12-11 | Labels: Birthday, Birthdays
-- [Jack Purvis: Born December 11, 1906](https://music.theotgnetwork.com/2026/12/jack-purvis-born-december-11-1906.html) | 2026-12-11 | Labels: Birthday, Birthdays
-- [Fiddlin' John Carson: Died December 11, 1949](https://music.theotgnetwork.com/2026/12/fiddlin-john-carson-died-december-11.html) | 2026-12-11 | Labels: Remembering
-- [Veda Brown: Born December 11, 1949](https://music.theotgnetwork.com/2026/12/veda-brown-born-december-11-1949.html) | 2026-12-11 | Labels: Birthday, Birthdays
-- [Yoko Ono/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/yoko-onoplastic-ono-band-released.html) | 2026-12-11 | Labels: Album Anniversary
-- [John Lennon/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/john-lennonplastic-ono-band-released.html) | 2026-12-11 | Labels: Album Anniversary
-- [Health, Conflict DLC: Released December 11, 2025](https://music.theotgnetwork.com/2026/12/health-conflict-dlc-released-december.html) | 2026-12-11 | Labels: Album Anniversary
-- [Hi-Tek, Hi-Teknology 3: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/hi-tek-hi-teknology-3-released-december.html) | 2026-12-11 | Labels: Album Anniversary
-- [The Game, Jesus Piece: Released December 11, 2012](https://music.theotgnetwork.com/2026/12/the-game-jesus-piece-released-december.html) | 2026-12-11 | Labels: Album Anniversary
-- [He Is We, My Forever: Released December 11, 2010](https://music.theotgnetwork.com/2026/12/he-is-we-my-forever-released-december.html) | 2026-12-11 | Labels: Album Anniversary
-- [Wu-Tang Clan, 8 Diagrams: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/wu-tang-clan-8-diagrams-released.html) | 2026-12-11 | Labels: Album Anniversary, Wu-Tang Clan
-- [Birdman, 5 * Stunna: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/birdman-5-stunna-released-december-11.html) | 2026-12-11 | Labels: Album Anniversary
-- [Wong JingLun, OK Man: Released December 11, 2009](https://music.theotgnetwork.com/2026/12/wong-jinglun-ok-man-released-december.html) | 2026-12-11 | Labels: Album Anniversary
-- [Willow, Ardipithecus: Released December 11, 2015](https://music.theotgnetwork.com/2026/12/willow-ardipithecus-released-december.html) | 2026-12-11 | Labels: Album Anniversary
-- [Mobb Deep, Infamy: Released December 11, 2001](https://music.theotgnetwork.com/2026/12/mobb-deep-infamy-released-december-11.html) | 2026-12-11 | Labels: Album Anniversary
-- [Big Mama Thornton: Born December 11, 1926](https://music.theotgnetwork.com/2026/12/big-mama-thornton-born-december-11-1926.html) | 2026-12-11 | Labels: Birthday
-- [R. Kelly, The Buffet: Released December 11, 2015](https://music.theotgnetwork.com/2026/12/r-kelly-buffet-released-december-11-2015.html) | 2026-12-11 | Labels: Album Anniversary, R. Kelly
+- [Lou Stein: Died December 11, 2002](https://music.theotgnetwork.com/2026/12/lou-stein-died-december-11-2002.html) | 2026-12-12 | Labels: Almost Paradise, Jazz, Lou Stein, Remembering
+- [Andy Kirk: Died December 11, 1992](https://music.theotgnetwork.com/2026/12/andy-kirk-died-december-11-1992.html) | 2026-12-11 | Labels: Andy Kirk, Brunswick Records, Jazz, Remembering, Take It and Git
+- [Ravi Shankar: Died December 11, 2012](https://music.theotgnetwork.com/2026/12/ravi-shankar-died-december-11-2012.html) | 2026-12-11 | Labels: Apu Trilogy, Indian classical music, Ravi Shankar, Remembering
+- [DJ Yella: Born December 11, 1961](https://music.theotgnetwork.com/2026/12/dj-yella-born-december-11-1961.html) | 2026-12-11 | Labels: Birthday, Birthdays, DJ Yella, N.W.A, One Mo Nigga ta Go
+- [Brenda Lee: Born December 11, 1944](https://music.theotgnetwork.com/2026/12/brenda-lee-born-december-11-1944.html) | 2026-12-11 | Labels: Birthday, Birthdays, Brenda Lee, Decca Records, I'm Sorry
+- [Jack Purvis: Born December 11, 1906](https://music.theotgnetwork.com/2026/12/jack-purvis-born-december-11-1906.html) | 2026-12-11 | Labels: Birthday, Birthdays, Dismal Dan, Jack Purvis, Okeh Records
+- [Fiddlin' John Carson: Died December 11, 1949](https://music.theotgnetwork.com/2026/12/fiddlin-john-carson-died-december-11.html) | 2026-12-11 | Labels: Country music, Fiddlin' John Carson, Okeh Records, Remembering, The Little Old Log Cabin in the Lane
+- [Veda Brown: Born December 11, 1949](https://music.theotgnetwork.com/2026/12/veda-brown-born-december-11-1949.html) | 2026-12-11 | Labels: Birthday, Birthdays, Short Stopping, Stax Records, Veda Brown
+- [Yoko Ono/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/yoko-onoplastic-ono-band-released.html) | 2026-12-11 | Labels: Album Anniversary, Apple Records, Plastic Ono Band, Yoko Ono
+- [John Lennon/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/john-lennonplastic-ono-band-released.html) | 2026-12-11 | Labels: Album Anniversary, Apple Records, John Lennon, Plastic Ono Band
+- [Health, Conflict DLC: Released December 11, 2025](https://music.theotgnetwork.com/2026/12/health-conflict-dlc-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Conflict DLC, Health, Loma Vista Recordings, Rat Wars
+- [Hi-Tek, Hi-Teknology 3: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/hi-tek-hi-teknology-3-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Babygrande Records, Hi-Tek, Hi-Teknology 3, Talib Kweli
+- [The Game, Jesus Piece: Released December 11, 2012](https://music.theotgnetwork.com/2026/12/the-game-jesus-piece-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Celebration, DGC Records, Jesus Piece, The Game
+- [He Is We, My Forever: Released December 11, 2010](https://music.theotgnetwork.com/2026/12/he-is-we-my-forever-released-december.html) | 2026-12-11 | Labels: Aaron Gillespie, Album Anniversary, He Is We, My Forever, Universal Motown Records
+- [Wu-Tang Clan, 8 Diagrams: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/wu-tang-clan-8-diagrams-released.html) | 2026-12-11 | Labels: 8 Diagrams, Album Anniversary, SRC Records, The Heart Gently Weeps, Wu-Tang Clan
+- [Birdman, 5 * Stunna: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/birdman-5-stunna-released-december-11.html) | 2026-12-11 | Labels: 5 * Stunna, Album Anniversary, Birdman, Cash Money Records, Lil Wayne
+- [Wong JingLun, OK Man: Released December 11, 2009](https://music.theotgnetwork.com/2026/12/wong-jinglun-ok-man-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Momo Love, OK Man, Warner Music Taiwan, Wong JingLun
+- [Willow, Ardipithecus: Released December 11, 2015](https://music.theotgnetwork.com/2026/12/willow-ardipithecus-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Ardipithecus, Interscope Records, Roc Nation, Willow
+- [Mobb Deep, Infamy: Released December 11, 2001](https://music.theotgnetwork.com/2026/12/mobb-deep-infamy-released-december-11.html) | 2026-12-11 | Labels: Album Anniversary, Havoc, Infamy, Loud Records, Mobb Deep
+- [Big Mama Thornton: Born December 11, 1926](https://music.theotgnetwork.com/2026/12/big-mama-thornton-born-december-11-1926.html) | 2026-12-11 | Labels: Ball and Chain, Big Mama Thornton, Birthday, Hound Dog, Rock and Roll Hall of Fame
+- [R. Kelly, The Buffet: Released December 11, 2015](https://music.theotgnetwork.com/2026/12/r-kelly-buffet-released-december-11-2015.html) | 2026-12-11 | Labels: Album Anniversary, Backyard Party, R. Kelly, RCA Records, The Buffet
 - [Alicia Keys, The Element of Freedom: Released December 11, 2009](https://music.theotgnetwork.com/2026/12/alicia-keys-element-of-freedom-released.html) | 2026-12-11 | Labels: Album Anniversary
 - [Happy Birthday Mos Def — The Brooklyn Voice That Built Black Star and Black on Both Sides](https://music.theotgnetwork.com/2026/12/happy-birthday-mos-def-brooklyn-voice.html) | 2026-12-11 | Labels: Birthdays
 - [Diana Ross, Mirror, Mirror: Released December 11, 1981](https://music.theotgnetwork.com/2026/12/diana-ross-mirror-mirror-released.html) | 2026-12-11 | Labels: Diana Ross, Single Anniversary
@@ -369,14 +371,12 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Skylar Grey, C'mon Let Me Ride: Released December 11, 2012](https://music.theotgnetwork.com/2026/12/skylar-grey-cmon-let-me-ride-released.html) | 2026-12-11 | Labels: Single Anniversary
 - [Mos Def (Yasiin Bey): Born December 11, 1973](https://music.theotgnetwork.com/2026/12/mos-def-yasiin-bey-born-december-11-1973.html) | 2026-12-11 | Labels: Birthdays
 - [Sam Cooke: Died December 11, 1964](https://music.theotgnetwork.com/2026/12/sam-cooke-died-december-11-1964.html) | 2026-12-11 | Labels: Remembering
-- [Glasses Malone: Born December 10, 1978](https://music.theotgnetwork.com/2026/12/glasses-malone-born-december-10-1978.html) | 2026-12-11 | Labels: Birthday
-- [NLE Choppa, "Famous Hoes": Released December 10, 2019](https://music.theotgnetwork.com/2026/12/nle-choppa-famous-hoes-released.html) | 2026-12-11 | Labels: Single Anniversary
-- [Sinatra–Basie: An Historic Musical First: Released December 10, 1962](https://music.theotgnetwork.com/2026/12/sinatrabasie-historic-musical-first.html) | 2026-12-11 | Labels: Album Anniversary
-- [YG, Left, Right: Released December 10, 2013](https://music.theotgnetwork.com/2026/12/yg-left-right-released-december-10-2013.html) | 2026-12-11 | Labels: Single Anniversary
-- [Common, Electric Circus: Released December 10, 2002](https://music.theotgnetwork.com/2026/12/common-electric-circus-released.html) | 2026-12-11 | Labels: Album Anniversary
-- [Jason Derulo, In My Head: Released December 10, 2009](https://music.theotgnetwork.com/2026/12/jason-derulo-in-my-head-released.html) | 2026-12-11 | Labels: Single Anniversary
-- [Swizz Beatz Presents G.H.E.T.T.O. Stories: Released December 10, 2002](https://music.theotgnetwork.com/2026/12/swizz-beatz-presents-ghetto-stories.html) | 2026-12-11 | Labels: Album Anniversary
-- [Teyana Taylor: Born December 10, 1990](https://music.theotgnetwork.com/2026/12/teyana-taylor-born-december-10-1990.html) | 2026-12-10 | Labels: Birthday
+- [Glasses Malone: Born December 10, 1978](https://music.theotgnetwork.com/2026/12/glasses-malone-born-december-10-1978.html) | 2026-12-11 | Labels: Beach Cruiser, Birthday, Cash Money Records, Glasses Malone
+- [NLE Choppa, "Famous Hoes": Released December 10, 2019](https://music.theotgnetwork.com/2026/12/nle-choppa-famous-hoes-released.html) | 2026-12-11 | Labels: CashMoneyAP, Famous Hoes, NLE Choppa, Single Anniversary
+- [Sinatra–Basie: An Historic Musical First: Released December 10, 1962](https://music.theotgnetwork.com/2026/12/sinatrabasie-historic-musical-first.html) | 2026-12-11 | Labels: Album Anniversary, Count Basie, Frank Sinatra, Sinatra–Basie
+- [YG, Left, Right: Released December 10, 2013](https://music.theotgnetwork.com/2026/12/yg-left-right-released-december-10-2013.html) | 2026-12-11 | Labels: DJ Mustard, My Krazy Life, Single Anniversary, YG
+- [Common, Electric Circus: Released December 10, 2002](https://music.theotgnetwork.com/2026/12/common-electric-circus-released.html) | 2026-12-11 | Labels: Album Anniversary, Come Close, Common, Electric Circus, MCA Records
+- [Jason Derulo, In My Head: Released December 10, 2009](https://music.theotgnetwork.com/2026/12/jason-derulo-in-my-head-released.html) | 2026-12-11 | Labels: In My Head, J. R. Rotem, Jason Derulo, Nicki Minaj, Single Anniversary
 
 ## O.T.G Shoes (Lane blog)
 
