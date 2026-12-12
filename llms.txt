@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-12T22:01:33Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-12T23:00:15Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Connie Francis: Born December 12, 1937](https://music.theotgnetwork.com/2026/12/connie-francis-born-december-12-1937.html): O.T.G Music, 2026-12-12. Labels: Birthday, Birthdays
+- [Clifton Chenier: Died December 12, 1987](https://music.theotgnetwork.com/2026/12/clifton-chenier-died-december-12-1987.html): O.T.G Music, 2026-12-12. Labels: Blues, Remembering
+- [Plastic Ono Band, Live Peace in Toronto 1969: Released December 12, 1969](https://music.theotgnetwork.com/2026/12/plastic-ono-band-live-peace-in-toronto.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Apple Records, Rock
+- [Cypress Hill, Live at the Fillmore: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/cypress-hill-live-at-fillmore-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Hip-Hop, Live Album
 - [Xzibit, Restless: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/xzibit-restless-released-december-12.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Dr. Dre, Hip-Hop
 - [Tyrese, Alter Ego: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/tyrese-alter-ego-released-december-12.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, r&b
 - [Emmett Jay Scott: Died December 12, 1957](https://history.theotgnetwork.com/2026/12/emmett-jay-scott-died-december-12-1957.html): O.T.G History, 2026-12-12. Labels: Black History, History
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Jeezy, It's tha World: Released December 12, 2012](https://music.theotgnetwork.com/2026/12/jeezy-its-tha-world-released-december.html): O.T.G Music, 2026-12-12
 - [Jeezy, Thug Motivation 102: The Inspiration: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/jeezy-thug-motivation-102-inspiration.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Def Jam, Hip-Hop
 - [T.I., Top Back: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/ti-top-back-released-december-12-2006.html): O.T.G Music, 2026-12-12
-- [Nas & DJ Premier, Light-Years: Released December 12, 2025](https://music.theotgnetwork.com/2026/12/nas-dj-premier-light-years-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Hip-Hop, Nas
-- [Ghostface Killah, More Fish: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/ghostface-killah-more-fish-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Def Jam, Ghostface Killah
-- [Chief Keef, Hate Bein' Sober: Released December 12, 2012](https://music.theotgnetwork.com/2026/12/chief-keef-hate-bein-sober-released.html): O.T.G Music, 2026-12-12. Labels: Drill, Single Anniversary
-- [Snoop Dogg, Candy (Drippin' Like Water): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/snoop-dogg-candy-drippin-like-water.html): O.T.G Music, 2026-12-12. Labels: Snoop Dogg
 
 ## Optional
 

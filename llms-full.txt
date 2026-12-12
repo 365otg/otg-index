@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T22:01:33Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T23:00:15Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -327,6 +327,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Connie Francis: Born December 12, 1937](https://music.theotgnetwork.com/2026/12/connie-francis-born-december-12-1937.html) | 2026-12-12 | Labels: Birthday, Birthdays
+- [Clifton Chenier: Died December 12, 1987](https://music.theotgnetwork.com/2026/12/clifton-chenier-died-december-12-1987.html) | 2026-12-12 | Labels: Blues, Remembering
+- [Plastic Ono Band, Live Peace in Toronto 1969: Released December 12, 1969](https://music.theotgnetwork.com/2026/12/plastic-ono-band-live-peace-in-toronto.html) | 2026-12-12 | Labels: Album Anniversary, Apple Records, Rock
+- [Cypress Hill, Live at the Fillmore: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/cypress-hill-live-at-fillmore-released.html) | 2026-12-12 | Labels: Album Anniversary, Hip-Hop, Live Album
 - [Xzibit, Restless: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/xzibit-restless-released-december-12.html) | 2026-12-12 | Labels: Album Anniversary, Dr. Dre, Hip-Hop
 - [Tyrese, Alter Ego: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/tyrese-alter-ego-released-december-12.html) | 2026-12-12 | Labels: Album Anniversary, r&b
 - [Ike Turner: Died December 12, 2007](https://music.theotgnetwork.com/2026/12/ike-turner-died-december-12-2007.html) | 2026-12-12 | Labels: r&b, Remembering
@@ -373,10 +377,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Wong JingLun, OK Man: Released December 11, 2009](https://music.theotgnetwork.com/2026/12/wong-jinglun-ok-man-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Momo Love, OK Man, Warner Music Taiwan, Wong JingLun
 - [Willow, Ardipithecus: Released December 11, 2015](https://music.theotgnetwork.com/2026/12/willow-ardipithecus-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Ardipithecus, Interscope Records, Roc Nation, Willow
 - [Mobb Deep, Infamy: Released December 11, 2001](https://music.theotgnetwork.com/2026/12/mobb-deep-infamy-released-december-11.html) | 2026-12-11 | Labels: Album Anniversary, Havoc, Infamy, Loud Records, Mobb Deep
-- [Big Mama Thornton: Born December 11, 1926](https://music.theotgnetwork.com/2026/12/big-mama-thornton-born-december-11-1926.html) | 2026-12-11 | Labels: Ball and Chain, Big Mama Thornton, Birthday, Hound Dog, Rock and Roll Hall of Fame
-- [R. Kelly, The Buffet: Released December 11, 2015](https://music.theotgnetwork.com/2026/12/r-kelly-buffet-released-december-11-2015.html) | 2026-12-11 | Labels: Album Anniversary, Backyard Party, R. Kelly, RCA Records, The Buffet
-- [Alicia Keys, The Element of Freedom: Released December 11, 2009](https://music.theotgnetwork.com/2026/12/alicia-keys-element-of-freedom-released.html) | 2026-12-11 | Labels: Album Anniversary, Alicia Keys, J Records, Kerry Brothers Jr., The Element of Freedom
-- [Happy Birthday Mos Def — The Brooklyn Voice That Built Black Star and Black on Both Sides](https://music.theotgnetwork.com/2026/12/happy-birthday-mos-def-brooklyn-voice.html) | 2026-12-11 | Labels: Birthdays, Black on Both Sides, Black Star, Mos Def, Rawkus Records
 
 ## O.T.G Shoes (Lane blog)
 
