@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-12T06:01:12Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-12T07:00:59Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Barry Lyndon: Premiered December 11, 1975](https://movies.theotgnetwork.com/2026/12/barry-lyndon-premiered-december-11-1975.html): O.T.G Movies, 2026-12-12
 - [Sam Holmes: Born December 11, 1915](https://sports.theotgnetwork.com/2026/12/sam-holmes-born-december-11-1915.html): O.T.G Sports, 2026-12-12. Labels: Negro Leagues, Sports History
 - [Thomas Favors: Died December 11, 2001](https://sports.theotgnetwork.com/2026/12/thomas-favors-died-december-11-2001.html): O.T.G Sports, 2026-12-12. Labels: Negro Leagues, Sports History
 - [Willie Gisentaner: Born December 11, 1899](https://sports.theotgnetwork.com/2026/12/willie-gisentaner-born-december-11-1899.html): O.T.G Sports, 2026-12-12. Labels: Baseball, Homestead Grays, Negro Leagues, Sports History, Willie Gisentaner
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Malcolm Brogdon: Born December 11, 1992](https://sports.theotgnetwork.com/2026/12/malcolm-brogdon-born-december-11-1992.html): O.T.G Sports, 2026-12-11. Labels: Malcolm Brogdon, Milwaukee Bucks, NBA, Sports History
 - [The Interview: Premiered December 11, 2014](https://movies.theotgnetwork.com/2026/12/the-interview-premiered-december-11-2014.html): O.T.G Movies, 2026-12-11. Labels: Actor, Columbia Pictures, Comedy, Film, Movie Anniversary
 - [A Woman Called Moses: First Aired December 11, 1978](https://movies.theotgnetwork.com/2026/12/a-woman-called-moses-first-aired.html): O.T.G Movies, 2026-12-11. Labels: Actress, Film, Movie Anniversary, NBC
-- [The Great Debaters: Premiered December 11, 2007](https://movies.theotgnetwork.com/2026/12/the-great-debaters-premiered-december.html): O.T.G Movies, 2026-12-11. Labels: Actor, Actress, Film, Movie Anniversary
 
 ## Optional
 

@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T06:01:12Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-12T07:00:59Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -206,6 +206,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Barry Lyndon: Premiered December 11, 1975](https://movies.theotgnetwork.com/2026/12/barry-lyndon-premiered-december-11-1975.html) | 2026-12-12
 - [The Interview: Premiered December 11, 2014](https://movies.theotgnetwork.com/2026/12/the-interview-premiered-december-11-2014.html) | 2026-12-11 | Labels: Actor, Columbia Pictures, Comedy, Film, Movie Anniversary
 - [A Woman Called Moses: First Aired December 11, 1978](https://movies.theotgnetwork.com/2026/12/a-woman-called-moses-first-aired.html) | 2026-12-11 | Labels: Actress, Film, Movie Anniversary, NBC
 - [The Great Debaters: Premiered December 11, 2007](https://movies.theotgnetwork.com/2026/12/the-great-debaters-premiered-december.html) | 2026-12-11 | Labels: Actor, Actress, Film, Movie Anniversary
@@ -255,7 +256,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Bounce Back — Released December 9, 2016](https://movies.theotgnetwork.com/2026/12/the-bounce-back-released-december-9-2016.html) | 2026-12-09 | Labels: Actor, Actress, Comedy, Film
 - [Star Trek: Nemesis — Premiered December 9, 2002](https://movies.theotgnetwork.com/2026/12/star-trek-nemesis-premiered-december-9.html) | 2026-12-09 | Labels: Actor, Actress, Film
 - [Harlem on the Prairie — Released December 9, 1937](https://movies.theotgnetwork.com/2026/12/harlem-on-prairie-released-december-9.html) | 2026-12-09 | Labels: Actor, Actress, Film, Westerns
-- [Scarface — Released December 9, 1983](https://movies.theotgnetwork.com/2026/12/scarface-released-december-9-1983.html) | 2026-12-09 | Labels: Actor, Actress, Al Pacino, Film, Sidney Lumet
 
 ## The Journeyman Guild (Lane blog)
 
