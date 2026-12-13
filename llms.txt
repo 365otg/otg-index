@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-13T21:08:10Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-13T22:07:08Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [The War You Don't See: Released December 13, 2010](https://movies.theotgnetwork.com/2026/12/the-war-you-dont-see-released-december-13-2010.html): O.T.G Movies, 2026-12-13. Labels: Documentary, John Pilger, The War You Don't See, War Film
+- [Beyoncé Turns 13 — The Surprise Album That Changed the Music Business, Released December 13, 2013](https://www.pariseighty.blog/2026/12/beyonce-surprise-album-december-13-2013.html): PARIS EIGHTY, 2026-12-13. Labels: albums, Beyoncé, r&b, Visual Album
+- [Alicia Keys, Wait Til You See My Smile: Released December 13, 2010](https://music.theotgnetwork.com/2026/12/wait-til-you-see-my-smile-released-december-13-2010.html): O.T.G Music, 2026-12-13. Labels: Alicia Keys, J Records, r&b, The Element of Freedom, Wait Til You See My Smile
+- [Baby Turns 22 — Fabolous and Mike Shorey's Second Single From Real Talk, Released December 13, 2004](https://www.pariseighty.blog/2026/12/baby-fabolous-december-13-2004.html): PARIS EIGHTY, 2026-12-13. Labels: Baby, Fabolous, Hip-Hop, Singles
+- [Roberta Flack, Blue Lights in the Basement: Released December 13, 1977](https://music.theotgnetwork.com/2026/12/blue-lights-in-the-basement-released-december-13-1977.html): O.T.G Music, 2026-12-13. Labels: Atlantic Records, Blue Lights in the Basement, Donny Hathaway, Roberta Flack, Soul
+- [Conceited Turns 21 — Remy Ma's Breakout Single, Released December 13, 2005](https://www.pariseighty.blog/2026/12/conceited-remy-ma-december-13-2005.html): PARIS EIGHTY, 2026-12-13. Labels: Conceited, Hip-Hop, Remy Ma, Singles
+- [BAYTL Turns 15 — Gucci Mane and V-Nasty's Bay Area Meets Atlanta Album, Released December 13, 2011](https://www.pariseighty.blog/2026/12/baytl-gucci-mane-v-nasty-december-13-2011.html): PARIS EIGHTY, 2026-12-13. Labels: BAYTL, Gucci Mane, Hip-Hop, V-Nasty
+- [Etta James, Etta James Rocks the House: Released December 13, 1963](https://music.theotgnetwork.com/2026/12/etta-james-rocks-the-house-released-december-13-1963.html): O.T.G Music, 2026-12-13. Labels: Blues, Etta James, Etta James Rocks the House, Live Album, Nashville
 - [God's Son Turns 24 — Nas's Most Personal Album, Released December 13, 2002](https://www.pariseighty.blog/2026/12/gods-son-nas-december-13-2002.html): PARIS EIGHTY, 2026-12-13. Labels: albums, God's Son, Hip-Hop, Nas
 - [Beyoncé, Grown Woman: Released December 13, 2023](https://music.theotgnetwork.com/2026/12/grown-woman-released-december-13-2023.html): O.T.G Music, 2026-12-13. Labels: Beyoncé, Beyoncé (album), Grown Woman, Streaming, Timbaland
 - [Turn Me On Turns 15 — David Guetta and Nicki Minaj's No. 4 Hit, Released December 13, 2011](https://www.pariseighty.blog/2026/12/turn-me-on-david-guetta-nicki-minaj-december-13-2011.html): PARIS EIGHTY, 2026-12-13. Labels: Dance, David Guetta, Nicki Minaj, Turn Me On
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Mack 10, Only in California: Released December 13, 1997](https://music.theotgnetwork.com/2026/12/only-in-california-released-december-13-1997.html): O.T.G Music, 2026-12-13. Labels: Ice Cube, Mack 10, Single, West Coast Hip Hop
 - [Te Amo Corazón Turns 21 — Prince's 3121 Single, Released December 13, 2005](https://www.pariseighty.blog/2026/12/te-amo-corazon-prince-december-13-2005.html): PARIS EIGHTY, 2026-12-13. Labels: Prince, r&b, Singles, Te Amo Corazón
 - [Ashanti, The Woman You Love: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/ashanti-the-woman-you-love-released-december-13-2011.html): O.T.G Music, 2026-12-13. Labels: Ashanti, Busta Rhymes, r&b, Single Anniversary
-- [Numb/Encore Turns 22 — Jay-Z and Linkin Park's Mash-Up Single, Released December 13, 2004](https://www.pariseighty.blog/2026/12/numb-encore-jay-z-linkin-park-december-13-2004.html): PARIS EIGHTY, 2026-12-13. Labels: Hip-Hop, Jay-Z, Linkin Park, Numb/Encore
-- [Snoop Dogg, Missionary: Released December 13, 2024](https://music.theotgnetwork.com/2026/12/snoop-dogg-missionary-released-december-13-2024.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Death Row Records, Dr. Dre, Hip-Hop, Snoop Dogg
-- [Live at the Isle of Fehmarn Turns 21 — Jimi Hendrix's Final Concert, Released December 13, 2005](https://www.pariseighty.blog/2026/12/live-at-the-isle-of-fehmarn-jimi-hendrix-december-13-2005.html): PARIS EIGHTY, 2026-12-13. Labels: Jimi Hendrix, Live Albums, Live at the Isle of Fehmarn, Rock
-- [Real Life Fantasy Turns 15 — Ja Rule's Pain Is Love 2 Single, Released December 13, 2011](https://www.pariseighty.blog/2026/12/real-life-fantasy-ja-rule-december-13-2011.html): PARIS EIGHTY, 2026-12-13. Labels: Hip-Hop, Ja Rule, Real Life Fantasy, Singles
-- [Snoop Dogg, Bigg Snoop Dogg Presents... Welcome to tha Chuuch: Da Album: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/snoop-dogg-welcome-to-tha-chuuch-da-album-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Doggy Style Records, Hip-Hop, Snoop Dogg, Tha Dogg Pound
-- [Whitney Houston: I Wanna Dance with Somebody Premiered December 13, 2022 — Naomi Ackie as the Voice](https://www.otgdailynews.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html): O.T.G Daily News, 2026-12-13. Labels: Film, I Wanna Dance with Somebody, Naomi Ackie, Whitney Houston
-- [Snoop Dogg, Let's Get Blown: Released December 13, 2004](https://music.theotgnetwork.com/2026/12/snoop-dogg-lets-get-blown-released-december-13-2004.html): O.T.G Music, 2026-12-13. Labels: Hip-Hop, Pharrell Williams, Single Anniversary, Snoop Dogg, The Neptunes
-- [Larry Doby Was Born December 13, 1923 — The American League's First Black Player](https://www.otgdailynews.com/2026/12/larry-doby-born-december-13-1923.html): O.T.G Daily News, 2026-12-13. Labels: Baseball, Black History, Cleveland Indians, Larry Doby
 
 ## Optional
 

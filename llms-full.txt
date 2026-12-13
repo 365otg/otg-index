@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T21:08:10Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T22:07:08Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,7 +12,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 46.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 45.
 
 - [Whitney Houston: I Wanna Dance with Somebody Premiered December 13, 2022 — Naomi Ackie as the Voice](https://www.otgdailynews.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html) | 2026-12-13 | Labels: Film, I Wanna Dance with Somebody, Naomi Ackie, Whitney Houston
 - [Larry Doby Was Born December 13, 1923 — The American League's First Black Player](https://www.otgdailynews.com/2026/12/larry-doby-born-december-13-1923.html) | 2026-12-13 | Labels: Baseball, Black History, Cleveland Indians, Larry Doby
@@ -59,12 +59,15 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Bill Gatewood Died December 8, 1962 — The Spitball Ace Who Taught Satchel Paige and Cool Papa Bell](https://www.otgdailynews.com/2026/12/bill-gatewood-died-december-8-1962-spitball-ace.html) | 2026-12-08 | Labels: Baseball, Bill Gatewood, Negro Leagues, St. Louis Stars
 - [Hank Thompson Was Born December 8, 1925 — The Monarchs Star Who Broke Two Color Lines](https://www.otgdailynews.com/2026/12/hank-thompson-born-december-8-1925-monarchs-giants.html) | 2026-12-08 | Labels: Baseball, Hank Thompson, Kansas City Monarchs, New York Giants
 - [John Lennon Was Killed December 8, 1980 — 46 Years After the Night at the Dakota](https://www.otgdailynews.com/2026/12/john-lennon-killed-december-8-1980-dakota.html) | 2026-12-08 | Labels: John Lennon, Music, New York, The Beatles
-- [Juice WRLD Died December 8, 2019 — Six Days After He Turned 21](https://www.otgdailynews.com/2026/12/juice-wrld-died-december-8-2019-six.html) | 2026-12-08
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 18.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 21.
 
+- [Beyoncé Turns 13 — The Surprise Album That Changed the Music Business, Released December 13, 2013](https://www.pariseighty.blog/2026/12/beyonce-surprise-album-december-13-2013.html) | 2026-12-13 | Labels: albums, Beyoncé, r&b, Visual Album
+- [Baby Turns 22 — Fabolous and Mike Shorey's Second Single From Real Talk, Released December 13, 2004](https://www.pariseighty.blog/2026/12/baby-fabolous-december-13-2004.html) | 2026-12-13 | Labels: Baby, Fabolous, Hip-Hop, Singles
+- [Conceited Turns 21 — Remy Ma's Breakout Single, Released December 13, 2005](https://www.pariseighty.blog/2026/12/conceited-remy-ma-december-13-2005.html) | 2026-12-13 | Labels: Conceited, Hip-Hop, Remy Ma, Singles
+- [BAYTL Turns 15 — Gucci Mane and V-Nasty's Bay Area Meets Atlanta Album, Released December 13, 2011](https://www.pariseighty.blog/2026/12/baytl-gucci-mane-v-nasty-december-13-2011.html) | 2026-12-13 | Labels: BAYTL, Gucci Mane, Hip-Hop, V-Nasty
 - [God's Son Turns 24 — Nas's Most Personal Album, Released December 13, 2002](https://www.pariseighty.blog/2026/12/gods-son-nas-december-13-2002.html) | 2026-12-13 | Labels: albums, God's Son, Hip-Hop, Nas
 - [Turn Me On Turns 15 — David Guetta and Nicki Minaj's No. 4 Hit, Released December 13, 2011](https://www.pariseighty.blog/2026/12/turn-me-on-david-guetta-nicki-minaj-december-13-2011.html) | 2026-12-13 | Labels: Dance, David Guetta, Nicki Minaj, Turn Me On
 - [Disturbing tha Peace Turns 21 — Ludacris Presents His Label's Compilation, Released December 13, 2005](https://www.pariseighty.blog/2026/12/disturbing-tha-peace-ludacris-december-13-2005.html) | 2026-12-13 | Labels: Compilations, Disturbing tha Peace, Hip-Hop, Ludacris
@@ -82,7 +85,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Real Life Fantasy Turns 15 — Ja Rule's Pain Is Love 2 Single, Released December 13, 2011](https://www.pariseighty.blog/2026/12/real-life-fantasy-ja-rule-december-13-2011.html) | 2026-12-13 | Labels: Hip-Hop, Ja Rule, Real Life Fantasy, Singles
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html) | 2026-12-12 | Labels: Graffiti
 - [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
-- [Bushwick Bill Was Born December 8, 1966 — The Geto Boys' Voice From Kingston to Houston](https://www.pariseighty.blog/2026/12/bushwick-bill-born-december-8-1966-geto-boys.html) | 2026-12-08 | Labels: Bushwick Bill, Geto Boys, HIP HOP, Scarface
 
 ## Supply The Work (House blog)
 
@@ -132,7 +134,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 44.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 42.
 
 - [Larry Doby: Born December 13, 1923](https://sports.theotgnetwork.com/2026/12/larry-doby-born-december-13-1923.html) | 2026-12-13 | Labels: Baseball, Camden, Cleveland, Larry Doby, Negro Leagues
 - [Alex Newkirk: Born December 12, 1916](https://sports.theotgnetwork.com/2026/12/alex-newkirk-born-december-12-1916.html) | 2026-12-13 | Labels: Alex Newkirk, Baseball, Negro Leagues, Sports History
@@ -176,8 +178,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Happy Birthday Ramón Couto — Born December 8, 1906](https://sports.theotgnetwork.com/2026/12/happy-birthday-ramon-couto-born.html) | 2026-12-08 | Labels: Baseball, Cuban Baseball, Negro Leagues, Ramón Couto, Sports History
 - [Remembering Eugene Williams — Died December 8, 2008](https://sports.theotgnetwork.com/2026/12/remembering-eugene-williams-died.html) | 2026-12-08 | Labels: Baseball, Eugene Williams, Memphis Red Sox, Negro Leagues, Sports History
 - [Happy Birthday Orlando Varona — Born December 8, 1925](https://sports.theotgnetwork.com/2026/12/happy-birthday-orlando-varona-born.html) | 2026-12-08 | Labels: Baseball, Memphis Red Sox, Negro Leagues, Orlando Varona, Sports History
-- [Remembering Robert Sloan — Died December 8, 1951](https://sports.theotgnetwork.com/2026/12/remembering-robert-sloan-died-december.html) | 2026-12-08 | Labels: Baseball, Brooklyn Royal Giants, Negro Leagues, Robert Sloan, Sports History
-- [Happy Birthday Spoon Carter — Born December 8, 1902](https://sports.theotgnetwork.com/2026/12/happy-birthday-spoon-carter-born.html) | 2026-12-08 | Labels: Baseball, Homestead Grays, Negro Leagues, Spoon Carter, Sports History
 
 ## O.T.G Travel (Lane blog)
 
@@ -203,6 +203,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [The War You Don't See: Released December 13, 2010](https://movies.theotgnetwork.com/2026/12/the-war-you-dont-see-released-december-13-2010.html) | 2026-12-13 | Labels: Documentary, John Pilger, The War You Don't See, War Film
 - [Whitney Houston: I Wanna Dance with Somebody: Premiered December 13, 2022](https://movies.theotgnetwork.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html) | 2026-12-13 | Labels: Biographical Film, Kasi Lemmons, Naomi Ackie, Whitney Houston, Whitney Houston: I Wanna Dance with Somebody
 - [Now You Know: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/now-you-know-released-december-13-2002.html) | 2026-12-13 | Labels: Comedy, Jeff Anderson, Jeremy Sisto, Now You Know
 - [A Madea Christmas: Released December 13, 2013](https://movies.theotgnetwork.com/2026/12/a-madea-christmas-released-december-13-2013.html) | 2026-12-13 | Labels: A Madea Christmas, Comedy, Tika Sumpter, Tyler Perry
@@ -252,7 +253,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Green Mile: Released December 10, 1999](https://movies.theotgnetwork.com/2026/12/the-green-mile-released-december-10-1999.html) | 2026-12-11 | Labels: Actor, Actress, Film
 - [Bugsy: Premiered December 10, 1991](https://movies.theotgnetwork.com/2026/12/bugsy-premiered-december-10-1991.html) | 2026-12-11 | Labels: Actor, Actress, Film
 - [A Patch of Blue: Released December 10, 1965](https://movies.theotgnetwork.com/2026/12/a-patch-of-blue-released-december-10.html) | 2026-12-10 | Labels: Actor, Actress, Film
-- [Solomon Northup's Odyssey: First Aired December 10, 1984](https://movies.theotgnetwork.com/2026/12/solomon-northups-odyssey-first-aired.html) | 2026-12-10 | Labels: Actor, Film, Movie Anniversary
 
 ## The Journeyman Guild (Lane blog)
 
@@ -327,6 +327,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Alicia Keys, Wait Til You See My Smile: Released December 13, 2010](https://music.theotgnetwork.com/2026/12/wait-til-you-see-my-smile-released-december-13-2010.html) | 2026-12-13 | Labels: Alicia Keys, J Records, r&b, The Element of Freedom, Wait Til You See My Smile
+- [Roberta Flack, Blue Lights in the Basement: Released December 13, 1977](https://music.theotgnetwork.com/2026/12/blue-lights-in-the-basement-released-december-13-1977.html) | 2026-12-13 | Labels: Atlantic Records, Blue Lights in the Basement, Donny Hathaway, Roberta Flack, Soul
+- [Etta James, Etta James Rocks the House: Released December 13, 1963](https://music.theotgnetwork.com/2026/12/etta-james-rocks-the-house-released-december-13-1963.html) | 2026-12-13 | Labels: Blues, Etta James, Etta James Rocks the House, Live Album, Nashville
 - [Beyoncé, Grown Woman: Released December 13, 2023](https://music.theotgnetwork.com/2026/12/grown-woman-released-december-13-2023.html) | 2026-12-13 | Labels: Beyoncé, Beyoncé (album), Grown Woman, Streaming, Timbaland
 - [Beyoncé, Check on It: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/check-on-it-released-december-13-2005.html) | 2026-12-13 | Labels: Beyoncé, Check on It, Destiny's Child, Slim Thug, Swizz Beatz
 - [Beyoncé, Beyoncé: Released December 13, 2013](https://music.theotgnetwork.com/2026/12/beyonce-released-december-13-2013.html) | 2026-12-13 | Labels: Album Anniversary, Beyoncé, Houston, r&b, Visual Album
@@ -374,9 +377,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Ghostface Killah, More Fish: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/ghostface-killah-more-fish-released.html) | 2026-12-12 | Labels: Album Anniversary, Def Jam, Ghostface Killah
 - [Chief Keef, Hate Bein' Sober: Released December 12, 2012](https://music.theotgnetwork.com/2026/12/chief-keef-hate-bein-sober-released.html) | 2026-12-12 | Labels: Drill, Single Anniversary
 - [Snoop Dogg, Candy (Drippin' Like Water): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/snoop-dogg-candy-drippin-like-water.html) | 2026-12-12 | Labels: Snoop Dogg
-- [Prince, Hit n Run Phase Two: Released December 12, 2015](https://music.theotgnetwork.com/2026/12/prince-hit-n-run-phase-two-released.html) | 2026-12-12 | Labels: Album Anniversary, Funk
-- [Jimi Hendrix, Burning Desire: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/jimi-hendrix-burning-desire-released.html) | 2026-12-12 | Labels: Album Anniversary, Rock
-- [Charley Pride: Died December 12, 2020](https://music.theotgnetwork.com/2026/12/charley-pride-died-december-12-2020.html) | 2026-12-12
 
 ## O.T.G Shoes (Lane blog)
 
