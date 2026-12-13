@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-13T19:21:52Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-13T20:03:23Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Remy Ma, Conceited: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/conceited-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Conceited, HIP HOP, Remy Ma, Scott Storch, Single
+- [Missionary Turns 2 — Snoop Dogg and Dr. Dre's Reunion Album, Released December 13, 2024](https://www.pariseighty.blog/2026/12/blog-post_13.html): PARIS EIGHTY, 2026-12-13. Labels: Dr. Dre, Hip-Hop, Missionary, Snoop Dogg
+- [Welcome to tha Chuuch Turns 21 — Snoop Dogg's Compilation, Released December 13, 2005](https://www.pariseighty.blog/2026/12/welcome-to-tha-chuuch-.html): PARIS EIGHTY, 2026-12-13. Labels: Compilations, Hip-Hop, Snoop Dogg, Welcome to tha Chuuch
+- [Gucci Mane and V-Nasty, BAYTL: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/baytl-released-december-13-2011.html): O.T.G Music, 2026-12-13. Labels: 1017 Brick Squad, Album Anniversary, BAYTL, Gucci Mane, V-Nasty
+- [Let's Get Blown Turns 22 — Snoop Dogg and Pharrell's R&G Single, Released December 13, 2004](https://www.pariseighty.blog/2026/12/blog-post.html): PARIS EIGHTY, 2026-12-13. Labels: Hip-Hop, Let's Get Blown, Pharrell, Snoop Dogg
+- [Nas, God's Son: Released December 13, 2002](https://music.theotgnetwork.com/2026/12/gods-son-released-december-13-2002.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, God's Son, HIP HOP, Ill Will Records, Nas
 - [Touch It Turns 21 — Busta Rhymes' First Single From The Big Bang, Released December 13, 2005](https://www.pariseighty.blog/2026/12/touch-it-busta-rhymes-december-13-2005.html): PARIS EIGHTY, 2026-12-13. Labels: Busta Rhymes, Hip-Hop, Singles, Touch It
 - [David Guetta, Turn Me On: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/turn-me-on-released-december-13-2011.html): O.T.G Music, 2026-12-13. Labels: Dance Music, David Guetta, Nicki Minaj, Nothing but the Beat, Single
 - [Mac & Devin Go to High School Turns 15 — Snoop Dogg and Wiz Khalifa's Soundtrack, Released December 13, 2011](https://www.pariseighty.blog/2026/12/mac-devin-go-to-high-school-december-13-2011.html): PARIS EIGHTY, 2026-12-13. Labels: Hip-Hop, Mac & Devin Go to High School, Snoop Dogg, Wiz Khalifa
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Dartmouth College Turns 257 — Chartered December 13, 1769, by King George III](https://www.otgdailynews.com/2026/12/dartmouth-college-chartered-december-13-1769.html): O.T.G Daily News, 2026-12-13. Labels: Black History, Dartmouth College, education, Ivy League
 - [Prince, Te Amo Corazón: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/prince-te-amo-corazon-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: 3121, Prince, Singles, Te Amo Corazón
 - [Now You Know Turns 24 — Jeff Anderson's Directing Debut, Released December 13, 2002](https://www.otgdailynews.com/2026/12/now-you-know-december-13-2002-jeff-anderson.html): O.T.G Daily News, 2026-12-13. Labels: Film, Jeff Anderson, Now You Know, Rashida Jones
-- [A Madea Christmas Turns 13 — Tyler Perry's Holiday Comedy, Released December 13, 2013](https://www.otgdailynews.com/2026/12/a-madea-christmas-december-13-2013-tyler-perry.html): O.T.G Daily News, 2026-12-13. Labels: A Madea Christmas, Film, Madea, Tyler Perry
-- [Jay-Z and Linkin Park, Numb/Encore: Released December 13, 2004](https://music.theotgnetwork.com/2026/12/jay-z-linkin-park-numb-encore-released-december-13-2004.html): O.T.G Music, 2026-12-13. Labels: Collision Course, Jay-Z, Linkin Park, Numb/Encore
-- [Father Figures Premiered December 13, 2017 — Owen Wilson and Ed Helms Go Looking for Dad](https://www.otgdailynews.com/2026/12/father-figures-premiered-december-13-2017-owen-wilson-ed-helms.html): O.T.G Daily News, 2026-12-13. Labels: Ed Helms, Father Figures, Film, Owen Wilson
-- [Jimi Hendrix, Live at the Isle of Fehmarn: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/jimi-hendrix-live-at-the-isle-of-fehmarn-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Dagger Records, Jimi Hendrix, Live Album, Live at the Isle of Fehmarn
-- [Dirty Angels Turns 2 — Eva Green's Rescue Mission, Released December 13, 2024](https://www.otgdailynews.com/2026/12/blog-post_41.html): O.T.G Daily News, 2026-12-13. Labels: Action, Dirty Angels, Eva Green, Film
-- [Ja Rule, Real Life Fantasy: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/ja-rule-real-life-fantasy-released-december-13-2011.html): O.T.G Music, 2026-12-13. Labels: HIP HOP, Ja Rule, Pain Is Love 2, Real Life Fantasy
 
 ## Optional
 
