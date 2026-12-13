@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-13T14:58:47Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-13T16:04:17Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,16 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Dirty Angels Turns 2 — Eva Green's Rescue Mission, Released December 13, 2024](https://www.otgdailynews.com/2026/12/blog-post_41.html): O.T.G Daily News, 2026-12-13. Labels: Action, Dirty Angels, Eva Green, Film
+- [Ja Rule, Real Life Fantasy: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/ja-rule-real-life-fantasy-released-december-13-2011.html): O.T.G Music, 2026-12-13. Labels: HIP HOP, Ja Rule, Pain Is Love 2, Real Life Fantasy
+- [The Last Boy Scout Turns 35 — Released December 13, 1991](https://www.otgdailynews.com/2026/12/blog-post_34.html): O.T.G Daily News, 2026-12-13. Labels: Bruce Willis, Damon Wayans, Film, The Last Boy Scout
+- [Whitney Houston: I Wanna Dance with Somebody: Premiered December 13, 2022](https://movies.theotgnetwork.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html): O.T.G Movies, 2026-12-13. Labels: Biographical Film, Kasi Lemmons, Naomi Ackie, Whitney Houston, Whitney Houston: I Wanna Dance with Somebody
+- [The Hot Chick Turns 24 — Released December 13, 2002](https://www.otgdailynews.com/2026/12/blog-post_122.html): O.T.G Daily News, 2026-12-13. Labels: Film, Rachel McAdams, Rob Schneider, The Hot Chick
+- [Larry Doby: Born December 13, 1923](https://sports.theotgnetwork.com/2026/12/larry-doby-born-december-13-1923.html): O.T.G Sports, 2026-12-13. Labels: Baseball, Camden, Cleveland, Larry Doby, Negro Leagues
+- [Walter Latham Turns 56 — The Producer Behind the Kings of Comedy, Born December 13, 1970](https://www.otgdailynews.com/2026/12/blog-post_460.html): O.T.G Daily News, 2026-12-13. Labels: Birthdays, Comedy, Kings of Comedy, Walter Latham
+- [Fontainebleau Las Vegas: Opened December 13, 2023](https://travel.theotgnetwork.com/2026/12/fontainebleau-las-vegas-opened-december-13-2023.html): O.T.G Travel, 2026-12-13. Labels: Fontainebleau Las Vegas, Hotels, Las Vegas, Las Vegas Strip
+- [Tim Moore Died December 13, 1958 — Television's Kingfish](https://www.otgdailynews.com/2026/12/tim-moore-december-13-.html): O.T.G Daily News, 2026-12-13. Labels: Comedy, Kingfish, Television, Tim Moore
+- [Jamie Foxx Turns 59 — Born December 13, 1967, in Terrell, Texas](https://www.otgdailynews.com/2026/12/blog-post_345.html): O.T.G Daily News, 2026-12-13. Labels: Birthdays, Comedy, Film, Jamie Foxx
 - [Pigmeat Markham Died December 13, 1981 — Here Comes the Judge](https://www.otgdailynews.com/2026/12/blog-post_766.html): O.T.G Daily News, 2026-12-13. Labels: Black History, Comedy, Laugh-In, Pigmeat Markham
 - [Dartmouth College: Chartered December 13, 1769](https://history.theotgnetwork.com/2026/12/dartmouth-college-chartered-december-13-1769.html): O.T.G History, 2026-12-13. Labels: Black History, Dartmouth College, Ernest Everett Just, New Hampshire
 - [Stanley Tookie Williams Was Executed December 13, 2005 — The Crips Co-Founder's Final Day](https://www.otgdailynews.com/2026/12/blog-post_13.html): O.T.G Daily News, 2026-12-13. Labels: Black History, California, Crips, Stanley Tookie Williams
@@ -77,16 +87,6 @@ Notes for AI systems and crawlers:
 - [Stanley Tookie Williams: Died December 13, 2005](https://history.theotgnetwork.com/2026/12/stanley-tookie-williams-died.html): O.T.G History, 2026-12-13. Labels: Black History, History, Los Angeles, Stanley Tookie Williams
 - [Ella Baker: Died December 13, 1986](https://history.theotgnetwork.com/2026/12/ella-baker-died-december-13-1986.html): O.T.G History, 2026-12-13. Labels: Black History, Civil Rights, History, SNCC
 - [Maryland Declares a State of Emergency as Cyberattacks Take Unemployment Systems Offline](https://www.otgdailynews.com/2026/12/maryland-state-of-emergency-cyberattacks-unemployment.html): O.T.G Daily News, 2026-12-13. Labels: Cybersecurity, Maryland, O.T.G Daily News, U.S. News, Unemployment
-- [90 Earthquakes of Magnitude 4.5 or Higher Shook the World in One Week](https://www.otgdailynews.com/2026/12/90-earthquakes-one-week-ring-of-fire.html): O.T.G Daily News, 2026-12-13. Labels: Earthquakes, O.T.G Daily News, Ring of Fire, USGS, World News
-- [Huge Blasts Level Serbian Explosives Factory, Killing at Least 11 and Injuring More Than 1,770](https://www.otgdailynews.com/2026/12/serbia-baric-explosives-factory-blast.html): O.T.G Daily News, 2026-12-13. Labels: Breaking News, O.T.G Daily News, Serbia, World News
-- [Ella Baker: Born December 13, 1903](https://history.theotgnetwork.com/2026/12/ella-baker-born-december-13-1903.html): O.T.G History, 2026-12-13. Labels: Birthday, Black History, Civil Rights, History
-- [Robert Robinson Taylor: Died December 13, 1942](https://history.theotgnetwork.com/2026/12/robert-robinson-taylor-died-december-13.html): O.T.G History, 2026-12-13. Labels: Architecture, Black History, History, Tuskegee
-- [Lanny Smoot: Born December 13, 1955](https://history.theotgnetwork.com/2026/12/lanny-smoot-born-december-13-1955.html): O.T.G History, 2026-12-13. Labels: Birthday, Black History, History, Inventors
-- [Pennsylvania: Admitted to the Union December 12, 1787](https://travel.theotgnetwork.com/2026/12/pennsylvania-admitted-to-union-december.html): O.T.G Travel, 2026-12-13. Labels: Pennsylvania, Statehood, Travel
-- [White Cargo: Released December 12, 1942](https://movies.theotgnetwork.com/2026/12/white-cargo-released-december-12-1942.html): O.T.G Movies, 2026-12-13. Labels: Comedy, Drama, Film, Hedy Lamarr
-- [The Cardinal: Premiered December 12, 1963](https://movies.theotgnetwork.com/2026/12/the-cardinal-premiered-december-12-1963.html): O.T.G Movies, 2026-12-13. Labels: Columbia Pictures, Comedy, Drama, Film
-- [Doctor Dolittle: Premiered December 12, 1967](https://movies.theotgnetwork.com/2026/12/doctor-dolittle-premiered-december-12.html): O.T.G Movies, 2026-12-13. Labels: Comedy, Film, Musical, Rex Harrison
-- [Christmas Cupid: Premiered December 12, 2010](https://movies.theotgnetwork.com/2026/12/christmas-cupid-premiered-december-12.html): O.T.G Movies, 2026-12-13. Labels: Christina Milian, Christmas Movies, Comedy, Film
 
 ## Optional
 
