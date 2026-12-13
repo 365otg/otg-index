@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T03:00:01Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T04:03:18Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -8,11 +8,11 @@ Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt).
 
 The network home: the front page, search and the latest stories from every O.T.G Network blog. Home: [https://www.theotgnetwork.com/](https://www.theotgnetwork.com/). [sitemap.xml](https://www.theotgnetwork.com/sitemap.xml) | [atom.xml](https://www.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
-- [The O.T.G Network — 24/7 News, Music, Culture, Sports & History](https://www.theotgnetwork.com/2026/12/the-otg-network-247-news-music-culture.html) | 2026-12-13
+- [The O.T.G Network — 24/7 News, Music, Culture, Sports & History](https://www.theotgnetwork.com/2026/12/the-otg-network-247-news-music-culture.html) | 2026-12-13 | Labels: Culture, Music, News, O.T.G Network, Sports
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 40.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 39.
 
 - [Gabe Amo: Born December 11, 1987](https://www.otgdailynews.com/2026/12/gabe-amo-born-december-11-1987.html) | 2026-12-11 | Labels: Birthday
 - [Car Bomb in Central Kyiv Kills Four, Including Brig. Gen. Serhii Sirchenko — Ukraine Calls It Terrorism](https://www.otgdailynews.com/2026/12/car-bomb-in-central-kyiv-kills-four.html) | 2026-12-11 | Labels: Breaking News, News, Ukraine
@@ -53,7 +53,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [You Said a Mouthful Arrived December 8, 1932 — Joe E. Brown and Ginger Rogers in a Pre-Code Mix-Up](https://www.otgdailynews.com/2026/12/you-said-a-mouthful-december-8-1932-joe-e-brown.html) | 2026-12-08 | Labels: Film, Ginger Rogers, Joe E. Brown, You Said a Mouthful
 - [Happy Birthday Nicki Minaj — From Port of Spain to the Top of Rap](https://www.otgdailynews.com/2026/12/happy-birthday-nicki-minaj-from-port-of.html) | 2026-12-08
 - [Just Getting Started Opened December 8, 2017 — Morgan Freeman and Tommy Lee Jones at the Villa Capri](https://www.otgdailynews.com/2026/12/just-getting-started-december-8-2017-morgan-freeman.html) | 2026-12-08 | Labels: Film, Just Getting Started, Morgan Freeman, Tommy Lee Jones
-- [Towson University Was Founded December 8, 1866 — Maryland's First School for Teachers](https://www.otgdailynews.com/2026/12/towson-university-founded-december-8-1866.html) | 2026-12-08 | Labels: History, Maryland, Towson University
 
 ## Paris Eighty (House blog)
 
@@ -182,8 +181,9 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 5.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 6.
 
+- [Pennsylvania: Admitted to the Union December 12, 1787](https://travel.theotgnetwork.com/2026/12/pennsylvania-admitted-to-union-december.html) | 2026-12-13 | Labels: Pennsylvania, Statehood, Travel
 - [New Delhi: Founded December 12, 1911](https://travel.theotgnetwork.com/2026/12/new-delhi-founded-december-12-1911.html) | 2026-12-12 | Labels: India, New Delhi, Travel
 - [Indiana: Admitted December 11, 1816 as the 19th State](https://travel.theotgnetwork.com/2026/12/indiana-admitted-december-11-1816-as.html) | 2026-12-11 | Labels: Indiana, Statehood, Travel
 - [Mississippi: Admitted to the Union December 10, 1817](https://travel.theotgnetwork.com/2026/12/mississippi-admitted-to-union-december.html) | 2026-12-11 | Labels: Mississippi, Statehood, Travel
@@ -204,6 +204,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [White Cargo: Released December 12, 1942](https://movies.theotgnetwork.com/2026/12/white-cargo-released-december-12-1942.html) | 2026-12-13 | Labels: Comedy, Drama, Film, Hedy Lamarr
 - [The Cardinal: Premiered December 12, 1963](https://movies.theotgnetwork.com/2026/12/the-cardinal-premiered-december-12-1963.html) | 2026-12-13 | Labels: Columbia Pictures, Comedy, Drama, Film
 - [Doctor Dolittle: Premiered December 12, 1967](https://movies.theotgnetwork.com/2026/12/doctor-dolittle-premiered-december-12.html) | 2026-12-13 | Labels: Comedy, Film, Musical, Rex Harrison
 - [Christmas Cupid: Premiered December 12, 2010](https://movies.theotgnetwork.com/2026/12/christmas-cupid-premiered-december-12.html) | 2026-12-13 | Labels: Christina Milian, Christmas Movies, Comedy, Film
@@ -253,7 +254,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Toy — Released December 10, 1982](https://movies.theotgnetwork.com/2026/12/the-toy-released-december-10-1982.html) | 2026-12-10 | Labels: Actor, Columbia Pictures, Comedy, Film, Movie Anniversary
 - [Words and Music — Released December 9, 1948](https://movies.theotgnetwork.com/2026/12/words-and-music-released-december-9-1948.html) | 2026-12-10 | Labels: Actor, Actress, Film, Movie Anniversary
 - [Holiday Heart — Aired December 10, 2000](https://movies.theotgnetwork.com/2026/12/holiday-heart-aired-december-10-2000.html) | 2026-12-10 | Labels: Actor, Actress, Film
-- [Livin' for Love: The Natalie Cole Story — Premiered December 10, 2000](https://movies.theotgnetwork.com/2026/12/livin-for-love-natalie-cole-story.html) | 2026-12-10 | Labels: Actor, Actress, Film, NBC
 
 ## The Journeyman Guild (Lane blog)
 
