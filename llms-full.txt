@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T02:02:32Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T03:00:01Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -204,6 +204,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [The Cardinal: Premiered December 12, 1963](https://movies.theotgnetwork.com/2026/12/the-cardinal-premiered-december-12-1963.html) | 2026-12-13 | Labels: Columbia Pictures, Comedy, Drama, Film
+- [Doctor Dolittle: Premiered December 12, 1967](https://movies.theotgnetwork.com/2026/12/doctor-dolittle-premiered-december-12.html) | 2026-12-13 | Labels: Comedy, Film, Musical, Rex Harrison
+- [Christmas Cupid: Premiered December 12, 2010](https://movies.theotgnetwork.com/2026/12/christmas-cupid-premiered-december-12.html) | 2026-12-13 | Labels: Christina Milian, Christmas Movies, Comedy, Film
+- [Jennifer Connelly: Born December 12, 1970](https://movies.theotgnetwork.com/2026/12/jennifer-connelly-born-december-12-1970.html) | 2026-12-13 | Labels: Actress, Biography, Comedy, Film
 - [Infernal Affairs: Released December 12, 2002](https://movies.theotgnetwork.com/2026/12/infernal-affairs-released-december-12.html) | 2026-12-13 | Labels: Comedy, Crime, Film, Hong Kong
 - [Prêt-à-Porter: Premiered December 12, 1994](https://movies.theotgnetwork.com/2026/12/pret-porter-premiered-december-12-1994.html) | 2026-12-12 | Labels: Comedy, Fashion, Film, Robert Altman
 - [Stuck on You: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/stuck-on-you-released-december-12-2003.html) | 2026-12-12 | Labels: Comedy, Film, Matt Damon
@@ -250,10 +254,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Words and Music — Released December 9, 1948](https://movies.theotgnetwork.com/2026/12/words-and-music-released-december-9-1948.html) | 2026-12-10 | Labels: Actor, Actress, Film, Movie Anniversary
 - [Holiday Heart — Aired December 10, 2000](https://movies.theotgnetwork.com/2026/12/holiday-heart-aired-december-10-2000.html) | 2026-12-10 | Labels: Actor, Actress, Film
 - [Livin' for Love: The Natalie Cole Story — Premiered December 10, 2000](https://movies.theotgnetwork.com/2026/12/livin-for-love-natalie-cole-story.html) | 2026-12-10 | Labels: Actor, Actress, Film, NBC
-- [Wayne's World 2 — Released December 10, 1993](https://movies.theotgnetwork.com/2026/12/waynes-world-2-released-december-10-1993.html) | 2026-12-10 | Labels: Actor, Actress, Comedy, Film
-- [National Champions — Released December 10, 2021](https://movies.theotgnetwork.com/2026/12/national-champions-released-december-10.html) | 2026-12-10 | Labels: Actor, Actress, Film
-- [Deuce Bigalow: Male Gigolo — Released December 10, 1999](https://movies.theotgnetwork.com/2026/12/deuce-bigalow-male-gigolo-released.html) | 2026-12-10 | Labels: Actor, Actress, Comedy, Film
-- ["Scarface" Turns 43 — The Remake That Outgrew Its First Reviews](https://movies.theotgnetwork.com/2026/12/scarface-turns-43-remake-that-outgrew.html) | 2026-12-09 | Labels: Actor, Actress, Al Pacino, Film, Movie Anniversary
 
 ## The Journeyman Guild (Lane blog)
 
