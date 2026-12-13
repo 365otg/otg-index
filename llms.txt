@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-13T16:04:17Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-13T16:59:08Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Dartmouth College Turns 257 — Chartered December 13, 1769, by King George III](https://www.otgdailynews.com/2026/12/dartmouth-college-chartered-december-13-1769.html): O.T.G Daily News, 2026-12-13. Labels: Black History, Dartmouth College, education, Ivy League
+- [Prince, Te Amo Corazón: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/prince-te-amo-corazon-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: 3121, Prince, Singles, Te Amo Corazón
+- [Now You Know Turns 24 — Jeff Anderson's Directing Debut, Released December 13, 2002](https://www.otgdailynews.com/2026/12/now-you-know-december-13-2002-jeff-anderson.html): O.T.G Daily News, 2026-12-13. Labels: Film, Jeff Anderson, Now You Know, Rashida Jones
+- [A Madea Christmas Turns 13 — Tyler Perry's Holiday Comedy, Released December 13, 2013](https://www.otgdailynews.com/2026/12/a-madea-christmas-december-13-2013-tyler-perry.html): O.T.G Daily News, 2026-12-13. Labels: A Madea Christmas, Film, Madea, Tyler Perry
+- [Jay-Z and Linkin Park, Numb/Encore: Released December 13, 2004](https://music.theotgnetwork.com/2026/12/jay-z-linkin-park-numb-encore-released-december-13-2004.html): O.T.G Music, 2026-12-13. Labels: Collision Course, Jay-Z, Linkin Park, Numb/Encore
+- [Father Figures Premiered December 13, 2017 — Owen Wilson and Ed Helms Go Looking for Dad](https://www.otgdailynews.com/2026/12/father-figures-premiered-december-13-2017-owen-wilson-ed-helms.html): O.T.G Daily News, 2026-12-13. Labels: Ed Helms, Father Figures, Film, Owen Wilson
+- [Jimi Hendrix, Live at the Isle of Fehmarn: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/jimi-hendrix-live-at-the-isle-of-fehmarn-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Dagger Records, Jimi Hendrix, Live Album, Live at the Isle of Fehmarn
 - [Dirty Angels Turns 2 — Eva Green's Rescue Mission, Released December 13, 2024](https://www.otgdailynews.com/2026/12/blog-post_41.html): O.T.G Daily News, 2026-12-13. Labels: Action, Dirty Angels, Eva Green, Film
 - [Ja Rule, Real Life Fantasy: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/ja-rule-real-life-fantasy-released-december-13-2011.html): O.T.G Music, 2026-12-13. Labels: HIP HOP, Ja Rule, Pain Is Love 2, Real Life Fantasy
 - [The Last Boy Scout Turns 35 — Released December 13, 1991](https://www.otgdailynews.com/2026/12/blog-post_34.html): O.T.G Daily News, 2026-12-13. Labels: Bruce Willis, Damon Wayans, Film, The Last Boy Scout
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [The Last Boy Scout: Released December 13, 1991](https://movies.theotgnetwork.com/2026/12/the-last-boy-scout-released-december-13-1991.html): O.T.G Movies, 2026-12-13. Labels: Action, Bruce Willis, Damon Wayans, The Last Boy Scout
 - [The Hot Chick: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/the-hot-chick-released-december-13-2002.html): O.T.G Movies, 2026-12-13. Labels: Comedy, Rachel McAdams, Rob Schneider, The Hot Chick
 - [Walter Latham: Born December 13, 1970](https://culture.theotgnetwork.com/2026/12/walter-latham-born-december-13-1970.html): O.T.G Culture, 2026-12-13. Labels: Birthday, Brooklyn, Latham Entertainment, The Original Kings of Comedy, Walter Latham
-- [Tim Moore: Died December 13, 1958](https://culture.theotgnetwork.com/2026/12/tim-moore-died-december-13-1958.html): O.T.G Culture, 2026-12-13. Labels: Comedy, The Amos 'n' Andy Show, Tim Moore, Vaudeville
-- [Jamie Foxx: Born December 13, 1967](https://culture.theotgnetwork.com/2026/12/jamie-foxx-born-1967.html): O.T.G Culture, 2026-12-13. Labels: Birthday, In Living Color, Jamie Foxx, Ray, Terrell
-- [Pigmeat Markham: Died December 13, 1981](https://culture.theotgnetwork.com/2026/12/pigmeat-markham-died-1981.html): O.T.G Culture, 2026-12-13. Labels: Comedy, Here Comes the Judge, Pigmeat Markham, The Bronx, Vaudeville
-- [Kuwasi Balagoon: Died December 13, 1986](https://history.theotgnetwork.com/2026/12/kuwasi-balagoon-died-1986.html): O.T.G History, 2026-12-13. Labels: Black History, Black Liberation Army, Black Panther Party, History, Kuwasi Balagoon
-- [Stanley Tookie Williams: Died December 13, 2005](https://history.theotgnetwork.com/2026/12/stanley-tookie-williams-died.html): O.T.G History, 2026-12-13. Labels: Black History, History, Los Angeles, Stanley Tookie Williams
-- [Ella Baker: Died December 13, 1986](https://history.theotgnetwork.com/2026/12/ella-baker-died-december-13-1986.html): O.T.G History, 2026-12-13. Labels: Black History, Civil Rights, History, SNCC
-- [Maryland Declares a State of Emergency as Cyberattacks Take Unemployment Systems Offline](https://www.otgdailynews.com/2026/12/maryland-state-of-emergency-cyberattacks-unemployment.html): O.T.G Daily News, 2026-12-13. Labels: Cybersecurity, Maryland, O.T.G Daily News, U.S. News, Unemployment
 
 ## Optional
 

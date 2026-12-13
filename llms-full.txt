@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T16:04:17Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T16:59:08Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,8 +12,12 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 45.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 47.
 
+- [Dartmouth College Turns 257 — Chartered December 13, 1769, by King George III](https://www.otgdailynews.com/2026/12/dartmouth-college-chartered-december-13-1769.html) | 2026-12-13 | Labels: Black History, Dartmouth College, education, Ivy League
+- [Now You Know Turns 24 — Jeff Anderson's Directing Debut, Released December 13, 2002](https://www.otgdailynews.com/2026/12/now-you-know-december-13-2002-jeff-anderson.html) | 2026-12-13 | Labels: Film, Jeff Anderson, Now You Know, Rashida Jones
+- [A Madea Christmas Turns 13 — Tyler Perry's Holiday Comedy, Released December 13, 2013](https://www.otgdailynews.com/2026/12/a-madea-christmas-december-13-2013-tyler-perry.html) | 2026-12-13 | Labels: A Madea Christmas, Film, Madea, Tyler Perry
+- [Father Figures Premiered December 13, 2017 — Owen Wilson and Ed Helms Go Looking for Dad](https://www.otgdailynews.com/2026/12/father-figures-premiered-december-13-2017-owen-wilson-ed-helms.html) | 2026-12-13 | Labels: Ed Helms, Father Figures, Film, Owen Wilson
 - [Dirty Angels Turns 2 — Eva Green's Rescue Mission, Released December 13, 2024](https://www.otgdailynews.com/2026/12/blog-post_41.html) | 2026-12-13 | Labels: Action, Dirty Angels, Eva Green, Film
 - [The Last Boy Scout Turns 35 — Released December 13, 1991](https://www.otgdailynews.com/2026/12/blog-post_34.html) | 2026-12-13 | Labels: Bruce Willis, Damon Wayans, Film, The Last Boy Scout
 - [The Hot Chick Turns 24 — Released December 13, 2002](https://www.otgdailynews.com/2026/12/blog-post_122.html) | 2026-12-13 | Labels: Film, Rachel McAdams, Rob Schneider, The Hot Chick
@@ -57,12 +61,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The 9 to 5 Soundtrack Arrived December 8, 1980 — Dolly Parton's Theme Song Rode With It](https://www.otgdailynews.com/2026/12/9-to-5-soundtrack-december-8-1980-dolly-parton.html) | 2026-12-08 | Labels: 20th Century Fox, 9 to 5, Dolly Parton, Soundtrack
 - [Unaccompanied Minors Opened December 8, 2006 — Six Kids, One Snowbound Airport, Christmas Eve](https://www.otgdailynews.com/2026/12/unaccompanied-minors-december-8-2006-lewis-black.html) | 2026-12-08 | Labels: Film, Lewis Black, Paul Feig, Unaccompanied Minors
 - [Happy Birthday Chrisette Michele — The Voice Hip Hop Borrowed First](https://www.otgdailynews.com/2026/12/happy-birthday-chrisette-michele-voice.html) | 2026-12-08
-- [Lucy Addison Was Born December 8, 1861 — The Teacher Who Built Roanoke's First Black High School](https://www.otgdailynews.com/2026/12/lucy-addison-born-december-8-1861.html) | 2026-12-08 | Labels: Black History, education, Lucy Addison, Roanoke
-- [Dungeons & Dragons Hit Theaters December 8, 2000 — Jeremy Irons, Marlon Wayans and a $45 Million Flop](https://www.otgdailynews.com/2026/12/dungeons-and-dragons-december-8-2000-jeremy-irons.html) | 2026-12-08 | Labels: Dungeons & Dragons, Film, Jeremy Irons, Marlon Wayans
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 11.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 10.
 
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html) | 2026-12-12 | Labels: Graffiti
 - [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
@@ -74,7 +76,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Clipse's Til the Casket Drops Turns 17 — Released December 8, 2009](https://www.pariseighty.blog/2026/12/clipse-til-the-casket-drops-turns-17.html) | 2026-12-08 | Labels: Clipse, Kanye West, No Malice, Pusha T
 - [Peanut Butter Wolf's Styles, Crews, Flows, Beats Turns 28 — Released December 8, 1998](https://www.pariseighty.blog/2026/12/peanut-butter-wolf-styles-crews-flows-beats-turns-28.html) | 2026-12-08 | Labels: Lootpack, Peanut Butter Wolf, Quasimoto, Stones Throw
 - [No Limit's We Can't Be Stopped Turns 28 — The Compilation That Hit December 8, 1998](https://www.pariseighty.blog/2026/12/no-limit-we-cant-be-stopped-turns-28.html) | 2026-12-08 | Labels: Master P, Mystikal, No Limit Records, Snoop Dogg
-- [Johnny Mathis's The Voice of Romance Box Set Arrived December 8, 2017 — 68 Discs of Columbia History](https://www.pariseighty.blog/2026/12/johnny-mathis-voice-of-romance-box-set-december-8-2017.html) | 2026-12-08 | Labels: Box Set, Johnny Mathis, Legacy Recordings, The Voice of Romance
 
 ## Supply The Work (House blog)
 
@@ -188,13 +189,12 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 5.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 4.
 
 - [Ram 1500 TRX](https://cars.theotgnetwork.com/2026/12/ram-1500-trx.html) | 2026-12-10 | Labels: Hellcat, Ram 1500 TRX, Ram Trucks, Trucks
 - [Dodge Ram 2500 / 3500 Cummins](https://cars.theotgnetwork.com/2026/12/dodge-ram-2500-3500-cummins.html) | 2026-12-10 | Labels: Cummins, Ram 2500, Ram 3500, Trucks
 - [Bell 47 — First Flight December 8, 1945](https://cars.theotgnetwork.com/2026/12/bell-47-first-flight-december-8-1945.html) | 2026-12-08 | Labels: Bell 47, Bell Helicopter, H-13 Sioux, Helicopters
 - [Bell 206 JetRanger — First Prototype Flight December 8, 1962](https://cars.theotgnetwork.com/2026/12/bell-206-jetranger-first-prototype.html) | 2026-12-08 | Labels: Bell 206, Bell Helicopter, Helicopters, JetRanger
-- [Dodge Viper — The V10 With No Safety Net](https://cars.theotgnetwork.com/2026/12/dodge-viper-v10-with-no-safety-net.html) | 2026-12-08 | Labels: Classic Cars, Dodge, Dodge Viper, Sports Cars
 
 ## O.T.G Movies (Lane blog)
 
@@ -327,6 +327,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Prince, Te Amo Corazón: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/prince-te-amo-corazon-released-december-13-2005.html) | 2026-12-13 | Labels: 3121, Prince, Singles, Te Amo Corazón
+- [Jay-Z and Linkin Park, Numb/Encore: Released December 13, 2004](https://music.theotgnetwork.com/2026/12/jay-z-linkin-park-numb-encore-released-december-13-2004.html) | 2026-12-13 | Labels: Collision Course, Jay-Z, Linkin Park, Numb/Encore
+- [Jimi Hendrix, Live at the Isle of Fehmarn: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/jimi-hendrix-live-at-the-isle-of-fehmarn-released-december-13-2005.html) | 2026-12-13 | Labels: Dagger Records, Jimi Hendrix, Live Album, Live at the Isle of Fehmarn
 - [Ja Rule, Real Life Fantasy: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/ja-rule-real-life-fantasy-released-december-13-2011.html) | 2026-12-13 | Labels: HIP HOP, Ja Rule, Pain Is Love 2, Real Life Fantasy
 - [Frank Sinatra: Born December 12, 1915](https://music.theotgnetwork.com/2026/12/frank-sinatra-born-december-12-1915.html) | 2026-12-13 | Labels: Birthday, Birthdays
 - [Shy Glizzy: Born December 12, 1992](https://music.theotgnetwork.com/2026/12/shy-glizzy-born-december-12-1992.html) | 2026-12-12 | Labels: Birthday, HIP HOP, Hip-Hop
@@ -374,9 +377,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [John Lennon/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/john-lennonplastic-ono-band-released.html) | 2026-12-11 | Labels: Album Anniversary, Apple Records, John Lennon, Plastic Ono Band
 - [Health, Conflict DLC: Released December 11, 2025](https://music.theotgnetwork.com/2026/12/health-conflict-dlc-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Conflict DLC, Health, Loma Vista Recordings, Rat Wars
 - [Hi-Tek, Hi-Teknology 3: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/hi-tek-hi-teknology-3-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Babygrande Records, Hi-Tek, Hi-Teknology 3, Talib Kweli
-- [The Game, Jesus Piece: Released December 11, 2012](https://music.theotgnetwork.com/2026/12/the-game-jesus-piece-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Celebration, DGC Records, Jesus Piece, The Game
-- [He Is We, My Forever: Released December 11, 2010](https://music.theotgnetwork.com/2026/12/he-is-we-my-forever-released-december.html) | 2026-12-11 | Labels: Aaron Gillespie, Album Anniversary, He Is We, My Forever, Universal Motown Records
-- [Wu-Tang Clan, 8 Diagrams: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/wu-tang-clan-8-diagrams-released.html) | 2026-12-11 | Labels: 8 Diagrams, Album Anniversary, SRC Records, The Heart Gently Weeps, Wu-Tang Clan
 
 ## O.T.G Shoes (Lane blog)
 
