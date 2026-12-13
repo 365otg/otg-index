@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T16:59:08Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T18:00:21Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,8 +12,12 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 47.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Whitney Houston: I Wanna Dance with Somebody Premiered December 13, 2022 — Naomi Ackie as the Voice](https://www.otgdailynews.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html) | 2026-12-13 | Labels: Film, I Wanna Dance with Somebody, Naomi Ackie, Whitney Houston
+- [Larry Doby Was Born December 13, 1923 — The American League's First Black Player](https://www.otgdailynews.com/2026/12/larry-doby-born-december-13-1923.html) | 2026-12-13 | Labels: Baseball, Black History, Cleveland Indians, Larry Doby
+- [Fontainebleau Las Vegas Turns 3 — Opened December 13, 2023, After 16 Years in the Making](https://www.otgdailynews.com/2026/12/fontainebleau-las-vegas-opened-december-13-2023.html) | 2026-12-13 | Labels: Black History, Fontainebleau Las Vegas, Hotels, Las Vegas
+- [The Los Angeles Police Department Turns 157 — Formed December 13, 1869](https://www.otgdailynews.com/2026/12/los-angeles-police-department-formed-december-13-1869.html) | 2026-12-13 | Labels: Black History, LAPD, Los Angeles, Los Angeles Police Department
 - [Dartmouth College Turns 257 — Chartered December 13, 1769, by King George III](https://www.otgdailynews.com/2026/12/dartmouth-college-chartered-december-13-1769.html) | 2026-12-13 | Labels: Black History, Dartmouth College, education, Ivy League
 - [Now You Know Turns 24 — Jeff Anderson's Directing Debut, Released December 13, 2002](https://www.otgdailynews.com/2026/12/now-you-know-december-13-2002-jeff-anderson.html) | 2026-12-13 | Labels: Film, Jeff Anderson, Now You Know, Rashida Jones
 - [A Madea Christmas Turns 13 — Tyler Perry's Holiday Comedy, Released December 13, 2013](https://www.otgdailynews.com/2026/12/a-madea-christmas-december-13-2013-tyler-perry.html) | 2026-12-13 | Labels: A Madea Christmas, Film, Madea, Tyler Perry
@@ -60,11 +64,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Bonnie Lou Died December 8, 2015 — The Country Singer Who Crossed Over to Rock and Roll](https://www.otgdailynews.com/2026/12/bonnie-lou-died-december-8-2015-country-rock-and-roll.html) | 2026-12-08 | Labels: Bonnie Lou, Country Music, Music, Rockabilly
 - [The 9 to 5 Soundtrack Arrived December 8, 1980 — Dolly Parton's Theme Song Rode With It](https://www.otgdailynews.com/2026/12/9-to-5-soundtrack-december-8-1980-dolly-parton.html) | 2026-12-08 | Labels: 20th Century Fox, 9 to 5, Dolly Parton, Soundtrack
 - [Unaccompanied Minors Opened December 8, 2006 — Six Kids, One Snowbound Airport, Christmas Eve](https://www.otgdailynews.com/2026/12/unaccompanied-minors-december-8-2006-lewis-black.html) | 2026-12-08 | Labels: Film, Lewis Black, Paul Feig, Unaccompanied Minors
-- [Happy Birthday Chrisette Michele — The Voice Hip Hop Borrowed First](https://www.otgdailynews.com/2026/12/happy-birthday-chrisette-michele-voice.html) | 2026-12-08
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 10.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 8.
 
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html) | 2026-12-12 | Labels: Graffiti
 - [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
@@ -74,8 +77,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [María Becerra's La Nena de Argentina Turns 4 — Released December 8, 2022](https://www.pariseighty.blog/2026/12/maria-becerra-la-nena-de-argentina-turns-4.html) | 2026-12-08 | Labels: 300 Entertainment, La Nena de Argentina, María Becerra, Reggaeton
 - [Dreamville's Revenge of the Dreamers II Turns 11 — Released December 8, 2015](https://www.pariseighty.blog/2026/12/dreamville-revenge-of-the-dreamers-ii-turns-11.html) | 2026-12-08 | Labels: Ari Lennox, Dreamville, J. Cole, Lute
 - [Clipse's Til the Casket Drops Turns 17 — Released December 8, 2009](https://www.pariseighty.blog/2026/12/clipse-til-the-casket-drops-turns-17.html) | 2026-12-08 | Labels: Clipse, Kanye West, No Malice, Pusha T
-- [Peanut Butter Wolf's Styles, Crews, Flows, Beats Turns 28 — Released December 8, 1998](https://www.pariseighty.blog/2026/12/peanut-butter-wolf-styles-crews-flows-beats-turns-28.html) | 2026-12-08 | Labels: Lootpack, Peanut Butter Wolf, Quasimoto, Stones Throw
-- [No Limit's We Can't Be Stopped Turns 28 — The Compilation That Hit December 8, 1998](https://www.pariseighty.blog/2026/12/no-limit-we-cant-be-stopped-turns-28.html) | 2026-12-08 | Labels: Master P, Mystikal, No Limit Records, Snoop Dogg
 
 ## Supply The Work (House blog)
 
@@ -259,13 +260,12 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 5.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 4.
 
 - [Crisis on Infinite Earths — December 11, 1984, the Day DC Put Its Worlds on the Line](https://comics.theotgnetwork.com/2026/12/crisis-on-infinite-earths-december-11.html) | 2026-12-11 | Labels: Crisis on Infinite Earths, DC, George Pérez, Marv Wolfman
 - [Iron Man — First Appearance December 10, 1962](https://comics.theotgnetwork.com/2026/12/iron-man-first-appearance-december-10.html) | 2026-12-10 | Labels: Iron Man, Jack Kirby, Stan Lee, Tony Stark
 - [Silver Surfer and Galactus — The First Appearance That Opened Marvel's Cosmic Age, December 9, 1965](https://comics.theotgnetwork.com/2026/12/silver-surfer-and-galactus-first.html) | 2026-12-09 | Labels: Fantastic Four, Galactus, Silver Surfer, Stan Lee
 - [Silver Surfer and Galactus — First Appearance December 9, 1965](https://comics.theotgnetwork.com/2026/12/silver-surfer-and-galactus-first_01418903360.html) | 2026-12-09 | Labels: Fantastic Four, Galactus, Silver Surfer, Stan Lee
-- [Secret Wars #1 — Every Hero, One Battleworld](https://comics.theotgnetwork.com/2026/12/secret-wars-1-every-hero-one-battleworld.html) | 2026-12-08 | Labels: Jim Shooter, Marvel, Secret Wars
 
 ## O.T.G Culture (Lane blog)
 
@@ -327,6 +327,11 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Snoop Dogg, Bigg Snoop Dogg Presents... Welcome to tha Chuuch: Da Album: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/snoop-dogg-welcome-to-tha-chuuch-da-album-released-december-13-2005.html) | 2026-12-13 | Labels: Album Anniversary, Doggy Style Records, Hip-Hop, Snoop Dogg, Tha Dogg Pound
+- [Snoop Dogg, Let's Get Blown: Released December 13, 2004](https://music.theotgnetwork.com/2026/12/snoop-dogg-lets-get-blown-released-december-13-2004.html) | 2026-12-13 | Labels: Hip-Hop, Pharrell Williams, Single Anniversary, Snoop Dogg, The Neptunes
+- [Busta Rhymes, Touch It: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/busta-rhymes-touch-it-released-december-13-2005.html) | 2026-12-13 | Labels: Busta Rhymes, Hip-Hop, Single Anniversary, Swizz Beatz
+- [Snoop Dogg and Wiz Khalifa, Mac & Devin Go to High School: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/snoop-dogg-wiz-khalifa-mac-and-devin-go-to-high-school-released-december-13-2011.html) | 2026-12-13 | Labels: Album Anniversary, Hip-Hop, Snoop Dogg, Soundtrack, Wiz Khalifa
+- [T-Pain, I'm 'n Luv (wit a Stripper): Released December 13, 2005](https://music.theotgnetwork.com/2026/12/t-pain-im-n-luv-wit-a-stripper-released-december-13-2005.html) | 2026-12-13 | Labels: I'm 'n Luv (wit a Stripper), Mike Jones, Rappa Ternt Sanga, T-Pain
 - [Prince, Te Amo Corazón: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/prince-te-amo-corazon-released-december-13-2005.html) | 2026-12-13 | Labels: 3121, Prince, Singles, Te Amo Corazón
 - [Jay-Z and Linkin Park, Numb/Encore: Released December 13, 2004](https://music.theotgnetwork.com/2026/12/jay-z-linkin-park-numb-encore-released-december-13-2004.html) | 2026-12-13 | Labels: Collision Course, Jay-Z, Linkin Park, Numb/Encore
 - [Jimi Hendrix, Live at the Isle of Fehmarn: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/jimi-hendrix-live-at-the-isle-of-fehmarn-released-december-13-2005.html) | 2026-12-13 | Labels: Dagger Records, Jimi Hendrix, Live Album, Live at the Isle of Fehmarn
@@ -372,11 +377,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Brenda Lee: Born December 11, 1944](https://music.theotgnetwork.com/2026/12/brenda-lee-born-december-11-1944.html) | 2026-12-11 | Labels: Birthday, Birthdays, Brenda Lee, Decca Records, I'm Sorry
 - [Jack Purvis: Born December 11, 1906](https://music.theotgnetwork.com/2026/12/jack-purvis-born-december-11-1906.html) | 2026-12-11 | Labels: Birthday, Birthdays, Dismal Dan, Jack Purvis, Okeh Records
 - [Fiddlin' John Carson: Died December 11, 1949](https://music.theotgnetwork.com/2026/12/fiddlin-john-carson-died-december-11.html) | 2026-12-11 | Labels: Country music, Fiddlin' John Carson, Okeh Records, Remembering, The Little Old Log Cabin in the Lane
-- [Veda Brown: Born December 11, 1949](https://music.theotgnetwork.com/2026/12/veda-brown-born-december-11-1949.html) | 2026-12-11 | Labels: Birthday, Birthdays, Short Stopping, Stax Records, Veda Brown
-- [Yoko Ono/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/yoko-onoplastic-ono-band-released.html) | 2026-12-11 | Labels: Album Anniversary, Apple Records, Plastic Ono Band, Yoko Ono
-- [John Lennon/Plastic Ono Band: Released December 11, 1970](https://music.theotgnetwork.com/2026/12/john-lennonplastic-ono-band-released.html) | 2026-12-11 | Labels: Album Anniversary, Apple Records, John Lennon, Plastic Ono Band
-- [Health, Conflict DLC: Released December 11, 2025](https://music.theotgnetwork.com/2026/12/health-conflict-dlc-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Conflict DLC, Health, Loma Vista Recordings, Rat Wars
-- [Hi-Tek, Hi-Teknology 3: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/hi-tek-hi-teknology-3-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Babygrande Records, Hi-Tek, Hi-Teknology 3, Talib Kweli
 
 ## O.T.G Shoes (Lane blog)
 

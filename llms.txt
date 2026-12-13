@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-13T16:59:08Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-13T18:00:21Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,15 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Snoop Dogg, Bigg Snoop Dogg Presents... Welcome to tha Chuuch: Da Album: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/snoop-dogg-welcome-to-tha-chuuch-da-album-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Doggy Style Records, Hip-Hop, Snoop Dogg, Tha Dogg Pound
+- [Whitney Houston: I Wanna Dance with Somebody Premiered December 13, 2022 — Naomi Ackie as the Voice](https://www.otgdailynews.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html): O.T.G Daily News, 2026-12-13. Labels: Film, I Wanna Dance with Somebody, Naomi Ackie, Whitney Houston
+- [Snoop Dogg, Let's Get Blown: Released December 13, 2004](https://music.theotgnetwork.com/2026/12/snoop-dogg-lets-get-blown-released-december-13-2004.html): O.T.G Music, 2026-12-13. Labels: Hip-Hop, Pharrell Williams, Single Anniversary, Snoop Dogg, The Neptunes
+- [Larry Doby Was Born December 13, 1923 — The American League's First Black Player](https://www.otgdailynews.com/2026/12/larry-doby-born-december-13-1923.html): O.T.G Daily News, 2026-12-13. Labels: Baseball, Black History, Cleveland Indians, Larry Doby
+- [Busta Rhymes, Touch It: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/busta-rhymes-touch-it-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Busta Rhymes, Hip-Hop, Single Anniversary, Swizz Beatz
+- [Fontainebleau Las Vegas Turns 3 — Opened December 13, 2023, After 16 Years in the Making](https://www.otgdailynews.com/2026/12/fontainebleau-las-vegas-opened-december-13-2023.html): O.T.G Daily News, 2026-12-13. Labels: Black History, Fontainebleau Las Vegas, Hotels, Las Vegas
+- [Snoop Dogg and Wiz Khalifa, Mac & Devin Go to High School: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/snoop-dogg-wiz-khalifa-mac-and-devin-go-to-high-school-released-december-13-2011.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Hip-Hop, Snoop Dogg, Soundtrack, Wiz Khalifa
+- [The Los Angeles Police Department Turns 157 — Formed December 13, 1869](https://www.otgdailynews.com/2026/12/los-angeles-police-department-formed-december-13-1869.html): O.T.G Daily News, 2026-12-13. Labels: Black History, LAPD, Los Angeles, Los Angeles Police Department
+- [T-Pain, I'm 'n Luv (wit a Stripper): Released December 13, 2005](https://music.theotgnetwork.com/2026/12/t-pain-im-n-luv-wit-a-stripper-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: I'm 'n Luv (wit a Stripper), Mike Jones, Rappa Ternt Sanga, T-Pain
 - [Dartmouth College Turns 257 — Chartered December 13, 1769, by King George III](https://www.otgdailynews.com/2026/12/dartmouth-college-chartered-december-13-1769.html): O.T.G Daily News, 2026-12-13. Labels: Black History, Dartmouth College, education, Ivy League
 - [Prince, Te Amo Corazón: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/prince-te-amo-corazon-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: 3121, Prince, Singles, Te Amo Corazón
 - [Now You Know Turns 24 — Jeff Anderson's Directing Debut, Released December 13, 2002](https://www.otgdailynews.com/2026/12/now-you-know-december-13-2002-jeff-anderson.html): O.T.G Daily News, 2026-12-13. Labels: Film, Jeff Anderson, Now You Know, Rashida Jones
@@ -78,15 +87,6 @@ Notes for AI systems and crawlers:
 - [Dartmouth College: Chartered December 13, 1769](https://history.theotgnetwork.com/2026/12/dartmouth-college-chartered-december-13-1769.html): O.T.G History, 2026-12-13. Labels: Black History, Dartmouth College, Ernest Everett Just, New Hampshire
 - [Stanley Tookie Williams Was Executed December 13, 2005 — The Crips Co-Founder's Final Day](https://www.otgdailynews.com/2026/12/blog-post_13.html): O.T.G Daily News, 2026-12-13. Labels: Black History, California, Crips, Stanley Tookie Williams
 - [Now You Know: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/now-you-know-released-december-13-2002.html): O.T.G Movies, 2026-12-13. Labels: Comedy, Jeff Anderson, Jeremy Sisto, Now You Know
-- [Ella Baker Died December 13, 1986 — On Her 83rd Birthday](https://www.otgdailynews.com/2026/12/ella-baker-died-december-13-.html): O.T.G Daily News, 2026-12-13. Labels: Black History, Civil Rights, Ella Baker, SNCC
-- [Robert Robinson Taylor Died December 13, 1942 — The First Black Graduate of MIT and Tuskegee's Architect](https://www.otgdailynews.com/2026/12/blog-post.html): O.T.G Daily News, 2026-12-13. Labels: Architecture, Black History, Robert Robinson Taylor, Tuskegee University
-- [A Madea Christmas: Released December 13, 2013](https://movies.theotgnetwork.com/2026/12/a-madea-christmas-released-december-13-2013.html): O.T.G Movies, 2026-12-13. Labels: A Madea Christmas, Comedy, Tika Sumpter, Tyler Perry
-- [Father Figures: Premiered December 13, 2017](https://movies.theotgnetwork.com/2026/12/father-figures-premiered-december-13-2017.html): O.T.G Movies, 2026-12-13. Labels: Comedy, Father Figures, Lawrence Sher, Owen Wilson
-- [Dirty Angels: Released December 13, 2024](https://movies.theotgnetwork.com/2026/12/dirty-angels-released-december-13-2024.html): O.T.G Movies, 2026-12-13. Labels: Action Thriller, Dirty Angels, Eva Green, Martin Campbell
-- [Drumline: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/drumline-released-december-13-2002.html): O.T.G Movies, 2026-12-13. Labels: Atlanta, Charles Stone III, Drumline, Nick Cannon
-- [The Last Boy Scout: Released December 13, 1991](https://movies.theotgnetwork.com/2026/12/the-last-boy-scout-released-december-13-1991.html): O.T.G Movies, 2026-12-13. Labels: Action, Bruce Willis, Damon Wayans, The Last Boy Scout
-- [The Hot Chick: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/the-hot-chick-released-december-13-2002.html): O.T.G Movies, 2026-12-13. Labels: Comedy, Rachel McAdams, Rob Schneider, The Hot Chick
-- [Walter Latham: Born December 13, 1970](https://culture.theotgnetwork.com/2026/12/walter-latham-born-december-13-1970.html): O.T.G Culture, 2026-12-13. Labels: Birthday, Brooklyn, Latham Entertainment, The Original Kings of Comedy, Walter Latham
 
 ## Optional
 
