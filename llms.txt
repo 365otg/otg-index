@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-13T00:00:18Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-13T00:58:52Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Frog Holsey: Died December 12, 1972](https://sports.theotgnetwork.com/2026/12/frog-holsey-died-december-12-1972.html): O.T.G Sports, 2026-12-13. Labels: Baseball, Frog Holsey, Negro Leagues, Sports History
+- [The O.T.G Network — 24/7 News, Music, Culture, Sports & History](https://www.theotgnetwork.com/2026/12/the-otg-network-247-news-music-culture.html): The O.T.G Network, 2026-12-13
+- [James Bray: Born December 12, 1898](https://sports.theotgnetwork.com/2026/12/james-bray-born-december-12-1898.html): O.T.G Sports, 2026-12-13. Labels: Baseball, James Bray, Negro Leagues, Sports History
+- [Charlie Blackwell: Born December 12, 1894](https://sports.theotgnetwork.com/2026/12/charlie-blackwell-born-december-12-1894.html): O.T.G Sports, 2026-12-13. Labels: Baseball, Charlie Blackwell, Negro Leagues, Sports History
 - [Nip Winters: Died December 12, 1971](https://sports.theotgnetwork.com/2026/12/nip-winters-died-december-12-1971.html): O.T.G Sports, 2026-12-13. Labels: Baseball, Negro Leagues, Nip Winters, Sports History
 - [Joe Gomes: Born December 12, 1908](https://sports.theotgnetwork.com/2026/12/joe-gomes-born-december-12-1908.html): O.T.G Sports, 2026-12-12. Labels: Baseball, Joe Gomes, Negro Leagues, Sports History
 - [Shy Glizzy: Born December 12, 1992](https://music.theotgnetwork.com/2026/12/shy-glizzy-born-december-12-1992.html): O.T.G Music, 2026-12-12. Labels: Birthday, HIP HOP, Hip-Hop
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Janet Jackson, Feedback: Released December 12, 2007](https://music.theotgnetwork.com/2026/12/janet-jackson-feedback-released.html): O.T.G Music, 2026-12-12. Labels: Janet Jackson, Single Anniversary
 - [Etta James, Matriarch of the Blues: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/etta-james-matriarch-of-blues-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Blues, Etta James
 - [Mary J. Blige, Reflections (A Retrospective): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/mary-j-blige-reflections-retrospective.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Greatest Hits, r&b
-- [YoungBoy Never Broke Again, Dirty Iyanna: Released December 12, 2019](https://music.theotgnetwork.com/2026/12/youngboy-never-broke-again-dirty-iyanna.html): O.T.G Music, 2026-12-12. Labels: Michael Jackson
-- [Mystikal, Danger (Been So Long): Released December 12, 2000](https://music.theotgnetwork.com/2026/12/mystikal-danger-been-so-long-released.html): O.T.G Music, 2026-12-12. Labels: Hip-Hop, Mystikal, New Orleans, The Neptunes
-- [Little Simz, No Thank You: Released December 12, 2022](https://music.theotgnetwork.com/2026/12/little-simz-no-thank-you-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary
-- [Happy Birthday Dionne Warwick — The Voice Bacharach Wrote For Turns 86](https://music.theotgnetwork.com/2026/12/happy-birthday-dionne-warwick-voice.html): O.T.G Music, 2026-12-12. Labels: Birthdays
 
 ## Optional
 

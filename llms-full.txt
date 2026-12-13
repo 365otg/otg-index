@@ -1,17 +1,18 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T00:00:18Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T00:58:52Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
 ## The O.T.G Network (House blog)
 
-The network home: the front page, search and the latest stories from every O.T.G Network blog. Home: [https://www.theotgnetwork.com/](https://www.theotgnetwork.com/). [sitemap.xml](https://www.theotgnetwork.com/sitemap.xml) | [atom.xml](https://www.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
+The network home: the front page, search and the latest stories from every O.T.G Network blog. Home: [https://www.theotgnetwork.com/](https://www.theotgnetwork.com/). [sitemap.xml](https://www.theotgnetwork.com/sitemap.xml) | [atom.xml](https://www.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
+- [The O.T.G Network — 24/7 News, Music, Culture, Sports & History](https://www.theotgnetwork.com/2026/12/the-otg-network-247-news-music-culture.html) | 2026-12-13
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 44.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 42.
 
 - [Gabe Amo: Born December 11, 1987](https://www.otgdailynews.com/2026/12/gabe-amo-born-december-11-1987.html) | 2026-12-11 | Labels: Birthday
 - [Car Bomb in Central Kyiv Kills Four, Including Brig. Gen. Serhii Sirchenko — Ukraine Calls It Terrorism](https://www.otgdailynews.com/2026/12/car-bomb-in-central-kyiv-kills-four.html) | 2026-12-11 | Labels: Breaking News, News, Ukraine
@@ -55,12 +56,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Towson University Was Founded December 8, 1866 — Maryland's First School for Teachers](https://www.otgdailynews.com/2026/12/towson-university-founded-december-8-1866.html) | 2026-12-08 | Labels: History, Maryland, Towson University
 - [Conception Abbey Was Founded December 8, 1873 — Swiss Monks on a Missouri Ridge](https://www.otgdailynews.com/2026/12/conception-abbey-founded-december-8-1873.html) | 2026-12-08 | Labels: Conception Abbey, History, Missouri
 - [Jackie Brown Premiered December 8, 1997 — Pam Grier's Comeback in Quentin Tarantino's Crime Classic](https://www.otgdailynews.com/2026/12/jackie-brown-premiered-december-8-1997-pam-grier.html) | 2026-12-08 | Labels: Film, Jackie Brown, Pam Grier, Quentin Tarantino
-- [Sammy Davis Jr. Was Born December 8, 1925 — Harlem's Child Star Who Became Mr. Entertainment](https://www.otgdailynews.com/2026/12/sammy-davis-jr-born-december-8-1925.html) | 2026-12-08 | Labels: Entertainment, Rat Pack, Sammy Davis Jr.
-- [Flip Wilson Was Born December 8, 1933 — The First Black Star of the TV Variety Show](https://www.otgdailynews.com/2026/12/flip-wilson-born-december-8-1933.html) | 2026-12-08 | Labels: Comedy, Flip Wilson, Television
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 32.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 30.
 
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html) | 2026-12-12 | Labels: Graffiti
 - [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
@@ -92,8 +91,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Big Sean and Metro Boomin's Double or Nothing Dropped December 8, 2017](https://www.pariseighty.blog/2026/12/big-sean-metro-boomin-double-or-nothing-december-.html) | 2026-12-08 | Labels: Big Sean, Double or Nothing, Metro Boomin
 - [Pops, We Love You Came Out December 8, 1978 — Four Motown Stars for Berry Gordy Sr.](https://www.pariseighty.blog/2026/12/pops-we-love-you-dec.html) | 2026-12-08 | Labels: Diana Ross, Motown, Pops We Love You
 - [Nephew Tommy's Prank Phone Calls: Volume 2 Dropped December 8, 2012](https://www.pariseighty.blog/2026/12/nephew-tommy-prank-phone-calls-volume-2-december-8-201.html) | 2026-12-08 | Labels: Comedy, Nephew Tommy, Steve Harvey Morning Show
-- [Jerry Butler Was Born December 8, 1939 — The Iceman From Sunflower to Chicago](https://www.pariseighty.blog/2026/12/jerry-butler-born-december.html) | 2026-12-08 | Labels: Jerry Butler, Soul, The Impressions
-- [Juice WRLD Died December 8, 2019 — Seven Years Gone at 21](https://www.pariseighty.blog/2026/12/juice-wrld-died-december-8-2019-seven-years-gone.html) | 2026-12-08 | Labels: chicago, Hip-Hop, Juice WRLD
 
 ## Supply The Work (House blog)
 
@@ -137,8 +134,11 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 41.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 44.
 
+- [Frog Holsey: Died December 12, 1972](https://sports.theotgnetwork.com/2026/12/frog-holsey-died-december-12-1972.html) | 2026-12-13 | Labels: Baseball, Frog Holsey, Negro Leagues, Sports History
+- [James Bray: Born December 12, 1898](https://sports.theotgnetwork.com/2026/12/james-bray-born-december-12-1898.html) | 2026-12-13 | Labels: Baseball, James Bray, Negro Leagues, Sports History
+- [Charlie Blackwell: Born December 12, 1894](https://sports.theotgnetwork.com/2026/12/charlie-blackwell-born-december-12-1894.html) | 2026-12-13 | Labels: Baseball, Charlie Blackwell, Negro Leagues, Sports History
 - [Nip Winters: Died December 12, 1971](https://sports.theotgnetwork.com/2026/12/nip-winters-died-december-12-1971.html) | 2026-12-13 | Labels: Baseball, Negro Leagues, Nip Winters, Sports History
 - [Joe Gomes: Born December 12, 1908](https://sports.theotgnetwork.com/2026/12/joe-gomes-born-december-12-1908.html) | 2026-12-12 | Labels: Baseball, Joe Gomes, Negro Leagues, Sports History
 - [Henry Armstrong: Born December 12, 1912](https://sports.theotgnetwork.com/2026/12/henry-armstrong-born-december-12-1912.html) | 2026-12-12 | Labels: Boxing, Henry Armstrong, Sports History
