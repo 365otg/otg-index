@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T22:07:08Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T23:00:57Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,7 +12,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 45.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 44.
 
 - [Whitney Houston: I Wanna Dance with Somebody Premiered December 13, 2022 — Naomi Ackie as the Voice](https://www.otgdailynews.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html) | 2026-12-13 | Labels: Film, I Wanna Dance with Somebody, Naomi Ackie, Whitney Houston
 - [Larry Doby Was Born December 13, 1923 — The American League's First Black Player](https://www.otgdailynews.com/2026/12/larry-doby-born-december-13-1923.html) | 2026-12-13 | Labels: Baseball, Black History, Cleveland Indians, Larry Doby
@@ -58,12 +58,16 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Stacey Abrams — Born December 9, 1973](https://www.otgdailynews.com/2026/12/stacey-abrams-born-december-9-1973.html) | 2026-12-09 | Labels: Birthday
 - [Bill Gatewood Died December 8, 1962 — The Spitball Ace Who Taught Satchel Paige and Cool Papa Bell](https://www.otgdailynews.com/2026/12/bill-gatewood-died-december-8-1962-spitball-ace.html) | 2026-12-08 | Labels: Baseball, Bill Gatewood, Negro Leagues, St. Louis Stars
 - [Hank Thompson Was Born December 8, 1925 — The Monarchs Star Who Broke Two Color Lines](https://www.otgdailynews.com/2026/12/hank-thompson-born-december-8-1925-monarchs-giants.html) | 2026-12-08 | Labels: Baseball, Hank Thompson, Kansas City Monarchs, New York Giants
-- [John Lennon Was Killed December 8, 1980 — 46 Years After the Night at the Dakota](https://www.otgdailynews.com/2026/12/john-lennon-killed-december-8-1980-dakota.html) | 2026-12-08 | Labels: John Lennon, Music, New York, The Beatles
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 21.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 26.
 
+- [Wait Til You See My Smile Turns 16 — Alicia Keys's Final Single From The Element of Freedom, Released December 13, 2010](https://www.pariseighty.blog/2026/12/wait-til-you-see-my-smile-alicia-keys-december-13-2010.html) | 2026-12-13 | Labels: Alicia Keys, r&b, Singles, Wait Til You See My Smile
+- [Blue Lights in the Basement Turns 49 — Roberta Flack's Sixth Album, Released December 13, 1977](https://www.pariseighty.blog/2026/12/blue-lights-in-the-basement-roberta-flack-december-13-1977.html) | 2026-12-13 | Labels: albums, Blue Lights in the Basement, r&b, Roberta Flack
+- [Etta James Rocks the House Turns 63 — Her First Live Album, Released December 13, 1963](https://www.pariseighty.blog/2026/12/etta-james-rocks-the-house-december-13-1963.html) | 2026-12-13 | Labels: Etta James, Etta James Rocks the House, Live Albums, r&b
+- [Grown Woman Turns 3 — Beyoncé's Long-Waited Bonus Track Finally Hit Streaming December 13, 2023](https://www.pariseighty.blog/2026/12/grown-woman-beyonce-december-13-2023.html) | 2026-12-13 | Labels: Beyoncé, Grown Woman, r&b, Singles
+- [Check on It Turns 21 — Beyoncé's Five-Week No. 1, Released December 13, 2005](https://www.pariseighty.blog/2026/12/check-on-it-beyonce-december-13-2005.html) | 2026-12-13 | Labels: Beyoncé, Check on It, r&b, Singles
 - [Beyoncé Turns 13 — The Surprise Album That Changed the Music Business, Released December 13, 2013](https://www.pariseighty.blog/2026/12/beyonce-surprise-album-december-13-2013.html) | 2026-12-13 | Labels: albums, Beyoncé, r&b, Visual Album
 - [Baby Turns 22 — Fabolous and Mike Shorey's Second Single From Real Talk, Released December 13, 2004](https://www.pariseighty.blog/2026/12/baby-fabolous-december-13-2004.html) | 2026-12-13 | Labels: Baby, Fabolous, Hip-Hop, Singles
 - [Conceited Turns 21 — Remy Ma's Breakout Single, Released December 13, 2005](https://www.pariseighty.blog/2026/12/conceited-remy-ma-december-13-2005.html) | 2026-12-13 | Labels: Conceited, Hip-Hop, Remy Ma, Singles
@@ -134,7 +138,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 42.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 39.
 
 - [Larry Doby: Born December 13, 1923](https://sports.theotgnetwork.com/2026/12/larry-doby-born-december-13-1923.html) | 2026-12-13 | Labels: Baseball, Camden, Cleveland, Larry Doby, Negro Leagues
 - [Alex Newkirk: Born December 12, 1916](https://sports.theotgnetwork.com/2026/12/alex-newkirk-born-december-12-1916.html) | 2026-12-13 | Labels: Alex Newkirk, Baseball, Negro Leagues, Sports History
@@ -175,14 +179,12 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Goldie Cephus — Died December 9, 1983](https://sports.theotgnetwork.com/2026/12/goldie-cephus-died-december-9-1983.html) | 2026-12-10 | Labels: Baseball, Cleveland Tigers, Goldie Cephus, Negro Leagues, Sports History
 - [Charles Dunklin — Died December 9, 1975](https://sports.theotgnetwork.com/2026/12/charles-dunklin-died-december-9-1975.html) | 2026-12-10 | Labels: Baseball, Charles Dunklin, Negro Leagues, Pittsburgh Crawfords, Sports History
 - [LeBron James — The Scoring Record and the Longest Prime in Basketball](https://sports.theotgnetwork.com/2026/12/lebron-james-scoring-record-and-longest.html) | 2026-12-08 | Labels: Kareem Abdul-Jabbar, LeBron James, Los Angeles Lakers, NBA, Sports History
-- [Happy Birthday Ramón Couto — Born December 8, 1906](https://sports.theotgnetwork.com/2026/12/happy-birthday-ramon-couto-born.html) | 2026-12-08 | Labels: Baseball, Cuban Baseball, Negro Leagues, Ramón Couto, Sports History
-- [Remembering Eugene Williams — Died December 8, 2008](https://sports.theotgnetwork.com/2026/12/remembering-eugene-williams-died.html) | 2026-12-08 | Labels: Baseball, Eugene Williams, Memphis Red Sox, Negro Leagues, Sports History
-- [Happy Birthday Orlando Varona — Born December 8, 1925](https://sports.theotgnetwork.com/2026/12/happy-birthday-orlando-varona-born.html) | 2026-12-08 | Labels: Baseball, Memphis Red Sox, Negro Leagues, Orlando Varona, Sports History
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 6.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 7.
 
+- [Rahmi M. Koç Museum: Opened December 13, 1994](https://travel.theotgnetwork.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html) | 2026-12-13 | Labels: Istanbul, Museum, Rahmi M. Koç Museum, Turkey
 - [Fontainebleau Las Vegas: Opened December 13, 2023](https://travel.theotgnetwork.com/2026/12/fontainebleau-las-vegas-opened-december-13-2023.html) | 2026-12-13 | Labels: Fontainebleau Las Vegas, Hotels, Las Vegas, Las Vegas Strip
 - [Pennsylvania: Admitted to the Union December 12, 1787](https://travel.theotgnetwork.com/2026/12/pennsylvania-admitted-to-union-december.html) | 2026-12-13 | Labels: Pennsylvania, Statehood, Travel
 - [New Delhi: Founded December 12, 1911](https://travel.theotgnetwork.com/2026/12/new-delhi-founded-december-12-1911.html) | 2026-12-12 | Labels: India, New Delhi, Travel
@@ -203,6 +205,8 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Bright: Premiered December 13, 2017](https://movies.theotgnetwork.com/2026/12/bright-premiered-december-13-2017.html) | 2026-12-13 | Labels: Bright, David Ayer, Fantasy, Netflix, Will Smith
+- [Collateral Beauty: Premiered December 13, 2016](https://movies.theotgnetwork.com/2026/12/collateral-beauty-premiered-december-13-2016.html) | 2026-12-13 | Labels: Collateral Beauty, David Frankel, Drama, Will Smith
 - [The War You Don't See: Released December 13, 2010](https://movies.theotgnetwork.com/2026/12/the-war-you-dont-see-released-december-13-2010.html) | 2026-12-13 | Labels: Documentary, John Pilger, The War You Don't See, War Film
 - [Whitney Houston: I Wanna Dance with Somebody: Premiered December 13, 2022](https://movies.theotgnetwork.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html) | 2026-12-13 | Labels: Biographical Film, Kasi Lemmons, Naomi Ackie, Whitney Houston, Whitney Houston: I Wanna Dance with Somebody
 - [Now You Know: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/now-you-know-released-december-13-2002.html) | 2026-12-13 | Labels: Comedy, Jeff Anderson, Jeremy Sisto, Now You Know
@@ -251,8 +255,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Mule: Premiered December 10, 2018](https://movies.theotgnetwork.com/2026/12/the-mule-premiered-december-10-2018.html) | 2026-12-11 | Labels: Actor, Clint Eastwood, Film
 - [The Lord of the Rings: The Fellowship of the Ring: Premiered December 10, 2001](https://movies.theotgnetwork.com/2026/12/the-lord-of-rings-fellowship-of-ring.html) | 2026-12-11 | Labels: Film, Peter Jackson, The Lord of the Rings, Viggo Mortensen
 - [The Green Mile: Released December 10, 1999](https://movies.theotgnetwork.com/2026/12/the-green-mile-released-december-10-1999.html) | 2026-12-11 | Labels: Actor, Actress, Film
-- [Bugsy: Premiered December 10, 1991](https://movies.theotgnetwork.com/2026/12/bugsy-premiered-december-10-1991.html) | 2026-12-11 | Labels: Actor, Actress, Film
-- [A Patch of Blue: Released December 10, 1965](https://movies.theotgnetwork.com/2026/12/a-patch-of-blue-released-december-10.html) | 2026-12-10 | Labels: Actor, Actress, Film
 
 ## The Journeyman Guild (Lane blog)
 
@@ -270,7 +272,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 37.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 36.
 
 - [Walter Latham: Born December 13, 1970](https://culture.theotgnetwork.com/2026/12/walter-latham-born-december-13-1970.html) | 2026-12-13 | Labels: Birthday, Brooklyn, Latham Entertainment, The Original Kings of Comedy, Walter Latham
 - [Tim Moore: Died December 13, 1958](https://culture.theotgnetwork.com/2026/12/tim-moore-died-december-13-1958.html) | 2026-12-13 | Labels: Comedy, The Amos 'n' Andy Show, Tim Moore, Vaudeville
@@ -308,7 +310,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Remembering Dimebag Darrell — Died December 8, 2004](https://culture.theotgnetwork.com/2026/12/remembering-dimebag-darrell-died.html) | 2026-12-08 | Labels: Culture, History, Pantera
 - [Happy Birthday Sinéad O'Connor — Born December 8, 1966](https://culture.theotgnetwork.com/2026/12/happy-birthday-sinead-oconnor-born.html) | 2026-12-08 | Labels: Birthday, Culture, History
 - [Happy Birthday Wifredo Lam — Born December 8, 1902](https://culture.theotgnetwork.com/2026/12/happy-birthday-wifredo-lam-born.html) | 2026-12-08 | Labels: Birthday, Black History, Culture, History, Painting
-- [Happy Birthday Cha Cha Hogan — Born December 8, 1920](https://culture.theotgnetwork.com/2026/12/happy-birthday-cha-cha-hogan-born.html) | 2026-12-08 | Labels: Birthday, Black History, Culture, History
 
 ## O.T.G Games (Lane blog)
 
@@ -327,6 +328,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Nancy Wilson: Died December 13, 2018](https://music.theotgnetwork.com/2026/12/nancy-wilson-died-december-13-2018.html) | 2026-12-13 | Labels: Cannonball Adderley, Capitol Records, Jazz, Nancy Wilson
 - [Alicia Keys, Wait Til You See My Smile: Released December 13, 2010](https://music.theotgnetwork.com/2026/12/wait-til-you-see-my-smile-released-december-13-2010.html) | 2026-12-13 | Labels: Alicia Keys, J Records, r&b, The Element of Freedom, Wait Til You See My Smile
 - [Roberta Flack, Blue Lights in the Basement: Released December 13, 1977](https://music.theotgnetwork.com/2026/12/blue-lights-in-the-basement-released-december-13-1977.html) | 2026-12-13 | Labels: Atlantic Records, Blue Lights in the Basement, Donny Hathaway, Roberta Flack, Soul
 - [Etta James, Etta James Rocks the House: Released December 13, 1963](https://music.theotgnetwork.com/2026/12/etta-james-rocks-the-house-released-december-13-1963.html) | 2026-12-13 | Labels: Blues, Etta James, Etta James Rocks the House, Live Album, Nashville
@@ -376,14 +378,12 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Nas & DJ Premier, Light-Years: Released December 12, 2025](https://music.theotgnetwork.com/2026/12/nas-dj-premier-light-years-released.html) | 2026-12-12 | Labels: Album Anniversary, Hip-Hop, Nas
 - [Ghostface Killah, More Fish: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/ghostface-killah-more-fish-released.html) | 2026-12-12 | Labels: Album Anniversary, Def Jam, Ghostface Killah
 - [Chief Keef, Hate Bein' Sober: Released December 12, 2012](https://music.theotgnetwork.com/2026/12/chief-keef-hate-bein-sober-released.html) | 2026-12-12 | Labels: Drill, Single Anniversary
-- [Snoop Dogg, Candy (Drippin' Like Water): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/snoop-dogg-candy-drippin-like-water.html) | 2026-12-12 | Labels: Snoop Dogg
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 2.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
 - [Air Jordan 11 'Space Jam' — Released December 10, 2016](https://shoes.theotgnetwork.com/2026/12/air-jordan-11-space-jam-released.html) | 2026-12-10 | Labels: Air Jordan 11, Basketball Shoes, Nike, Space Jam
-- [Nike Cortez — Nike's First Track Shoe and a Street Staple](https://shoes.theotgnetwork.com/2026/12/nike-cortez-nikes-first-track-shoe-and.html) | 2026-12-08 | Labels: Nike, Nike Cortez, Running Shoes, Sneakers
 
 ## O.T.G Space (Lane blog)
 
