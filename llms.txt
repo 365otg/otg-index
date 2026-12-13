@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-13T20:03:23Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-13T21:08:10Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [God's Son Turns 24 — Nas's Most Personal Album, Released December 13, 2002](https://www.pariseighty.blog/2026/12/gods-son-nas-december-13-2002.html): PARIS EIGHTY, 2026-12-13. Labels: albums, God's Son, Hip-Hop, Nas
+- [Beyoncé, Grown Woman: Released December 13, 2023](https://music.theotgnetwork.com/2026/12/grown-woman-released-december-13-2023.html): O.T.G Music, 2026-12-13. Labels: Beyoncé, Beyoncé (album), Grown Woman, Streaming, Timbaland
+- [Turn Me On Turns 15 — David Guetta and Nicki Minaj's No. 4 Hit, Released December 13, 2011](https://www.pariseighty.blog/2026/12/turn-me-on-david-guetta-nicki-minaj-december-13-2011.html): PARIS EIGHTY, 2026-12-13. Labels: Dance, David Guetta, Nicki Minaj, Turn Me On
+- [Beyoncé, Check on It: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/check-on-it-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Beyoncé, Check on It, Destiny's Child, Slim Thug, Swizz Beatz
+- [Disturbing tha Peace Turns 21 — Ludacris Presents His Label's Compilation, Released December 13, 2005](https://www.pariseighty.blog/2026/12/disturbing-tha-peace-ludacris-december-13-2005.html): PARIS EIGHTY, 2026-12-13. Labels: Compilations, Disturbing tha Peace, Hip-Hop, Ludacris
+- [Beyoncé, Beyoncé: Released December 13, 2013](https://music.theotgnetwork.com/2026/12/beyonce-released-december-13-2013.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Beyoncé, Houston, r&b, Visual Album
+- [Only in California Turns 29 — Mack 10, Ice Cube and Snoop Dogg's West Coast Single, Released December 13, 1997](https://www.pariseighty.blog/2026/12/only-in-california-mack-10-december-.html): PARIS EIGHTY, 2026-12-13. Labels: Hip-Hop, Ice Cube, Mack 10, Only in California
+- [The Woman You Love Turns 15 — Ashanti's Braveheart Single, Released December 13, 2011](https://www.pariseighty.blog/2026/12/blog-post_312.html): PARIS EIGHTY, 2026-12-13. Labels: Ashanti, Busta Rhymes, r&b, The Woman You Love
 - [Remy Ma, Conceited: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/conceited-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Conceited, HIP HOP, Remy Ma, Scott Storch, Single
 - [Missionary Turns 2 — Snoop Dogg and Dr. Dre's Reunion Album, Released December 13, 2024](https://www.pariseighty.blog/2026/12/blog-post_13.html): PARIS EIGHTY, 2026-12-13. Labels: Dr. Dre, Hip-Hop, Missionary, Snoop Dogg
 - [Welcome to tha Chuuch Turns 21 — Snoop Dogg's Compilation, Released December 13, 2005](https://www.pariseighty.blog/2026/12/welcome-to-tha-chuuch-.html): PARIS EIGHTY, 2026-12-13. Labels: Compilations, Hip-Hop, Snoop Dogg, Welcome to tha Chuuch
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Whitney Houston: I Wanna Dance with Somebody Premiered December 13, 2022 — Naomi Ackie as the Voice](https://www.otgdailynews.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html): O.T.G Daily News, 2026-12-13. Labels: Film, I Wanna Dance with Somebody, Naomi Ackie, Whitney Houston
 - [Snoop Dogg, Let's Get Blown: Released December 13, 2004](https://music.theotgnetwork.com/2026/12/snoop-dogg-lets-get-blown-released-december-13-2004.html): O.T.G Music, 2026-12-13. Labels: Hip-Hop, Pharrell Williams, Single Anniversary, Snoop Dogg, The Neptunes
 - [Larry Doby Was Born December 13, 1923 — The American League's First Black Player](https://www.otgdailynews.com/2026/12/larry-doby-born-december-13-1923.html): O.T.G Daily News, 2026-12-13. Labels: Baseball, Black History, Cleveland Indians, Larry Doby
-- [Busta Rhymes, Touch It: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/busta-rhymes-touch-it-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Busta Rhymes, Hip-Hop, Single Anniversary, Swizz Beatz
-- [Fontainebleau Las Vegas Turns 3 — Opened December 13, 2023, After 16 Years in the Making](https://www.otgdailynews.com/2026/12/fontainebleau-las-vegas-opened-december-13-2023.html): O.T.G Daily News, 2026-12-13. Labels: Black History, Fontainebleau Las Vegas, Hotels, Las Vegas
-- [Snoop Dogg and Wiz Khalifa, Mac & Devin Go to High School: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/snoop-dogg-wiz-khalifa-mac-and-devin-go-to-high-school-released-december-13-2011.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Hip-Hop, Snoop Dogg, Soundtrack, Wiz Khalifa
-- [The Los Angeles Police Department Turns 157 — Formed December 13, 1869](https://www.otgdailynews.com/2026/12/los-angeles-police-department-formed-december-13-1869.html): O.T.G Daily News, 2026-12-13. Labels: Black History, LAPD, Los Angeles, Los Angeles Police Department
-- [T-Pain, I'm 'n Luv (wit a Stripper): Released December 13, 2005](https://music.theotgnetwork.com/2026/12/t-pain-im-n-luv-wit-a-stripper-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: I'm 'n Luv (wit a Stripper), Mike Jones, Rappa Ternt Sanga, T-Pain
-- [Dartmouth College Turns 257 — Chartered December 13, 1769, by King George III](https://www.otgdailynews.com/2026/12/dartmouth-college-chartered-december-13-1769.html): O.T.G Daily News, 2026-12-13. Labels: Black History, Dartmouth College, education, Ivy League
-- [Prince, Te Amo Corazón: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/prince-te-amo-corazon-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: 3121, Prince, Singles, Te Amo Corazón
-- [Now You Know Turns 24 — Jeff Anderson's Directing Debut, Released December 13, 2002](https://www.otgdailynews.com/2026/12/now-you-know-december-13-2002-jeff-anderson.html): O.T.G Daily News, 2026-12-13. Labels: Film, Jeff Anderson, Now You Know, Rashida Jones
 
 ## Optional
 
