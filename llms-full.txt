@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T10:06:55Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T11:05:02Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,8 +12,11 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 39.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 41.
 
+- [Maryland Declares a State of Emergency as Cyberattacks Take Unemployment Systems Offline](https://www.otgdailynews.com/2026/12/maryland-state-of-emergency-cyberattacks-unemployment.html) | 2026-12-13 | Labels: Cybersecurity, Maryland, O.T.G Daily News, U.S. News, Unemployment
+- [90 Earthquakes of Magnitude 4.5 or Higher Shook the World in One Week](https://www.otgdailynews.com/2026/12/90-earthquakes-one-week-ring-of-fire.html) | 2026-12-13 | Labels: Earthquakes, O.T.G Daily News, Ring of Fire, USGS, World News
+- [Huge Blasts Level Serbian Explosives Factory, Killing at Least 11 and Injuring More Than 1,770](https://www.otgdailynews.com/2026/12/serbia-baric-explosives-factory-blast.html) | 2026-12-13 | Labels: Breaking News, O.T.G Daily News, Serbia, World News
 - [Gabe Amo: Born December 11, 1987](https://www.otgdailynews.com/2026/12/gabe-amo-born-december-11-1987.html) | 2026-12-11 | Labels: Birthday
 - [Car Bomb in Central Kyiv Kills Four, Including Brig. Gen. Serhii Sirchenko — Ukraine Calls It Terrorism](https://www.otgdailynews.com/2026/12/car-bomb-in-central-kyiv-kills-four.html) | 2026-12-11 | Labels: Breaking News, News, Ukraine
 - [Howard 'Pappy' Mason: Convicted December 11, 1989](https://www.otgdailynews.com/2026/12/howard-pappy-mason-convicted-december.html) | 2026-12-11
@@ -52,11 +55,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Gucci Mane's "The State vs. Radric Davis" Turns 17 — The Courtroom Album That Made a Mixtape Run Bankable](https://www.otgdailynews.com/2026/12/gucci-manes-state-vs-radric-davis-turns.html) | 2026-12-08
 - [You Said a Mouthful Arrived December 8, 1932 — Joe E. Brown and Ginger Rogers in a Pre-Code Mix-Up](https://www.otgdailynews.com/2026/12/you-said-a-mouthful-december-8-1932-joe-e-brown.html) | 2026-12-08 | Labels: Film, Ginger Rogers, Joe E. Brown, You Said a Mouthful
 - [Happy Birthday Nicki Minaj — From Port of Spain to the Top of Rap](https://www.otgdailynews.com/2026/12/happy-birthday-nicki-minaj-from-port-of.html) | 2026-12-08
-- [Just Getting Started Opened December 8, 2017 — Morgan Freeman and Tommy Lee Jones at the Villa Capri](https://www.otgdailynews.com/2026/12/just-getting-started-december-8-2017-morgan-freeman.html) | 2026-12-08 | Labels: Film, Just Getting Started, Morgan Freeman, Tommy Lee Jones
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 28.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 22.
 
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html) | 2026-12-12 | Labels: Graffiti
 - [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
@@ -80,12 +82,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Salt-N-Pepa's Hot, Cool and Vicious Turns 40 — The Debut That Made Female Rap Platinum](https://www.pariseighty.blog/2026/12/salt-n-pepas-hot-cool-vicious-turns-40-december-8-1986.html) | 2026-12-08 | Labels: Cool & Vicious, Hip-Hop, Hot, Salt-N-Pepa
 - [Gucci Mane's The State vs. Radric Davis Turns 17 — The Major-Label Breakthrough](https://www.pariseighty.blog/2026/12/gucci-manes-the-state-vs-radric-davis-turns-17.html) | 2026-12-08 | Labels: Gucci Mane, Hip-Hop, The State vs. Radric Davis, Trap
 - [Nicki Minaj's Pink Friday 2 Turns 3 — The Birthday Album That Debuted at No. 1](https://www.pariseighty.blog/2026/12/nicki-minajs-pink-friday-2-turns-3-december-8-2023.html) | 2026-12-08 | Labels: Hip-Hop, Nicki Minaj, Pink Friday 2
-- [Ludacris's How Low Turns 17 — The Battle of the Sexes Lead Single That Hit No. 6](https://www.pariseighty.blog/2026/12/ludacriss-how-low-turns-17-december-8-2009.html) | 2026-12-08 | Labels: Battle of the Sexes, Hip-Hop, How Low, Ludacris
-- [John Legend's So High Turns 21 — The Final Get Lifted Single, December 8, 2005](https://www.pariseighty.blog/2026/12/john-legends-so-high-turns-21-december-8-2005.html) | 2026-12-08 | Labels: Get Lifted, John Legend, r&b, So High
-- [Eminem's Untouchable Turns 9 — The Political Promo Single That Opened Revival](https://www.pariseighty.blog/2026/12/eminems-untouchable-turns-9-revival-promo-single.html) | 2026-12-08 | Labels: Eminem, Hip-Hop, Revival, Untouchable
-- [LL Cool J's All World 2 Turns 17 — The Def Jam 25 Compilation, December 8, 2009](https://www.pariseighty.blog/2026/12/ll-cool-j-all-world-2-turns-17-december-8-2009.html) | 2026-12-08 | Labels: All World 2, Def Jam, Hip-Hop, LL Cool J
-- [Snoop Dogg's Malice n Wonderland Dropped December 8, 2009 — His Tenth Album](https://www.pariseighty.blog/2026/12/snoop-dogg-malice-n-wonderland-december-8-2009.html) | 2026-12-08 | Labels: Malice n Wonderland, Snoop Dogg, West Coast
-- [Big Sean and Metro Boomin's Double or Nothing Dropped December 8, 2017](https://www.pariseighty.blog/2026/12/big-sean-metro-boomin-double-or-nothing-december-.html) | 2026-12-08 | Labels: Big Sean, Double or Nothing, Metro Boomin
 
 ## Supply The Work (House blog)
 
@@ -111,8 +107,12 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 14.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 18.
 
+- [Stanley Tookie Williams: Died December 13, 2005](https://history.theotgnetwork.com/2026/12/stanley-tookie-williams-died.html) | 2026-12-13 | Labels: Black History, History, Los Angeles, Stanley Tookie Williams
+- [Ella Baker: Died December 13, 1986](https://history.theotgnetwork.com/2026/12/ella-baker-died-december-13-1986.html) | 2026-12-13 | Labels: Black History, Civil Rights, History, SNCC
+- [Ella Baker: Born December 13, 1903](https://history.theotgnetwork.com/2026/12/ella-baker-born-december-13-1903.html) | 2026-12-13 | Labels: Birthday, Black History, Civil Rights, History
+- [Robert Robinson Taylor: Died December 13, 1942](https://history.theotgnetwork.com/2026/12/robert-robinson-taylor-died-december-13.html) | 2026-12-13 | Labels: Architecture, Black History, History, Tuskegee
 - [Lanny Smoot: Born December 13, 1955](https://history.theotgnetwork.com/2026/12/lanny-smoot-born-december-13-1955.html) | 2026-12-13 | Labels: Birthday, Black History, History, Inventors
 - [Emmett Jay Scott: Died December 12, 1957](https://history.theotgnetwork.com/2026/12/emmett-jay-scott-died-december-12-1957.html) | 2026-12-12 | Labels: Black History, History
 - [Colleen J. McElroy: Died December 12, 2023](https://history.theotgnetwork.com/2026/12/colleen-j-mcelroy-died-december-12-2023.html) | 2026-12-12 | Labels: Black History, History, Poetry
