@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-13T23:00:57Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-13T23:59:06Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Rahmi M. Koç Museum Turns 32 — Istanbul's Museum of Transport and Industry, Opened December 13, 1994](https://www.otgdailynews.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html): O.T.G Daily News, 2026-12-13. Labels: Black History, Istanbul, Museums, Rahmi M. Koç Museum
+- [Free Nationals, Free Nationals: Released December 13, 2019](https://music.theotgnetwork.com/2026/12/free-nationals-released-december-13-2019.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Anderson .Paak, Free Nationals, r&b
+- [Bright Premiered December 13, 2017 — Will Smith and Joel Edgerton's Orc Cop Fantasy](https://www.otgdailynews.com/2026/12/bright-premiered-december-13-2017-will-smith.html): O.T.G Daily News, 2026-12-13. Labels: Bright, Film, Joel Edgerton, Will Smith
+- [Best of Decade I: 1995–2005: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/best-of-decade-i-1995-2005-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Hip-Hop, Mos Def, Rawkus Records
+- [Collateral Beauty Premiered December 13, 2016 — Will Smith's Drama of Loss, Love, Time and Death](https://www.otgdailynews.com/2026/12/collateral-beauty-premiered-december-13-2016-will-smith.html): O.T.G Daily News, 2026-12-13. Labels: Collateral Beauty, drama, Film, Will Smith
+- [YoungBloodZ, Ev'rybody Know Me: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/youngbloodz-evrybody-know-me-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Atlanta, Hip-Hop, YoungBloodZ
+- [The War You Don't See Turns 16 — John Pilger's Documentary on War Reporting, Released December 13, 2010](https://www.otgdailynews.com/2026/12/the-war-you-dont-see-december-13-2010-john-pilger.html): O.T.G Daily News, 2026-12-13. Labels: Documentaries, Film, John Pilger, The War You Don't See
 - [Wait Til You See My Smile Turns 16 — Alicia Keys's Final Single From The Element of Freedom, Released December 13, 2010](https://www.pariseighty.blog/2026/12/wait-til-you-see-my-smile-alicia-keys-december-13-2010.html): PARIS EIGHTY, 2026-12-13. Labels: Alicia Keys, r&b, Singles, Wait Til You See My Smile
 - [Nancy Wilson: Died December 13, 2018](https://music.theotgnetwork.com/2026/12/nancy-wilson-died-december-13-2018.html): O.T.G Music, 2026-12-13. Labels: Cannonball Adderley, Capitol Records, Jazz, Nancy Wilson
 - [Blue Lights in the Basement Turns 49 — Roberta Flack's Sixth Album, Released December 13, 1977](https://www.pariseighty.blog/2026/12/blue-lights-in-the-basement-roberta-flack-december-13-1977.html): PARIS EIGHTY, 2026-12-13. Labels: albums, Blue Lights in the Basement, r&b, Roberta Flack
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [Beyoncé, Check on It: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/check-on-it-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Beyoncé, Check on It, Destiny's Child, Slim Thug, Swizz Beatz
 - [Disturbing tha Peace Turns 21 — Ludacris Presents His Label's Compilation, Released December 13, 2005](https://www.pariseighty.blog/2026/12/disturbing-tha-peace-ludacris-december-13-2005.html): PARIS EIGHTY, 2026-12-13. Labels: Compilations, Disturbing tha Peace, Hip-Hop, Ludacris
 - [Beyoncé, Beyoncé: Released December 13, 2013](https://music.theotgnetwork.com/2026/12/beyonce-released-december-13-2013.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Beyoncé, Houston, r&b, Visual Album
-- [Only in California Turns 29 — Mack 10, Ice Cube and Snoop Dogg's West Coast Single, Released December 13, 1997](https://www.pariseighty.blog/2026/12/only-in-california-mack-10-december-.html): PARIS EIGHTY, 2026-12-13. Labels: Hip-Hop, Ice Cube, Mack 10, Only in California
-- [The Woman You Love Turns 15 — Ashanti's Braveheart Single, Released December 13, 2011](https://www.pariseighty.blog/2026/12/blog-post_312.html): PARIS EIGHTY, 2026-12-13. Labels: Ashanti, Busta Rhymes, r&b, The Woman You Love
-- [Remy Ma, Conceited: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/conceited-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Conceited, HIP HOP, Remy Ma, Scott Storch, Single
-- [Missionary Turns 2 — Snoop Dogg and Dr. Dre's Reunion Album, Released December 13, 2024](https://www.pariseighty.blog/2026/12/blog-post_13.html): PARIS EIGHTY, 2026-12-13. Labels: Dr. Dre, Hip-Hop, Missionary, Snoop Dogg
-- [Welcome to tha Chuuch Turns 21 — Snoop Dogg's Compilation, Released December 13, 2005](https://www.pariseighty.blog/2026/12/welcome-to-tha-chuuch-.html): PARIS EIGHTY, 2026-12-13. Labels: Compilations, Hip-Hop, Snoop Dogg, Welcome to tha Chuuch
-- [Gucci Mane and V-Nasty, BAYTL: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/baytl-released-december-13-2011.html): O.T.G Music, 2026-12-13. Labels: 1017 Brick Squad, Album Anniversary, BAYTL, Gucci Mane, V-Nasty
-- [Let's Get Blown Turns 22 — Snoop Dogg and Pharrell's R&G Single, Released December 13, 2004](https://www.pariseighty.blog/2026/12/blog-post.html): PARIS EIGHTY, 2026-12-13. Labels: Hip-Hop, Let's Get Blown, Pharrell, Snoop Dogg
 
 ## Optional
 

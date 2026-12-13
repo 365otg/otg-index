@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T23:00:57Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T23:59:06Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,8 +12,12 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 44.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 48.
 
+- [Rahmi M. Koç Museum Turns 32 — Istanbul's Museum of Transport and Industry, Opened December 13, 1994](https://www.otgdailynews.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html) | 2026-12-13 | Labels: Black History, Istanbul, Museums, Rahmi M. Koç Museum
+- [Bright Premiered December 13, 2017 — Will Smith and Joel Edgerton's Orc Cop Fantasy](https://www.otgdailynews.com/2026/12/bright-premiered-december-13-2017-will-smith.html) | 2026-12-13 | Labels: Bright, Film, Joel Edgerton, Will Smith
+- [Collateral Beauty Premiered December 13, 2016 — Will Smith's Drama of Loss, Love, Time and Death](https://www.otgdailynews.com/2026/12/collateral-beauty-premiered-december-13-2016-will-smith.html) | 2026-12-13 | Labels: Collateral Beauty, drama, Film, Will Smith
+- [The War You Don't See Turns 16 — John Pilger's Documentary on War Reporting, Released December 13, 2010](https://www.otgdailynews.com/2026/12/the-war-you-dont-see-december-13-2010-john-pilger.html) | 2026-12-13 | Labels: Documentaries, Film, John Pilger, The War You Don't See
 - [Whitney Houston: I Wanna Dance with Somebody Premiered December 13, 2022 — Naomi Ackie as the Voice](https://www.otgdailynews.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html) | 2026-12-13 | Labels: Film, I Wanna Dance with Somebody, Naomi Ackie, Whitney Houston
 - [Larry Doby Was Born December 13, 1923 — The American League's First Black Player](https://www.otgdailynews.com/2026/12/larry-doby-born-december-13-1923.html) | 2026-12-13 | Labels: Baseball, Black History, Cleveland Indians, Larry Doby
 - [Fontainebleau Las Vegas Turns 3 — Opened December 13, 2023, After 16 Years in the Making](https://www.otgdailynews.com/2026/12/fontainebleau-las-vegas-opened-december-13-2023.html) | 2026-12-13 | Labels: Black History, Fontainebleau Las Vegas, Hotels, Las Vegas
@@ -272,7 +276,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 36.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 32.
 
 - [Walter Latham: Born December 13, 1970](https://culture.theotgnetwork.com/2026/12/walter-latham-born-december-13-1970.html) | 2026-12-13 | Labels: Birthday, Brooklyn, Latham Entertainment, The Original Kings of Comedy, Walter Latham
 - [Tim Moore: Died December 13, 1958](https://culture.theotgnetwork.com/2026/12/tim-moore-died-december-13-1958.html) | 2026-12-13 | Labels: Comedy, The Amos 'n' Andy Show, Tim Moore, Vaudeville
@@ -306,10 +310,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Kountry Wayne — Born December 9, 1987](https://culture.theotgnetwork.com/2026/12/kountry-wayne-born-december-9-1987.html) | 2026-12-09 | Labels: Birthday, Black History, Culture, History
 - [Redd Foxx — Born December 9, 1922](https://culture.theotgnetwork.com/2026/12/redd-foxx-born-december-9-1922.html) | 2026-12-09 | Labels: Birthday, Black History, Culture, History
 - [Happy Birthday Teri Hatcher — Born December 8, 1964](https://culture.theotgnetwork.com/2026/12/happy-birthday-teri-hatcher-born.html) | 2026-12-08 | Labels: Birthday, Culture, History
-- [Happy Birthday Jim Morrison — Born December 8, 1943](https://culture.theotgnetwork.com/2026/12/happy-birthday-jim-morrison-born.html) | 2026-12-08 | Labels: Birthday, Culture, History
-- [Remembering Dimebag Darrell — Died December 8, 2004](https://culture.theotgnetwork.com/2026/12/remembering-dimebag-darrell-died.html) | 2026-12-08 | Labels: Culture, History, Pantera
-- [Happy Birthday Sinéad O'Connor — Born December 8, 1966](https://culture.theotgnetwork.com/2026/12/happy-birthday-sinead-oconnor-born.html) | 2026-12-08 | Labels: Birthday, Culture, History
-- [Happy Birthday Wifredo Lam — Born December 8, 1902](https://culture.theotgnetwork.com/2026/12/happy-birthday-wifredo-lam-born.html) | 2026-12-08 | Labels: Birthday, Black History, Culture, History, Painting
 
 ## O.T.G Games (Lane blog)
 
@@ -328,6 +328,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Free Nationals, Free Nationals: Released December 13, 2019](https://music.theotgnetwork.com/2026/12/free-nationals-released-december-13-2019.html) | 2026-12-13 | Labels: Album Anniversary, Anderson .Paak, Free Nationals, r&b
+- [Best of Decade I: 1995–2005: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/best-of-decade-i-1995-2005-released-december-13-2005.html) | 2026-12-13 | Labels: Album Anniversary, Hip-Hop, Mos Def, Rawkus Records
+- [YoungBloodZ, Ev'rybody Know Me: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/youngbloodz-evrybody-know-me-released-december-13-2005.html) | 2026-12-13 | Labels: Album Anniversary, Atlanta, Hip-Hop, YoungBloodZ
 - [Nancy Wilson: Died December 13, 2018](https://music.theotgnetwork.com/2026/12/nancy-wilson-died-december-13-2018.html) | 2026-12-13 | Labels: Cannonball Adderley, Capitol Records, Jazz, Nancy Wilson
 - [Alicia Keys, Wait Til You See My Smile: Released December 13, 2010](https://music.theotgnetwork.com/2026/12/wait-til-you-see-my-smile-released-december-13-2010.html) | 2026-12-13 | Labels: Alicia Keys, J Records, r&b, The Element of Freedom, Wait Til You See My Smile
 - [Roberta Flack, Blue Lights in the Basement: Released December 13, 1977](https://music.theotgnetwork.com/2026/12/blue-lights-in-the-basement-released-december-13-1977.html) | 2026-12-13 | Labels: Atlantic Records, Blue Lights in the Basement, Donny Hathaway, Roberta Flack, Soul
@@ -375,9 +378,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Jeezy, It's tha World: Released December 12, 2012](https://music.theotgnetwork.com/2026/12/jeezy-its-tha-world-released-december.html) | 2026-12-12
 - [Jeezy, Thug Motivation 102: The Inspiration: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/jeezy-thug-motivation-102-inspiration.html) | 2026-12-12 | Labels: Album Anniversary, Def Jam, Hip-Hop
 - [T.I., Top Back: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/ti-top-back-released-december-12-2006.html) | 2026-12-12
-- [Nas & DJ Premier, Light-Years: Released December 12, 2025](https://music.theotgnetwork.com/2026/12/nas-dj-premier-light-years-released.html) | 2026-12-12 | Labels: Album Anniversary, Hip-Hop, Nas
-- [Ghostface Killah, More Fish: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/ghostface-killah-more-fish-released.html) | 2026-12-12 | Labels: Album Anniversary, Def Jam, Ghostface Killah
-- [Chief Keef, Hate Bein' Sober: Released December 12, 2012](https://music.theotgnetwork.com/2026/12/chief-keef-hate-bein-sober-released.html) | 2026-12-12 | Labels: Drill, Single Anniversary
 
 ## O.T.G Shoes (Lane blog)
 
