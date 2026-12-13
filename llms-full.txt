@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T11:58:14Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T13:04:57Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,7 +12,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 40.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 39.
 
 - [Maryland Declares a State of Emergency as Cyberattacks Take Unemployment Systems Offline](https://www.otgdailynews.com/2026/12/maryland-state-of-emergency-cyberattacks-unemployment.html) | 2026-12-13 | Labels: Cybersecurity, Maryland, O.T.G Daily News, U.S. News, Unemployment
 - [90 Earthquakes of Magnitude 4.5 or Higher Shook the World in One Week](https://www.otgdailynews.com/2026/12/90-earthquakes-one-week-ring-of-fire.html) | 2026-12-13 | Labels: Earthquakes, O.T.G Daily News, Ring of Fire, USGS, World News
@@ -53,11 +53,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Happy Birthday Jerry Butler — The Iceman of Chicago Soul](https://www.otgdailynews.com/2026/12/happy-birthday-jerry-butler-iceman-of.html) | 2026-12-08
 - [Keep Punching Premiered December 8, 1939 — Henry Armstrong and an All-Black Cast at the Apollo](https://www.otgdailynews.com/2026/12/keep-punching-premiered-december-8-1939-henry-armstrong.html) | 2026-12-08 | Labels: Apollo Theater, Film, Henry Armstrong, Keep Punching
 - [Gucci Mane's "The State vs. Radric Davis" Turns 17 — The Courtroom Album That Made a Mixtape Run Bankable](https://www.otgdailynews.com/2026/12/gucci-manes-state-vs-radric-davis-turns.html) | 2026-12-08
-- [You Said a Mouthful Arrived December 8, 1932 — Joe E. Brown and Ginger Rogers in a Pre-Code Mix-Up](https://www.otgdailynews.com/2026/12/you-said-a-mouthful-december-8-1932-joe-e-brown.html) | 2026-12-08 | Labels: Film, Ginger Rogers, Joe E. Brown, You Said a Mouthful
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 21.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 19.
 
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html) | 2026-12-12 | Labels: Graffiti
 - [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
@@ -78,8 +77,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Marvin Gaye's Trouble Man Turns 54 — The Soundtrack That Scored the Film](https://www.pariseighty.blog/2026/12/marvin-gayes-trouble-man-turns-54-december-8-1972.html) | 2026-12-08 | Labels: Marvin Gaye, Soul, Soundtrack, Trouble Man
 - [Tee Grizzley and Lil Durk's Bloodas Turns 9 — The Joint Mixtape, December 8, 2017](https://www.pariseighty.blog/2026/12/tee-grizzley-lil-durk-bloodas-turns-9-december-8-2017.html) | 2026-12-08 | Labels: Bloodas, Hip-Hop, Lil Durk, Tee Grizzley
 - [Juicy J's Rubba Band Business Turns 9 — The Fourth Album, December 8, 2017](https://www.pariseighty.blog/2026/12/juicy-js-rubba-band-business-turns-9-december-8-2017.html) | 2026-12-08 | Labels: Hip-Hop, Juicy J, Rubba Band Business
-- [Salt-N-Pepa's Hot, Cool and Vicious Turns 40 — The Debut That Made Female Rap Platinum](https://www.pariseighty.blog/2026/12/salt-n-pepas-hot-cool-vicious-turns-40-december-8-1986.html) | 2026-12-08 | Labels: Cool & Vicious, Hip-Hop, Hot, Salt-N-Pepa
-- [Gucci Mane's The State vs. Radric Davis Turns 17 — The Major-Label Breakthrough](https://www.pariseighty.blog/2026/12/gucci-manes-the-state-vs-radric-davis-turns-17.html) | 2026-12-08 | Labels: Gucci Mane, Hip-Hop, The State vs. Radric Davis, Trap
 
 ## Supply The Work (House blog)
 
@@ -203,6 +200,8 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [The Last Boy Scout: Released December 13, 1991](https://movies.theotgnetwork.com/2026/12/the-last-boy-scout-released-december-13-1991.html) | 2026-12-13 | Labels: Action, Bruce Willis, Damon Wayans, The Last Boy Scout
+- [The Hot Chick: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/the-hot-chick-released-december-13-2002.html) | 2026-12-13 | Labels: Comedy, Rachel McAdams, Rob Schneider, The Hot Chick
 - [White Cargo: Released December 12, 1942](https://movies.theotgnetwork.com/2026/12/white-cargo-released-december-12-1942.html) | 2026-12-13 | Labels: Comedy, Drama, Film, Hedy Lamarr
 - [The Cardinal: Premiered December 12, 1963](https://movies.theotgnetwork.com/2026/12/the-cardinal-premiered-december-12-1963.html) | 2026-12-13 | Labels: Columbia Pictures, Comedy, Drama, Film
 - [Doctor Dolittle: Premiered December 12, 1967](https://movies.theotgnetwork.com/2026/12/doctor-dolittle-premiered-december-12.html) | 2026-12-13 | Labels: Comedy, Film, Musical, Rex Harrison
@@ -251,8 +250,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Sonic the Hedgehog 3 — Premiered December 10, 2024](https://movies.theotgnetwork.com/2026/12/sonic-hedgehog-3-premiered-december-10.html) | 2026-12-10 | Labels: Actor, Animation, Film, Movie Anniversary
 - [Merv — Released December 10, 2025](https://movies.theotgnetwork.com/2026/12/merv-released-december-10-2025.html) | 2026-12-10 | Labels: Actor, Actress, Comedy, Film, Prime Video
 - [The Toy — Released December 10, 1982](https://movies.theotgnetwork.com/2026/12/the-toy-released-december-10-1982.html) | 2026-12-10 | Labels: Actor, Columbia Pictures, Comedy, Film, Movie Anniversary
-- [Words and Music — Released December 9, 1948](https://movies.theotgnetwork.com/2026/12/words-and-music-released-december-9-1948.html) | 2026-12-10 | Labels: Actor, Actress, Film, Movie Anniversary
-- [Holiday Heart — Aired December 10, 2000](https://movies.theotgnetwork.com/2026/12/holiday-heart-aired-december-10-2000.html) | 2026-12-10 | Labels: Actor, Actress, Film
 
 ## The Journeyman Guild (Lane blog)
 
@@ -272,8 +269,11 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 34.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
+- [Walter Latham: Born December 13, 1970](https://culture.theotgnetwork.com/2026/12/walter-latham-born-december-13-1970.html) | 2026-12-13 | Labels: Birthday, Brooklyn, Latham Entertainment, The Original Kings of Comedy, Walter Latham
+- [Tim Moore: Died December 13, 1958](https://culture.theotgnetwork.com/2026/12/tim-moore-died-december-13-1958.html) | 2026-12-13 | Labels: Comedy, The Amos 'n' Andy Show, Tim Moore, Vaudeville
+- [Jamie Foxx: Born December 13, 1967](https://culture.theotgnetwork.com/2026/12/jamie-foxx-born-1967.html) | 2026-12-13 | Labels: Birthday, In Living Color, Jamie Foxx, Ray, Terrell
 - [Pigmeat Markham: Died December 13, 1981](https://culture.theotgnetwork.com/2026/12/pigmeat-markham-died-1981.html) | 2026-12-13 | Labels: Comedy, Here Comes the Judge, Pigmeat Markham, The Bronx, Vaudeville
 - [Bob Barker: Born December 12, 1923](https://culture.theotgnetwork.com/2026/12/bob-barker-born-december-12-1923.html) | 2026-12-13 | Labels: Birthday, Culture, History, Media History
 - [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html) | 2026-12-12 | Labels: Culture, History, Media History, Newspapers
