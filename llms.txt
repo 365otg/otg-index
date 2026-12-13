@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-13T00:58:52Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-13T02:02:32Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Frank Sinatra: Born December 12, 1915](https://music.theotgnetwork.com/2026/12/frank-sinatra-born-december-12-1915.html): O.T.G Music, 2026-12-13. Labels: Birthday, Birthdays
+- [Bob Barker: Born December 12, 1923](https://culture.theotgnetwork.com/2026/12/bob-barker-born-december-12-1923.html): O.T.G Culture, 2026-12-13. Labels: Birthday, Culture, History, Media History
+- [Infernal Affairs: Released December 12, 2002](https://movies.theotgnetwork.com/2026/12/infernal-affairs-released-december-12.html): O.T.G Movies, 2026-12-13. Labels: Comedy, Crime, Film, Hong Kong
+- [Alex Newkirk: Born December 12, 1916](https://sports.theotgnetwork.com/2026/12/alex-newkirk-born-december-12-1916.html): O.T.G Sports, 2026-12-13. Labels: Alex Newkirk, Baseball, Negro Leagues, Sports History
+- [Booker McDaniel: Died December 12, 1974](https://sports.theotgnetwork.com/2026/12/booker-mcdaniel-died-december-12-1974.html): O.T.G Sports, 2026-12-13. Labels: Kansas City Monarchs, Negro Leagues, Sports History
 - [Frog Holsey: Died December 12, 1972](https://sports.theotgnetwork.com/2026/12/frog-holsey-died-december-12-1972.html): O.T.G Sports, 2026-12-13. Labels: Baseball, Frog Holsey, Negro Leagues, Sports History
 - [The O.T.G Network — 24/7 News, Music, Culture, Sports & History](https://www.theotgnetwork.com/2026/12/the-otg-network-247-news-music-culture.html): The O.T.G Network, 2026-12-13
 - [James Bray: Born December 12, 1898](https://sports.theotgnetwork.com/2026/12/james-bray-born-december-12-1898.html): O.T.G Sports, 2026-12-13. Labels: Baseball, James Bray, Negro Leagues, Sports History
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Daughters of Union Veterans of the Civil War: Incorporated December 12, 1885](https://history.theotgnetwork.com/2026/12/daughters-of-union-veterans-of-civil.html): O.T.G History, 2026-12-12. Labels: History
 - [Joe Louis Arena: Opened December 12, 1979](https://sports.theotgnetwork.com/2026/12/joe-louis-arena-opened-december-12-1979.html): O.T.G Sports, 2026-12-12. Labels: Detroit Red Wings, Joe Louis Arena, NHL, Sports History
 - [Prêt-à-Porter: Premiered December 12, 1994](https://movies.theotgnetwork.com/2026/12/pret-porter-premiered-december-12-1994.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Fashion, Film, Robert Altman
-- [Stuck on You: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/stuck-on-you-released-december-12-2003.html): O.T.G Movies, 2026-12-12. Labels: Comedy, Film, Matt Damon
-- [Fantasia Barrino, Fantasia: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/fantasia-barrino-fantasia-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, r&b
-- [Janet Jackson, Feedback: Released December 12, 2007](https://music.theotgnetwork.com/2026/12/janet-jackson-feedback-released.html): O.T.G Music, 2026-12-12. Labels: Janet Jackson, Single Anniversary
-- [Etta James, Matriarch of the Blues: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/etta-james-matriarch-of-blues-released.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Blues, Etta James
-- [Mary J. Blige, Reflections (A Retrospective): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/mary-j-blige-reflections-retrospective.html): O.T.G Music, 2026-12-12. Labels: Album Anniversary, Greatest Hits, r&b
 
 ## Optional
 

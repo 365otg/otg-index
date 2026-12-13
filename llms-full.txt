@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T00:58:52Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T02:02:32Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,7 +12,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 42.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 40.
 
 - [Gabe Amo: Born December 11, 1987](https://www.otgdailynews.com/2026/12/gabe-amo-born-december-11-1987.html) | 2026-12-11 | Labels: Birthday
 - [Car Bomb in Central Kyiv Kills Four, Including Brig. Gen. Serhii Sirchenko — Ukraine Calls It Terrorism](https://www.otgdailynews.com/2026/12/car-bomb-in-central-kyiv-kills-four.html) | 2026-12-11 | Labels: Breaking News, News, Ukraine
@@ -54,12 +54,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Happy Birthday Nicki Minaj — From Port of Spain to the Top of Rap](https://www.otgdailynews.com/2026/12/happy-birthday-nicki-minaj-from-port-of.html) | 2026-12-08
 - [Just Getting Started Opened December 8, 2017 — Morgan Freeman and Tommy Lee Jones at the Villa Capri](https://www.otgdailynews.com/2026/12/just-getting-started-december-8-2017-morgan-freeman.html) | 2026-12-08 | Labels: Film, Just Getting Started, Morgan Freeman, Tommy Lee Jones
 - [Towson University Was Founded December 8, 1866 — Maryland's First School for Teachers](https://www.otgdailynews.com/2026/12/towson-university-founded-december-8-1866.html) | 2026-12-08 | Labels: History, Maryland, Towson University
-- [Conception Abbey Was Founded December 8, 1873 — Swiss Monks on a Missouri Ridge](https://www.otgdailynews.com/2026/12/conception-abbey-founded-december-8-1873.html) | 2026-12-08 | Labels: Conception Abbey, History, Missouri
-- [Jackie Brown Premiered December 8, 1997 — Pam Grier's Comeback in Quentin Tarantino's Crime Classic](https://www.otgdailynews.com/2026/12/jackie-brown-premiered-december-8-1997-pam-grier.html) | 2026-12-08 | Labels: Film, Jackie Brown, Pam Grier, Quentin Tarantino
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 30.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 29.
 
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html) | 2026-12-12 | Labels: Graffiti
 - [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
@@ -90,7 +88,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Snoop Dogg's Malice n Wonderland Dropped December 8, 2009 — His Tenth Album](https://www.pariseighty.blog/2026/12/snoop-dogg-malice-n-wonderland-december-8-2009.html) | 2026-12-08 | Labels: Malice n Wonderland, Snoop Dogg, West Coast
 - [Big Sean and Metro Boomin's Double or Nothing Dropped December 8, 2017](https://www.pariseighty.blog/2026/12/big-sean-metro-boomin-double-or-nothing-december-.html) | 2026-12-08 | Labels: Big Sean, Double or Nothing, Metro Boomin
 - [Pops, We Love You Came Out December 8, 1978 — Four Motown Stars for Berry Gordy Sr.](https://www.pariseighty.blog/2026/12/pops-we-love-you-dec.html) | 2026-12-08 | Labels: Diana Ross, Motown, Pops We Love You
-- [Nephew Tommy's Prank Phone Calls: Volume 2 Dropped December 8, 2012](https://www.pariseighty.blog/2026/12/nephew-tommy-prank-phone-calls-volume-2-december-8-201.html) | 2026-12-08 | Labels: Comedy, Nephew Tommy, Steve Harvey Morning Show
 
 ## Supply The Work (House blog)
 
@@ -134,8 +131,10 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 44.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 46.
 
+- [Alex Newkirk: Born December 12, 1916](https://sports.theotgnetwork.com/2026/12/alex-newkirk-born-december-12-1916.html) | 2026-12-13 | Labels: Alex Newkirk, Baseball, Negro Leagues, Sports History
+- [Booker McDaniel: Died December 12, 1974](https://sports.theotgnetwork.com/2026/12/booker-mcdaniel-died-december-12-1974.html) | 2026-12-13 | Labels: Kansas City Monarchs, Negro Leagues, Sports History
 - [Frog Holsey: Died December 12, 1972](https://sports.theotgnetwork.com/2026/12/frog-holsey-died-december-12-1972.html) | 2026-12-13 | Labels: Baseball, Frog Holsey, Negro Leagues, Sports History
 - [James Bray: Born December 12, 1898](https://sports.theotgnetwork.com/2026/12/james-bray-born-december-12-1898.html) | 2026-12-13 | Labels: Baseball, James Bray, Negro Leagues, Sports History
 - [Charlie Blackwell: Born December 12, 1894](https://sports.theotgnetwork.com/2026/12/charlie-blackwell-born-december-12-1894.html) | 2026-12-13 | Labels: Baseball, Charlie Blackwell, Negro Leagues, Sports History
@@ -205,6 +204,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Infernal Affairs: Released December 12, 2002](https://movies.theotgnetwork.com/2026/12/infernal-affairs-released-december-12.html) | 2026-12-13 | Labels: Comedy, Crime, Film, Hong Kong
 - [Prêt-à-Porter: Premiered December 12, 1994](https://movies.theotgnetwork.com/2026/12/pret-porter-premiered-december-12-1994.html) | 2026-12-12 | Labels: Comedy, Fashion, Film, Robert Altman
 - [Stuck on You: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/stuck-on-you-released-december-12-2003.html) | 2026-12-12 | Labels: Comedy, Film, Matt Damon
 - [Freud: The Secret Passion: Released December 12, 1962](https://movies.theotgnetwork.com/2026/12/freud-secret-passion-released-december.html) | 2026-12-12 | Labels: Biography, Drama, Film
@@ -254,7 +254,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [National Champions — Released December 10, 2021](https://movies.theotgnetwork.com/2026/12/national-champions-released-december-10.html) | 2026-12-10 | Labels: Actor, Actress, Film
 - [Deuce Bigalow: Male Gigolo — Released December 10, 1999](https://movies.theotgnetwork.com/2026/12/deuce-bigalow-male-gigolo-released.html) | 2026-12-10 | Labels: Actor, Actress, Comedy, Film
 - ["Scarface" Turns 43 — The Remake That Outgrew Its First Reviews](https://movies.theotgnetwork.com/2026/12/scarface-turns-43-remake-that-outgrew.html) | 2026-12-09 | Labels: Actor, Actress, Al Pacino, Film, Movie Anniversary
-- [Alice in Wonderland — First Broadcast December 9, 1985](https://movies.theotgnetwork.com/2026/12/alice-in-wonderland-first-broadcast.html) | 2026-12-09 | Labels: Actor, Actress, Columbia Pictures, Film
 
 ## The Journeyman Guild (Lane blog)
 
@@ -274,8 +273,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 32.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 33.
 
+- [Bob Barker: Born December 12, 1923](https://culture.theotgnetwork.com/2026/12/bob-barker-born-december-12-1923.html) | 2026-12-13 | Labels: Birthday, Culture, History, Media History
 - [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html) | 2026-12-12 | Labels: Culture, History, Media History, Newspapers
 - [Hailee Steinfeld: Born December 11, 1996](https://culture.theotgnetwork.com/2026/12/hailee-steinfeld-born-december-11-1996.html) | 2026-12-11 | Labels: Birthday, Culture, History
 - [Roy Wood Jr.: Born December 11, 1978](https://culture.theotgnetwork.com/2026/12/roy-wood-jr-born-december-11-1978.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
@@ -327,6 +327,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Frank Sinatra: Born December 12, 1915](https://music.theotgnetwork.com/2026/12/frank-sinatra-born-december-12-1915.html) | 2026-12-13 | Labels: Birthday, Birthdays
 - [Shy Glizzy: Born December 12, 1992](https://music.theotgnetwork.com/2026/12/shy-glizzy-born-december-12-1992.html) | 2026-12-12 | Labels: Birthday, HIP HOP, Hip-Hop
 - [Deke Sharon: Born December 12, 1967](https://music.theotgnetwork.com/2026/12/deke-sharon-born-december-12-1967.html) | 2026-12-12 | Labels: Birthday, Birthdays
 - [Connie Francis: Born December 12, 1937](https://music.theotgnetwork.com/2026/12/connie-francis-born-december-12-1937.html) | 2026-12-12 | Labels: Birthday, Birthdays
@@ -376,7 +377,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [He Is We, My Forever: Released December 11, 2010](https://music.theotgnetwork.com/2026/12/he-is-we-my-forever-released-december.html) | 2026-12-11 | Labels: Aaron Gillespie, Album Anniversary, He Is We, My Forever, Universal Motown Records
 - [Wu-Tang Clan, 8 Diagrams: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/wu-tang-clan-8-diagrams-released.html) | 2026-12-11 | Labels: 8 Diagrams, Album Anniversary, SRC Records, The Heart Gently Weeps, Wu-Tang Clan
 - [Birdman, 5 * Stunna: Released December 11, 2007](https://music.theotgnetwork.com/2026/12/birdman-5-stunna-released-december-11.html) | 2026-12-11 | Labels: 5 * Stunna, Album Anniversary, Birdman, Cash Money Records, Lil Wayne
-- [Wong JingLun, OK Man: Released December 11, 2009](https://music.theotgnetwork.com/2026/12/wong-jinglun-ok-man-released-december.html) | 2026-12-11 | Labels: Album Anniversary, Momo Love, OK Man, Warner Music Taiwan, Wong JingLun
 
 ## O.T.G Shoes (Lane blog)
 
