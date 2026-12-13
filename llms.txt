@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-13T19:04:17Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-13T19:21:52Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Touch It Turns 21 — Busta Rhymes' First Single From The Big Bang, Released December 13, 2005](https://www.pariseighty.blog/2026/12/touch-it-busta-rhymes-december-13-2005.html): PARIS EIGHTY, 2026-12-13. Labels: Busta Rhymes, Hip-Hop, Singles, Touch It
+- [David Guetta, Turn Me On: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/turn-me-on-released-december-13-2011.html): O.T.G Music, 2026-12-13. Labels: Dance Music, David Guetta, Nicki Minaj, Nothing but the Beat, Single
+- [Mac & Devin Go to High School Turns 15 — Snoop Dogg and Wiz Khalifa's Soundtrack, Released December 13, 2011](https://www.pariseighty.blog/2026/12/mac-devin-go-to-high-school-december-13-2011.html): PARIS EIGHTY, 2026-12-13. Labels: Hip-Hop, Mac & Devin Go to High School, Snoop Dogg, Wiz Khalifa
 - [Ludacris, Disturbing tha Peace: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/disturbing-tha-peace-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Atlanta, Disturbing tha Peace, HIP HOP, Ludacris
 - [I'm 'n Luv (wit a Stripper) Turns 21 — T-Pain's Second Single, Released December 13, 2005](https://www.pariseighty.blog/2026/12/im-n-luv-wit-a-stripper-t-pain-december-13-2005.html): PARIS EIGHTY, 2026-12-13. Labels: I'm 'n Luv (wit a Stripper), r&b, Singles, T-Pain
 - [Mack 10, Only in California: Released December 13, 1997](https://music.theotgnetwork.com/2026/12/only-in-california-released-december-13-1997.html): O.T.G Music, 2026-12-13. Labels: Ice Cube, Mack 10, Single, West Coast Hip Hop
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Jimi Hendrix, Live at the Isle of Fehmarn: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/jimi-hendrix-live-at-the-isle-of-fehmarn-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Dagger Records, Jimi Hendrix, Live Album, Live at the Isle of Fehmarn
 - [Dirty Angels Turns 2 — Eva Green's Rescue Mission, Released December 13, 2024](https://www.otgdailynews.com/2026/12/blog-post_41.html): O.T.G Daily News, 2026-12-13. Labels: Action, Dirty Angels, Eva Green, Film
 - [Ja Rule, Real Life Fantasy: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/ja-rule-real-life-fantasy-released-december-13-2011.html): O.T.G Music, 2026-12-13. Labels: HIP HOP, Ja Rule, Pain Is Love 2, Real Life Fantasy
-- [The Last Boy Scout Turns 35 — Released December 13, 1991](https://www.otgdailynews.com/2026/12/blog-post_34.html): O.T.G Daily News, 2026-12-13. Labels: Bruce Willis, Damon Wayans, Film, The Last Boy Scout
-- [Whitney Houston: I Wanna Dance with Somebody: Premiered December 13, 2022](https://movies.theotgnetwork.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html): O.T.G Movies, 2026-12-13. Labels: Biographical Film, Kasi Lemmons, Naomi Ackie, Whitney Houston, Whitney Houston: I Wanna Dance with Somebody
-- [The Hot Chick Turns 24 — Released December 13, 2002](https://www.otgdailynews.com/2026/12/blog-post_122.html): O.T.G Daily News, 2026-12-13. Labels: Film, Rachel McAdams, Rob Schneider, The Hot Chick
 
 ## Optional
 
