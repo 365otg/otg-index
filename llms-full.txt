@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T13:04:57Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T14:07:16Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,8 +12,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 39.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 40.
 
+- [Robert Robinson Taylor Died December 13, 1942 — The First Black Graduate of MIT and Tuskegee's Architect](https://www.otgdailynews.com/2026/12/blog-post.html) | 2026-12-13 | Labels: Architecture, Black History, Robert Robinson Taylor, Tuskegee University
 - [Maryland Declares a State of Emergency as Cyberattacks Take Unemployment Systems Offline](https://www.otgdailynews.com/2026/12/maryland-state-of-emergency-cyberattacks-unemployment.html) | 2026-12-13 | Labels: Cybersecurity, Maryland, O.T.G Daily News, U.S. News, Unemployment
 - [90 Earthquakes of Magnitude 4.5 or Higher Shook the World in One Week](https://www.otgdailynews.com/2026/12/90-earthquakes-one-week-ring-of-fire.html) | 2026-12-13 | Labels: Earthquakes, O.T.G Daily News, Ring of Fire, USGS, World News
 - [Huge Blasts Level Serbian Explosives Factory, Killing at Least 11 and Injuring More Than 1,770](https://www.otgdailynews.com/2026/12/serbia-baric-explosives-factory-blast.html) | 2026-12-13 | Labels: Breaking News, O.T.G Daily News, Serbia, World News
@@ -56,7 +57,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 19.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 18.
 
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html) | 2026-12-12 | Labels: Graffiti
 - [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
@@ -76,7 +77,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Mary J. Blige's I Am Turns 17 — The Stronger with Each Tear Single](https://www.pariseighty.blog/2026/12/mary-j-bliges-i-am-turns-17-december-8-2009.html) | 2026-12-08 | Labels: I Am, Mary J. Blige, r&b, Stronger with Each Tear
 - [Marvin Gaye's Trouble Man Turns 54 — The Soundtrack That Scored the Film](https://www.pariseighty.blog/2026/12/marvin-gayes-trouble-man-turns-54-december-8-1972.html) | 2026-12-08 | Labels: Marvin Gaye, Soul, Soundtrack, Trouble Man
 - [Tee Grizzley and Lil Durk's Bloodas Turns 9 — The Joint Mixtape, December 8, 2017](https://www.pariseighty.blog/2026/12/tee-grizzley-lil-durk-bloodas-turns-9-december-8-2017.html) | 2026-12-08 | Labels: Bloodas, Hip-Hop, Lil Durk, Tee Grizzley
-- [Juicy J's Rubba Band Business Turns 9 — The Fourth Album, December 8, 2017](https://www.pariseighty.blog/2026/12/juicy-js-rubba-band-business-turns-9-december-8-2017.html) | 2026-12-08 | Labels: Hip-Hop, Juicy J, Rubba Band Business
 
 ## Supply The Work (House blog)
 
@@ -200,6 +200,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [A Madea Christmas: Released December 13, 2013](https://movies.theotgnetwork.com/2026/12/a-madea-christmas-released-december-13-2013.html) | 2026-12-13 | Labels: A Madea Christmas, Comedy, Tika Sumpter, Tyler Perry
+- [Father Figures: Premiered December 13, 2017](https://movies.theotgnetwork.com/2026/12/father-figures-premiered-december-13-2017.html) | 2026-12-13 | Labels: Comedy, Father Figures, Lawrence Sher, Owen Wilson
+- [Dirty Angels: Released December 13, 2024](https://movies.theotgnetwork.com/2026/12/dirty-angels-released-december-13-2024.html) | 2026-12-13 | Labels: Action Thriller, Dirty Angels, Eva Green, Martin Campbell
+- [Drumline: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/drumline-released-december-13-2002.html) | 2026-12-13 | Labels: Atlanta, Charles Stone III, Drumline, Nick Cannon
 - [The Last Boy Scout: Released December 13, 1991](https://movies.theotgnetwork.com/2026/12/the-last-boy-scout-released-december-13-1991.html) | 2026-12-13 | Labels: Action, Bruce Willis, Damon Wayans, The Last Boy Scout
 - [The Hot Chick: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/the-hot-chick-released-december-13-2002.html) | 2026-12-13 | Labels: Comedy, Rachel McAdams, Rob Schneider, The Hot Chick
 - [White Cargo: Released December 12, 1942](https://movies.theotgnetwork.com/2026/12/white-cargo-released-december-12-1942.html) | 2026-12-13 | Labels: Comedy, Drama, Film, Hedy Lamarr
@@ -246,10 +250,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Solomon Northup's Odyssey: First Aired December 10, 1984](https://movies.theotgnetwork.com/2026/12/solomon-northups-odyssey-first-aired.html) | 2026-12-10 | Labels: Actor, Film, Movie Anniversary
 - [Capricorn One: Released December 10, 1977](https://movies.theotgnetwork.com/2026/12/capricorn-one-released-december-10-1977.html) | 2026-12-10 | Labels: Actor, Film, Movie Anniversary
 - [Ms. Scrooge: Aired December 10, 1997](https://movies.theotgnetwork.com/2026/12/ms-scrooge-aired-december-10-1997.html) | 2026-12-10 | Labels: Actress, Christmas Movies, Film, Movie Anniversary
-- [Hidden Figures — Premiered December 10, 2016](https://movies.theotgnetwork.com/2026/12/hidden-figures-premiered-december-10.html) | 2026-12-10 | Labels: Actress, Film, Movie Anniversary
-- [Sonic the Hedgehog 3 — Premiered December 10, 2024](https://movies.theotgnetwork.com/2026/12/sonic-hedgehog-3-premiered-december-10.html) | 2026-12-10 | Labels: Actor, Animation, Film, Movie Anniversary
-- [Merv — Released December 10, 2025](https://movies.theotgnetwork.com/2026/12/merv-released-december-10-2025.html) | 2026-12-10 | Labels: Actor, Actress, Comedy, Film, Prime Video
-- [The Toy — Released December 10, 1982](https://movies.theotgnetwork.com/2026/12/the-toy-released-december-10-1982.html) | 2026-12-10 | Labels: Actor, Columbia Pictures, Comedy, Film, Movie Anniversary
 
 ## The Journeyman Guild (Lane blog)
 
