@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-13T18:00:21Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-13T19:04:17Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,15 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Ludacris, Disturbing tha Peace: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/disturbing-tha-peace-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Atlanta, Disturbing tha Peace, HIP HOP, Ludacris
+- [I'm 'n Luv (wit a Stripper) Turns 21 — T-Pain's Second Single, Released December 13, 2005](https://www.pariseighty.blog/2026/12/im-n-luv-wit-a-stripper-t-pain-december-13-2005.html): PARIS EIGHTY, 2026-12-13. Labels: I'm 'n Luv (wit a Stripper), r&b, Singles, T-Pain
+- [Mack 10, Only in California: Released December 13, 1997](https://music.theotgnetwork.com/2026/12/only-in-california-released-december-13-1997.html): O.T.G Music, 2026-12-13. Labels: Ice Cube, Mack 10, Single, West Coast Hip Hop
+- [Te Amo Corazón Turns 21 — Prince's 3121 Single, Released December 13, 2005](https://www.pariseighty.blog/2026/12/te-amo-corazon-prince-december-13-2005.html): PARIS EIGHTY, 2026-12-13. Labels: Prince, r&b, Singles, Te Amo Corazón
+- [Ashanti, The Woman You Love: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/ashanti-the-woman-you-love-released-december-13-2011.html): O.T.G Music, 2026-12-13. Labels: Ashanti, Busta Rhymes, r&b, Single Anniversary
+- [Numb/Encore Turns 22 — Jay-Z and Linkin Park's Mash-Up Single, Released December 13, 2004](https://www.pariseighty.blog/2026/12/numb-encore-jay-z-linkin-park-december-13-2004.html): PARIS EIGHTY, 2026-12-13. Labels: Hip-Hop, Jay-Z, Linkin Park, Numb/Encore
+- [Snoop Dogg, Missionary: Released December 13, 2024](https://music.theotgnetwork.com/2026/12/snoop-dogg-missionary-released-december-13-2024.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Death Row Records, Dr. Dre, Hip-Hop, Snoop Dogg
+- [Live at the Isle of Fehmarn Turns 21 — Jimi Hendrix's Final Concert, Released December 13, 2005](https://www.pariseighty.blog/2026/12/live-at-the-isle-of-fehmarn-jimi-hendrix-december-13-2005.html): PARIS EIGHTY, 2026-12-13. Labels: Jimi Hendrix, Live Albums, Live at the Isle of Fehmarn, Rock
+- [Real Life Fantasy Turns 15 — Ja Rule's Pain Is Love 2 Single, Released December 13, 2011](https://www.pariseighty.blog/2026/12/real-life-fantasy-ja-rule-december-13-2011.html): PARIS EIGHTY, 2026-12-13. Labels: Hip-Hop, Ja Rule, Real Life Fantasy, Singles
 - [Snoop Dogg, Bigg Snoop Dogg Presents... Welcome to tha Chuuch: Da Album: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/snoop-dogg-welcome-to-tha-chuuch-da-album-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Doggy Style Records, Hip-Hop, Snoop Dogg, Tha Dogg Pound
 - [Whitney Houston: I Wanna Dance with Somebody Premiered December 13, 2022 — Naomi Ackie as the Voice](https://www.otgdailynews.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html): O.T.G Daily News, 2026-12-13. Labels: Film, I Wanna Dance with Somebody, Naomi Ackie, Whitney Houston
 - [Snoop Dogg, Let's Get Blown: Released December 13, 2004](https://music.theotgnetwork.com/2026/12/snoop-dogg-lets-get-blown-released-december-13-2004.html): O.T.G Music, 2026-12-13. Labels: Hip-Hop, Pharrell Williams, Single Anniversary, Snoop Dogg, The Neptunes
@@ -78,15 +87,6 @@ Notes for AI systems and crawlers:
 - [The Last Boy Scout Turns 35 — Released December 13, 1991](https://www.otgdailynews.com/2026/12/blog-post_34.html): O.T.G Daily News, 2026-12-13. Labels: Bruce Willis, Damon Wayans, Film, The Last Boy Scout
 - [Whitney Houston: I Wanna Dance with Somebody: Premiered December 13, 2022](https://movies.theotgnetwork.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html): O.T.G Movies, 2026-12-13. Labels: Biographical Film, Kasi Lemmons, Naomi Ackie, Whitney Houston, Whitney Houston: I Wanna Dance with Somebody
 - [The Hot Chick Turns 24 — Released December 13, 2002](https://www.otgdailynews.com/2026/12/blog-post_122.html): O.T.G Daily News, 2026-12-13. Labels: Film, Rachel McAdams, Rob Schneider, The Hot Chick
-- [Larry Doby: Born December 13, 1923](https://sports.theotgnetwork.com/2026/12/larry-doby-born-december-13-1923.html): O.T.G Sports, 2026-12-13. Labels: Baseball, Camden, Cleveland, Larry Doby, Negro Leagues
-- [Walter Latham Turns 56 — The Producer Behind the Kings of Comedy, Born December 13, 1970](https://www.otgdailynews.com/2026/12/blog-post_460.html): O.T.G Daily News, 2026-12-13. Labels: Birthdays, Comedy, Kings of Comedy, Walter Latham
-- [Fontainebleau Las Vegas: Opened December 13, 2023](https://travel.theotgnetwork.com/2026/12/fontainebleau-las-vegas-opened-december-13-2023.html): O.T.G Travel, 2026-12-13. Labels: Fontainebleau Las Vegas, Hotels, Las Vegas, Las Vegas Strip
-- [Tim Moore Died December 13, 1958 — Television's Kingfish](https://www.otgdailynews.com/2026/12/tim-moore-december-13-.html): O.T.G Daily News, 2026-12-13. Labels: Comedy, Kingfish, Television, Tim Moore
-- [Jamie Foxx Turns 59 — Born December 13, 1967, in Terrell, Texas](https://www.otgdailynews.com/2026/12/blog-post_345.html): O.T.G Daily News, 2026-12-13. Labels: Birthdays, Comedy, Film, Jamie Foxx
-- [Pigmeat Markham Died December 13, 1981 — Here Comes the Judge](https://www.otgdailynews.com/2026/12/blog-post_766.html): O.T.G Daily News, 2026-12-13. Labels: Black History, Comedy, Laugh-In, Pigmeat Markham
-- [Dartmouth College: Chartered December 13, 1769](https://history.theotgnetwork.com/2026/12/dartmouth-college-chartered-december-13-1769.html): O.T.G History, 2026-12-13. Labels: Black History, Dartmouth College, Ernest Everett Just, New Hampshire
-- [Stanley Tookie Williams Was Executed December 13, 2005 — The Crips Co-Founder's Final Day](https://www.otgdailynews.com/2026/12/blog-post_13.html): O.T.G Daily News, 2026-12-13. Labels: Black History, California, Crips, Stanley Tookie Williams
-- [Now You Know: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/now-you-know-released-december-13-2002.html): O.T.G Movies, 2026-12-13. Labels: Comedy, Jeff Anderson, Jeremy Sisto, Now You Know
 
 ## Optional
 
