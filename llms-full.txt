@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T14:07:16Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-13T14:58:47Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,8 +12,11 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 40.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 42.
 
+- [Pigmeat Markham Died December 13, 1981 — Here Comes the Judge](https://www.otgdailynews.com/2026/12/blog-post_766.html) | 2026-12-13 | Labels: Black History, Comedy, Laugh-In, Pigmeat Markham
+- [Stanley Tookie Williams Was Executed December 13, 2005 — The Crips Co-Founder's Final Day](https://www.otgdailynews.com/2026/12/blog-post_13.html) | 2026-12-13 | Labels: Black History, California, Crips, Stanley Tookie Williams
+- [Ella Baker Died December 13, 1986 — On Her 83rd Birthday](https://www.otgdailynews.com/2026/12/ella-baker-died-december-13-.html) | 2026-12-13 | Labels: Black History, Civil Rights, Ella Baker, SNCC
 - [Robert Robinson Taylor Died December 13, 1942 — The First Black Graduate of MIT and Tuskegee's Architect](https://www.otgdailynews.com/2026/12/blog-post.html) | 2026-12-13 | Labels: Architecture, Black History, Robert Robinson Taylor, Tuskegee University
 - [Maryland Declares a State of Emergency as Cyberattacks Take Unemployment Systems Offline](https://www.otgdailynews.com/2026/12/maryland-state-of-emergency-cyberattacks-unemployment.html) | 2026-12-13 | Labels: Cybersecurity, Maryland, O.T.G Daily News, U.S. News, Unemployment
 - [90 Earthquakes of Magnitude 4.5 or Higher Shook the World in One Week](https://www.otgdailynews.com/2026/12/90-earthquakes-one-week-ring-of-fire.html) | 2026-12-13 | Labels: Earthquakes, O.T.G Daily News, Ring of Fire, USGS, World News
@@ -53,11 +56,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Bisbee Massacre, December 8, 1883 — Five Outlaws, Four Dead in an Arizona Mining Town](https://www.otgdailynews.com/2026/12/bisbee-massacre-december-8-1883.html) | 2026-12-08 | Labels: Arizona, Bisbee, Bisbee Massacre
 - [Happy Birthday Jerry Butler — The Iceman of Chicago Soul](https://www.otgdailynews.com/2026/12/happy-birthday-jerry-butler-iceman-of.html) | 2026-12-08
 - [Keep Punching Premiered December 8, 1939 — Henry Armstrong and an All-Black Cast at the Apollo](https://www.otgdailynews.com/2026/12/keep-punching-premiered-december-8-1939-henry-armstrong.html) | 2026-12-08 | Labels: Apollo Theater, Film, Henry Armstrong, Keep Punching
-- [Gucci Mane's "The State vs. Radric Davis" Turns 17 — The Courtroom Album That Made a Mixtape Run Bankable](https://www.otgdailynews.com/2026/12/gucci-manes-state-vs-radric-davis-turns.html) | 2026-12-08
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 18.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 16.
 
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html) | 2026-12-12 | Labels: Graffiti
 - [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
@@ -75,8 +77,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Toni Braxton and Shaggy's Christmas in Jamaica Turns 25 — Released December 8, 2001](https://www.pariseighty.blog/2026/12/toni-braxton-shaggy-christmas-in-jamaica-turns-25.html) | 2026-12-08 | Labels: Christmas in Jamaica, Shaggy, Snowflakes, Toni Braxton
 - [Diana Ross's Remember Me Turns 56 — The Ashford and Simpson Single, December 8, 1970](https://www.pariseighty.blog/2026/12/diana-rosss-remember-me-turns-56-december-8-1970.html) | 2026-12-08 | Labels: Diana Ross, Motown, Remember Me, Soul
 - [Mary J. Blige's I Am Turns 17 — The Stronger with Each Tear Single](https://www.pariseighty.blog/2026/12/mary-j-bliges-i-am-turns-17-december-8-2009.html) | 2026-12-08 | Labels: I Am, Mary J. Blige, r&b, Stronger with Each Tear
-- [Marvin Gaye's Trouble Man Turns 54 — The Soundtrack That Scored the Film](https://www.pariseighty.blog/2026/12/marvin-gayes-trouble-man-turns-54-december-8-1972.html) | 2026-12-08 | Labels: Marvin Gaye, Soul, Soundtrack, Trouble Man
-- [Tee Grizzley and Lil Durk's Bloodas Turns 9 — The Joint Mixtape, December 8, 2017](https://www.pariseighty.blog/2026/12/tee-grizzley-lil-durk-bloodas-turns-9-december-8-2017.html) | 2026-12-08 | Labels: Bloodas, Hip-Hop, Lil Durk, Tee Grizzley
 
 ## Supply The Work (House blog)
 
@@ -102,8 +102,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 19.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 20.
 
+- [Dartmouth College: Chartered December 13, 1769](https://history.theotgnetwork.com/2026/12/dartmouth-college-chartered-december-13-1769.html) | 2026-12-13 | Labels: Black History, Dartmouth College, Ernest Everett Just, New Hampshire
 - [Kuwasi Balagoon: Died December 13, 1986](https://history.theotgnetwork.com/2026/12/kuwasi-balagoon-died-1986.html) | 2026-12-13 | Labels: Black History, Black Liberation Army, Black Panther Party, History, Kuwasi Balagoon
 - [Stanley Tookie Williams: Died December 13, 2005](https://history.theotgnetwork.com/2026/12/stanley-tookie-williams-died.html) | 2026-12-13 | Labels: Black History, History, Los Angeles, Stanley Tookie Williams
 - [Ella Baker: Died December 13, 1986](https://history.theotgnetwork.com/2026/12/ella-baker-died-december-13-1986.html) | 2026-12-13 | Labels: Black History, Civil Rights, History, SNCC
@@ -177,14 +178,13 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 6.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 5.
 
 - [Pennsylvania: Admitted to the Union December 12, 1787](https://travel.theotgnetwork.com/2026/12/pennsylvania-admitted-to-union-december.html) | 2026-12-13 | Labels: Pennsylvania, Statehood, Travel
 - [New Delhi: Founded December 12, 1911](https://travel.theotgnetwork.com/2026/12/new-delhi-founded-december-12-1911.html) | 2026-12-12 | Labels: India, New Delhi, Travel
 - [Indiana: Admitted December 11, 1816 as the 19th State](https://travel.theotgnetwork.com/2026/12/indiana-admitted-december-11-1816-as.html) | 2026-12-11 | Labels: Indiana, Statehood, Travel
 - [Mississippi: Admitted to the Union December 10, 1817](https://travel.theotgnetwork.com/2026/12/mississippi-admitted-to-union-december.html) | 2026-12-11 | Labels: Mississippi, Statehood, Travel
 - [Cuba — Treaty of Paris Signed December 10, 1898](https://travel.theotgnetwork.com/2026/12/cuba-treaty-of-paris-signed-december-10.html) | 2026-12-10 | Labels: Cuba, Havana, Travel
-- [Philadelphia — Boathouses, Markets, Old Walls](https://travel.theotgnetwork.com/2026/12/philadelphia-boathouses-markets-old.html) | 2026-12-08 | Labels: Pennsylvania, Philadelphia, Travel
 
 ## O.T.G Cars (Lane blog)
 
@@ -200,6 +200,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Now You Know: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/now-you-know-released-december-13-2002.html) | 2026-12-13 | Labels: Comedy, Jeff Anderson, Jeremy Sisto, Now You Know
 - [A Madea Christmas: Released December 13, 2013](https://movies.theotgnetwork.com/2026/12/a-madea-christmas-released-december-13-2013.html) | 2026-12-13 | Labels: A Madea Christmas, Comedy, Tika Sumpter, Tyler Perry
 - [Father Figures: Premiered December 13, 2017](https://movies.theotgnetwork.com/2026/12/father-figures-premiered-december-13-2017.html) | 2026-12-13 | Labels: Comedy, Father Figures, Lawrence Sher, Owen Wilson
 - [Dirty Angels: Released December 13, 2024](https://movies.theotgnetwork.com/2026/12/dirty-angels-released-december-13-2024.html) | 2026-12-13 | Labels: Action Thriller, Dirty Angels, Eva Green, Martin Campbell
@@ -249,7 +250,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [A Patch of Blue: Released December 10, 1965](https://movies.theotgnetwork.com/2026/12/a-patch-of-blue-released-december-10.html) | 2026-12-10 | Labels: Actor, Actress, Film
 - [Solomon Northup's Odyssey: First Aired December 10, 1984](https://movies.theotgnetwork.com/2026/12/solomon-northups-odyssey-first-aired.html) | 2026-12-10 | Labels: Actor, Film, Movie Anniversary
 - [Capricorn One: Released December 10, 1977](https://movies.theotgnetwork.com/2026/12/capricorn-one-released-december-10-1977.html) | 2026-12-10 | Labels: Actor, Film, Movie Anniversary
-- [Ms. Scrooge: Aired December 10, 1997](https://movies.theotgnetwork.com/2026/12/ms-scrooge-aired-december-10-1997.html) | 2026-12-10 | Labels: Actress, Christmas Movies, Film, Movie Anniversary
 
 ## The Journeyman Guild (Lane blog)
 
