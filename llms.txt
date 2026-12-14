@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T19:05:52Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T20:03:00Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [The Cotton Club: Released December 14, 1984](https://movies.theotgnetwork.com/2026/12/the-cotton-club-released-december-14-1984.html): O.T.G Movies, 2026-12-14. Labels: Francis Ford Coppola, Gregory Hines, Musical Drama, The Cotton Club
+- [Roger Maris Died December 14, 1985 — The 61-Home-Run Man Who Broke Ruth's Record](https://www.otgdailynews.com/2026/12/roger-maris-died-december-14-1985.html): O.T.G Daily News, 2026-12-14. Labels: Baseball, Roger Maris, Yankees
+- [Sheek Louch, Donnie G: Don Gorilla: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/donnie-g-don-gorilla-sheek-louch-released-december-14-2010.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Donnie G: Don Gorilla, Hip-Hop, Sheek Louch
+- [Patty Duke Was Born December 14, 1946 — The Oscar Winner Who Played Helen Keller](https://www.otgdailynews.com/2026/12/patty-duke-born-december-14-1946.html): O.T.G Daily News, 2026-12-14. Labels: Actress, Patty Duke, Television
+- [Young Buck and JT the Bigga Figga, Gang Injunction: Released December 14, 2009](https://music.theotgnetwork.com/2026/12/gang-injunction-young-buck-jt-the-bigga-figga-released-december-14-2009.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Gang Injunction, Hip-Hop, JT the Bigga Figga, Young Buck
+- [Vanessa Hudgens: Born December 14, 1988](https://culture.theotgnetwork.com/2026/12/vanessa-hudgens-born-december-14-1988.html): O.T.G Culture, 2026-12-14. Labels: Actress, Birthday, High School Musical, Vanessa Hudgens
+- [KTUU-TV Went on the Air December 14, 1953 — Anchorage's Channel 2, Three Days Late](https://www.otgdailynews.com/2026/12/ktuu-tv-first-aired-december-14-1953.html): O.T.G Daily News, 2026-12-14. Labels: Anchorage, Culture, KTUU-TV
 - [Roger Maris: Died December 14, 1985](https://sports.theotgnetwork.com/2026/12/roger-maris-died-december-14-1985.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, Home Run Record, New York Yankees, Roger Maris
 - [The Pitchfork Review Launched December 14, 2013 — Pitchfork Goes Into Print](https://www.otgdailynews.com/2026/12/the-pitchfork-review-launched-december-14-2013.html): O.T.G Daily News, 2026-12-14. Labels: Culture, Music, The Pitchfork Review
 - [Patty Duke: Born December 14, 1946](https://culture.theotgnetwork.com/2026/12/patty-duke-born-december-14-1946.html): O.T.G Culture, 2026-12-14. Labels: Actress, Birthday, Patty Duke, The Miracle Worker
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [Stanley Crouch: Born December 14, 1945](https://history.theotgnetwork.com/2026/12/stanley-crouch-born-december-14-1945.html): O.T.G History, 2026-12-14. Labels: Birthday, Jazz Criticism, Los Angeles, Stanley Crouch, Wynton Marsalis
 - [John Henry McQueen: Died December 14, 1977](https://sports.theotgnetwork.com/2026/12/john-henry-mcqueen-died-december-14-1977.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, John Henry McQueen, Negro Leagues, New York Black Yankees
 - [John Mercer Langston Was Born December 14, 1829 — Educator, Congressman, Howard's First Law Dean](https://www.otgdailynews.com/2026/12/john-mercer-langston-born-december-14-1829.html): O.T.G Daily News, 2026-12-14. Labels: Black History, Congress, John Mercer Langston
-- [Ernie Davis: Born December 14, 1939](https://sports.theotgnetwork.com/2026/12/ernie-davis-born-december-14-1939.html): O.T.G Sports, 2026-12-14. Labels: Birthday, College Football, Ernie Davis, Heisman Trophy, Syracuse
-- [Willie Pope: Born December 14, 1918](https://sports.theotgnetwork.com/2026/12/willie-pope-born-december-14-1918.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, Homestead Grays, Negro Leagues, Willie Pope
-- [Kandi Koated Turns 16 — Kandi Burruss's Second Album, Released December 14, 2010](https://www.pariseighty.blog/2026/12/kandi-koated-kandi-burruss-december-14-2010.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Kandi Burruss, Kandi Koated, r&b
-- [Lillian Randolph: Born December 14, 1898](https://history.theotgnetwork.com/2026/12/lillian-randolph-born-december-14-1898.html): O.T.G History, 2026-12-14. Labels: Birthday, It's a Wonderful Life, Knoxville, Lillian Randolph, Radio History
-- [J. C. Hamilton: Died December 14, 1991](https://sports.theotgnetwork.com/2026/12/j-c-hamilton-died-december-14-1991.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, Homestead Grays, J. C. Hamilton, Negro Leagues
-- [Donnie G: Don Gorilla Turns 16 — Sheek Louch's Def Jam Debut, Released December 14, 2010](https://www.pariseighty.blog/2026/12/donnie-g-don-gorilla-sheek-louch-december-14-2010.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Donnie G: Don Gorilla, Hip-Hop, Sheek Louch
-- [Sam Jones: Born December 14, 1925](https://sports.theotgnetwork.com/2026/12/sam-jones-born-december-14-1925.html): O.T.G Sports, 2026-12-14. Labels: Baseball, Birthday, Chicago Cubs, Cleveland Buckeyes, Sam Jones
 
 ## Optional
 

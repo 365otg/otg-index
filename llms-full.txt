@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T19:05:52Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T20:03:00Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Roger Maris Died December 14, 1985 — The 61-Home-Run Man Who Broke Ruth's Record](https://www.otgdailynews.com/2026/12/roger-maris-died-december-14-1985.html) | 2026-12-14 | Labels: Baseball, Roger Maris, Yankees
+- [Patty Duke Was Born December 14, 1946 — The Oscar Winner Who Played Helen Keller](https://www.otgdailynews.com/2026/12/patty-duke-born-december-14-1946.html) | 2026-12-14 | Labels: Actress, Patty Duke, Television
+- [KTUU-TV Went on the Air December 14, 1953 — Anchorage's Channel 2, Three Days Late](https://www.otgdailynews.com/2026/12/ktuu-tv-first-aired-december-14-1953.html) | 2026-12-14 | Labels: Anchorage, Culture, KTUU-TV
 - [The Pitchfork Review Launched December 14, 2013 — Pitchfork Goes Into Print](https://www.otgdailynews.com/2026/12/the-pitchfork-review-launched-december-14-2013.html) | 2026-12-14 | Labels: Culture, Music, The Pitchfork Review
 - [Heart of Atlanta Motel Case Decided December 14, 1964 — The Court Upholds the Civil Rights Act](https://www.otgdailynews.com/2026/12/heart-of-atlanta-motel-decided-december-14-1964.html) | 2026-12-14 | Labels: Black History, Heart of Atlanta Motel, Supreme Court
 - [Fiesta Rancho Opened December 14, 1994 — North Las Vegas' First Hotel-Casino](https://www.otgdailynews.com/2026/12/fiesta-rancho-opened-december-14-1994.html) | 2026-12-14 | Labels: Black History, Fiesta Rancho, Las Vegas
@@ -61,9 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Ella Baker Died December 13, 1986 — On Her 83rd Birthday](https://www.otgdailynews.com/2026/12/ella-baker-died-december-13-.html) | 2026-12-13 | Labels: Black History, Civil Rights, Ella Baker, SNCC
 - [Robert Robinson Taylor Died December 13, 1942 — The First Black Graduate of MIT and Tuskegee's Architect](https://www.otgdailynews.com/2026/12/blog-post.html) | 2026-12-13 | Labels: Architecture, Black History, Robert Robinson Taylor, Tuskegee University
 - [Maryland Declares a State of Emergency as Cyberattacks Take Unemployment Systems Offline](https://www.otgdailynews.com/2026/12/maryland-state-of-emergency-cyberattacks-unemployment.html) | 2026-12-13 | Labels: Cybersecurity, Maryland, O.T.G Daily News, U.S. News, Unemployment
-- [90 Earthquakes of Magnitude 4.5 or Higher Shook the World in One Week](https://www.otgdailynews.com/2026/12/90-earthquakes-one-week-ring-of-fire.html) | 2026-12-13 | Labels: Earthquakes, O.T.G Daily News, Ring of Fire, USGS, World News
-- [Huge Blasts Level Serbian Explosives Factory, Killing at Least 11 and Injuring More Than 1,770](https://www.otgdailynews.com/2026/12/serbia-baric-explosives-factory-blast.html) | 2026-12-13 | Labels: Breaking News, O.T.G Daily News, Serbia, World News
-- [Gabe Amo: Born December 11, 1987](https://www.otgdailynews.com/2026/12/gabe-amo-born-december-11-1987.html) | 2026-12-11 | Labels: Birthday
 
 ## Paris Eighty (House blog)
 
@@ -165,7 +165,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 36.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 35.
 
 - [Roger Maris: Died December 14, 1985](https://sports.theotgnetwork.com/2026/12/roger-maris-died-december-14-1985.html) | 2026-12-14 | Labels: Baseball History, Home Run Record, New York Yankees, Roger Maris
 - [Gacho Torres: Died December 14, 1963](https://sports.theotgnetwork.com/2026/12/gacho-torres-died-december-14-1963.html) | 2026-12-14 | Labels: Baseball History, Gacho Torres, Negro Leagues, Newark Stars
@@ -202,7 +202,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Willie Gisentaner: Born December 11, 1899](https://sports.theotgnetwork.com/2026/12/willie-gisentaner-born-december-11-1899.html) | 2026-12-12 | Labels: Baseball, Homestead Grays, Negro Leagues, Sports History, Willie Gisentaner
 - [Malcolm Brogdon: Born December 11, 1992](https://sports.theotgnetwork.com/2026/12/malcolm-brogdon-born-december-11-1992.html) | 2026-12-11 | Labels: Malcolm Brogdon, Milwaukee Bucks, NBA, Sports History
 - [LeBron James: First Game Off the Bench, December 11, 2007](https://sports.theotgnetwork.com/2026/12/lebron-james-first-game-off-bench.html) | 2026-12-11 | Labels: Cleveland Cavaliers, LeBron James, NBA, Sports History
-- [Jim Carter: Born December 10, 1928](https://sports.theotgnetwork.com/2026/12/jim-carter-born-december-10-1928.html) | 2026-12-10 | Labels: Baseball, Jim Carter, Negro Leagues, Newark Eagles, Sports History
 
 ## O.T.G Travel (Lane blog)
 
@@ -226,6 +225,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [The Cotton Club: Released December 14, 1984](https://movies.theotgnetwork.com/2026/12/the-cotton-club-released-december-14-1984.html) | 2026-12-14 | Labels: Francis Ford Coppola, Gregory Hines, Musical Drama, The Cotton Club
 - [Oblivion: Released December 14, 1994](https://movies.theotgnetwork.com/2026/12/oblivion-released-december-14-1994.html) | 2026-12-14 | Labels: Full Moon, Oblivion, Sam Irvin, Science Fiction Western
 - [I Am Legend: Released December 14, 2007](https://movies.theotgnetwork.com/2026/12/i-am-legend-released-december-14-2007.html) | 2026-12-14 | Labels: Francis Lawrence, I Am Legend, Science Fiction, Will Smith
 - [A Hero Ain't Nothin' but a Sandwich: Released December 14, 1977](https://movies.theotgnetwork.com/2026/12/a-hero-aint-nothin-but-a-sandwich-released-december-14-1977.html) | 2026-12-14 | Labels: A Hero Ain't Nothin' but a Sandwich, Cicely Tyson, Drama, Paul Winfield, Ralph Nelson
@@ -275,7 +275,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Banjo on My Knee: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/banjo-on-my-knee-released-december-11.html) | 2026-12-12 | Labels: Barbara Stanwyck, Comedy, Film, Musical
 - [Safety: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/safety-released-december-11-2020.html) | 2026-12-12 | Labels: Disney+, Film, Sports, Walt Disney
 - [Barry Lyndon: Premiered December 11, 1975](https://movies.theotgnetwork.com/2026/12/barry-lyndon-premiered-december-11-1975.html) | 2026-12-12
-- [The Interview: Premiered December 11, 2014](https://movies.theotgnetwork.com/2026/12/the-interview-premiered-december-11-2014.html) | 2026-12-11 | Labels: Actor, Columbia Pictures, Comedy, Film, Movie Anniversary
 
 ## The Journeyman Guild (Lane blog)
 
@@ -290,8 +289,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 21.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 22.
 
+- [Vanessa Hudgens: Born December 14, 1988](https://culture.theotgnetwork.com/2026/12/vanessa-hudgens-born-december-14-1988.html) | 2026-12-14 | Labels: Actress, Birthday, High School Musical, Vanessa Hudgens
 - [Patty Duke: Born December 14, 1946](https://culture.theotgnetwork.com/2026/12/patty-duke-born-december-14-1946.html) | 2026-12-14 | Labels: Actress, Birthday, Patty Duke, The Miracle Worker
 - [KTUU-TV: Signed On December 14, 1953](https://culture.theotgnetwork.com/2026/12/ktuu-tv-signed-on-december-14-1953.html) | 2026-12-14 | Labels: Alaska, Anchorage, KTUU-TV, NBC, Television History
 - [The Pitchfork Review: First Issue Released December 14, 2013](https://culture.theotgnetwork.com/2026/12/the-pitchfork-review-first-issue-december-14-2013.html) | 2026-12-14 | Labels: Music Journalism, Music Magazine, Pitchfork, Print Magazine, The Pitchfork Review
@@ -330,6 +330,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Sheek Louch, Donnie G: Don Gorilla: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/donnie-g-don-gorilla-sheek-louch-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Donnie G: Don Gorilla, Hip-Hop, Sheek Louch
+- [Young Buck and JT the Bigga Figga, Gang Injunction: Released December 14, 2009](https://music.theotgnetwork.com/2026/12/gang-injunction-young-buck-jt-the-bigga-figga-released-december-14-2009.html) | 2026-12-14 | Labels: Album Anniversary, Gang Injunction, Hip-Hop, JT the Bigga Figga, Young Buck
 - [Diddy – Dirty Money, Last Train to Paris: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/last-train-to-paris-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Diddy – Dirty Money, Hip-Hop, Last Train to Paris
 - [Wu-Tang Clan, Protect Ya Neck: Released December 14, 1992](https://music.theotgnetwork.com/2026/12/wu-tang-clan-protect-ya-neck-released-december-14-1992.html) | 2026-12-14 | Labels: Enter the Wu-Tang (36 Chambers), Hip Hop History, Protect Ya Neck, Wu-Tang Clan
 - [Ashanti, Concrete Rose: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/concrete-rose-released-december-14-2004.html) | 2026-12-14 | Labels: Album Anniversary, Ashanti, Concrete Rose, r&b
@@ -378,8 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Beyoncé, Grown Woman: Released December 13, 2023](https://music.theotgnetwork.com/2026/12/grown-woman-released-december-13-2023.html) | 2026-12-13 | Labels: Beyoncé, Beyoncé (album), Grown Woman, Streaming, Timbaland
 - [Beyoncé, Check on It: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/check-on-it-released-december-13-2005.html) | 2026-12-13 | Labels: Beyoncé, Check on It, Destiny's Child, Slim Thug, Swizz Beatz
 - [Beyoncé, Beyoncé: Released December 13, 2013](https://music.theotgnetwork.com/2026/12/beyonce-released-december-13-2013.html) | 2026-12-13 | Labels: Album Anniversary, Beyoncé, Houston, r&b, Visual Album
-- [Remy Ma, Conceited: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/conceited-released-december-13-2005.html) | 2026-12-13 | Labels: Conceited, HIP HOP, Remy Ma, Scott Storch, Single
-- [Gucci Mane and V-Nasty, BAYTL: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/baytl-released-december-13-2011.html) | 2026-12-13 | Labels: 1017 Brick Squad, Album Anniversary, BAYTL, Gucci Mane, V-Nasty
 
 ## O.T.G Shoes (Lane blog)
 
