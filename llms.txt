@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T15:04:16Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T16:06:10Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Sam Jones: Born December 14, 1925](https://sports.theotgnetwork.com/2026/12/sam-jones-born-december-14-1925.html): O.T.G Sports, 2026-12-14. Labels: Baseball, Birthday, Chicago Cubs, Cleveland Buckeyes, Sam Jones
+- [Linda Hopkins: Born December 14, 1924](https://music.theotgnetwork.com/2026/12/linda-hopkins-born-december-14-1924.html): O.T.G Music, 2026-12-14. Labels: Birthday, Blues, Gospel, Linda Hopkins, New Orleans
+- [Tice James: Born December 14, 1914](https://sports.theotgnetwork.com/2026/12/tice-james-born-december-14-1914.html): O.T.G Sports, 2026-12-14. Labels: Birthday, Chicago American Giants, Key West, Negro Leagues, Tice James
+- [Symphony Center: Opened December 14, 1904](https://music.theotgnetwork.com/2026/12/symphony-center-opened-december-14-1904.html): O.T.G Music, 2026-12-14. Labels: Chicago, Chicago Symphony Orchestra, Orchestra Hall, Symphony Center
+- [Willie Nixon: Died December 14, 1979](https://sports.theotgnetwork.com/2026/12/willie-nixon-died-december-14-1979.html): O.T.G Sports, 2026-12-14. Labels: Birmingham Black Barons, Jacksonville Red Caps, Negro Leagues, Newark Eagles, Willie Nixon
+- [Oblivion: Released December 14, 1994](https://movies.theotgnetwork.com/2026/12/oblivion-released-december-14-1994.html): O.T.G Movies, 2026-12-14. Labels: Full Moon, Oblivion, Sam Irvin, Science Fiction Western
+- [Ernie Davis Was Born December 14, 1939 — The First Black Heisman Winner](https://www.otgdailynews.com/2026/12/ernie-davis-born-december-14-1939.html): O.T.G Daily News, 2026-12-14. Labels: Ernie Davis, Football, Heisman Trophy, Syracuse
+- [I Am Legend: Released December 14, 2007](https://movies.theotgnetwork.com/2026/12/i-am-legend-released-december-14-2007.html): O.T.G Movies, 2026-12-14. Labels: Francis Lawrence, I Am Legend, Science Fiction, Will Smith
 - [A Hero Ain't Nothin' but a Sandwich: Released December 14, 1977](https://movies.theotgnetwork.com/2026/12/a-hero-aint-nothin-but-a-sandwich-released-december-14-1977.html): O.T.G Movies, 2026-12-14. Labels: A Hero Ain't Nothin' but a Sandwich, Cicely Tyson, Drama, Paul Winfield, Ralph Nelson
 - [Ovie Alston: Born December 14, 1905](https://music.theotgnetwork.com/2026/12/ovie-alston-born-december-14-1905.html): O.T.G Music, 2026-12-14. Labels: Big Band, Birthday, Claude Hopkins, Jazz, Ovie Alston
 - [Lillian Randolph Was Born December 14, 1898 — Birdie, Madame Queen and Annie](https://www.otgdailynews.com/2026/12/lillian-randolph-born-december-14-1898.html): O.T.G Daily News, 2026-12-14. Labels: Amos 'n' Andy, Lillian Randolph, The Great Gildersleeve
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Gang Injunction Turns 17 — Young Buck and JT the Bigga Figga's EP, Released December 14, 2009](https://www.pariseighty.blog/2026/12/gang-injunction-young-buck-jt-the-bigga-figga-december-14-2009.html): PARIS EIGHTY, 2026-12-14. Labels: Gang Injunction, Hip-Hop, JT the Bigga Figga, Young Buck
 - [Royce da 5'9", Boom: Released December 14, 1999](https://music.theotgnetwork.com/2026/12/royce-da-59-boom-released-december-14-1999.html): O.T.G Music, 2026-12-14. Labels: Boom, DJ Premier, HIP HOP, Royce da 5'9", Single Anniversary
 - [Next Friday Soundtrack: Released December 14, 1999](https://music.theotgnetwork.com/2026/12/next-friday-soundtrack-released-december-14-1999.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Hip-Hop, Ice Cube, Next Friday, Soundtrack
-- [Protect Ya Neck Turns 34 — Wu-Tang Clan's Debut Single, Released December 14, 1992](https://www.pariseighty.blog/2026/12/protect-ya-neck-wu-tang-clan-december-14-1992.html): PARIS EIGHTY, 2026-12-14. Labels: Hip-Hop, Protect Ya Neck, Singles, Wu-Tang Clan
-- [Too Short, Respect the Pimpin': Released December 14, 2010](https://music.theotgnetwork.com/2026/12/too-short-respect-the-pimpin-released-december-14-2010.html): O.T.G Music, 2026-12-14. Labels: EP, HIP HOP, Respect the Pimpin', Snoop Dogg, Too Short
-- [Method Man, Meth Lab Season 2: The Lithium: Released December 14, 2018](https://music.theotgnetwork.com/2026/12/method-man-meth-lab-season-2-the-lithium-released-december-14-2018.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, HIP HOP, Meth Lab Season 2: The Lithium, Method Man, Wu-Tang Clan
-- [Offset Turns 35 — The Migos Rapper, Born December 14, 1991](https://www.pariseighty.blog/2026/12/offset-born-december-14-1991.html): PARIS EIGHTY, 2026-12-14. Labels: Birthdays, Hip-Hop, Migos, Offset
-- [Lauryn Hill, Ex-Factor: Released December 14, 1998](https://music.theotgnetwork.com/2026/12/lauryn-hill-ex-factor-released-december-14-1998.html): O.T.G Music, 2026-12-14. Labels: Ex-Factor, Lauryn Hill, Neo soul, Single Anniversary, The Miseducation of Lauryn Hill
-- [50 Cent, I'll Still Kill: Released December 14, 2007](https://music.theotgnetwork.com/2026/12/50-cent-ill-still-kill-released-december-14-2007.html): O.T.G Music, 2026-12-14. Labels: 50 Cent, Akon, Shady Records, Single Anniversary
-- [Charlie Rich Was Born December 14, 1932 — The Silver Fox of Country Music](https://www.pariseighty.blog/2026/12/charlie-rich-born-december-14-1932.html): PARIS EIGHTY, 2026-12-14. Labels: Charlie Rich, Country, Singers
-- [LL Cool J, Paradise: Released December 14, 2002](https://music.theotgnetwork.com/2026/12/ll-cool-j-paradise-released-december-14-2002.html): O.T.G Music, 2026-12-14. Labels: Amerie, Def Jam, LL Cool J, Single Anniversary
 
 ## Optional
 
