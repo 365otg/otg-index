@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T07:58:28Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T08:40:58Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Star: Premiered December 14, 2016](https://movies.theotgnetwork.com/2026/12/star-premiered-december-14-2016.html): O.T.G Movies, 2026-12-14. Labels: Fox, Lee Daniels, Musical Drama, Queen Latifah, Star
+- [Back to the Crib Turns 17 — Juelz Santana and Chris Brown, Released December 14, 2009](https://www.pariseighty.blog/2026/12/back-to-the-crib-juelz-santana-december-14-2009.html): PARIS EIGHTY, 2026-12-14. Labels: Back to the Crib, Chris Brown, Hip-Hop, Juelz Santana
+- [Little Men: Released December 14, 1934](https://movies.theotgnetwork.com/2026/12/little-men-released-december-14-1934.html): O.T.G Movies, 2026-12-14. Labels: Little Men, Louisa May Alcott, Mascot Pictures, Phil Rosen, Ralph Morgan
+- [Boom Turns 27 — Royce da 5'9"'s Debut Single, Released December 14, 1999](https://www.pariseighty.blog/2026/12/boom-royce-da-59-december-14-1999.html): PARIS EIGHTY, 2026-12-14. Labels: Boom, Hip-Hop, Royce da 5'9", Singles
+- [I'm Gonna Git You Sucka: Released December 14, 1988](https://movies.theotgnetwork.com/2026/12/im-gonna-git-you-sucka-released-december-14-1988.html): O.T.G Movies, 2026-12-14. Labels: Blaxploitation Parody, I'm Gonna Git You Sucka, Isaac Hayes, Jim Brown, Keenen Ivory Wayans
 - [Respect the Pimpin' Turns 16 — Too Short's First EP, Released December 14, 2010](https://www.pariseighty.blog/2026/12/respect-the-pimpin-too-short-december-14-2010.html): PARIS EIGHTY, 2026-12-14. Labels: EPs, Hip-Hop, Respect the Pimpin', Too Short
 - [The Gay Bride: Released December 14, 1934](https://movies.theotgnetwork.com/2026/12/the-gay-bride-released-december-14-1934.html): O.T.G Movies, 2026-12-14. Labels: Carole Lombard, Chester Morris, MGM, Screwball Comedy, The Gay Bride
 - [Meth Lab Season 2: The Lithium Turns 8 — Method Man's Sixth Album, Released December 14, 2018](https://www.pariseighty.blog/2026/12/meth-lab-season-2-the-lithium-method-man-december-14-2018.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Hip-Hop, Meth Lab Season 2: The Lithium, Method Man
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Dinah Washington Died December 14, 1963 — The Queen of the Blues, Remembered at 39](https://www.pariseighty.blog/2026/12/dinah-washington-died-december-14-1963.html): PARIS EIGHTY, 2026-12-14. Labels: Blues, Dinah Washington, Jazz, Queen of the Blues
 - [Santa Fe Trail: Premiered December 13, 1940](https://movies.theotgnetwork.com/2026/12/santa-fe-trail-premiered-december-13-1940.html): O.T.G Movies, 2026-12-14. Labels: Errol Flynn, Michael Curtiz, Olivia de Havilland, Santa Fe Trail, Westerns
 - [Fiesta Rancho: Opened December 14, 1994](https://travel.theotgnetwork.com/2026/12/fiesta-rancho-opened-december-14-1994.html): O.T.G Travel, 2026-12-14. Labels: Fiesta Rancho, Las Vegas Casinos, Maloof Family, Nevada, North Las Vegas
-- [A Diva's Christmas Carol: Premiered December 13, 2000](https://movies.theotgnetwork.com/2026/12/a-divas-christmas-carol-premiered-december-13-2000.html): O.T.G Movies, 2026-12-14. Labels: A Diva's Christmas Carol, Christmas Movies, Vanessa Williams, VH1
-- [Earthsea: Premiered December 13, 2004](https://movies.theotgnetwork.com/2026/12/earthsea-premiered-december-13-2004.html): O.T.G Movies, 2026-12-14. Labels: Earthsea, Fantasy, Miniseries, Shawn Ashmore, Ursula K. Le Guin
-- [Dexter: Original Sin: Premiered December 13, 2024](https://movies.theotgnetwork.com/2026/12/dexter-original-sin-premiered-december-13-2024.html): O.T.G Movies, 2026-12-14. Labels: Crime Drama, Dexter: Original Sin, Patrick Gibson, Showtime
-- [Santa Fe Trail Turns 86 — The Western That Premiered December 13, 1940](https://www.otgdailynews.com/2026/12/santa-fe-trail-december-13-1940-errol-flynn.html): O.T.G Daily News, 2026-12-14. Labels: Errol Flynn, Films, Santa Fe Trail, Western
-- [Dick Van Dyke: Born December 13, 1925](https://culture.theotgnetwork.com/2026/12/dick-van-dyke-born-december-13-1925.html): O.T.G Culture, 2026-12-14. Labels: Birthday, Dick Van Dyke, Mary Poppins, Missouri, Television
 
 ## Optional
 
