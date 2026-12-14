@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T18:08:34Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T19:05:52Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The Pitchfork Review Launched December 14, 2013 — Pitchfork Goes Into Print](https://www.otgdailynews.com/2026/12/the-pitchfork-review-launched-december-14-2013.html) | 2026-12-14 | Labels: Culture, Music, The Pitchfork Review
 - [Heart of Atlanta Motel Case Decided December 14, 1964 — The Court Upholds the Civil Rights Act](https://www.otgdailynews.com/2026/12/heart-of-atlanta-motel-decided-december-14-1964.html) | 2026-12-14 | Labels: Black History, Heart of Atlanta Motel, Supreme Court
 - [Fiesta Rancho Opened December 14, 1994 — North Las Vegas' First Hotel-Casino](https://www.otgdailynews.com/2026/12/fiesta-rancho-opened-december-14-1994.html) | 2026-12-14 | Labels: Black History, Fiesta Rancho, Las Vegas
 - [Pace University Turns 120 — Founded December 14, 1906 by Two Brothers and $600](https://www.otgdailynews.com/2026/12/pace-university-founded-december-14-1906.html) | 2026-12-14 | Labels: Black History, education, Pace University
@@ -63,7 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [90 Earthquakes of Magnitude 4.5 or Higher Shook the World in One Week](https://www.otgdailynews.com/2026/12/90-earthquakes-one-week-ring-of-fire.html) | 2026-12-13 | Labels: Earthquakes, O.T.G Daily News, Ring of Fire, USGS, World News
 - [Huge Blasts Level Serbian Explosives Factory, Killing at Least 11 and Injuring More Than 1,770](https://www.otgdailynews.com/2026/12/serbia-baric-explosives-factory-blast.html) | 2026-12-13 | Labels: Breaking News, O.T.G Daily News, Serbia, World News
 - [Gabe Amo: Born December 11, 1987](https://www.otgdailynews.com/2026/12/gabe-amo-born-december-11-1987.html) | 2026-12-11 | Labels: Birthday
-- [Car Bomb in Central Kyiv Kills Four, Including Brig. Gen. Serhii Sirchenko — Ukraine Calls It Terrorism](https://www.otgdailynews.com/2026/12/car-bomb-in-central-kyiv-kills-four.html) | 2026-12-11 | Labels: Breaking News, News, Ukraine
 
 ## Paris Eighty (House blog)
 
@@ -122,8 +122,10 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 1.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 3.
 
+- [The Total Solar Eclipse of December 14, 2020 — Two Minutes of Night Over Patagonia](https://www.supplythework.xyz/2026/12/solar-eclipse-december-14-2020-total-eclipse.html) | 2026-12-14 | Labels: Astronomy, Solar Eclipse, Space
+- [Mariner 2 Flew Past Venus December 14, 1962 — The First Successful Planetary Flyby](https://www.supplythework.xyz/2026/12/mariner-2-venus-flyby-december-14-1962.html) | 2026-12-14 | Labels: Mariner 2, Space, Venus
 - [The Legend of Zelda: The Wind Waker Turns 24 — The Game That Sailed Out of Japan on December 13, 2002](https://www.supplythework.xyz/2026/12/legend-of-zelda-wind-waker-december-13-2002-gamecube.html) | 2026-12-14 | Labels: GameCube, Nintendo, The Wind Waker, Zelda
 
 ## O.T.G Deals (House blog)
@@ -163,8 +165,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 40.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 36.
 
+- [Roger Maris: Died December 14, 1985](https://sports.theotgnetwork.com/2026/12/roger-maris-died-december-14-1985.html) | 2026-12-14 | Labels: Baseball History, Home Run Record, New York Yankees, Roger Maris
 - [Gacho Torres: Died December 14, 1963](https://sports.theotgnetwork.com/2026/12/gacho-torres-died-december-14-1963.html) | 2026-12-14 | Labels: Baseball History, Gacho Torres, Negro Leagues, Newark Stars
 - [Jimmy Claxton: Born December 14, 1892](https://sports.theotgnetwork.com/2026/12/jimmy-claxton-born-december-14-1892.html) | 2026-12-14 | Labels: Baseball History, Canadian Baseball Hall of Fame, Jimmy Claxton, Negro Leagues
 - [Duke Markham: Born December 14, 1906](https://sports.theotgnetwork.com/2026/12/duke-markham-born-december-14-1906.html) | 2026-12-14 | Labels: Baseball History, Duke Markham, Negro Leagues, Newark Eagles
@@ -200,11 +203,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Malcolm Brogdon: Born December 11, 1992](https://sports.theotgnetwork.com/2026/12/malcolm-brogdon-born-december-11-1992.html) | 2026-12-11 | Labels: Malcolm Brogdon, Milwaukee Bucks, NBA, Sports History
 - [LeBron James: First Game Off the Bench, December 11, 2007](https://sports.theotgnetwork.com/2026/12/lebron-james-first-game-off-bench.html) | 2026-12-11 | Labels: Cleveland Cavaliers, LeBron James, NBA, Sports History
 - [Jim Carter: Born December 10, 1928](https://sports.theotgnetwork.com/2026/12/jim-carter-born-december-10-1928.html) | 2026-12-10 | Labels: Baseball, Jim Carter, Negro Leagues, Newark Eagles, Sports History
-- [Dell Matthews: Died December 10, 1938](https://sports.theotgnetwork.com/2026/12/dell-matthews-died-december-10-1938.html) | 2026-12-10 | Labels: Baseball, Chicago Union Giants, Dell Matthews, Negro Leagues, Sports History
-- [Luis Tiant Sr.: Died December 10, 1976](https://sports.theotgnetwork.com/2026/12/luis-tiant-sr-died-december-10-1976.html) | 2026-12-10 | Labels: Baseball, Luis Tiant Sr., Negro Leagues, New York Cubans, Sports History
-- [Arthur Thomas: Born December 10, 1864](https://sports.theotgnetwork.com/2026/12/arthur-thomas-born-december-10-1864.html) | 2026-12-10 | Labels: Arthur Thomas, Baseball, Cuban Giants, Negro Leagues, Sports History
-- [Mint Jones: Born December 10, 1910](https://sports.theotgnetwork.com/2026/12/mint-jones-born-december-10-1910.html) | 2026-12-10 | Labels: Baseball, Jacksonville Red Caps, Mint Jones, Negro Leagues, Sports History
-- [Ollie West: Died December 10, 1987](https://sports.theotgnetwork.com/2026/12/ollie-west-died-december-10-1987.html) | 2026-12-10 | Labels: Baseball, Chicago American Giants, Negro Leagues, Ollie West, Sports History
 
 ## O.T.G Travel (Lane blog)
 
@@ -220,8 +218,9 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
+- [Mil Mi-26: First Flight December 14, 1977](https://cars.theotgnetwork.com/2026/12/mil-mi-26-first-flight-december-14-1977.html) | 2026-12-14 | Labels: First Flight, Helicopters, Mil Mi-26, Soviet Aviation
 
 ## O.T.G Movies (Lane blog)
 
@@ -291,8 +290,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 20.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 21.
 
+- [Patty Duke: Born December 14, 1946](https://culture.theotgnetwork.com/2026/12/patty-duke-born-december-14-1946.html) | 2026-12-14 | Labels: Actress, Birthday, Patty Duke, The Miracle Worker
 - [KTUU-TV: Signed On December 14, 1953](https://culture.theotgnetwork.com/2026/12/ktuu-tv-signed-on-december-14-1953.html) | 2026-12-14 | Labels: Alaska, Anchorage, KTUU-TV, NBC, Television History
 - [The Pitchfork Review: First Issue Released December 14, 2013](https://culture.theotgnetwork.com/2026/12/the-pitchfork-review-first-issue-december-14-2013.html) | 2026-12-14 | Labels: Music Journalism, Music Magazine, Pitchfork, Print Magazine, The Pitchfork Review
 - [Dick Van Dyke: Born December 13, 1925](https://culture.theotgnetwork.com/2026/12/dick-van-dyke-born-december-13-1925.html) | 2026-12-14 | Labels: Birthday, Dick Van Dyke, Mary Poppins, Missouri, Television
