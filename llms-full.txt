@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T01:06:12Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T02:07:16Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,8 +12,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 47.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 48.
 
+- [Jules Thomas Was Born December 13, 1886 — The Negro League Star They Called Jewel](https://www.otgdailynews.com/2026/12/jules-thomas-born-december-13-1886-negro-leagues.html) | 2026-12-14 | Labels: Baseball, Brooklyn Royal Giants, Jules Thomas, Negro Leagues
 - [Nancy Wilson Died December 13, 2018 — The Song Stylist Who Sang Jazz, Pop and Soul for Five Decades](https://www.otgdailynews.com/2026/12/nancy-wilson-died-december-13-2018-jazz-singer.html) | 2026-12-14 | Labels: Black History, Jazz, Nancy Wilson, Soul
 - [Rahmi M. Koç Museum Turns 32 — Istanbul's Museum of Transport and Industry, Opened December 13, 1994](https://www.otgdailynews.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html) | 2026-12-13 | Labels: Black History, Istanbul, Museums, Rahmi M. Koç Museum
 - [Bright Premiered December 13, 2017 — Will Smith and Joel Edgerton's Orc Cop Fantasy](https://www.otgdailynews.com/2026/12/bright-premiered-december-13-2017-will-smith.html) | 2026-12-13 | Labels: Bright, Film, Joel Edgerton, Will Smith
@@ -64,8 +65,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 30.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 33.
 
+- [Tom DeLonge Turns 51 — Blink-182's Co-Founder, Born December 13, 1975](https://www.pariseighty.blog/2026/12/tom-delonge-born-december-13-1975.html) | 2026-12-14 | Labels: Birthdays, Blink-182, Rock, Tom DeLonge
+- [Matt Ox Turns 22 — The Philadelphia Rapper Born December 13, 2004](https://www.pariseighty.blog/2026/12/matt-ox-born-december-13-2004.html) | 2026-12-14 | Labels: Birthdays, Hip-Hop, Matt Ox, Philadelphia
+- [Straight Up Turns 55 — Badfinger's Power-Pop Classic, Released December 13, 1971](https://www.pariseighty.blog/2026/12/straight-up-badfinger-december-13-1971.html) | 2026-12-14 | Labels: albums, Badfinger, Rock, Straight Up
+- [Ain't Nobody Worryin' Turns 21 — Anthony Hamilton's Third Album, Released December 13, 2005](https://www.pariseighty.blog/2026/12/aint-nobody-worryin-anthony-hamilton-december-13-2005.html) | 2026-12-14 | Labels: Ain't Nobody Worryin', albums, Anthony Hamilton, r&b
 - [Whenever Turns 7 — Atmosphere's Surprise Tenth Album, Released December 13, 2019](https://www.pariseighty.blog/2026/12/whenever-atmosphere-december-13-2019.html) | 2026-12-14 | Labels: albums, Atmosphere, Hip-Hop, Whenever
 - [Free Nationals Turns 7 — Anderson .Paak's Band Steps Out, Released December 13, 2019](https://www.pariseighty.blog/2026/12/free-nationals-december-13-2019-debut-album.html) | 2026-12-14 | Labels: albums, Anderson .Paak, Free Nationals, r&b
 - [Best of Decade I: 1995–2005 Turns 21 — Rawkus Records' First Ten Years, Released December 13, 2005](https://www.pariseighty.blog/2026/12/best-of-decade-i-1995-2005-rawkus-december-13-2005.html) | 2026-12-14 | Labels: Best of Decade I, Compilations, Hip-Hop, Rawkus Records
@@ -95,11 +100,10 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Live at the Isle of Fehmarn Turns 21 — Jimi Hendrix's Final Concert, Released December 13, 2005](https://www.pariseighty.blog/2026/12/live-at-the-isle-of-fehmarn-jimi-hendrix-december-13-2005.html) | 2026-12-13 | Labels: Jimi Hendrix, Live Albums, Live at the Isle of Fehmarn, Rock
 - [Real Life Fantasy Turns 15 — Ja Rule's Pain Is Love 2 Single, Released December 13, 2011](https://www.pariseighty.blog/2026/12/real-life-fantasy-ja-rule-december-13-2011.html) | 2026-12-13 | Labels: Hip-Hop, Ja Rule, Real Life Fantasy, Singles
 - [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html) | 2026-12-12 | Labels: Graffiti
-- [Black and Tan Arrived December 8, 1929 — Duke Ellington's Screen Debut in a Harlem Renaissance Short](https://www.pariseighty.blog/2026/12/black-and-tan-december-8-1929-duke-ellington.html) | 2026-12-08 | Labels: Black and Tan, Duke Ellington, film, Fredi Washington
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 11.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 8.
 
 - [Dr. Dre on Who Created Gangsta Rap: Ice-T and Schoolly D](https://www.supplythework.xyz/2026/12/dr-dre-on-who-created-gangsta-rap-ice-t.html) | 2026-12-10 | Labels: Interviews
 - [50 Cent's Dangerous Early Days: Bimmy Antney Remembers the Young 50](https://www.supplythework.xyz/2026/12/50-cents-dangerous-early-days-bimmy.html) | 2026-12-10 | Labels: Interviews
@@ -109,9 +113,6 @@ The tech lane: gear, software and tools for working creators. Home: [https://www
 - [Kanye West and the Name 'Yeezy': Beanie Sigel's Nickname at Baseline](https://www.supplythework.xyz/2026/12/kanye-west-and-name-yeezy-beanie-sigels.html) | 2026-12-10 | Labels: Interviews
 - [Lord Jamar Asks Whether Kendrick Lamar Is Revolutionary](https://www.supplythework.xyz/2026/12/lord-jamar-asks-whether-kendrick-lamar.html) | 2026-12-10 | Labels: Interviews
 - [Jim Jones, Cam'ron and the 15-Minute Session Behind 'Welcome to New York City'](https://www.supplythework.xyz/2026/12/jim-jones-camron-and-15-minute-session.html) | 2026-12-10
-- [The Bell 47 First Flew December 8, 1945 — The Helicopter That Became the First Certified for Civilian Use](https://www.supplythework.xyz/2026/12/bell-47-first-flight-december-8-1945.html) | 2026-12-09 | Labels: Bell 47, cars, Helicopters
-- [The Bell 206 JetRanger First Flew December 8, 1962 — From Army Reject to the World's Workhorse Helicopter](https://www.supplythework.xyz/2026/12/bell-206-jetranger-first-flight-december-8-1962.html) | 2026-12-09 | Labels: Bell 206 JetRanger, cars, Helicopters
-- [The December 1946 Total Lunar Eclipse — A Blood Moon on December 8, 1946, 80 Years On](https://www.supplythework.xyz/2026/12/december-1946-total-lunar-eclipse-december-8-1946.html) | 2026-12-08 | Labels: Astronomy, December 1946 Lunar Eclipse, Lunar Eclipse
 
 ## O.T.G Deals (House blog)
 
@@ -145,8 +146,11 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 39.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 41.
 
+- [Avelino Cañizares: Died December 13, 1993](https://sports.theotgnetwork.com/2026/12/avelino-canizares-died-december-13-1993.html) | 2026-12-14 | Labels: Avelino Cañizares, Cleveland Buckeyes, Cuba, Negro Leagues
+- [Archie Ware: Died December 13, 1990](https://sports.theotgnetwork.com/2026/12/archie-ware-died-december-13-1990.html) | 2026-12-14 | Labels: Archie Ware, Baseball, Cleveland Buckeyes, Negro Leagues
+- [Jules Thomas: Born December 13, 1886](https://sports.theotgnetwork.com/2026/12/jules-thomas-born-december-13-1886.html) | 2026-12-14 | Labels: Birthday, Brooklyn Royal Giants, Jules Thomas, Negro Leagues
 - [Larry Doby: Born December 13, 1923](https://sports.theotgnetwork.com/2026/12/larry-doby-born-december-13-1923.html) | 2026-12-13 | Labels: Baseball, Camden, Cleveland, Larry Doby, Negro Leagues
 - [Alex Newkirk: Born December 12, 1916](https://sports.theotgnetwork.com/2026/12/alex-newkirk-born-december-12-1916.html) | 2026-12-13 | Labels: Alex Newkirk, Baseball, Negro Leagues, Sports History
 - [Booker McDaniel: Died December 12, 1974](https://sports.theotgnetwork.com/2026/12/booker-mcdaniel-died-december-12-1974.html) | 2026-12-13 | Labels: Kansas City Monarchs, Negro Leagues, Sports History
@@ -185,7 +189,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Luke Archer — Died December 9, 1988](https://sports.theotgnetwork.com/2026/12/luke-archer-died-december-9-1988.html) | 2026-12-10 | Labels: Baseball, Lincoln Giants, Luke Archer, Negro Leagues, Sports History
 - [Goldie Cephus — Died December 9, 1983](https://sports.theotgnetwork.com/2026/12/goldie-cephus-died-december-9-1983.html) | 2026-12-10 | Labels: Baseball, Cleveland Tigers, Goldie Cephus, Negro Leagues, Sports History
 - [Charles Dunklin — Died December 9, 1975](https://sports.theotgnetwork.com/2026/12/charles-dunklin-died-december-9-1975.html) | 2026-12-10 | Labels: Baseball, Charles Dunklin, Negro Leagues, Pittsburgh Crawfords, Sports History
-- [LeBron James — The Scoring Record and the Longest Prime in Basketball](https://sports.theotgnetwork.com/2026/12/lebron-james-scoring-record-and-longest.html) | 2026-12-08 | Labels: Kareem Abdul-Jabbar, LeBron James, Los Angeles Lakers, NBA, Sports History
 
 ## O.T.G Travel (Lane blog)
 
@@ -268,12 +271,11 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 4.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
 - [Crisis on Infinite Earths — December 11, 1984, the Day DC Put Its Worlds on the Line](https://comics.theotgnetwork.com/2026/12/crisis-on-infinite-earths-december-11.html) | 2026-12-11 | Labels: Crisis on Infinite Earths, DC, George Pérez, Marv Wolfman
 - [Iron Man — First Appearance December 10, 1962](https://comics.theotgnetwork.com/2026/12/iron-man-first-appearance-december-10.html) | 2026-12-10 | Labels: Iron Man, Jack Kirby, Stan Lee, Tony Stark
 - [Silver Surfer and Galactus — The First Appearance That Opened Marvel's Cosmic Age, December 9, 1965](https://comics.theotgnetwork.com/2026/12/silver-surfer-and-galactus-first.html) | 2026-12-09 | Labels: Fantastic Four, Galactus, Silver Surfer, Stan Lee
-- [Silver Surfer and Galactus — First Appearance December 9, 1965](https://comics.theotgnetwork.com/2026/12/silver-surfer-and-galactus-first_01418903360.html) | 2026-12-09 | Labels: Fantastic Four, Galactus, Silver Surfer, Stan Lee
 
 ## O.T.G Culture (Lane blog)
 
@@ -328,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Tom DeLonge: Born December 13, 1975](https://music.theotgnetwork.com/2026/12/tom-delonge-born-december-13-1975.html) | 2026-12-14 | Labels: Birthday, Blink-182, Punk Rock, Tom DeLonge
 - [Matt Ox: Born December 13, 2004](https://music.theotgnetwork.com/2026/12/matt-ox-born-december-13-2004.html) | 2026-12-14 | Labels: Birthday, HIP HOP, Matt Ox, Philadelphia
 - [Joe Simon: Died December 13, 2021](https://music.theotgnetwork.com/2026/12/joe-simon-died-december-13-2021.html) | 2026-12-14 | Labels: Joe Simon, Louisiana, r&b, Soul Music
 - [Badfinger, Straight Up: Released December 13, 1971](https://music.theotgnetwork.com/2026/12/badfinger-straight-up-released-december-13-1971.html) | 2026-12-14 | Labels: Album Anniversary, Apple Records, Badfinger, Rock
@@ -377,7 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Mary J. Blige, Reflections (A Retrospective): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/mary-j-blige-reflections-retrospective.html) | 2026-12-12 | Labels: Album Anniversary, Greatest Hits, r&b
 - [YoungBoy Never Broke Again, Dirty Iyanna: Released December 12, 2019](https://music.theotgnetwork.com/2026/12/youngboy-never-broke-again-dirty-iyanna.html) | 2026-12-12 | Labels: Michael Jackson
 - [Mystikal, Danger (Been So Long): Released December 12, 2000](https://music.theotgnetwork.com/2026/12/mystikal-danger-been-so-long-released.html) | 2026-12-12 | Labels: Hip-Hop, Mystikal, New Orleans, The Neptunes
-- [Little Simz, No Thank You: Released December 12, 2022](https://music.theotgnetwork.com/2026/12/little-simz-no-thank-you-released.html) | 2026-12-12 | Labels: Album Anniversary
 
 ## O.T.G Shoes (Lane blog)
 
@@ -387,9 +389,7 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 4.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
 - [Apollo 17: Landed on the Moon December 11, 1972](https://space.theotgnetwork.com/2026/12/apollo-17-landed-on-moon-december-11.html) | 2026-12-11 | Labels: Apollo 17, Astronomy, Moon Landing, NASA
 - [December 1992 Lunar Eclipse](https://space.theotgnetwork.com/2026/12/december-1992-lunar-eclipse.html) | 2026-12-10 | Labels: Astronomy, Lunar Eclipse, Moon, Saros 125
-- [December 1946 Lunar Eclipse — December 8, 1946](https://space.theotgnetwork.com/2026/12/december-1946-lunar-eclipse-december-8.html) | 2026-12-08 | Labels: Astronomy, Lunar Eclipse, Moon, Saros 134
-- [The Red Nebula — Why Ionized Hydrogen Glows Red](https://space.theotgnetwork.com/2026/12/the-red-nebula-why-ionized-hydrogen.html) | 2026-12-08 | Labels: Astronomy, Crab Nebula, Emission Nebula, Orion Nebula
