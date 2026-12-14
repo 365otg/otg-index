@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T11:58:30Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T13:05:25Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Protect Ya Neck Turns 34 — Wu-Tang Clan's Debut Single, Released December 14, 1992](https://www.pariseighty.blog/2026/12/protect-ya-neck-wu-tang-clan-december-14-1992.html): PARIS EIGHTY, 2026-12-14. Labels: Hip-Hop, Protect Ya Neck, Singles, Wu-Tang Clan
+- [Too Short, Respect the Pimpin': Released December 14, 2010](https://music.theotgnetwork.com/2026/12/too-short-respect-the-pimpin-released-december-14-2010.html): O.T.G Music, 2026-12-14. Labels: EP, HIP HOP, Respect the Pimpin', Snoop Dogg, Too Short
+- [Method Man, Meth Lab Season 2: The Lithium: Released December 14, 2018](https://music.theotgnetwork.com/2026/12/method-man-meth-lab-season-2-the-lithium-released-december-14-2018.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, HIP HOP, Meth Lab Season 2: The Lithium, Method Man, Wu-Tang Clan
+- [Offset Turns 35 — The Migos Rapper, Born December 14, 1991](https://www.pariseighty.blog/2026/12/offset-born-december-14-1991.html): PARIS EIGHTY, 2026-12-14. Labels: Birthdays, Hip-Hop, Migos, Offset
+- [Lauryn Hill, Ex-Factor: Released December 14, 1998](https://music.theotgnetwork.com/2026/12/lauryn-hill-ex-factor-released-december-14-1998.html): O.T.G Music, 2026-12-14. Labels: Ex-Factor, Lauryn Hill, Neo soul, Single Anniversary, The Miseducation of Lauryn Hill
+- [50 Cent, I'll Still Kill: Released December 14, 2007](https://music.theotgnetwork.com/2026/12/50-cent-ill-still-kill-released-december-14-2007.html): O.T.G Music, 2026-12-14. Labels: 50 Cent, Akon, Shady Records, Single Anniversary
+- [Charlie Rich Was Born December 14, 1932 — The Silver Fox of Country Music](https://www.pariseighty.blog/2026/12/charlie-rich-born-december-14-1932.html): PARIS EIGHTY, 2026-12-14. Labels: Charlie Rich, Country, Singers
+- [LL Cool J, Paradise: Released December 14, 2002](https://music.theotgnetwork.com/2026/12/ll-cool-j-paradise-released-december-14-2002.html): O.T.G Music, 2026-12-14. Labels: Amerie, Def Jam, LL Cool J, Single Anniversary
 - [Jennifer Lopez, All I Have: Released December 14, 2002](https://music.theotgnetwork.com/2026/12/jennifer-lopez-all-i-have-released-december-14-2002.html): O.T.G Music, 2026-12-14. Labels: Jennifer Lopez, LL Cool J, R&B Duets, Single Anniversary
 - [Incesticide Turns 34 — Nirvana's B-Sides Collection, Released December 14, 1992](https://www.pariseighty.blog/2026/12/incesticide-nirvana-december-14-1992.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Incesticide, Nirvana, Rock
 - [Gwen Stefani, Rich Girl: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/gwen-stefani-rich-girl-released-december-14-2004.html): O.T.G Music, 2026-12-14. Labels: Dr. Dre, Eve, Gwen Stefani, Rich Girl
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Auld Lang Syne Turns 16 — Mariah Carey's New Year's Anthem, Released December 14, 2010](https://www.pariseighty.blog/2026/12/auld-lang-syne-mariah-carey-december-14-2010.html): PARIS EIGHTY, 2026-12-14. Labels: Auld Lang Syne, Christmas, Mariah Carey, Singles
 - [Star: Premiered December 14, 2016](https://movies.theotgnetwork.com/2026/12/star-premiered-december-14-2016.html): O.T.G Movies, 2026-12-14. Labels: Fox, Lee Daniels, Musical Drama, Queen Latifah, Star
 - [Back to the Crib Turns 17 — Juelz Santana and Chris Brown, Released December 14, 2009](https://www.pariseighty.blog/2026/12/back-to-the-crib-juelz-santana-december-14-2009.html): PARIS EIGHTY, 2026-12-14. Labels: Back to the Crib, Chris Brown, Hip-Hop, Juelz Santana
-- [Little Men: Released December 14, 1934](https://movies.theotgnetwork.com/2026/12/little-men-released-december-14-1934.html): O.T.G Movies, 2026-12-14. Labels: Little Men, Louisa May Alcott, Mascot Pictures, Phil Rosen, Ralph Morgan
-- [Boom Turns 27 — Royce da 5'9"'s Debut Single, Released December 14, 1999](https://www.pariseighty.blog/2026/12/boom-royce-da-59-december-14-1999.html): PARIS EIGHTY, 2026-12-14. Labels: Boom, Hip-Hop, Royce da 5'9", Singles
-- [I'm Gonna Git You Sucka: Released December 14, 1988](https://movies.theotgnetwork.com/2026/12/im-gonna-git-you-sucka-released-december-14-1988.html): O.T.G Movies, 2026-12-14. Labels: Blaxploitation Parody, I'm Gonna Git You Sucka, Isaac Hayes, Jim Brown, Keenen Ivory Wayans
-- [Respect the Pimpin' Turns 16 — Too Short's First EP, Released December 14, 2010](https://www.pariseighty.blog/2026/12/respect-the-pimpin-too-short-december-14-2010.html): PARIS EIGHTY, 2026-12-14. Labels: EPs, Hip-Hop, Respect the Pimpin', Too Short
-- [The Gay Bride: Released December 14, 1934](https://movies.theotgnetwork.com/2026/12/the-gay-bride-released-december-14-1934.html): O.T.G Movies, 2026-12-14. Labels: Carole Lombard, Chester Morris, MGM, Screwball Comedy, The Gay Bride
-- [Meth Lab Season 2: The Lithium Turns 8 — Method Man's Sixth Album, Released December 14, 2018](https://www.pariseighty.blog/2026/12/meth-lab-season-2-the-lithium-method-man-december-14-2018.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Hip-Hop, Meth Lab Season 2: The Lithium, Method Man
-- [The Trackers: Premiered December 14, 1971](https://movies.theotgnetwork.com/2026/12/the-trackers-premiered-december-14-1971.html): O.T.G Movies, 2026-12-14. Labels: ABC Movie of the Week, Ernest Borgnine, Sammy Davis Jr., The Trackers, Western
-- [Ex-Factor Turns 28 — Lauryn Hill's Breakup Classic, Released December 14, 1998](https://www.pariseighty.blog/2026/12/ex-factor-lauryn-hill-december-14-1998.html): PARIS EIGHTY, 2026-12-14. Labels: Ex-Factor, Lauryn Hill, r&b, Singles
 
 ## Optional
 
