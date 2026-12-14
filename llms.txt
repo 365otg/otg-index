@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T07:07:10Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T07:58:28Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Respect the Pimpin' Turns 16 — Too Short's First EP, Released December 14, 2010](https://www.pariseighty.blog/2026/12/respect-the-pimpin-too-short-december-14-2010.html): PARIS EIGHTY, 2026-12-14. Labels: EPs, Hip-Hop, Respect the Pimpin', Too Short
+- [The Gay Bride: Released December 14, 1934](https://movies.theotgnetwork.com/2026/12/the-gay-bride-released-december-14-1934.html): O.T.G Movies, 2026-12-14. Labels: Carole Lombard, Chester Morris, MGM, Screwball Comedy, The Gay Bride
+- [Meth Lab Season 2: The Lithium Turns 8 — Method Man's Sixth Album, Released December 14, 2018](https://www.pariseighty.blog/2026/12/meth-lab-season-2-the-lithium-method-man-december-14-2018.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Hip-Hop, Meth Lab Season 2: The Lithium, Method Man
+- [The Trackers: Premiered December 14, 1971](https://movies.theotgnetwork.com/2026/12/the-trackers-premiered-december-14-1971.html): O.T.G Movies, 2026-12-14. Labels: ABC Movie of the Week, Ernest Borgnine, Sammy Davis Jr., The Trackers, Western
+- [Ex-Factor Turns 28 — Lauryn Hill's Breakup Classic, Released December 14, 1998](https://www.pariseighty.blog/2026/12/ex-factor-lauryn-hill-december-14-1998.html): PARIS EIGHTY, 2026-12-14. Labels: Ex-Factor, Lauryn Hill, r&b, Singles
+- [Diamonds Are Forever: Released December 14, 1971](https://movies.theotgnetwork.com/2026/12/diamonds-are-forever-released-december-14-1971.html): O.T.G Movies, 2026-12-14. Labels: Diamonds Are Forever, Guy Hamilton, James Bond, Sean Connery, Spy Film
 - [I'll Still Kill Turns 19 — 50 Cent and Akon's Single, Released December 14, 2007](https://www.pariseighty.blog/2026/12/ill-still-kill-50-cent-akon-december-14-2007.html): PARIS EIGHTY, 2026-12-14. Labels: 50 Cent, Akon, Hip-Hop, I'll Still Kill
 - [The Cherokee Kid: Premiered December 14, 1996](https://movies.theotgnetwork.com/2026/12/the-cherokee-kid-premiered-december-14-1996.html): O.T.G Movies, 2026-12-14. Labels: HBO Film, Paris Barclay, Sinbad, The Cherokee Kid, Western
 - [Paradise Turns 24 — LL Cool J and Amerie's Single, Released December 14, 2002](https://www.pariseighty.blog/2026/12/paradise-ll-cool-j-amerie-december-14-2002.html): PARIS EIGHTY, 2026-12-14. Labels: Amerie, Hip-Hop, LL Cool J, Paradise
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Dexter: Original Sin: Premiered December 13, 2024](https://movies.theotgnetwork.com/2026/12/dexter-original-sin-premiered-december-13-2024.html): O.T.G Movies, 2026-12-14. Labels: Crime Drama, Dexter: Original Sin, Patrick Gibson, Showtime
 - [Santa Fe Trail Turns 86 — The Western That Premiered December 13, 1940](https://www.otgdailynews.com/2026/12/santa-fe-trail-december-13-1940-errol-flynn.html): O.T.G Daily News, 2026-12-14. Labels: Errol Flynn, Films, Santa Fe Trail, Western
 - [Dick Van Dyke: Born December 13, 1925](https://culture.theotgnetwork.com/2026/12/dick-van-dyke-born-december-13-1925.html): O.T.G Culture, 2026-12-14. Labels: Birthday, Dick Van Dyke, Mary Poppins, Missouri, Television
-- [A Diva's Christmas Carol Turns 26 — The VH1 Holiday Film That Premiered December 13, 2000](https://www.otgdailynews.com/2026/12/a-divas-christmas-carol-december-13-2000.html): O.T.G Daily News, 2026-12-14. Labels: A Diva's Christmas Carol, Christmas, Vanessa Williams, VH1
-- [Earthsea Turns 22 — The Miniseries That Aired December 13, 2004](https://www.otgdailynews.com/2026/12/earthsea-miniseries-december-13-2004.html): O.T.G Daily News, 2026-12-14. Labels: Earthsea, Fantasy, Television, Ursula K. Le Guin
-- [Archie Moore: Born December 13, 1913](https://sports.theotgnetwork.com/2026/12/archie-moore-born-december-13-1913.html): O.T.G Sports, 2026-12-14. Labels: Archie Moore, Birthday, Boxing, Light Heavyweight, Mississippi
-- [Dexter: Original Sin Turns 2 — The Prequel That Premiered December 13, 2024](https://www.otgdailynews.com/2026/12/dexter-original-sin-premiered-december-13-2024.html): O.T.G Daily News, 2026-12-14. Labels: Dexter, Dexter: Original Sin, drama, Television
-- [Dick Van Dyke Turns 101 — Born December 13, 1925 in West Plains, Missouri](https://www.otgdailynews.com/2026/12/dick-van-dyke-born-december-13-1925.html): O.T.G Daily News, 2026-12-14. Labels: Actors, Dick Van Dyke, Mary Poppins, Television
-- [Archie Moore Was Born December 13, 1913 — The Longest-Reigning Light Heavyweight Champion](https://www.otgdailynews.com/2026/12/archie-moore-born-december-13-1913-boxer.html): O.T.G Daily News, 2026-12-14. Labels: Archie Moore, boxing, Champions, Light Heavyweight
 
 ## Optional
 
