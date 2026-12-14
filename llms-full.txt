@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T08:40:58Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T09:07:37Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -62,8 +62,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 46.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 47.
 
+- [Auld Lang Syne Turns 16 — Mariah Carey's New Year's Anthem, Released December 14, 2010](https://www.pariseighty.blog/2026/12/auld-lang-syne-mariah-carey-december-14-2010.html) | 2026-12-14 | Labels: Auld Lang Syne, Christmas, Mariah Carey, Singles
 - [Back to the Crib Turns 17 — Juelz Santana and Chris Brown, Released December 14, 2009](https://www.pariseighty.blog/2026/12/back-to-the-crib-juelz-santana-december-14-2009.html) | 2026-12-14 | Labels: Back to the Crib, Chris Brown, Hip-Hop, Juelz Santana
 - [Boom Turns 27 — Royce da 5'9"'s Debut Single, Released December 14, 1999](https://www.pariseighty.blog/2026/12/boom-royce-da-59-december-14-1999.html) | 2026-12-14 | Labels: Boom, Hip-Hop, Royce da 5'9", Singles
 - [Respect the Pimpin' Turns 16 — Too Short's First EP, Released December 14, 2010](https://www.pariseighty.blog/2026/12/respect-the-pimpin-too-short-december-14-2010.html) | 2026-12-14 | Labels: EPs, Hip-Hop, Respect the Pimpin', Too Short
@@ -286,6 +287,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
+- [The Pitchfork Review: First Issue Released December 14, 2013](https://culture.theotgnetwork.com/2026/12/the-pitchfork-review-first-issue-december-14-2013.html) | 2026-12-14 | Labels: Music Journalism, Music Magazine, Pitchfork, Print Magazine, The Pitchfork Review
 - [Dick Van Dyke: Born December 13, 1925](https://culture.theotgnetwork.com/2026/12/dick-van-dyke-born-december-13-1925.html) | 2026-12-14 | Labels: Birthday, Dick Van Dyke, Mary Poppins, Missouri, Television
 - [Walter Latham: Born December 13, 1970](https://culture.theotgnetwork.com/2026/12/walter-latham-born-december-13-1970.html) | 2026-12-13 | Labels: Birthday, Brooklyn, Latham Entertainment, The Original Kings of Comedy, Walter Latham
 - [Tim Moore: Died December 13, 1958](https://culture.theotgnetwork.com/2026/12/tim-moore-died-december-13-1958.html) | 2026-12-13 | Labels: Comedy, The Amos 'n' Andy Show, Tim Moore, Vaudeville
@@ -311,14 +313,12 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Shirley Hemphill — Died December 10, 1999](https://culture.theotgnetwork.com/2026/12/shirley-hemphill-died-december-10-1999.html) | 2026-12-10 | Labels: Black History, Culture, History
 - [Judi Dench — Born December 9, 1934](https://culture.theotgnetwork.com/2026/12/judi-dench-born-december-9-1934.html) | 2026-12-10 | Labels: Birthday, Culture, History, London
 - [John Malkovich — Born December 9, 1953](https://culture.theotgnetwork.com/2026/12/john-malkovich-born-december-9-1953.html) | 2026-12-10 | Labels: Birthday, Culture, History
-- [Grace Hopper — Born December 9, 1906](https://culture.theotgnetwork.com/2026/12/grace-hopper-born-december-9-1906.html) | 2026-12-10 | Labels: Birthday, Culture, History
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 2.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
 - [The Legend of Zelda: The Wind Waker: Released in Japan December 13, 2002](https://games.theotgnetwork.com/2026/12/the-legend-of-zelda-the-wind-waker-released-in-japan-december-13-2002.html) | 2026-12-14 | Labels: Nintendo GameCube, The Legend of Zelda: The Wind Waker, Video Game Anniversary, Zelda
-- [Cyberpunk 2077 — Released December 10, 2020](https://games.theotgnetwork.com/2026/12/cyberpunk-2077-released-december-10-2020.html) | 2026-12-10 | Labels: CD Projekt Red, Cyberpunk 2077, RPGs, Video Games
 
 ## O.T.G Gear (Lane blog)
 

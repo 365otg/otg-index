@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T08:40:58Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T09:07:37Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [The Pitchfork Review: First Issue Released December 14, 2013](https://culture.theotgnetwork.com/2026/12/the-pitchfork-review-first-issue-december-14-2013.html): O.T.G Culture, 2026-12-14. Labels: Music Journalism, Music Magazine, Pitchfork, Print Magazine, The Pitchfork Review
+- [Auld Lang Syne Turns 16 — Mariah Carey's New Year's Anthem, Released December 14, 2010](https://www.pariseighty.blog/2026/12/auld-lang-syne-mariah-carey-december-14-2010.html): PARIS EIGHTY, 2026-12-14. Labels: Auld Lang Syne, Christmas, Mariah Carey, Singles
 - [Star: Premiered December 14, 2016](https://movies.theotgnetwork.com/2026/12/star-premiered-december-14-2016.html): O.T.G Movies, 2026-12-14. Labels: Fox, Lee Daniels, Musical Drama, Queen Latifah, Star
 - [Back to the Crib Turns 17 — Juelz Santana and Chris Brown, Released December 14, 2009](https://www.pariseighty.blog/2026/12/back-to-the-crib-juelz-santana-december-14-2009.html): PARIS EIGHTY, 2026-12-14. Labels: Back to the Crib, Chris Brown, Hip-Hop, Juelz Santana
 - [Little Men: Released December 14, 1934](https://movies.theotgnetwork.com/2026/12/little-men-released-december-14-1934.html): O.T.G Movies, 2026-12-14. Labels: Little Men, Louisa May Alcott, Mascot Pictures, Phil Rosen, Ralph Morgan
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Mariner 2: Venus Flyby on December 14, 1962](https://space.theotgnetwork.com/2026/12/mariner-2-venus-flyby-december-14-1962.html): O.T.G Space, 2026-12-14. Labels: 1962, Mariner 2, NASA, Space Exploration, Venus
 - [Dying to Live Turns 8 — Kodak Black's No. 1 Album, Released December 14, 2018](https://www.pariseighty.blog/2026/12/dying-to-live-kodak-black-december-14-2018.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Dying to Live, Hip-Hop, Kodak Black
 - [Dinah Washington Died December 14, 1963 — The Queen of the Blues, Remembered at 39](https://www.pariseighty.blog/2026/12/dinah-washington-died-december-14-1963.html): PARIS EIGHTY, 2026-12-14. Labels: Blues, Dinah Washington, Jazz, Queen of the Blues
-- [Santa Fe Trail: Premiered December 13, 1940](https://movies.theotgnetwork.com/2026/12/santa-fe-trail-premiered-december-13-1940.html): O.T.G Movies, 2026-12-14. Labels: Errol Flynn, Michael Curtiz, Olivia de Havilland, Santa Fe Trail, Westerns
-- [Fiesta Rancho: Opened December 14, 1994](https://travel.theotgnetwork.com/2026/12/fiesta-rancho-opened-december-14-1994.html): O.T.G Travel, 2026-12-14. Labels: Fiesta Rancho, Las Vegas Casinos, Maloof Family, Nevada, North Las Vegas
 
 ## Optional
 
