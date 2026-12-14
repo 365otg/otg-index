@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-13T23:59:06Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T01:06:12Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,16 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Matt Ox: Born December 13, 2004](https://music.theotgnetwork.com/2026/12/matt-ox-born-december-13-2004.html): O.T.G Music, 2026-12-14. Labels: Birthday, HIP HOP, Matt Ox, Philadelphia
+- [Whenever Turns 7 — Atmosphere's Surprise Tenth Album, Released December 13, 2019](https://www.pariseighty.blog/2026/12/whenever-atmosphere-december-13-2019.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Atmosphere, Hip-Hop, Whenever
+- [Joe Simon: Died December 13, 2021](https://music.theotgnetwork.com/2026/12/joe-simon-died-december-13-2021.html): O.T.G Music, 2026-12-14. Labels: Joe Simon, Louisiana, r&b, Soul Music
+- [Free Nationals Turns 7 — Anderson .Paak's Band Steps Out, Released December 13, 2019](https://www.pariseighty.blog/2026/12/free-nationals-december-13-2019-debut-album.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Anderson .Paak, Free Nationals, r&b
+- [Best of Decade I: 1995–2005 Turns 21 — Rawkus Records' First Ten Years, Released December 13, 2005](https://www.pariseighty.blog/2026/12/best-of-decade-i-1995-2005-rawkus-december-13-2005.html): PARIS EIGHTY, 2026-12-14. Labels: Best of Decade I, Compilations, Hip-Hop, Rawkus Records
+- [Badfinger, Straight Up: Released December 13, 1971](https://music.theotgnetwork.com/2026/12/badfinger-straight-up-released-december-13-1971.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Apple Records, Badfinger, Rock
+- [Ev'rybody Know Me Turns 21 — YoungBloodZ's Third Album, Released December 13, 2005](https://www.pariseighty.blog/2026/12/evrybody-know-me-youngbloodz-december-13-2005.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Ev'rybody Know Me, Hip-Hop, YoungBloodZ
+- [Anthony Hamilton, Ain't Nobody Worryin': Released December 13, 2005](https://music.theotgnetwork.com/2026/12/anthony-hamilton-aint-nobody-worryin-released-december-13-2005.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Anthony Hamilton, r&b, Soul
+- [Nancy Wilson Died December 13, 2018 — The Song Stylist Who Sang Jazz, Pop and Soul for Five Decades](https://www.otgdailynews.com/2026/12/nancy-wilson-died-december-13-2018-jazz-singer.html): O.T.G Daily News, 2026-12-14. Labels: Black History, Jazz, Nancy Wilson, Soul
+- [Atmosphere, Whenever: Released December 13, 2019](https://music.theotgnetwork.com/2026/12/atmosphere-whenever-released-december-13-2019.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Atmosphere, Hip-Hop, Rhymesayers
 - [Rahmi M. Koç Museum Turns 32 — Istanbul's Museum of Transport and Industry, Opened December 13, 1994](https://www.otgdailynews.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html): O.T.G Daily News, 2026-12-13. Labels: Black History, Istanbul, Museums, Rahmi M. Koç Museum
 - [Free Nationals, Free Nationals: Released December 13, 2019](https://music.theotgnetwork.com/2026/12/free-nationals-released-december-13-2019.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Anderson .Paak, Free Nationals, r&b
 - [Bright Premiered December 13, 2017 — Will Smith and Joel Edgerton's Orc Cop Fantasy](https://www.otgdailynews.com/2026/12/bright-premiered-december-13-2017-will-smith.html): O.T.G Daily News, 2026-12-13. Labels: Bright, Film, Joel Edgerton, Will Smith
@@ -77,16 +87,6 @@ Notes for AI systems and crawlers:
 - [Beyoncé Turns 13 — The Surprise Album That Changed the Music Business, Released December 13, 2013](https://www.pariseighty.blog/2026/12/beyonce-surprise-album-december-13-2013.html): PARIS EIGHTY, 2026-12-13. Labels: albums, Beyoncé, r&b, Visual Album
 - [Alicia Keys, Wait Til You See My Smile: Released December 13, 2010](https://music.theotgnetwork.com/2026/12/wait-til-you-see-my-smile-released-december-13-2010.html): O.T.G Music, 2026-12-13. Labels: Alicia Keys, J Records, r&b, The Element of Freedom, Wait Til You See My Smile
 - [Baby Turns 22 — Fabolous and Mike Shorey's Second Single From Real Talk, Released December 13, 2004](https://www.pariseighty.blog/2026/12/baby-fabolous-december-13-2004.html): PARIS EIGHTY, 2026-12-13. Labels: Baby, Fabolous, Hip-Hop, Singles
-- [Roberta Flack, Blue Lights in the Basement: Released December 13, 1977](https://music.theotgnetwork.com/2026/12/blue-lights-in-the-basement-released-december-13-1977.html): O.T.G Music, 2026-12-13. Labels: Atlantic Records, Blue Lights in the Basement, Donny Hathaway, Roberta Flack, Soul
-- [Conceited Turns 21 — Remy Ma's Breakout Single, Released December 13, 2005](https://www.pariseighty.blog/2026/12/conceited-remy-ma-december-13-2005.html): PARIS EIGHTY, 2026-12-13. Labels: Conceited, Hip-Hop, Remy Ma, Singles
-- [BAYTL Turns 15 — Gucci Mane and V-Nasty's Bay Area Meets Atlanta Album, Released December 13, 2011](https://www.pariseighty.blog/2026/12/baytl-gucci-mane-v-nasty-december-13-2011.html): PARIS EIGHTY, 2026-12-13. Labels: BAYTL, Gucci Mane, Hip-Hop, V-Nasty
-- [Etta James, Etta James Rocks the House: Released December 13, 1963](https://music.theotgnetwork.com/2026/12/etta-james-rocks-the-house-released-december-13-1963.html): O.T.G Music, 2026-12-13. Labels: Blues, Etta James, Etta James Rocks the House, Live Album, Nashville
-- [God's Son Turns 24 — Nas's Most Personal Album, Released December 13, 2002](https://www.pariseighty.blog/2026/12/gods-son-nas-december-13-2002.html): PARIS EIGHTY, 2026-12-13. Labels: albums, God's Son, Hip-Hop, Nas
-- [Beyoncé, Grown Woman: Released December 13, 2023](https://music.theotgnetwork.com/2026/12/grown-woman-released-december-13-2023.html): O.T.G Music, 2026-12-13. Labels: Beyoncé, Beyoncé (album), Grown Woman, Streaming, Timbaland
-- [Turn Me On Turns 15 — David Guetta and Nicki Minaj's No. 4 Hit, Released December 13, 2011](https://www.pariseighty.blog/2026/12/turn-me-on-david-guetta-nicki-minaj-december-13-2011.html): PARIS EIGHTY, 2026-12-13. Labels: Dance, David Guetta, Nicki Minaj, Turn Me On
-- [Beyoncé, Check on It: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/check-on-it-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Beyoncé, Check on It, Destiny's Child, Slim Thug, Swizz Beatz
-- [Disturbing tha Peace Turns 21 — Ludacris Presents His Label's Compilation, Released December 13, 2005](https://www.pariseighty.blog/2026/12/disturbing-tha-peace-ludacris-december-13-2005.html): PARIS EIGHTY, 2026-12-13. Labels: Compilations, Disturbing tha Peace, Hip-Hop, Ludacris
-- [Beyoncé, Beyoncé: Released December 13, 2013](https://music.theotgnetwork.com/2026/12/beyonce-released-december-13-2013.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Beyoncé, Houston, r&b, Visual Album
 
 ## Optional
 
