@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T10:04:33Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T11:07:43Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -64,6 +64,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Next Friday Turns 27 — The Soundtrack That Arrived Before the Film, Released December 14, 1999](https://www.pariseighty.blog/2026/12/next-friday-soundtrack-december-14-1999.html) | 2026-12-14 | Labels: Hip-Hop, Ice Cube, Next Friday, Soundtracks
+- [Last Train to Paris Turns 16 — Diddy-Dirty Money's Love Story, Released December 14, 2010](https://www.pariseighty.blog/2026/12/last-train-to-paris-december-14-2010-diddy-dirty-money.html) | 2026-12-14 | Labels: albums, Diddy-Dirty Money, Hip-Hop, Last Train to Paris
+- [Concrete Rose Turns 22 — Ashanti's Fourth Album, Released December 14, 2004](https://www.pariseighty.blog/2026/12/concrete-rose-ashanti-december-14-2004.html) | 2026-12-14 | Labels: albums, Ashanti, Concrete Rose, r&b
+- [Citizen Steely Dan Turns 33 — The Four-Disc Box Set, Released December 14, 1993](https://www.pariseighty.blog/2026/12/citizen-steely-dan-december-14-1993.html) | 2026-12-14 | Labels: Box Sets, Citizen Steely Dan, Rock, Steely Dan
 - [London Calling Turns 47 — The Clash's Third Album, Released December 14, 1979](https://www.pariseighty.blog/2026/12/london-calling-clash-december-14-1979.html) | 2026-12-14 | Labels: albums, London Calling, Rock, The Clash
 - [Love Letter Turns 16 — R. Kelly's Tenth Album, Released December 14, 2010](https://www.pariseighty.blog/2026/12/love-letter-r-kelly-december-14-2010.html) | 2026-12-14 | Labels: albums, Love Letter, r&b, R. Kelly
 - [Chocolate Salty Balls Turns 28 — Chef's UK No. 1, Released December 14, 1998](https://www.pariseighty.blog/2026/12/chocolate-salty-balls-chef-december-14-1998.html) | 2026-12-14 | Labels: Chef, Chocolate Salty Balls, Isaac Hayes, South Park
@@ -110,14 +114,10 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Mac & Devin Go to High School Turns 15 — Snoop Dogg and Wiz Khalifa's Soundtrack, Released December 13, 2011](https://www.pariseighty.blog/2026/12/mac-devin-go-to-high-school-december-13-2011.html) | 2026-12-13 | Labels: Hip-Hop, Mac & Devin Go to High School, Snoop Dogg, Wiz Khalifa
 - [I'm 'n Luv (wit a Stripper) Turns 21 — T-Pain's Second Single, Released December 13, 2005](https://www.pariseighty.blog/2026/12/im-n-luv-wit-a-stripper-t-pain-december-13-2005.html) | 2026-12-13 | Labels: I'm 'n Luv (wit a Stripper), r&b, Singles, T-Pain
 - [Te Amo Corazón Turns 21 — Prince's 3121 Single, Released December 13, 2005](https://www.pariseighty.blog/2026/12/te-amo-corazon-prince-december-13-2005.html) | 2026-12-13 | Labels: Prince, r&b, Singles, Te Amo Corazón
-- [Numb/Encore Turns 22 — Jay-Z and Linkin Park's Mash-Up Single, Released December 13, 2004](https://www.pariseighty.blog/2026/12/numb-encore-jay-z-linkin-park-december-13-2004.html) | 2026-12-13 | Labels: Hip-Hop, Jay-Z, Linkin Park, Numb/Encore
-- [Live at the Isle of Fehmarn Turns 21 — Jimi Hendrix's Final Concert, Released December 13, 2005](https://www.pariseighty.blog/2026/12/live-at-the-isle-of-fehmarn-jimi-hendrix-december-13-2005.html) | 2026-12-13 | Labels: Jimi Hendrix, Live Albums, Live at the Isle of Fehmarn, Rock
-- [Real Life Fantasy Turns 15 — Ja Rule's Pain Is Love 2 Single, Released December 13, 2011](https://www.pariseighty.blog/2026/12/real-life-fantasy-ja-rule-december-13-2011.html) | 2026-12-13 | Labels: Hip-Hop, Ja Rule, Real Life Fantasy, Singles
-- [Phase 2: Died December 12, 2019](https://www.pariseighty.blog/2026/12/phase-2-died-december-12-2019.html) | 2026-12-12 | Labels: Graffiti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 9.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 8.
 
 - [The Legend of Zelda: The Wind Waker Turns 24 — The Game That Sailed Out of Japan on December 13, 2002](https://www.supplythework.xyz/2026/12/legend-of-zelda-wind-waker-december-13-2002-gamecube.html) | 2026-12-14 | Labels: GameCube, Nintendo, The Wind Waker, Zelda
 - [Dr. Dre on Who Created Gangsta Rap: Ice-T and Schoolly D](https://www.supplythework.xyz/2026/12/dr-dre-on-who-created-gangsta-rap-ice-t.html) | 2026-12-10 | Labels: Interviews
@@ -127,7 +127,6 @@ The tech lane: gear, software and tools for working creators. Home: [https://www
 - [Grindin': The Clipse Beat Pharrell Almost Gave to Jay-Z](https://www.supplythework.xyz/2026/12/grindin-clipse-beat-pharrell-almost.html) | 2026-12-10 | Labels: Interviews
 - [Kanye West and the Name 'Yeezy': Beanie Sigel's Nickname at Baseline](https://www.supplythework.xyz/2026/12/kanye-west-and-name-yeezy-beanie-sigels.html) | 2026-12-10 | Labels: Interviews
 - [Lord Jamar Asks Whether Kendrick Lamar Is Revolutionary](https://www.supplythework.xyz/2026/12/lord-jamar-asks-whether-kendrick-lamar.html) | 2026-12-10 | Labels: Interviews
-- [Jim Jones, Cam'ron and the 15-Minute Session Behind 'Welcome to New York City'](https://www.supplythework.xyz/2026/12/jim-jones-camron-and-15-minute-session.html) | 2026-12-10
 
 ## O.T.G Deals (House blog)
 
@@ -136,8 +135,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 22.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 23.
 
+- [Melvin Williams: Born December 14, 1941](https://history.theotgnetwork.com/2026/12/melvin-williams-born-december-14-1941.html) | 2026-12-14 | Labels: Baltimore, Black History, Maryland, Melvin Williams, The Wire
 - [Heart of Atlanta Motel, Inc. v. United States: Decided December 14, 1964](https://history.theotgnetwork.com/2026/12/heart-of-atlanta-motel-december-14-1964.html) | 2026-12-14 | Labels: Atlanta, Civil Rights, Civil Rights Act of 1964, Heart of Atlanta Motel, Supreme Court
 - [Ann Lowe: Born December 14, 1898](https://history.theotgnetwork.com/2026/12/ann-lowe-born-december-14-1898.html) | 2026-12-14 | Labels: Ann Lowe, Black History, Fashion Designer, Jacqueline Kennedy, Wedding Dress
 - [Dartmouth College: Chartered December 13, 1769](https://history.theotgnetwork.com/2026/12/dartmouth-college-chartered-december-13-1769.html) | 2026-12-13 | Labels: Black History, Dartmouth College, Ernest Everett Just, New Hampshire
@@ -330,6 +330,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [2Pac, Loyal to the Game: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/2pac-loyal-to-the-game-released-december-14-2004.html) | 2026-12-14 | Labels: 2Pac, Album Anniversary, Amaru Entertainment, Hip-Hop Albums
+- [Kodak Black, Dying to Live: Released December 14, 2018](https://music.theotgnetwork.com/2026/12/kodak-black-dying-to-live-released-december-14-2018.html) | 2026-12-14 | Labels: Album Anniversary, Atlantic Records, Hip-Hop Albums, Kodak Black
+- [Clark Terry: Born December 14, 1920](https://music.theotgnetwork.com/2026/12/clark-terry-born-december-14-1920.html) | 2026-12-14 | Labels: Clark Terry, Jazz, NEA Jazz Master, St. Louis, Trumpet
 - [Ahmet Ertegun: Died December 14, 2006](https://music.theotgnetwork.com/2026/12/ahmet-ertegun-died-december-14-2006.html) | 2026-12-14 | Labels: Ahmet Ertegun, Atlantic Records, Record Executive, Rock and Roll Hall of Fame, Soul Music
 - [Dinah Washington: Died December 14, 1963](https://music.theotgnetwork.com/2026/12/dinah-washington-died-december-14-1963.html) | 2026-12-14 | Labels: Blues, Detroit, Dinah Washington, Jazz, Queen of the Blues
 - [Tom DeLonge: Born December 13, 1975](https://music.theotgnetwork.com/2026/12/tom-delonge-born-december-13-1975.html) | 2026-12-14 | Labels: Birthday, Blink-182, Punk Rock, Tom DeLonge
@@ -377,9 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Ike Turner: Died December 12, 2007](https://music.theotgnetwork.com/2026/12/ike-turner-died-december-12-2007.html) | 2026-12-12 | Labels: r&b, Remembering
 - [Grover Washington Jr.: Born December 12, 1943](https://music.theotgnetwork.com/2026/12/grover-washington-jr-born-december-12.html) | 2026-12-12 | Labels: Birthday, Saxophone
 - [Fantasia Barrino, Fantasia: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/fantasia-barrino-fantasia-released.html) | 2026-12-12 | Labels: Album Anniversary, r&b
-- [Janet Jackson, Feedback: Released December 12, 2007](https://music.theotgnetwork.com/2026/12/janet-jackson-feedback-released.html) | 2026-12-12 | Labels: Janet Jackson, Single Anniversary
-- [Etta James, Matriarch of the Blues: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/etta-james-matriarch-of-blues-released.html) | 2026-12-12 | Labels: Album Anniversary, Blues, Etta James
-- [Mary J. Blige, Reflections (A Retrospective): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/mary-j-blige-reflections-retrospective.html) | 2026-12-12 | Labels: Album Anniversary, Greatest Hits, r&b
 
 ## O.T.G Shoes (Lane blog)
 

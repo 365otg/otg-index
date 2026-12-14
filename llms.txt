@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T10:04:33Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T11:07:43Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Next Friday Turns 27 — The Soundtrack That Arrived Before the Film, Released December 14, 1999](https://www.pariseighty.blog/2026/12/next-friday-soundtrack-december-14-1999.html): PARIS EIGHTY, 2026-12-14. Labels: Hip-Hop, Ice Cube, Next Friday, Soundtracks
+- [2Pac, Loyal to the Game: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/2pac-loyal-to-the-game-released-december-14-2004.html): O.T.G Music, 2026-12-14. Labels: 2Pac, Album Anniversary, Amaru Entertainment, Hip-Hop Albums
+- [Kodak Black, Dying to Live: Released December 14, 2018](https://music.theotgnetwork.com/2026/12/kodak-black-dying-to-live-released-december-14-2018.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Atlantic Records, Hip-Hop Albums, Kodak Black
+- [Last Train to Paris Turns 16 — Diddy-Dirty Money's Love Story, Released December 14, 2010](https://www.pariseighty.blog/2026/12/last-train-to-paris-december-14-2010-diddy-dirty-money.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Diddy-Dirty Money, Hip-Hop, Last Train to Paris
+- [Concrete Rose Turns 22 — Ashanti's Fourth Album, Released December 14, 2004](https://www.pariseighty.blog/2026/12/concrete-rose-ashanti-december-14-2004.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Ashanti, Concrete Rose, r&b
+- [Melvin Williams: Born December 14, 1941](https://history.theotgnetwork.com/2026/12/melvin-williams-born-december-14-1941.html): O.T.G History, 2026-12-14. Labels: Baltimore, Black History, Maryland, Melvin Williams, The Wire
+- [Clark Terry: Born December 14, 1920](https://music.theotgnetwork.com/2026/12/clark-terry-born-december-14-1920.html): O.T.G Music, 2026-12-14. Labels: Clark Terry, Jazz, NEA Jazz Master, St. Louis, Trumpet
+- [Citizen Steely Dan Turns 33 — The Four-Disc Box Set, Released December 14, 1993](https://www.pariseighty.blog/2026/12/citizen-steely-dan-december-14-1993.html): PARIS EIGHTY, 2026-12-14. Labels: Box Sets, Citizen Steely Dan, Rock, Steely Dan
 - [Heart of Atlanta Motel, Inc. v. United States: Decided December 14, 1964](https://history.theotgnetwork.com/2026/12/heart-of-atlanta-motel-december-14-1964.html): O.T.G History, 2026-12-14. Labels: Atlanta, Civil Rights, Civil Rights Act of 1964, Heart of Atlanta Motel, Supreme Court
 - [Evander Holyfield: Fought Chris Byrd on December 14, 2002](https://sports.theotgnetwork.com/2026/12/evander-holyfield-chris-byrd-december-14-2002.html): O.T.G Sports, 2026-12-14. Labels: Atlantic City, Boxing, Evander Holyfield, Heavyweight, IBF
 - [London Calling Turns 47 — The Clash's Third Album, Released December 14, 1979](https://www.pariseighty.blog/2026/12/london-calling-clash-december-14-1979.html): PARIS EIGHTY, 2026-12-14. Labels: albums, London Calling, Rock, The Clash
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [I'll Still Kill Turns 19 — 50 Cent and Akon's Single, Released December 14, 2007](https://www.pariseighty.blog/2026/12/ill-still-kill-50-cent-akon-december-14-2007.html): PARIS EIGHTY, 2026-12-14. Labels: 50 Cent, Akon, Hip-Hop, I'll Still Kill
 - [The Cherokee Kid: Premiered December 14, 1996](https://movies.theotgnetwork.com/2026/12/the-cherokee-kid-premiered-december-14-1996.html): O.T.G Movies, 2026-12-14. Labels: HBO Film, Paris Barclay, Sinbad, The Cherokee Kid, Western
 - [Paradise Turns 24 — LL Cool J and Amerie's Single, Released December 14, 2002](https://www.pariseighty.blog/2026/12/paradise-ll-cool-j-amerie-december-14-2002.html): PARIS EIGHTY, 2026-12-14. Labels: Amerie, Hip-Hop, LL Cool J, Paradise
-- [In the Hive: Released December 14, 2012](https://movies.theotgnetwork.com/2026/12/in-the-hive-released-december-14-2012.html): O.T.G Movies, 2026-12-14. Labels: Drama Film, In the Hive, Loretta Devine, Michael Clarke Duncan, Robert Townsend
-- [Journey Back to Oz: Released December 14, 1972](https://movies.theotgnetwork.com/2026/12/journey-back-to-oz-released-december-14-1972.html): O.T.G Movies, 2026-12-14. Labels: Animation, Filmation, Journey Back to Oz, Liza Minnelli, Wizard of Oz
-- [All I Have Turns 24 — Jennifer Lopez and LL Cool J's No. 1, Released December 14, 2002](https://www.pariseighty.blog/2026/12/all-i-have-jennifer-lopez-ll-cool-j-december-14-2002.html): PARIS EIGHTY, 2026-12-14. Labels: All I Have, Jennifer Lopez, LL Cool J, r&b
-- [Ahmet Ertegun: Died December 14, 2006](https://music.theotgnetwork.com/2026/12/ahmet-ertegun-died-december-14-2006.html): O.T.G Music, 2026-12-14. Labels: Ahmet Ertegun, Atlantic Records, Record Executive, Rock and Roll Hall of Fame, Soul Music
-- [Rich Girl Turns 22 — Gwen Stefani and Eve's Dr. Dre Single, Released December 14, 2004](https://www.pariseighty.blog/2026/12/rich-girl-gwen-stefani-eve-december-14-2004.html): PARIS EIGHTY, 2026-12-14. Labels: Eve, Gwen Stefani, Pop, Rich Girl
-- [Dinah Washington: Died December 14, 1963](https://music.theotgnetwork.com/2026/12/dinah-washington-died-december-14-1963.html): O.T.G Music, 2026-12-14. Labels: Blues, Detroit, Dinah Washington, Jazz, Queen of the Blues
-- [Earthquake in Northwest China Kills at Least 39, Trapping Dozens in Collapsed Houses](https://www.otgdailynews.com/2026/12/earthquake-northwest-china-kills-39.html): O.T.G Daily News, 2026-12-14. Labels: Breaking News, China, Earthquake, O.T.G Daily News, World News
-- [Do It Again (Put Ya Hands Up) Turns 27 — Jay-Z's Lead Single, Released December 14, 1999](https://www.pariseighty.blog/2026/12/do-it-again-put-ya-hands-up-jay-z-december-14-1999.html): PARIS EIGHTY, 2026-12-14. Labels: Do It Again (Put Ya Hands Up), Hip-Hop, Jay-Z, Singles
 
 ## Optional
 
