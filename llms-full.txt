@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T14:07:47Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T15:04:16Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,8 +12,11 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 47.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Lillian Randolph Was Born December 14, 1898 — Birdie, Madame Queen and Annie](https://www.otgdailynews.com/2026/12/lillian-randolph-born-december-14-1898.html) | 2026-12-14 | Labels: Amos 'n' Andy, Lillian Randolph, The Great Gildersleeve
+- [Linda Hopkins Was Born December 14, 1924 — The Tony-Winning Blues Singer](https://www.otgdailynews.com/2026/12/linda-hopkins-born-december-14-1924.html) | 2026-12-14 | Labels: Blues, Broadway, Gospel, Linda Hopkins
+- [Clark Terry Was Born December 14, 1920 — The Trumpeter Who Taught Miles Davis](https://www.otgdailynews.com/2026/12/clark-terry-born-december-14-1920.html) | 2026-12-14 | Labels: Clark Terry, Jazz, Trumpet
 - [Ahmet Ertegun Died December 14, 2006 — The Atlantic Records Founder, Remembered at 83](https://www.otgdailynews.com/2026/12/ahmet-ertegun-died-december-14-2006.html) | 2026-12-14 | Labels: Ahmet Ertegun, Atlantic Records, Music Industry
 - [Ann Lowe Was Born December 14, 1898 — The Designer Behind Jackie Kennedy's Wedding Dress](https://www.otgdailynews.com/2026/12/ann-lowe-born-december-14-1898.html) | 2026-12-14 | Labels: Ann Lowe, Fashion, Jackie Kennedy, Wedding Dress
 - [Earthquake in Northwest China Kills at Least 39, Trapping Dozens in Collapsed Houses](https://www.otgdailynews.com/2026/12/earthquake-northwest-china-kills-39.html) | 2026-12-14 | Labels: Breaking News, China, Earthquake, O.T.G Daily News, World News
@@ -66,6 +69,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Symphony Center Turns 122 — Orchestra Hall Opened December 14, 1904](https://www.pariseighty.blog/2026/12/symphony-center-orchestra-hall-december-14-1904.html) | 2026-12-14 | Labels: Chicago Symphony Orchestra, Orchestra Hall, Symphony Center
 - [Gang Injunction Turns 17 — Young Buck and JT the Bigga Figga's EP, Released December 14, 2009](https://www.pariseighty.blog/2026/12/gang-injunction-young-buck-jt-the-bigga-figga-december-14-2009.html) | 2026-12-14 | Labels: Gang Injunction, Hip-Hop, JT the Bigga Figga, Young Buck
 - [Protect Ya Neck Turns 34 — Wu-Tang Clan's Debut Single, Released December 14, 1992](https://www.pariseighty.blog/2026/12/protect-ya-neck-wu-tang-clan-december-14-1992.html) | 2026-12-14 | Labels: Hip-Hop, Protect Ya Neck, Singles, Wu-Tang Clan
 - [Offset Turns 35 — The Migos Rapper, Born December 14, 1991](https://www.pariseighty.blog/2026/12/offset-born-december-14-1991.html) | 2026-12-14 | Labels: Birthdays, Hip-Hop, Migos, Offset
@@ -115,19 +119,16 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Disturbing tha Peace Turns 21 — Ludacris Presents His Label's Compilation, Released December 13, 2005](https://www.pariseighty.blog/2026/12/disturbing-tha-peace-ludacris-december-13-2005.html) | 2026-12-13 | Labels: Compilations, Disturbing tha Peace, Hip-Hop, Ludacris
 - [Only in California Turns 29 — Mack 10, Ice Cube and Snoop Dogg's West Coast Single, Released December 13, 1997](https://www.pariseighty.blog/2026/12/only-in-california-mack-10-december-.html) | 2026-12-13 | Labels: Hip-Hop, Ice Cube, Mack 10, Only in California
 - [The Woman You Love Turns 15 — Ashanti's Braveheart Single, Released December 13, 2011](https://www.pariseighty.blog/2026/12/blog-post_312.html) | 2026-12-13 | Labels: Ashanti, Busta Rhymes, r&b, The Woman You Love
-- [Missionary Turns 2 — Snoop Dogg and Dr. Dre's Reunion Album, Released December 13, 2024](https://www.pariseighty.blog/2026/12/blog-post_13.html) | 2026-12-13 | Labels: Dr. Dre, Hip-Hop, Missionary, Snoop Dogg
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 7.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 5.
 
 - [The Legend of Zelda: The Wind Waker Turns 24 — The Game That Sailed Out of Japan on December 13, 2002](https://www.supplythework.xyz/2026/12/legend-of-zelda-wind-waker-december-13-2002-gamecube.html) | 2026-12-14 | Labels: GameCube, Nintendo, The Wind Waker, Zelda
 - [Dr. Dre on Who Created Gangsta Rap: Ice-T and Schoolly D](https://www.supplythework.xyz/2026/12/dr-dre-on-who-created-gangsta-rap-ice-t.html) | 2026-12-10 | Labels: Interviews
 - [50 Cent's Dangerous Early Days: Bimmy Antney Remembers the Young 50](https://www.supplythework.xyz/2026/12/50-cents-dangerous-early-days-bimmy.html) | 2026-12-10 | Labels: Interviews
 - [DJ Premier Was a Nas Fan First: "Barbeque Just Had You Hooked Immediately"](https://www.supplythework.xyz/2026/12/dj-premier-was-nas-fan-first-barbeque.html) | 2026-12-10 | Labels: Interviews
 - [Bun B on "Get Throwed": Jay-Z Wrote His Verse in the Room — and Aimed Part of It at His Own Camp](https://www.supplythework.xyz/2026/12/bun-b-on-get-throwed-jay-z-wrote-his.html) | 2026-12-10 | Labels: Interviews
-- [Grindin': The Clipse Beat Pharrell Almost Gave to Jay-Z](https://www.supplythework.xyz/2026/12/grindin-clipse-beat-pharrell-almost.html) | 2026-12-10 | Labels: Interviews
-- [Kanye West and the Name 'Yeezy': Beanie Sigel's Nickname at Baseline](https://www.supplythework.xyz/2026/12/kanye-west-and-name-yeezy-beanie-sigels.html) | 2026-12-10 | Labels: Interviews
 
 ## O.T.G Deals (House blog)
 
@@ -225,6 +226,8 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [A Hero Ain't Nothin' but a Sandwich: Released December 14, 1977](https://movies.theotgnetwork.com/2026/12/a-hero-aint-nothin-but-a-sandwich-released-december-14-1977.html) | 2026-12-14 | Labels: A Hero Ain't Nothin' but a Sandwich, Cicely Tyson, Drama, Paul Winfield, Ralph Nelson
+- [Philadelphia: Premiered December 14, 1993](https://movies.theotgnetwork.com/2026/12/philadelphia-premiered-december-14-1993.html) | 2026-12-14 | Labels: Denzel Washington, Drama, Jonathan Demme, Philadelphia, Tom Hanks
 - [Star: Premiered December 14, 2016](https://movies.theotgnetwork.com/2026/12/star-premiered-december-14-2016.html) | 2026-12-14 | Labels: Fox, Lee Daniels, Musical Drama, Queen Latifah, Star
 - [Little Men: Released December 14, 1934](https://movies.theotgnetwork.com/2026/12/little-men-released-december-14-1934.html) | 2026-12-14 | Labels: Little Men, Louisa May Alcott, Mascot Pictures, Phil Rosen, Ralph Morgan
 - [I'm Gonna Git You Sucka: Released December 14, 1988](https://movies.theotgnetwork.com/2026/12/im-gonna-git-you-sucka-released-december-14-1988.html) | 2026-12-14 | Labels: Blaxploitation Parody, I'm Gonna Git You Sucka, Isaac Hayes, Jim Brown, Keenen Ivory Wayans
@@ -273,8 +276,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Interview: Premiered December 11, 2014](https://movies.theotgnetwork.com/2026/12/the-interview-premiered-december-11-2014.html) | 2026-12-11 | Labels: Actor, Columbia Pictures, Comedy, Film, Movie Anniversary
 - [A Woman Called Moses: First Aired December 11, 1978](https://movies.theotgnetwork.com/2026/12/a-woman-called-moses-first-aired.html) | 2026-12-11 | Labels: Actress, Film, Movie Anniversary, NBC
 - [The Great Debaters: Premiered December 11, 2007](https://movies.theotgnetwork.com/2026/12/the-great-debaters-premiered-december.html) | 2026-12-11 | Labels: Actor, Actress, Film, Movie Anniversary
-- [Throw Momma from the Train: Released December 11, 1987](https://movies.theotgnetwork.com/2026/12/throw-momma-from-train-released.html) | 2026-12-11 | Labels: Actor, Actress, Comedy, Film, Movie Anniversary
-- [Furnace: Released December 11, 2007](https://movies.theotgnetwork.com/2026/12/furnace-released-december-11-2007.html) | 2026-12-11 | Labels: Actor, Film, Movie Anniversary
 
 ## The Journeyman Guild (Lane blog)
 
@@ -289,7 +290,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 22.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 21.
 
 - [KTUU-TV: Signed On December 14, 1953](https://culture.theotgnetwork.com/2026/12/ktuu-tv-signed-on-december-14-1953.html) | 2026-12-14 | Labels: Alaska, Anchorage, KTUU-TV, NBC, Television History
 - [The Pitchfork Review: First Issue Released December 14, 2013](https://culture.theotgnetwork.com/2026/12/the-pitchfork-review-first-issue-december-14-2013.html) | 2026-12-14 | Labels: Music Journalism, Music Magazine, Pitchfork, Print Magazine, The Pitchfork Review
@@ -312,7 +313,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [AOL "You've Got Mail" & Dial-Up Internet Enters American Homes](https://culture.theotgnetwork.com/2026/12/aol-youve-got-mail-dial-up-internet.html) | 2026-12-10 | Labels: Culture, History, Media History
 - [Comedy In Color: Volume 1: Released December 10, 2021](https://culture.theotgnetwork.com/2026/12/comedy-in-color-volume-1-released.html) | 2026-12-10 | Labels: Culture, History, Media History
 - [Gulf Times: First Published December 10, 1978](https://culture.theotgnetwork.com/2026/12/gulf-times-first-published-december-10.html) | 2026-12-10 | Labels: Culture, History, Media History, Newspapers
-- [Seattle Post-Intelligencer — Founded December 10, 1863](https://culture.theotgnetwork.com/2026/12/seattle-post-intelligencer-founded.html) | 2026-12-10 | Labels: Culture, History, Media History, Newspapers
 
 ## O.T.G Games (Lane blog)
 
@@ -330,6 +330,12 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Ovie Alston: Born December 14, 1905](https://music.theotgnetwork.com/2026/12/ovie-alston-born-december-14-1905.html) | 2026-12-14 | Labels: Big Band, Birthday, Claude Hopkins, Jazz, Ovie Alston
+- [Offset: Born December 14, 1991](https://music.theotgnetwork.com/2026/12/offset-born-december-14-1991.html) | 2026-12-14 | Labels: Birthday, HIP HOP, Lawrenceville, Migos, Offset
+- [R. Kelly, Love Letter: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/r-kelly-love-letter-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Jive Records, Love Letter, r&b, R. Kelly
+- [Sluggy Ranks: Born December 14, 1966](https://music.theotgnetwork.com/2026/12/sluggy-ranks-born-december-14-1966.html) | 2026-12-14 | Labels: Birthday, Dancehall, Kingston, Reggae, Sluggy Ranks
+- [Charlie Rich: Born December 14, 1932](https://music.theotgnetwork.com/2026/12/charlie-rich-born-december-14-1932.html) | 2026-12-14 | Labels: Birthday, Charlie Rich, Country, Sun Records
+- [Isaac Hayes, Chocolate Salty Balls: Released December 14, 1998](https://music.theotgnetwork.com/2026/12/isaac-hayes-chocolate-salty-balls-released-december-14-1998.html) | 2026-12-14 | Labels: Chef Aid, Chocolate Salty Balls, Isaac Hayes, Novelty Single, South Park
 - [King T: Born December 14, 1968](https://music.theotgnetwork.com/2026/12/king-t-born-december-14-1968.html) | 2026-12-14 | Labels: Birthday, Compton, King T, West Coast Hip-Hop
 - [Mariah Carey, Auld Lang Syne (The New Year's Anthem): Released December 14, 2010](https://music.theotgnetwork.com/2026/12/mariah-carey-auld-lang-syne-released-december-14-2010.html) | 2026-12-14 | Labels: Auld Lang Syne (The New Year's Anthem), Christmas Music, Mariah Carey, Merry Christmas II You
 - [Nirvana, Incesticide: Released December 14, 1992](https://music.theotgnetwork.com/2026/12/incesticide-released-december-14-1992.html) | 2026-12-14 | Labels: Album Anniversary, Incesticide, Nirvana, Rock
@@ -374,12 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Ashanti, The Woman You Love: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/ashanti-the-woman-you-love-released-december-13-2011.html) | 2026-12-13 | Labels: Ashanti, Busta Rhymes, r&b, Single Anniversary
 - [Snoop Dogg, Missionary: Released December 13, 2024](https://music.theotgnetwork.com/2026/12/snoop-dogg-missionary-released-december-13-2024.html) | 2026-12-13 | Labels: Album Anniversary, Death Row Records, Dr. Dre, Hip-Hop, Snoop Dogg
 - [Snoop Dogg, Bigg Snoop Dogg Presents... Welcome to tha Chuuch: Da Album: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/snoop-dogg-welcome-to-tha-chuuch-da-album-released-december-13-2005.html) | 2026-12-13 | Labels: Album Anniversary, Doggy Style Records, Hip-Hop, Snoop Dogg, Tha Dogg Pound
-- [Snoop Dogg, Let's Get Blown: Released December 13, 2004](https://music.theotgnetwork.com/2026/12/snoop-dogg-lets-get-blown-released-december-13-2004.html) | 2026-12-13 | Labels: Hip-Hop, Pharrell Williams, Single Anniversary, Snoop Dogg, The Neptunes
-- [Busta Rhymes, Touch It: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/busta-rhymes-touch-it-released-december-13-2005.html) | 2026-12-13 | Labels: Busta Rhymes, Hip-Hop, Single Anniversary, Swizz Beatz
-- [Snoop Dogg and Wiz Khalifa, Mac & Devin Go to High School: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/snoop-dogg-wiz-khalifa-mac-and-devin-go-to-high-school-released-december-13-2011.html) | 2026-12-13 | Labels: Album Anniversary, Hip-Hop, Snoop Dogg, Soundtrack, Wiz Khalifa
-- [T-Pain, I'm 'n Luv (wit a Stripper): Released December 13, 2005](https://music.theotgnetwork.com/2026/12/t-pain-im-n-luv-wit-a-stripper-released-december-13-2005.html) | 2026-12-13 | Labels: I'm 'n Luv (wit a Stripper), Mike Jones, Rappa Ternt Sanga, T-Pain
-- [Prince, Te Amo Corazón: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/prince-te-amo-corazon-released-december-13-2005.html) | 2026-12-13 | Labels: 3121, Prince, Singles, Te Amo Corazón
-- [Jay-Z and Linkin Park, Numb/Encore: Released December 13, 2004](https://music.theotgnetwork.com/2026/12/jay-z-linkin-park-numb-encore-released-december-13-2004.html) | 2026-12-13 | Labels: Collision Course, Jay-Z, Linkin Park, Numb/Encore
 
 ## O.T.G Shoes (Lane blog)
 
