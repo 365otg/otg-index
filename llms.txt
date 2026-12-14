@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T20:03:00Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T21:05:18Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,15 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Alabama: Admitted to the Union December 14, 1819](https://travel.theotgnetwork.com/2026/12/alabama-admitted-december-14-1819.html): O.T.G Travel, 2026-12-14. Labels: Alabama, American South, Montgomery, Statehood
+- [Jimmy Claxton Was Born December 14, 1892 — The First Black Man in Organized White Baseball](https://www.otgdailynews.com/2026/12/jimmy-claxton-born-december-14-1892.html): O.T.G Daily News, 2026-12-14. Labels: Baseball, Jimmy Claxton, Negro Leagues
+- [The Green-Eyed Blonde: Released December 14, 1957](https://movies.theotgnetwork.com/2026/12/the-green-eyed-blonde-released-december-14-1957.html): O.T.G Movies, 2026-12-14. Labels: Dalton Trumbo, Drama, Susan Oliver, The Green-Eyed Blonde
+- [Elston Howard Died December 14, 1980 — The First Black Yankee and 1963 AL MVP](https://www.otgdailynews.com/2026/12/elston-howard-died-december-14-1980.html): O.T.G Daily News, 2026-12-14. Labels: Baseball, Elston Howard, Yankees
+- [Passengers: Premiered December 14, 2016](https://movies.theotgnetwork.com/2026/12/passengers-premiered-december-14-2016.html): O.T.G Movies, 2026-12-14. Labels: Chris Pratt, Jennifer Lawrence, Passengers, Science Fiction
+- [Sam Jones Was Born December 14, 1925 — The Curveball Ace and First Black No-Hit Pitcher](https://www.otgdailynews.com/2026/12/sam-jones-born-december-14-1925.html): O.T.G Daily News, 2026-12-14. Labels: Baseball, Pitcher, Sam Jones
+- [Lewis Means: Born December 14, 1898](https://sports.theotgnetwork.com/2026/12/lewis-means-born-december-14-1898.html): O.T.G Sports, 2026-12-14. Labels: Bacharach Giants, Birmingham Black Barons, Birthday, Lewis Means, Negro Leagues
+- [Kandi Burruss, Kandi Koated: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/kandi-koated-released-december-14-2010.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Kandi Burruss, Kandi Koated, r&b
+- [Vanessa Hudgens Turns 38 — Born December 14, 1988, the High School Musical Star](https://www.otgdailynews.com/2026/12/vanessa-hudgens-born-december-14-1988.html): O.T.G Daily News, 2026-12-14. Labels: Actress, Singer, Vanessa Hudgens
 - [The Cotton Club: Released December 14, 1984](https://movies.theotgnetwork.com/2026/12/the-cotton-club-released-december-14-1984.html): O.T.G Movies, 2026-12-14. Labels: Francis Ford Coppola, Gregory Hines, Musical Drama, The Cotton Club
 - [Roger Maris Died December 14, 1985 — The 61-Home-Run Man Who Broke Ruth's Record](https://www.otgdailynews.com/2026/12/roger-maris-died-december-14-1985.html): O.T.G Daily News, 2026-12-14. Labels: Baseball, Roger Maris, Yankees
 - [Sheek Louch, Donnie G: Don Gorilla: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/donnie-g-don-gorilla-sheek-louch-released-december-14-2010.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Donnie G: Don Gorilla, Hip-Hop, Sheek Louch
@@ -78,15 +87,6 @@ Notes for AI systems and crawlers:
 - [Ashanti, Concrete Rose: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/concrete-rose-released-december-14-2004.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Ashanti, Concrete Rose, r&b
 - [Pace University Turns 120 — Founded December 14, 1906 by Two Brothers and $600](https://www.otgdailynews.com/2026/12/pace-university-founded-december-14-1906.html): O.T.G Daily News, 2026-12-14. Labels: Black History, education, Pace University
 - [Jimmy Claxton: Born December 14, 1892](https://sports.theotgnetwork.com/2026/12/jimmy-claxton-born-december-14-1892.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, Canadian Baseball Hall of Fame, Jimmy Claxton, Negro Leagues
-- [Steely Dan, Citizen Steely Dan: Released December 14, 1993](https://music.theotgnetwork.com/2026/12/citizen-steely-dan-released-december-14-1993.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Box Set, Citizen Steely Dan, MCA Records, Steely Dan
-- [Duke Markham: Born December 14, 1906](https://sports.theotgnetwork.com/2026/12/duke-markham-born-december-14-1906.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, Duke Markham, Negro Leagues, Newark Eagles
-- [The Clash, London Calling: Released December 14, 1979](https://music.theotgnetwork.com/2026/12/london-calling-released-december-14-1979.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, CBS Records, London Calling, Punk Rock, The Clash
-- [John Mercer Langston: Born December 14, 1829](https://history.theotgnetwork.com/2026/12/john-mercer-langston-born-december-14-1829.html): O.T.G History, 2026-12-14. Labels: Birthday, Howard University, John Mercer Langston, Oberlin College, Virginia
-- [Elston Howard: Died December 14, 1980](https://sports.theotgnetwork.com/2026/12/elston-howard-died-december-14-1980.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, Elston Howard, Negro Leagues, New York Yankees
-- [Evander Holyfield Fought Chris Byrd December 14, 2002 — The Night the IBF Crown Slipped Away](https://www.otgdailynews.com/2026/12/evander-holyfield-chris-byrd-december-14-2002.html): O.T.G Daily News, 2026-12-14. Labels: Black History, boxing, Evander Holyfield
-- [Stanley Crouch: Born December 14, 1945](https://history.theotgnetwork.com/2026/12/stanley-crouch-born-december-14-1945.html): O.T.G History, 2026-12-14. Labels: Birthday, Jazz Criticism, Los Angeles, Stanley Crouch, Wynton Marsalis
-- [John Henry McQueen: Died December 14, 1977](https://sports.theotgnetwork.com/2026/12/john-henry-mcqueen-died-december-14-1977.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, John Henry McQueen, Negro Leagues, New York Black Yankees
-- [John Mercer Langston Was Born December 14, 1829 — Educator, Congressman, Howard's First Law Dean](https://www.otgdailynews.com/2026/12/john-mercer-langston-born-december-14-1829.html): O.T.G Daily News, 2026-12-14. Labels: Black History, Congress, John Mercer Langston
 
 ## Optional
 

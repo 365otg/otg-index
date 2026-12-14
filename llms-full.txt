@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T20:03:00Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T21:05:18Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,10 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Jimmy Claxton Was Born December 14, 1892 — The First Black Man in Organized White Baseball](https://www.otgdailynews.com/2026/12/jimmy-claxton-born-december-14-1892.html) | 2026-12-14 | Labels: Baseball, Jimmy Claxton, Negro Leagues
+- [Elston Howard Died December 14, 1980 — The First Black Yankee and 1963 AL MVP](https://www.otgdailynews.com/2026/12/elston-howard-died-december-14-1980.html) | 2026-12-14 | Labels: Baseball, Elston Howard, Yankees
+- [Sam Jones Was Born December 14, 1925 — The Curveball Ace and First Black No-Hit Pitcher](https://www.otgdailynews.com/2026/12/sam-jones-born-december-14-1925.html) | 2026-12-14 | Labels: Baseball, Pitcher, Sam Jones
+- [Vanessa Hudgens Turns 38 — Born December 14, 1988, the High School Musical Star](https://www.otgdailynews.com/2026/12/vanessa-hudgens-born-december-14-1988.html) | 2026-12-14 | Labels: Actress, Singer, Vanessa Hudgens
 - [Roger Maris Died December 14, 1985 — The 61-Home-Run Man Who Broke Ruth's Record](https://www.otgdailynews.com/2026/12/roger-maris-died-december-14-1985.html) | 2026-12-14 | Labels: Baseball, Roger Maris, Yankees
 - [Patty Duke Was Born December 14, 1946 — The Oscar Winner Who Played Helen Keller](https://www.otgdailynews.com/2026/12/patty-duke-born-december-14-1946.html) | 2026-12-14 | Labels: Actress, Patty Duke, Television
 - [KTUU-TV Went on the Air December 14, 1953 — Anchorage's Channel 2, Three Days Late](https://www.otgdailynews.com/2026/12/ktuu-tv-first-aired-december-14-1953.html) | 2026-12-14 | Labels: Anchorage, Culture, KTUU-TV
@@ -60,10 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Tim Moore Died December 13, 1958 — Television's Kingfish](https://www.otgdailynews.com/2026/12/tim-moore-december-13-.html) | 2026-12-13 | Labels: Comedy, Kingfish, Television, Tim Moore
 - [Jamie Foxx Turns 59 — Born December 13, 1967, in Terrell, Texas](https://www.otgdailynews.com/2026/12/blog-post_345.html) | 2026-12-13 | Labels: Birthdays, Comedy, Film, Jamie Foxx
 - [Pigmeat Markham Died December 13, 1981 — Here Comes the Judge](https://www.otgdailynews.com/2026/12/blog-post_766.html) | 2026-12-13 | Labels: Black History, Comedy, Laugh-In, Pigmeat Markham
-- [Stanley Tookie Williams Was Executed December 13, 2005 — The Crips Co-Founder's Final Day](https://www.otgdailynews.com/2026/12/blog-post_13.html) | 2026-12-13 | Labels: Black History, California, Crips, Stanley Tookie Williams
-- [Ella Baker Died December 13, 1986 — On Her 83rd Birthday](https://www.otgdailynews.com/2026/12/ella-baker-died-december-13-.html) | 2026-12-13 | Labels: Black History, Civil Rights, Ella Baker, SNCC
-- [Robert Robinson Taylor Died December 13, 1942 — The First Black Graduate of MIT and Tuskegee's Architect](https://www.otgdailynews.com/2026/12/blog-post.html) | 2026-12-13 | Labels: Architecture, Black History, Robert Robinson Taylor, Tuskegee University
-- [Maryland Declares a State of Emergency as Cyberattacks Take Unemployment Systems Offline](https://www.otgdailynews.com/2026/12/maryland-state-of-emergency-cyberattacks-unemployment.html) | 2026-12-13 | Labels: Cybersecurity, Maryland, O.T.G Daily News, U.S. News, Unemployment
 
 ## Paris Eighty (House blog)
 
@@ -165,8 +165,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 35.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 36.
 
+- [Lewis Means: Born December 14, 1898](https://sports.theotgnetwork.com/2026/12/lewis-means-born-december-14-1898.html) | 2026-12-14 | Labels: Bacharach Giants, Birmingham Black Barons, Birthday, Lewis Means, Negro Leagues
 - [Roger Maris: Died December 14, 1985](https://sports.theotgnetwork.com/2026/12/roger-maris-died-december-14-1985.html) | 2026-12-14 | Labels: Baseball History, Home Run Record, New York Yankees, Roger Maris
 - [Gacho Torres: Died December 14, 1963](https://sports.theotgnetwork.com/2026/12/gacho-torres-died-december-14-1963.html) | 2026-12-14 | Labels: Baseball History, Gacho Torres, Negro Leagues, Newark Stars
 - [Jimmy Claxton: Born December 14, 1892](https://sports.theotgnetwork.com/2026/12/jimmy-claxton-born-december-14-1892.html) | 2026-12-14 | Labels: Baseball History, Canadian Baseball Hall of Fame, Jimmy Claxton, Negro Leagues
@@ -205,8 +206,9 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 7.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 8.
 
+- [Alabama: Admitted to the Union December 14, 1819](https://travel.theotgnetwork.com/2026/12/alabama-admitted-december-14-1819.html) | 2026-12-14 | Labels: Alabama, American South, Montgomery, Statehood
 - [Fiesta Rancho: Opened December 14, 1994](https://travel.theotgnetwork.com/2026/12/fiesta-rancho-opened-december-14-1994.html) | 2026-12-14 | Labels: Fiesta Rancho, Las Vegas Casinos, Maloof Family, Nevada, North Las Vegas
 - [Rahmi M. Koç Museum: Opened December 13, 1994](https://travel.theotgnetwork.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html) | 2026-12-13 | Labels: Istanbul, Museum, Rahmi M. Koç Museum, Turkey
 - [Fontainebleau Las Vegas: Opened December 13, 2023](https://travel.theotgnetwork.com/2026/12/fontainebleau-las-vegas-opened-december-13-2023.html) | 2026-12-13 | Labels: Fontainebleau Las Vegas, Hotels, Las Vegas, Las Vegas Strip
@@ -225,6 +227,8 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [The Green-Eyed Blonde: Released December 14, 1957](https://movies.theotgnetwork.com/2026/12/the-green-eyed-blonde-released-december-14-1957.html) | 2026-12-14 | Labels: Dalton Trumbo, Drama, Susan Oliver, The Green-Eyed Blonde
+- [Passengers: Premiered December 14, 2016](https://movies.theotgnetwork.com/2026/12/passengers-premiered-december-14-2016.html) | 2026-12-14 | Labels: Chris Pratt, Jennifer Lawrence, Passengers, Science Fiction
 - [The Cotton Club: Released December 14, 1984](https://movies.theotgnetwork.com/2026/12/the-cotton-club-released-december-14-1984.html) | 2026-12-14 | Labels: Francis Ford Coppola, Gregory Hines, Musical Drama, The Cotton Club
 - [Oblivion: Released December 14, 1994](https://movies.theotgnetwork.com/2026/12/oblivion-released-december-14-1994.html) | 2026-12-14 | Labels: Full Moon, Oblivion, Sam Irvin, Science Fiction Western
 - [I Am Legend: Released December 14, 2007](https://movies.theotgnetwork.com/2026/12/i-am-legend-released-december-14-2007.html) | 2026-12-14 | Labels: Francis Lawrence, I Am Legend, Science Fiction, Will Smith
@@ -273,8 +277,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Love Don't Cost a Thing: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/love-dont-cost-thing-released-december.html) | 2026-12-12 | Labels: Comedy, Film, Nick Cannon, Romance
 - [General Spanky: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/general-spanky-released-december-11-1936.html) | 2026-12-12 | Labels: Comedy, Film, Hal Roach, Our Gang
 - [Banjo on My Knee: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/banjo-on-my-knee-released-december-11.html) | 2026-12-12 | Labels: Barbara Stanwyck, Comedy, Film, Musical
-- [Safety: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/safety-released-december-11-2020.html) | 2026-12-12 | Labels: Disney+, Film, Sports, Walt Disney
-- [Barry Lyndon: Premiered December 11, 1975](https://movies.theotgnetwork.com/2026/12/barry-lyndon-premiered-december-11-1975.html) | 2026-12-12
 
 ## The Journeyman Guild (Lane blog)
 
@@ -289,7 +291,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 22.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 20.
 
 - [Vanessa Hudgens: Born December 14, 1988](https://culture.theotgnetwork.com/2026/12/vanessa-hudgens-born-december-14-1988.html) | 2026-12-14 | Labels: Actress, Birthday, High School Musical, Vanessa Hudgens
 - [Patty Duke: Born December 14, 1946](https://culture.theotgnetwork.com/2026/12/patty-duke-born-december-14-1946.html) | 2026-12-14 | Labels: Actress, Birthday, Patty Duke, The Miracle Worker
@@ -311,8 +313,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Emily Dickinson: Born December 10, 1830](https://culture.theotgnetwork.com/2026/12/emily-dickinson-born-december-10-1830.html) | 2026-12-11 | Labels: Birthday, Culture, History
 - [Bobby Flay: Born December 10, 1964](https://culture.theotgnetwork.com/2026/12/bobby-flay-born-december-10-1964.html) | 2026-12-11 | Labels: Birthday, Culture, History
 - [Avatar: Premiered December 10, 2009](https://culture.theotgnetwork.com/2026/12/avatar-premiered-december-10-2009.html) | 2026-12-11 | Labels: Culture, History, London, Media History
-- [AOL "You've Got Mail" & Dial-Up Internet Enters American Homes](https://culture.theotgnetwork.com/2026/12/aol-youve-got-mail-dial-up-internet.html) | 2026-12-10 | Labels: Culture, History, Media History
-- [Comedy In Color: Volume 1: Released December 10, 2021](https://culture.theotgnetwork.com/2026/12/comedy-in-color-volume-1-released.html) | 2026-12-10 | Labels: Culture, History, Media History
 
 ## O.T.G Games (Lane blog)
 
@@ -330,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Kandi Burruss, Kandi Koated: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/kandi-koated-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Kandi Burruss, Kandi Koated, r&b
 - [Sheek Louch, Donnie G: Don Gorilla: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/donnie-g-don-gorilla-sheek-louch-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Donnie G: Don Gorilla, Hip-Hop, Sheek Louch
 - [Young Buck and JT the Bigga Figga, Gang Injunction: Released December 14, 2009](https://music.theotgnetwork.com/2026/12/gang-injunction-young-buck-jt-the-bigga-figga-released-december-14-2009.html) | 2026-12-14 | Labels: Album Anniversary, Gang Injunction, Hip-Hop, JT the Bigga Figga, Young Buck
 - [Diddy – Dirty Money, Last Train to Paris: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/last-train-to-paris-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Diddy – Dirty Money, Hip-Hop, Last Train to Paris
@@ -379,7 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Etta James, Etta James Rocks the House: Released December 13, 1963](https://music.theotgnetwork.com/2026/12/etta-james-rocks-the-house-released-december-13-1963.html) | 2026-12-13 | Labels: Blues, Etta James, Etta James Rocks the House, Live Album, Nashville
 - [Beyoncé, Grown Woman: Released December 13, 2023](https://music.theotgnetwork.com/2026/12/grown-woman-released-december-13-2023.html) | 2026-12-13 | Labels: Beyoncé, Beyoncé (album), Grown Woman, Streaming, Timbaland
 - [Beyoncé, Check on It: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/check-on-it-released-december-13-2005.html) | 2026-12-13 | Labels: Beyoncé, Check on It, Destiny's Child, Slim Thug, Swizz Beatz
-- [Beyoncé, Beyoncé: Released December 13, 2013](https://music.theotgnetwork.com/2026/12/beyonce-released-december-13-2013.html) | 2026-12-13 | Labels: Album Anniversary, Beyoncé, Houston, r&b, Visual Album
 
 ## O.T.G Shoes (Lane blog)
 
