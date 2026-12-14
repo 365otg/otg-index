@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T02:07:16Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T03:03:51Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [The Legend of Zelda: The Wind Waker: Released in Japan December 13, 2002](https://games.theotgnetwork.com/2026/12/the-legend-of-zelda-the-wind-waker-released-in-japan-december-13-2002.html): O.T.G Games, 2026-12-14. Labels: Nintendo GameCube, The Legend of Zelda: The Wind Waker, Video Game Anniversary, Zelda
+- [Beyoncé's Surprise Drop Turns 13 — The Midnight Album That Moved Release Day to Friday](https://www.otgdailynews.com/2026/12/beyonce-surprise-drop-december-13-2013-friday-release-day.html): O.T.G Daily News, 2026-12-14. Labels: Albums, Beyoncé, Music, Surprise Album
+- [Eddie Daniels: Died December 13, 1992](https://sports.theotgnetwork.com/2026/12/eddie-daniels-died-december-13-1992.html): O.T.G Sports, 2026-12-14. Labels: Baseball, Eddie Daniels, Negro Leagues, New York Cubans
+- [The Legend of Zelda: The Wind Waker Turns 24 — The Game That Sailed Out of Japan on December 13, 2002](https://www.supplythework.xyz/2026/12/legend-of-zelda-wind-waker-december-13-2002-gamecube.html): Supply The Work, 2026-12-14. Labels: GameCube, Nintendo, The Wind Waker, Zelda
+- [Alex Herman: Died December 13, 1975](https://sports.theotgnetwork.com/2026/12/alex-herman-died-december-13-1975.html): O.T.G Sports, 2026-12-14. Labels: Alex Herman, Memphis Red Sox, Negro Leagues, Satchel Paige
+- [Rufus Lewis Was Born December 13, 1919 — The Pitcher Who Won Game 7 of the 1946 Negro World Series](https://www.otgdailynews.com/2026/12/rufus-lewis-born-december-13-1919-newark-eagles.html): O.T.G Daily News, 2026-12-14. Labels: Baseball, Negro Leagues, Newark Eagles, Rufus Lewis
+- [Archie Ware Died December 13, 1990 — The Cleveland Buckeyes First Baseman, Remembered](https://www.otgdailynews.com/2026/12/archie-ware-died-december-13-1990-cleveland-buckeyes.html): O.T.G Daily News, 2026-12-14. Labels: Archie Ware, Baseball, Cleveland Buckeyes, Negro Leagues
+- [Rufus Lewis: Born December 13, 1919](https://sports.theotgnetwork.com/2026/12/rufus-lewis-born-december-13-1919.html): O.T.G Sports, 2026-12-14. Labels: Birthday, Negro Leagues, Newark Eagles, Rufus Lewis
 - [Jules Thomas Was Born December 13, 1886 — The Negro League Star They Called Jewel](https://www.otgdailynews.com/2026/12/jules-thomas-born-december-13-1886-negro-leagues.html): O.T.G Daily News, 2026-12-14. Labels: Baseball, Brooklyn Royal Giants, Jules Thomas, Negro Leagues
 - [Avelino Cañizares: Died December 13, 1993](https://sports.theotgnetwork.com/2026/12/avelino-canizares-died-december-13-1993.html): O.T.G Sports, 2026-12-14. Labels: Avelino Cañizares, Cleveland Buckeyes, Cuba, Negro Leagues
 - [Tom DeLonge Turns 51 — Blink-182's Co-Founder, Born December 13, 1975](https://www.pariseighty.blog/2026/12/tom-delonge-born-december-13-1975.html): PARIS EIGHTY, 2026-12-14. Labels: Birthdays, Blink-182, Rock, Tom DeLonge
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Rahmi M. Koç Museum Turns 32 — Istanbul's Museum of Transport and Industry, Opened December 13, 1994](https://www.otgdailynews.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html): O.T.G Daily News, 2026-12-13. Labels: Black History, Istanbul, Museums, Rahmi M. Koç Museum
 - [Free Nationals, Free Nationals: Released December 13, 2019](https://music.theotgnetwork.com/2026/12/free-nationals-released-december-13-2019.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Anderson .Paak, Free Nationals, r&b
 - [Bright Premiered December 13, 2017 — Will Smith and Joel Edgerton's Orc Cop Fantasy](https://www.otgdailynews.com/2026/12/bright-premiered-december-13-2017-will-smith.html): O.T.G Daily News, 2026-12-13. Labels: Bright, Film, Joel Edgerton, Will Smith
-- [Best of Decade I: 1995–2005: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/best-of-decade-i-1995-2005-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Hip-Hop, Mos Def, Rawkus Records
-- [Collateral Beauty Premiered December 13, 2016 — Will Smith's Drama of Loss, Love, Time and Death](https://www.otgdailynews.com/2026/12/collateral-beauty-premiered-december-13-2016-will-smith.html): O.T.G Daily News, 2026-12-13. Labels: Collateral Beauty, drama, Film, Will Smith
-- [YoungBloodZ, Ev'rybody Know Me: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/youngbloodz-evrybody-know-me-released-december-13-2005.html): O.T.G Music, 2026-12-13. Labels: Album Anniversary, Atlanta, Hip-Hop, YoungBloodZ
-- [The War You Don't See Turns 16 — John Pilger's Documentary on War Reporting, Released December 13, 2010](https://www.otgdailynews.com/2026/12/the-war-you-dont-see-december-13-2010-john-pilger.html): O.T.G Daily News, 2026-12-13. Labels: Documentaries, Film, John Pilger, The War You Don't See
-- [Wait Til You See My Smile Turns 16 — Alicia Keys's Final Single From The Element of Freedom, Released December 13, 2010](https://www.pariseighty.blog/2026/12/wait-til-you-see-my-smile-alicia-keys-december-13-2010.html): PARIS EIGHTY, 2026-12-13. Labels: Alicia Keys, r&b, Singles, Wait Til You See My Smile
-- [Nancy Wilson: Died December 13, 2018](https://music.theotgnetwork.com/2026/12/nancy-wilson-died-december-13-2018.html): O.T.G Music, 2026-12-13. Labels: Cannonball Adderley, Capitol Records, Jazz, Nancy Wilson
-- [Blue Lights in the Basement Turns 49 — Roberta Flack's Sixth Album, Released December 13, 1977](https://www.pariseighty.blog/2026/12/blue-lights-in-the-basement-roberta-flack-december-13-1977.html): PARIS EIGHTY, 2026-12-13. Labels: albums, Blue Lights in the Basement, r&b, Roberta Flack
-- [Rahmi M. Koç Museum: Opened December 13, 1994](https://travel.theotgnetwork.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html): O.T.G Travel, 2026-12-13. Labels: Istanbul, Museum, Rahmi M. Koç Museum, Turkey
 
 ## Optional
 
