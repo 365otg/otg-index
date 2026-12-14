@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T11:07:43Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T11:58:30Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Jennifer Lopez, All I Have: Released December 14, 2002](https://music.theotgnetwork.com/2026/12/jennifer-lopez-all-i-have-released-december-14-2002.html): O.T.G Music, 2026-12-14. Labels: Jennifer Lopez, LL Cool J, R&B Duets, Single Anniversary
+- [Incesticide Turns 34 — Nirvana's B-Sides Collection, Released December 14, 1992](https://www.pariseighty.blog/2026/12/incesticide-nirvana-december-14-1992.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Incesticide, Nirvana, Rock
+- [Gwen Stefani, Rich Girl: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/gwen-stefani-rich-girl-released-december-14-2004.html): O.T.G Music, 2026-12-14. Labels: Dr. Dre, Eve, Gwen Stefani, Rich Girl
+- [Tha G-Code Turns 27 — Juvenile's Cash Money Follow-Up, Released December 14, 1999](https://www.pariseighty.blog/2026/12/tha-g-code-juvenile-december-14-1999.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Hip-Hop, Juvenile, Tha G-Code
 - [Next Friday Turns 27 — The Soundtrack That Arrived Before the Film, Released December 14, 1999](https://www.pariseighty.blog/2026/12/next-friday-soundtrack-december-14-1999.html): PARIS EIGHTY, 2026-12-14. Labels: Hip-Hop, Ice Cube, Next Friday, Soundtracks
 - [2Pac, Loyal to the Game: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/2pac-loyal-to-the-game-released-december-14-2004.html): O.T.G Music, 2026-12-14. Labels: 2Pac, Album Anniversary, Amaru Entertainment, Hip-Hop Albums
 - [Kodak Black, Dying to Live: Released December 14, 2018](https://music.theotgnetwork.com/2026/12/kodak-black-dying-to-live-released-december-14-2018.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Atlantic Records, Hip-Hop Albums, Kodak Black
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Meth Lab Season 2: The Lithium Turns 8 — Method Man's Sixth Album, Released December 14, 2018](https://www.pariseighty.blog/2026/12/meth-lab-season-2-the-lithium-method-man-december-14-2018.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Hip-Hop, Meth Lab Season 2: The Lithium, Method Man
 - [The Trackers: Premiered December 14, 1971](https://movies.theotgnetwork.com/2026/12/the-trackers-premiered-december-14-1971.html): O.T.G Movies, 2026-12-14. Labels: ABC Movie of the Week, Ernest Borgnine, Sammy Davis Jr., The Trackers, Western
 - [Ex-Factor Turns 28 — Lauryn Hill's Breakup Classic, Released December 14, 1998](https://www.pariseighty.blog/2026/12/ex-factor-lauryn-hill-december-14-1998.html): PARIS EIGHTY, 2026-12-14. Labels: Ex-Factor, Lauryn Hill, r&b, Singles
-- [Diamonds Are Forever: Released December 14, 1971](https://movies.theotgnetwork.com/2026/12/diamonds-are-forever-released-december-14-1971.html): O.T.G Movies, 2026-12-14. Labels: Diamonds Are Forever, Guy Hamilton, James Bond, Sean Connery, Spy Film
-- [I'll Still Kill Turns 19 — 50 Cent and Akon's Single, Released December 14, 2007](https://www.pariseighty.blog/2026/12/ill-still-kill-50-cent-akon-december-14-2007.html): PARIS EIGHTY, 2026-12-14. Labels: 50 Cent, Akon, Hip-Hop, I'll Still Kill
-- [The Cherokee Kid: Premiered December 14, 1996](https://movies.theotgnetwork.com/2026/12/the-cherokee-kid-premiered-december-14-1996.html): O.T.G Movies, 2026-12-14. Labels: HBO Film, Paris Barclay, Sinbad, The Cherokee Kid, Western
-- [Paradise Turns 24 — LL Cool J and Amerie's Single, Released December 14, 2002](https://www.pariseighty.blog/2026/12/paradise-ll-cool-j-amerie-december-14-2002.html): PARIS EIGHTY, 2026-12-14. Labels: Amerie, Hip-Hop, LL Cool J, Paradise
 
 ## Optional
 

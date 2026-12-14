@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T11:07:43Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T11:58:30Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -64,6 +64,8 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Incesticide Turns 34 — Nirvana's B-Sides Collection, Released December 14, 1992](https://www.pariseighty.blog/2026/12/incesticide-nirvana-december-14-1992.html) | 2026-12-14 | Labels: albums, Incesticide, Nirvana, Rock
+- [Tha G-Code Turns 27 — Juvenile's Cash Money Follow-Up, Released December 14, 1999](https://www.pariseighty.blog/2026/12/tha-g-code-juvenile-december-14-1999.html) | 2026-12-14 | Labels: albums, Hip-Hop, Juvenile, Tha G-Code
 - [Next Friday Turns 27 — The Soundtrack That Arrived Before the Film, Released December 14, 1999](https://www.pariseighty.blog/2026/12/next-friday-soundtrack-december-14-1999.html) | 2026-12-14 | Labels: Hip-Hop, Ice Cube, Next Friday, Soundtracks
 - [Last Train to Paris Turns 16 — Diddy-Dirty Money's Love Story, Released December 14, 2010](https://www.pariseighty.blog/2026/12/last-train-to-paris-december-14-2010-diddy-dirty-money.html) | 2026-12-14 | Labels: albums, Diddy-Dirty Money, Hip-Hop, Last Train to Paris
 - [Concrete Rose Turns 22 — Ashanti's Fourth Album, Released December 14, 2004](https://www.pariseighty.blog/2026/12/concrete-rose-ashanti-december-14-2004.html) | 2026-12-14 | Labels: albums, Ashanti, Concrete Rose, r&b
@@ -112,8 +114,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Let's Get Blown Turns 22 — Snoop Dogg and Pharrell's R&G Single, Released December 13, 2004](https://www.pariseighty.blog/2026/12/blog-post.html) | 2026-12-13 | Labels: Hip-Hop, Let's Get Blown, Pharrell, Snoop Dogg
 - [Touch It Turns 21 — Busta Rhymes' First Single From The Big Bang, Released December 13, 2005](https://www.pariseighty.blog/2026/12/touch-it-busta-rhymes-december-13-2005.html) | 2026-12-13 | Labels: Busta Rhymes, Hip-Hop, Singles, Touch It
 - [Mac & Devin Go to High School Turns 15 — Snoop Dogg and Wiz Khalifa's Soundtrack, Released December 13, 2011](https://www.pariseighty.blog/2026/12/mac-devin-go-to-high-school-december-13-2011.html) | 2026-12-13 | Labels: Hip-Hop, Mac & Devin Go to High School, Snoop Dogg, Wiz Khalifa
-- [I'm 'n Luv (wit a Stripper) Turns 21 — T-Pain's Second Single, Released December 13, 2005](https://www.pariseighty.blog/2026/12/im-n-luv-wit-a-stripper-t-pain-december-13-2005.html) | 2026-12-13 | Labels: I'm 'n Luv (wit a Stripper), r&b, Singles, T-Pain
-- [Te Amo Corazón Turns 21 — Prince's 3121 Single, Released December 13, 2005](https://www.pariseighty.blog/2026/12/te-amo-corazon-prince-december-13-2005.html) | 2026-12-13 | Labels: Prince, r&b, Singles, Te Amo Corazón
 
 ## Supply The Work (House blog)
 
@@ -330,6 +330,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Jennifer Lopez, All I Have: Released December 14, 2002](https://music.theotgnetwork.com/2026/12/jennifer-lopez-all-i-have-released-december-14-2002.html) | 2026-12-14 | Labels: Jennifer Lopez, LL Cool J, R&B Duets, Single Anniversary
+- [Gwen Stefani, Rich Girl: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/gwen-stefani-rich-girl-released-december-14-2004.html) | 2026-12-14 | Labels: Dr. Dre, Eve, Gwen Stefani, Rich Girl
 - [2Pac, Loyal to the Game: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/2pac-loyal-to-the-game-released-december-14-2004.html) | 2026-12-14 | Labels: 2Pac, Album Anniversary, Amaru Entertainment, Hip-Hop Albums
 - [Kodak Black, Dying to Live: Released December 14, 2018](https://music.theotgnetwork.com/2026/12/kodak-black-dying-to-live-released-december-14-2018.html) | 2026-12-14 | Labels: Album Anniversary, Atlantic Records, Hip-Hop Albums, Kodak Black
 - [Clark Terry: Born December 14, 1920](https://music.theotgnetwork.com/2026/12/clark-terry-born-december-14-1920.html) | 2026-12-14 | Labels: Clark Terry, Jazz, NEA Jazz Master, St. Louis, Trumpet
@@ -378,8 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Xzibit, Restless: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/xzibit-restless-released-december-12.html) | 2026-12-12 | Labels: Album Anniversary, Dr. Dre, Hip-Hop
 - [Tyrese, Alter Ego: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/tyrese-alter-ego-released-december-12.html) | 2026-12-12 | Labels: Album Anniversary, r&b
 - [Ike Turner: Died December 12, 2007](https://music.theotgnetwork.com/2026/12/ike-turner-died-december-12-2007.html) | 2026-12-12 | Labels: r&b, Remembering
-- [Grover Washington Jr.: Born December 12, 1943](https://music.theotgnetwork.com/2026/12/grover-washington-jr-born-december-12.html) | 2026-12-12 | Labels: Birthday, Saxophone
-- [Fantasia Barrino, Fantasia: Released December 12, 2006](https://music.theotgnetwork.com/2026/12/fantasia-barrino-fantasia-released.html) | 2026-12-12 | Labels: Album Anniversary, r&b
 
 ## O.T.G Shoes (Lane blog)
 
