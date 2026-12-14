@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T16:06:10Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T17:00:25Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,8 +12,10 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 49.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Evander Holyfield Fought Chris Byrd December 14, 2002 — The Night the IBF Crown Slipped Away](https://www.otgdailynews.com/2026/12/evander-holyfield-chris-byrd-december-14-2002.html) | 2026-12-14 | Labels: Black History, boxing, Evander Holyfield
+- [John Mercer Langston Was Born December 14, 1829 — Educator, Congressman, Howard's First Law Dean](https://www.otgdailynews.com/2026/12/john-mercer-langston-born-december-14-1829.html) | 2026-12-14 | Labels: Black History, Congress, John Mercer Langston
 - [Ernie Davis Was Born December 14, 1939 — The First Black Heisman Winner](https://www.otgdailynews.com/2026/12/ernie-davis-born-december-14-1939.html) | 2026-12-14 | Labels: Ernie Davis, Football, Heisman Trophy, Syracuse
 - [Lillian Randolph Was Born December 14, 1898 — Birdie, Madame Queen and Annie](https://www.otgdailynews.com/2026/12/lillian-randolph-born-december-14-1898.html) | 2026-12-14 | Labels: Amos 'n' Andy, Lillian Randolph, The Great Gildersleeve
 - [Linda Hopkins Was Born December 14, 1924 — The Tony-Winning Blues Singer](https://www.otgdailynews.com/2026/12/linda-hopkins-born-december-14-1924.html) | 2026-12-14 | Labels: Blues, Broadway, Gospel, Linda Hopkins
@@ -62,12 +64,13 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Howard 'Pappy' Mason: Convicted December 11, 1989](https://www.otgdailynews.com/2026/12/howard-pappy-mason-convicted-december.html) | 2026-12-11
 - [Jean-Michel Basquiat: The Village Voice Tells the SAMO Story, December 11, 1978](https://www.otgdailynews.com/2026/12/jean-michel-basquiat-village-voice.html) | 2026-12-11
 - [Lewis Howard Latimer: Died December 11, 1928](https://www.otgdailynews.com/2026/12/lewis-howard-latimer-died-december-11.html) | 2026-12-11 | Labels: Remembering
-- [Symone Sanders-Townsend: Born December 10, 1989](https://www.otgdailynews.com/2026/12/symone-sanders-townsend-born-december.html) | 2026-12-10 | Labels: Birthday
 
 ## Paris Eighty (House blog)
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Kandi Koated Turns 16 — Kandi Burruss's Second Album, Released December 14, 2010](https://www.pariseighty.blog/2026/12/kandi-koated-kandi-burruss-december-14-2010.html) | 2026-12-14 | Labels: albums, Kandi Burruss, Kandi Koated, r&b
+- [Donnie G: Don Gorilla Turns 16 — Sheek Louch's Def Jam Debut, Released December 14, 2010](https://www.pariseighty.blog/2026/12/donnie-g-don-gorilla-sheek-louch-december-14-2010.html) | 2026-12-14 | Labels: albums, Donnie G: Don Gorilla, Hip-Hop, Sheek Louch
 - [Symphony Center Turns 122 — Orchestra Hall Opened December 14, 1904](https://www.pariseighty.blog/2026/12/symphony-center-orchestra-hall-december-14-1904.html) | 2026-12-14 | Labels: Chicago Symphony Orchestra, Orchestra Hall, Symphony Center
 - [Gang Injunction Turns 17 — Young Buck and JT the Bigga Figga's EP, Released December 14, 2009](https://www.pariseighty.blog/2026/12/gang-injunction-young-buck-jt-the-bigga-figga-december-14-2009.html) | 2026-12-14 | Labels: Gang Injunction, Hip-Hop, JT the Bigga Figga, Young Buck
 - [Protect Ya Neck Turns 34 — Wu-Tang Clan's Debut Single, Released December 14, 1992](https://www.pariseighty.blog/2026/12/protect-ya-neck-wu-tang-clan-december-14-1992.html) | 2026-12-14 | Labels: Hip-Hop, Protect Ya Neck, Singles, Wu-Tang Clan
@@ -116,16 +119,12 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [God's Son Turns 24 — Nas's Most Personal Album, Released December 13, 2002](https://www.pariseighty.blog/2026/12/gods-son-nas-december-13-2002.html) | 2026-12-13 | Labels: albums, God's Son, Hip-Hop, Nas
 - [Turn Me On Turns 15 — David Guetta and Nicki Minaj's No. 4 Hit, Released December 13, 2011](https://www.pariseighty.blog/2026/12/turn-me-on-david-guetta-nicki-minaj-december-13-2011.html) | 2026-12-13 | Labels: Dance, David Guetta, Nicki Minaj, Turn Me On
 - [Disturbing tha Peace Turns 21 — Ludacris Presents His Label's Compilation, Released December 13, 2005](https://www.pariseighty.blog/2026/12/disturbing-tha-peace-ludacris-december-13-2005.html) | 2026-12-13 | Labels: Compilations, Disturbing tha Peace, Hip-Hop, Ludacris
-- [Only in California Turns 29 — Mack 10, Ice Cube and Snoop Dogg's West Coast Single, Released December 13, 1997](https://www.pariseighty.blog/2026/12/only-in-california-mack-10-december-.html) | 2026-12-13 | Labels: Hip-Hop, Ice Cube, Mack 10, Only in California
-- [The Woman You Love Turns 15 — Ashanti's Braveheart Single, Released December 13, 2011](https://www.pariseighty.blog/2026/12/blog-post_312.html) | 2026-12-13 | Labels: Ashanti, Busta Rhymes, r&b, The Woman You Love
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 3.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 1.
 
 - [The Legend of Zelda: The Wind Waker Turns 24 — The Game That Sailed Out of Japan on December 13, 2002](https://www.supplythework.xyz/2026/12/legend-of-zelda-wind-waker-december-13-2002-gamecube.html) | 2026-12-14 | Labels: GameCube, Nintendo, The Wind Waker, Zelda
-- [Dr. Dre on Who Created Gangsta Rap: Ice-T and Schoolly D](https://www.supplythework.xyz/2026/12/dr-dre-on-who-created-gangsta-rap-ice-t.html) | 2026-12-10 | Labels: Interviews
-- [50 Cent's Dangerous Early Days: Bimmy Antney Remembers the Young 50](https://www.supplythework.xyz/2026/12/50-cents-dangerous-early-days-bimmy.html) | 2026-12-10 | Labels: Interviews
 
 ## O.T.G Deals (House blog)
 
@@ -134,8 +133,11 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 23.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [John Mercer Langston: Born December 14, 1829](https://history.theotgnetwork.com/2026/12/john-mercer-langston-born-december-14-1829.html) | 2026-12-14 | Labels: Birthday, Howard University, John Mercer Langston, Oberlin College, Virginia
+- [Stanley Crouch: Born December 14, 1945](https://history.theotgnetwork.com/2026/12/stanley-crouch-born-december-14-1945.html) | 2026-12-14 | Labels: Birthday, Jazz Criticism, Los Angeles, Stanley Crouch, Wynton Marsalis
+- [Lillian Randolph: Born December 14, 1898](https://history.theotgnetwork.com/2026/12/lillian-randolph-born-december-14-1898.html) | 2026-12-14 | Labels: Birthday, It's a Wonderful Life, Knoxville, Lillian Randolph, Radio History
 - [Melvin Williams: Born December 14, 1941](https://history.theotgnetwork.com/2026/12/melvin-williams-born-december-14-1941.html) | 2026-12-14 | Labels: Baltimore, Black History, Maryland, Melvin Williams, The Wire
 - [Heart of Atlanta Motel, Inc. v. United States: Decided December 14, 1964](https://history.theotgnetwork.com/2026/12/heart-of-atlanta-motel-december-14-1964.html) | 2026-12-14 | Labels: Atlanta, Civil Rights, Civil Rights Act of 1964, Heart of Atlanta Motel, Supreme Court
 - [Ann Lowe: Born December 14, 1898](https://history.theotgnetwork.com/2026/12/ann-lowe-born-december-14-1898.html) | 2026-12-14 | Labels: Ann Lowe, Black History, Fashion Designer, Jacqueline Kennedy, Wedding Dress
@@ -158,12 +160,16 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Commonwealth of Nations: The Statute of Westminster, December 11, 1931](https://history.theotgnetwork.com/2026/12/commonwealth-of-nations-statute-of.html) | 2026-12-11 | Labels: History
 - [UNICEF: Founded December 11, 1946](https://history.theotgnetwork.com/2026/12/unicef-founded-december-11-1946.html) | 2026-12-11 | Labels: History
 - [University of North Carolina at Chapel Hill: Chartered December 11, 1789](https://history.theotgnetwork.com/2026/12/university-of-north-carolina-at-chapel.html) | 2026-12-11 | Labels: History
-- [Martin Luther King Jr. Receives the Nobel Peace Prize — December 10, 1964](https://history.theotgnetwork.com/2026/12/martin-luther-king-jr-receives-nobel.html) | 2026-12-10 | Labels: History, Martin Luther King Jr.
 
 ## O.T.G Sports (Lane blog)
 
 Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 40.
 
+- [Elston Howard: Died December 14, 1980](https://sports.theotgnetwork.com/2026/12/elston-howard-died-december-14-1980.html) | 2026-12-14 | Labels: Baseball History, Elston Howard, Negro Leagues, New York Yankees
+- [John Henry McQueen: Died December 14, 1977](https://sports.theotgnetwork.com/2026/12/john-henry-mcqueen-died-december-14-1977.html) | 2026-12-14 | Labels: Baseball History, John Henry McQueen, Negro Leagues, New York Black Yankees
+- [Ernie Davis: Born December 14, 1939](https://sports.theotgnetwork.com/2026/12/ernie-davis-born-december-14-1939.html) | 2026-12-14 | Labels: Birthday, College Football, Ernie Davis, Heisman Trophy, Syracuse
+- [Willie Pope: Born December 14, 1918](https://sports.theotgnetwork.com/2026/12/willie-pope-born-december-14-1918.html) | 2026-12-14 | Labels: Baseball History, Homestead Grays, Negro Leagues, Willie Pope
+- [J. C. Hamilton: Died December 14, 1991](https://sports.theotgnetwork.com/2026/12/j-c-hamilton-died-december-14-1991.html) | 2026-12-14 | Labels: Baseball History, Homestead Grays, J. C. Hamilton, Negro Leagues
 - [Sam Jones: Born December 14, 1925](https://sports.theotgnetwork.com/2026/12/sam-jones-born-december-14-1925.html) | 2026-12-14 | Labels: Baseball, Birthday, Chicago Cubs, Cleveland Buckeyes, Sam Jones
 - [Tice James: Born December 14, 1914](https://sports.theotgnetwork.com/2026/12/tice-james-born-december-14-1914.html) | 2026-12-14 | Labels: Birthday, Chicago American Giants, Key West, Negro Leagues, Tice James
 - [Willie Nixon: Died December 14, 1979](https://sports.theotgnetwork.com/2026/12/willie-nixon-died-december-14-1979.html) | 2026-12-14 | Labels: Birmingham Black Barons, Jacksonville Red Caps, Negro Leagues, Newark Eagles, Willie Nixon
@@ -199,11 +205,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Riley Stewart: Died December 10, 2000](https://sports.theotgnetwork.com/2026/12/riley-stewart-died-december-10-2000.html) | 2026-12-10 | Labels: Baseball, Chicago American Giants, Negro Leagues, Riley Stewart, Sports History
 - [Dave Wyatt: Died December 10, 1950](https://sports.theotgnetwork.com/2026/12/dave-wyatt-died-december-10-1950.html) | 2026-12-10 | Labels: Baseball, Chicago Unions, Dave Wyatt, Negro Leagues, Sports History
 - [Henry Hannon: Died December 10, 1958](https://sports.theotgnetwork.com/2026/12/henry-hannon-died-december-10-1958.html) | 2026-12-10 | Labels: Baseball, Henry Hannon, Montgomery Grey Sox, Negro Leagues, Sports History
-- [Bob Scott: Born December 10, 1892](https://sports.theotgnetwork.com/2026/12/bob-scott-born-december-10-1892.html) | 2026-12-10 | Labels: Baseball, Bob Scott, Brooklyn Royal Giants, Negro Leagues, Sports History
-- [Jules Thomas: Died December 10, 1943](https://sports.theotgnetwork.com/2026/12/jules-thomas-died-december-10-1943.html) | 2026-12-10 | Labels: Baseball, Brooklyn Royal Giants, Jules Thomas, Negro Leagues, Sports History
-- [Emanuel Sampson: Died December 10, 1966](https://sports.theotgnetwork.com/2026/12/emanuel-sampson-died-december-10-1966.html) | 2026-12-10 | Labels: Baseball, Birmingham Black Barons, Emanuel Sampson, Negro Leagues, Sports History
-- [Ray Sheppard: Born December 10, 1902](https://sports.theotgnetwork.com/2026/12/ray-sheppard-born-december-10-1902.html) | 2026-12-10 | Labels: Baseball, Birmingham Black Barons, Negro Leagues, Ray Sheppard, Sports History
-- [Cliff Carter: Born December 10, 1898](https://sports.theotgnetwork.com/2026/12/cliff-carter-born-december-10-1898.html) | 2026-12-10 | Labels: Baseball, Cliff Carter, Hilldale Club, Negro Leagues, Sports History
 
 ## O.T.G Travel (Lane blog)
 
@@ -290,7 +291,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 21.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 20.
 
 - [KTUU-TV: Signed On December 14, 1953](https://culture.theotgnetwork.com/2026/12/ktuu-tv-signed-on-december-14-1953.html) | 2026-12-14 | Labels: Alaska, Anchorage, KTUU-TV, NBC, Television History
 - [The Pitchfork Review: First Issue Released December 14, 2013](https://culture.theotgnetwork.com/2026/12/the-pitchfork-review-first-issue-december-14-2013.html) | 2026-12-14 | Labels: Music Journalism, Music Magazine, Pitchfork, Print Magazine, The Pitchfork Review
@@ -312,7 +313,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Avatar: Premiered December 10, 2009](https://culture.theotgnetwork.com/2026/12/avatar-premiered-december-10-2009.html) | 2026-12-11 | Labels: Culture, History, London, Media History
 - [AOL "You've Got Mail" & Dial-Up Internet Enters American Homes](https://culture.theotgnetwork.com/2026/12/aol-youve-got-mail-dial-up-internet.html) | 2026-12-10 | Labels: Culture, History, Media History
 - [Comedy In Color: Volume 1: Released December 10, 2021](https://culture.theotgnetwork.com/2026/12/comedy-in-color-volume-1-released.html) | 2026-12-10 | Labels: Culture, History, Media History
-- [Gulf Times: First Published December 10, 1978](https://culture.theotgnetwork.com/2026/12/gulf-times-first-published-december-10.html) | 2026-12-10 | Labels: Culture, History, Media History, Newspapers
 
 ## O.T.G Games (Lane blog)
 
