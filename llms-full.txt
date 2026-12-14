@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T09:07:37Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T10:04:33Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -62,8 +62,11 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 47.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [London Calling Turns 47 — The Clash's Third Album, Released December 14, 1979](https://www.pariseighty.blog/2026/12/london-calling-clash-december-14-1979.html) | 2026-12-14 | Labels: albums, London Calling, Rock, The Clash
+- [Love Letter Turns 16 — R. Kelly's Tenth Album, Released December 14, 2010](https://www.pariseighty.blog/2026/12/love-letter-r-kelly-december-14-2010.html) | 2026-12-14 | Labels: albums, Love Letter, r&b, R. Kelly
+- [Chocolate Salty Balls Turns 28 — Chef's UK No. 1, Released December 14, 1998](https://www.pariseighty.blog/2026/12/chocolate-salty-balls-chef-december-14-1998.html) | 2026-12-14 | Labels: Chef, Chocolate Salty Balls, Isaac Hayes, South Park
 - [Auld Lang Syne Turns 16 — Mariah Carey's New Year's Anthem, Released December 14, 2010](https://www.pariseighty.blog/2026/12/auld-lang-syne-mariah-carey-december-14-2010.html) | 2026-12-14 | Labels: Auld Lang Syne, Christmas, Mariah Carey, Singles
 - [Back to the Crib Turns 17 — Juelz Santana and Chris Brown, Released December 14, 2009](https://www.pariseighty.blog/2026/12/back-to-the-crib-juelz-santana-december-14-2009.html) | 2026-12-14 | Labels: Back to the Crib, Chris Brown, Hip-Hop, Juelz Santana
 - [Boom Turns 27 — Royce da 5'9"'s Debut Single, Released December 14, 1999](https://www.pariseighty.blog/2026/12/boom-royce-da-59-december-14-1999.html) | 2026-12-14 | Labels: Boom, Hip-Hop, Royce da 5'9", Singles
@@ -133,8 +136,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 21.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 22.
 
+- [Heart of Atlanta Motel, Inc. v. United States: Decided December 14, 1964](https://history.theotgnetwork.com/2026/12/heart-of-atlanta-motel-december-14-1964.html) | 2026-12-14 | Labels: Atlanta, Civil Rights, Civil Rights Act of 1964, Heart of Atlanta Motel, Supreme Court
 - [Ann Lowe: Born December 14, 1898](https://history.theotgnetwork.com/2026/12/ann-lowe-born-december-14-1898.html) | 2026-12-14 | Labels: Ann Lowe, Black History, Fashion Designer, Jacqueline Kennedy, Wedding Dress
 - [Dartmouth College: Chartered December 13, 1769](https://history.theotgnetwork.com/2026/12/dartmouth-college-chartered-december-13-1769.html) | 2026-12-13 | Labels: Black History, Dartmouth College, Ernest Everett Just, New Hampshire
 - [Kuwasi Balagoon: Died December 13, 1986](https://history.theotgnetwork.com/2026/12/kuwasi-balagoon-died-1986.html) | 2026-12-13 | Labels: Black History, Black Liberation Army, Black Panther Party, History, Kuwasi Balagoon
@@ -161,6 +165,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
+- [Evander Holyfield: Fought Chris Byrd on December 14, 2002](https://sports.theotgnetwork.com/2026/12/evander-holyfield-chris-byrd-december-14-2002.html) | 2026-12-14 | Labels: Atlantic City, Boxing, Evander Holyfield, Heavyweight, IBF
 - [Archie Moore: Born December 13, 1913](https://sports.theotgnetwork.com/2026/12/archie-moore-born-december-13-1913.html) | 2026-12-14 | Labels: Archie Moore, Birthday, Boxing, Light Heavyweight, Mississippi
 - [Eddie Daniels: Died December 13, 1992](https://sports.theotgnetwork.com/2026/12/eddie-daniels-died-december-13-1992.html) | 2026-12-14 | Labels: Baseball, Eddie Daniels, Negro Leagues, New York Cubans
 - [Alex Herman: Died December 13, 1975](https://sports.theotgnetwork.com/2026/12/alex-herman-died-december-13-1975.html) | 2026-12-14 | Labels: Alex Herman, Memphis Red Sox, Negro Leagues, Satchel Paige
@@ -197,11 +202,10 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Emanuel Sampson: Died December 10, 1966](https://sports.theotgnetwork.com/2026/12/emanuel-sampson-died-december-10-1966.html) | 2026-12-10 | Labels: Baseball, Birmingham Black Barons, Emanuel Sampson, Negro Leagues, Sports History
 - [Ray Sheppard: Born December 10, 1902](https://sports.theotgnetwork.com/2026/12/ray-sheppard-born-december-10-1902.html) | 2026-12-10 | Labels: Baseball, Birmingham Black Barons, Negro Leagues, Ray Sheppard, Sports History
 - [Cliff Carter: Born December 10, 1898](https://sports.theotgnetwork.com/2026/12/cliff-carter-born-december-10-1898.html) | 2026-12-10 | Labels: Baseball, Cliff Carter, Hilldale Club, Negro Leagues, Sports History
-- [Six Baseball Players Died on the Same Day — Across 33 Years](https://sports.theotgnetwork.com/2026/12/six-negro-league-players-died-on.html) | 2026-12-10 | Labels: Baseball, Negro Leagues, Sports History
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 8.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 7.
 
 - [Fiesta Rancho: Opened December 14, 1994](https://travel.theotgnetwork.com/2026/12/fiesta-rancho-opened-december-14-1994.html) | 2026-12-14 | Labels: Fiesta Rancho, Las Vegas Casinos, Maloof Family, Nevada, North Las Vegas
 - [Rahmi M. Koç Museum: Opened December 13, 1994](https://travel.theotgnetwork.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html) | 2026-12-13 | Labels: Istanbul, Museum, Rahmi M. Koç Museum, Turkey
@@ -210,7 +214,6 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [New Delhi: Founded December 12, 1911](https://travel.theotgnetwork.com/2026/12/new-delhi-founded-december-12-1911.html) | 2026-12-12 | Labels: India, New Delhi, Travel
 - [Indiana: Admitted December 11, 1816 as the 19th State](https://travel.theotgnetwork.com/2026/12/indiana-admitted-december-11-1816-as.html) | 2026-12-11 | Labels: Indiana, Statehood, Travel
 - [Mississippi: Admitted to the Union December 10, 1817](https://travel.theotgnetwork.com/2026/12/mississippi-admitted-to-union-december.html) | 2026-12-11 | Labels: Mississippi, Statehood, Travel
-- [Cuba — Treaty of Paris Signed December 10, 1898](https://travel.theotgnetwork.com/2026/12/cuba-treaty-of-paris-signed-december-10.html) | 2026-12-10 | Labels: Cuba, Havana, Travel
 
 ## O.T.G Cars (Lane blog)
 
@@ -285,8 +288,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 23.
 
+- [KTUU-TV: Signed On December 14, 1953](https://culture.theotgnetwork.com/2026/12/ktuu-tv-signed-on-december-14-1953.html) | 2026-12-14 | Labels: Alaska, Anchorage, KTUU-TV, NBC, Television History
 - [The Pitchfork Review: First Issue Released December 14, 2013](https://culture.theotgnetwork.com/2026/12/the-pitchfork-review-first-issue-december-14-2013.html) | 2026-12-14 | Labels: Music Journalism, Music Magazine, Pitchfork, Print Magazine, The Pitchfork Review
 - [Dick Van Dyke: Born December 13, 1925](https://culture.theotgnetwork.com/2026/12/dick-van-dyke-born-december-13-1925.html) | 2026-12-14 | Labels: Birthday, Dick Van Dyke, Mary Poppins, Missouri, Television
 - [Walter Latham: Born December 13, 1970](https://culture.theotgnetwork.com/2026/12/walter-latham-born-december-13-1970.html) | 2026-12-13 | Labels: Birthday, Brooklyn, Latham Entertainment, The Original Kings of Comedy, Walter Latham
@@ -309,10 +313,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Gulf Times: First Published December 10, 1978](https://culture.theotgnetwork.com/2026/12/gulf-times-first-published-december-10.html) | 2026-12-10 | Labels: Culture, History, Media History, Newspapers
 - [Seattle Post-Intelligencer — Founded December 10, 1863](https://culture.theotgnetwork.com/2026/12/seattle-post-intelligencer-founded.html) | 2026-12-10 | Labels: Culture, History, Media History, Newspapers
 - [WTTG — First Broadcast December 10, 1946](https://culture.theotgnetwork.com/2026/12/wttg-first-broadcast-december-10-1946.html) | 2026-12-10 | Labels: Culture, History, Media History
-- [Kirk Douglas — Born December 9, 1916](https://culture.theotgnetwork.com/2026/12/kirk-douglas-born-december-9-1916.html) | 2026-12-10 | Labels: Birthday, Culture, History
-- [Shirley Hemphill — Died December 10, 1999](https://culture.theotgnetwork.com/2026/12/shirley-hemphill-died-december-10-1999.html) | 2026-12-10 | Labels: Black History, Culture, History
-- [Judi Dench — Born December 9, 1934](https://culture.theotgnetwork.com/2026/12/judi-dench-born-december-9-1934.html) | 2026-12-10 | Labels: Birthday, Culture, History, London
-- [John Malkovich — Born December 9, 1953](https://culture.theotgnetwork.com/2026/12/john-malkovich-born-december-9-1953.html) | 2026-12-10 | Labels: Birthday, Culture, History
 
 ## O.T.G Games (Lane blog)
 
