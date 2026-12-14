@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T04:02:57Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T04:59:49Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,8 +12,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 47.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 48.
 
+- [Santa Fe Trail Turns 86 — The Western That Premiered December 13, 1940](https://www.otgdailynews.com/2026/12/santa-fe-trail-december-13-1940-errol-flynn.html) | 2026-12-14 | Labels: Errol Flynn, Films, Santa Fe Trail, Western
 - [A Diva's Christmas Carol Turns 26 — The VH1 Holiday Film That Premiered December 13, 2000](https://www.otgdailynews.com/2026/12/a-divas-christmas-carol-december-13-2000.html) | 2026-12-14 | Labels: A Diva's Christmas Carol, Christmas, Vanessa Williams, VH1
 - [Earthsea Turns 22 — The Miniseries That Aired December 13, 2004](https://www.otgdailynews.com/2026/12/earthsea-miniseries-december-13-2004.html) | 2026-12-14 | Labels: Earthsea, Fantasy, Television, Ursula K. Le Guin
 - [Dexter: Original Sin Turns 2 — The Prequel That Premiered December 13, 2024](https://www.otgdailynews.com/2026/12/dexter-original-sin-premiered-december-13-2024.html) | 2026-12-14 | Labels: Dexter, Dexter: Original Sin, drama, Television
@@ -146,7 +147,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 44.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 42.
 
 - [Archie Moore: Born December 13, 1913](https://sports.theotgnetwork.com/2026/12/archie-moore-born-december-13-1913.html) | 2026-12-14 | Labels: Archie Moore, Birthday, Boxing, Light Heavyweight, Mississippi
 - [Eddie Daniels: Died December 13, 1992](https://sports.theotgnetwork.com/2026/12/eddie-daniels-died-december-13-1992.html) | 2026-12-14 | Labels: Baseball, Eddie Daniels, Negro Leagues, New York Cubans
@@ -190,13 +191,12 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Eddie Ducy — Died December 9, 2008](https://sports.theotgnetwork.com/2026/12/eddie-ducy-died-december-9-2008.html) | 2026-12-10 | Labels: Baseball, Eddie Ducy, Homestead Grays, Negro Leagues, Sports History
 - [Pepper Sharpe — Born December 9, 1918](https://sports.theotgnetwork.com/2026/12/pepper-sharpe-born-december-9-1918.html) | 2026-12-10 | Labels: Baseball, Memphis Red Sox, Negro Leagues, Pepper Sharpe, Sports History
 - [Red Haley — Died December 9, 1976](https://sports.theotgnetwork.com/2026/12/red-haley-died-december-9-1976.html) | 2026-12-10 | Labels: Baseball, Chicago American Giants, Negro Leagues, Red Haley, Sports History
-- [Luke Archer — Died December 9, 1988](https://sports.theotgnetwork.com/2026/12/luke-archer-died-december-9-1988.html) | 2026-12-10 | Labels: Baseball, Lincoln Giants, Luke Archer, Negro Leagues, Sports History
-- [Goldie Cephus — Died December 9, 1983](https://sports.theotgnetwork.com/2026/12/goldie-cephus-died-december-9-1983.html) | 2026-12-10 | Labels: Baseball, Cleveland Tigers, Goldie Cephus, Negro Leagues, Sports History
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 7.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 8.
 
+- [Fiesta Rancho: Opened December 14, 1994](https://travel.theotgnetwork.com/2026/12/fiesta-rancho-opened-december-14-1994.html) | 2026-12-14 | Labels: Fiesta Rancho, Las Vegas Casinos, Maloof Family, Nevada, North Las Vegas
 - [Rahmi M. Koç Museum: Opened December 13, 1994](https://travel.theotgnetwork.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html) | 2026-12-13 | Labels: Istanbul, Museum, Rahmi M. Koç Museum, Turkey
 - [Fontainebleau Las Vegas: Opened December 13, 2023](https://travel.theotgnetwork.com/2026/12/fontainebleau-las-vegas-opened-december-13-2023.html) | 2026-12-13 | Labels: Fontainebleau Las Vegas, Hotels, Las Vegas, Las Vegas Strip
 - [Pennsylvania: Admitted to the Union December 12, 1787](https://travel.theotgnetwork.com/2026/12/pennsylvania-admitted-to-union-december.html) | 2026-12-13 | Labels: Pennsylvania, Statehood, Travel
@@ -216,6 +216,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [A Diva's Christmas Carol: Premiered December 13, 2000](https://movies.theotgnetwork.com/2026/12/a-divas-christmas-carol-premiered-december-13-2000.html) | 2026-12-14 | Labels: A Diva's Christmas Carol, Christmas Movies, Vanessa Williams, VH1
+- [Earthsea: Premiered December 13, 2004](https://movies.theotgnetwork.com/2026/12/earthsea-premiered-december-13-2004.html) | 2026-12-14 | Labels: Earthsea, Fantasy, Miniseries, Shawn Ashmore, Ursula K. Le Guin
+- [Dexter: Original Sin: Premiered December 13, 2024](https://movies.theotgnetwork.com/2026/12/dexter-original-sin-premiered-december-13-2024.html) | 2026-12-14 | Labels: Crime Drama, Dexter: Original Sin, Patrick Gibson, Showtime
 - [Bright: Premiered December 13, 2017](https://movies.theotgnetwork.com/2026/12/bright-premiered-december-13-2017.html) | 2026-12-13 | Labels: Bright, David Ayer, Fantasy, Netflix, Will Smith
 - [Collateral Beauty: Premiered December 13, 2016](https://movies.theotgnetwork.com/2026/12/collateral-beauty-premiered-december-13-2016.html) | 2026-12-13 | Labels: Collateral Beauty, David Frankel, Drama, Will Smith
 - [The War You Don't See: Released December 13, 2010](https://movies.theotgnetwork.com/2026/12/the-war-you-dont-see-released-december-13-2010.html) | 2026-12-13 | Labels: Documentary, John Pilger, The War You Don't See, War Film
@@ -263,9 +266,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Django Unchained: Premiered December 11, 2012](https://movies.theotgnetwork.com/2026/12/django-unchained-premiered-december-11.html) | 2026-12-11 | Labels: Actor, Columbia Pictures, Film, Westerns
 - [The Stand In: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/the-stand-in-released-december-11-2020.html) | 2026-12-11 | Labels: Actress, Comedy, Film, Movie Anniversary
 - [The Palm Beach Story: Released December 10, 1942](https://movies.theotgnetwork.com/2026/12/the-palm-beach-story-released-december.html) | 2026-12-11 | Labels: Actor, Actress, Comedy, Film
-- [The Mule: Premiered December 10, 2018](https://movies.theotgnetwork.com/2026/12/the-mule-premiered-december-10-2018.html) | 2026-12-11 | Labels: Actor, Clint Eastwood, Film
-- [The Lord of the Rings: The Fellowship of the Ring: Premiered December 10, 2001](https://movies.theotgnetwork.com/2026/12/the-lord-of-rings-fellowship-of-ring.html) | 2026-12-11 | Labels: Film, Peter Jackson, The Lord of the Rings, Viggo Mortensen
-- [The Green Mile: Released December 10, 1999](https://movies.theotgnetwork.com/2026/12/the-green-mile-released-december-10-1999.html) | 2026-12-11 | Labels: Actor, Actress, Film
 
 ## The Journeyman Guild (Lane blog)
 
