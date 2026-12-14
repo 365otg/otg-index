@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T17:00:25Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T18:08:34Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Heart of Atlanta Motel Case Decided December 14, 1964 — The Court Upholds the Civil Rights Act](https://www.otgdailynews.com/2026/12/heart-of-atlanta-motel-decided-december-14-1964.html) | 2026-12-14 | Labels: Black History, Heart of Atlanta Motel, Supreme Court
+- [Fiesta Rancho Opened December 14, 1994 — North Las Vegas' First Hotel-Casino](https://www.otgdailynews.com/2026/12/fiesta-rancho-opened-december-14-1994.html) | 2026-12-14 | Labels: Black History, Fiesta Rancho, Las Vegas
+- [Pace University Turns 120 — Founded December 14, 1906 by Two Brothers and $600](https://www.otgdailynews.com/2026/12/pace-university-founded-december-14-1906.html) | 2026-12-14 | Labels: Black History, education, Pace University
 - [Evander Holyfield Fought Chris Byrd December 14, 2002 — The Night the IBF Crown Slipped Away](https://www.otgdailynews.com/2026/12/evander-holyfield-chris-byrd-december-14-2002.html) | 2026-12-14 | Labels: Black History, boxing, Evander Holyfield
 - [John Mercer Langston Was Born December 14, 1829 — Educator, Congressman, Howard's First Law Dean](https://www.otgdailynews.com/2026/12/john-mercer-langston-born-december-14-1829.html) | 2026-12-14 | Labels: Black History, Congress, John Mercer Langston
 - [Ernie Davis Was Born December 14, 1939 — The First Black Heisman Winner](https://www.otgdailynews.com/2026/12/ernie-davis-born-december-14-1939.html) | 2026-12-14 | Labels: Ernie Davis, Football, Heisman Trophy, Syracuse
@@ -61,9 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Huge Blasts Level Serbian Explosives Factory, Killing at Least 11 and Injuring More Than 1,770](https://www.otgdailynews.com/2026/12/serbia-baric-explosives-factory-blast.html) | 2026-12-13 | Labels: Breaking News, O.T.G Daily News, Serbia, World News
 - [Gabe Amo: Born December 11, 1987](https://www.otgdailynews.com/2026/12/gabe-amo-born-december-11-1987.html) | 2026-12-11 | Labels: Birthday
 - [Car Bomb in Central Kyiv Kills Four, Including Brig. Gen. Serhii Sirchenko — Ukraine Calls It Terrorism](https://www.otgdailynews.com/2026/12/car-bomb-in-central-kyiv-kills-four.html) | 2026-12-11 | Labels: Breaking News, News, Ukraine
-- [Howard 'Pappy' Mason: Convicted December 11, 1989](https://www.otgdailynews.com/2026/12/howard-pappy-mason-convicted-december.html) | 2026-12-11
-- [Jean-Michel Basquiat: The Village Voice Tells the SAMO Story, December 11, 1978](https://www.otgdailynews.com/2026/12/jean-michel-basquiat-village-voice.html) | 2026-12-11
-- [Lewis Howard Latimer: Died December 11, 1928](https://www.otgdailynews.com/2026/12/lewis-howard-latimer-died-december-11.html) | 2026-12-11 | Labels: Remembering
 
 ## Paris Eighty (House blog)
 
@@ -165,6 +165,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 40.
 
+- [Gacho Torres: Died December 14, 1963](https://sports.theotgnetwork.com/2026/12/gacho-torres-died-december-14-1963.html) | 2026-12-14 | Labels: Baseball History, Gacho Torres, Negro Leagues, Newark Stars
+- [Jimmy Claxton: Born December 14, 1892](https://sports.theotgnetwork.com/2026/12/jimmy-claxton-born-december-14-1892.html) | 2026-12-14 | Labels: Baseball History, Canadian Baseball Hall of Fame, Jimmy Claxton, Negro Leagues
+- [Duke Markham: Born December 14, 1906](https://sports.theotgnetwork.com/2026/12/duke-markham-born-december-14-1906.html) | 2026-12-14 | Labels: Baseball History, Duke Markham, Negro Leagues, Newark Eagles
 - [Elston Howard: Died December 14, 1980](https://sports.theotgnetwork.com/2026/12/elston-howard-died-december-14-1980.html) | 2026-12-14 | Labels: Baseball History, Elston Howard, Negro Leagues, New York Yankees
 - [John Henry McQueen: Died December 14, 1977](https://sports.theotgnetwork.com/2026/12/john-henry-mcqueen-died-december-14-1977.html) | 2026-12-14 | Labels: Baseball History, John Henry McQueen, Negro Leagues, New York Black Yankees
 - [Ernie Davis: Born December 14, 1939](https://sports.theotgnetwork.com/2026/12/ernie-davis-born-december-14-1939.html) | 2026-12-14 | Labels: Birthday, College Football, Ernie Davis, Heisman Trophy, Syracuse
@@ -202,9 +205,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Arthur Thomas: Born December 10, 1864](https://sports.theotgnetwork.com/2026/12/arthur-thomas-born-december-10-1864.html) | 2026-12-10 | Labels: Arthur Thomas, Baseball, Cuban Giants, Negro Leagues, Sports History
 - [Mint Jones: Born December 10, 1910](https://sports.theotgnetwork.com/2026/12/mint-jones-born-december-10-1910.html) | 2026-12-10 | Labels: Baseball, Jacksonville Red Caps, Mint Jones, Negro Leagues, Sports History
 - [Ollie West: Died December 10, 1987](https://sports.theotgnetwork.com/2026/12/ollie-west-died-december-10-1987.html) | 2026-12-10 | Labels: Baseball, Chicago American Giants, Negro Leagues, Ollie West, Sports History
-- [Riley Stewart: Died December 10, 2000](https://sports.theotgnetwork.com/2026/12/riley-stewart-died-december-10-2000.html) | 2026-12-10 | Labels: Baseball, Chicago American Giants, Negro Leagues, Riley Stewart, Sports History
-- [Dave Wyatt: Died December 10, 1950](https://sports.theotgnetwork.com/2026/12/dave-wyatt-died-december-10-1950.html) | 2026-12-10 | Labels: Baseball, Chicago Unions, Dave Wyatt, Negro Leagues, Sports History
-- [Henry Hannon: Died December 10, 1958](https://sports.theotgnetwork.com/2026/12/henry-hannon-died-december-10-1958.html) | 2026-12-10 | Labels: Baseball, Henry Hannon, Montgomery Grey Sox, Negro Leagues, Sports History
 
 ## O.T.G Travel (Lane blog)
 
@@ -330,6 +330,11 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Diddy – Dirty Money, Last Train to Paris: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/last-train-to-paris-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Diddy – Dirty Money, Hip-Hop, Last Train to Paris
+- [Wu-Tang Clan, Protect Ya Neck: Released December 14, 1992](https://music.theotgnetwork.com/2026/12/wu-tang-clan-protect-ya-neck-released-december-14-1992.html) | 2026-12-14 | Labels: Enter the Wu-Tang (36 Chambers), Hip Hop History, Protect Ya Neck, Wu-Tang Clan
+- [Ashanti, Concrete Rose: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/concrete-rose-released-december-14-2004.html) | 2026-12-14 | Labels: Album Anniversary, Ashanti, Concrete Rose, r&b
+- [Steely Dan, Citizen Steely Dan: Released December 14, 1993](https://music.theotgnetwork.com/2026/12/citizen-steely-dan-released-december-14-1993.html) | 2026-12-14 | Labels: Album Anniversary, Box Set, Citizen Steely Dan, MCA Records, Steely Dan
+- [The Clash, London Calling: Released December 14, 1979](https://music.theotgnetwork.com/2026/12/london-calling-released-december-14-1979.html) | 2026-12-14 | Labels: Album Anniversary, CBS Records, London Calling, Punk Rock, The Clash
 - [Linda Hopkins: Born December 14, 1924](https://music.theotgnetwork.com/2026/12/linda-hopkins-born-december-14-1924.html) | 2026-12-14 | Labels: Birthday, Blues, Gospel, Linda Hopkins, New Orleans
 - [Symphony Center: Opened December 14, 1904](https://music.theotgnetwork.com/2026/12/symphony-center-opened-december-14-1904.html) | 2026-12-14 | Labels: Chicago, Chicago Symphony Orchestra, Orchestra Hall, Symphony Center
 - [Ovie Alston: Born December 14, 1905](https://music.theotgnetwork.com/2026/12/ovie-alston-born-december-14-1905.html) | 2026-12-14 | Labels: Big Band, Birthday, Claude Hopkins, Jazz, Ovie Alston
@@ -375,11 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Beyoncé, Beyoncé: Released December 13, 2013](https://music.theotgnetwork.com/2026/12/beyonce-released-december-13-2013.html) | 2026-12-13 | Labels: Album Anniversary, Beyoncé, Houston, r&b, Visual Album
 - [Remy Ma, Conceited: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/conceited-released-december-13-2005.html) | 2026-12-13 | Labels: Conceited, HIP HOP, Remy Ma, Scott Storch, Single
 - [Gucci Mane and V-Nasty, BAYTL: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/baytl-released-december-13-2011.html) | 2026-12-13 | Labels: 1017 Brick Squad, Album Anniversary, BAYTL, Gucci Mane, V-Nasty
-- [Nas, God's Son: Released December 13, 2002](https://music.theotgnetwork.com/2026/12/gods-son-released-december-13-2002.html) | 2026-12-13 | Labels: Album Anniversary, God's Son, HIP HOP, Ill Will Records, Nas
-- [David Guetta, Turn Me On: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/turn-me-on-released-december-13-2011.html) | 2026-12-13 | Labels: Dance Music, David Guetta, Nicki Minaj, Nothing but the Beat, Single
-- [Ludacris, Disturbing tha Peace: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/disturbing-tha-peace-released-december-13-2005.html) | 2026-12-13 | Labels: Album Anniversary, Atlanta, Disturbing tha Peace, HIP HOP, Ludacris
-- [Mack 10, Only in California: Released December 13, 1997](https://music.theotgnetwork.com/2026/12/only-in-california-released-december-13-1997.html) | 2026-12-13 | Labels: Ice Cube, Mack 10, Single, West Coast Hip Hop
-- [Ashanti, The Woman You Love: Released December 13, 2011](https://music.theotgnetwork.com/2026/12/ashanti-the-woman-you-love-released-december-13-2011.html) | 2026-12-13 | Labels: Ashanti, Busta Rhymes, r&b, Single Anniversary
 
 ## O.T.G Shoes (Lane blog)
 

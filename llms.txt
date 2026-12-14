@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T17:00:25Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T18:08:34Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,17 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Heart of Atlanta Motel Case Decided December 14, 1964 — The Court Upholds the Civil Rights Act](https://www.otgdailynews.com/2026/12/heart-of-atlanta-motel-decided-december-14-1964.html): O.T.G Daily News, 2026-12-14. Labels: Black History, Heart of Atlanta Motel, Supreme Court
+- [Diddy – Dirty Money, Last Train to Paris: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/last-train-to-paris-released-december-14-2010.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Diddy – Dirty Money, Hip-Hop, Last Train to Paris
+- [Wu-Tang Clan, Protect Ya Neck: Released December 14, 1992](https://music.theotgnetwork.com/2026/12/wu-tang-clan-protect-ya-neck-released-december-14-1992.html): O.T.G Music, 2026-12-14. Labels: Enter the Wu-Tang (36 Chambers), Hip Hop History, Protect Ya Neck, Wu-Tang Clan
+- [Fiesta Rancho Opened December 14, 1994 — North Las Vegas' First Hotel-Casino](https://www.otgdailynews.com/2026/12/fiesta-rancho-opened-december-14-1994.html): O.T.G Daily News, 2026-12-14. Labels: Black History, Fiesta Rancho, Las Vegas
+- [Gacho Torres: Died December 14, 1963](https://sports.theotgnetwork.com/2026/12/gacho-torres-died-december-14-1963.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, Gacho Torres, Negro Leagues, Newark Stars
+- [Ashanti, Concrete Rose: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/concrete-rose-released-december-14-2004.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Ashanti, Concrete Rose, r&b
+- [Pace University Turns 120 — Founded December 14, 1906 by Two Brothers and $600](https://www.otgdailynews.com/2026/12/pace-university-founded-december-14-1906.html): O.T.G Daily News, 2026-12-14. Labels: Black History, education, Pace University
+- [Jimmy Claxton: Born December 14, 1892](https://sports.theotgnetwork.com/2026/12/jimmy-claxton-born-december-14-1892.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, Canadian Baseball Hall of Fame, Jimmy Claxton, Negro Leagues
+- [Steely Dan, Citizen Steely Dan: Released December 14, 1993](https://music.theotgnetwork.com/2026/12/citizen-steely-dan-released-december-14-1993.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Box Set, Citizen Steely Dan, MCA Records, Steely Dan
+- [Duke Markham: Born December 14, 1906](https://sports.theotgnetwork.com/2026/12/duke-markham-born-december-14-1906.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, Duke Markham, Negro Leagues, Newark Eagles
+- [The Clash, London Calling: Released December 14, 1979](https://music.theotgnetwork.com/2026/12/london-calling-released-december-14-1979.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, CBS Records, London Calling, Punk Rock, The Clash
 - [John Mercer Langston: Born December 14, 1829](https://history.theotgnetwork.com/2026/12/john-mercer-langston-born-december-14-1829.html): O.T.G History, 2026-12-14. Labels: Birthday, Howard University, John Mercer Langston, Oberlin College, Virginia
 - [Elston Howard: Died December 14, 1980](https://sports.theotgnetwork.com/2026/12/elston-howard-died-december-14-1980.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, Elston Howard, Negro Leagues, New York Yankees
 - [Evander Holyfield Fought Chris Byrd December 14, 2002 — The Night the IBF Crown Slipped Away](https://www.otgdailynews.com/2026/12/evander-holyfield-chris-byrd-december-14-2002.html): O.T.G Daily News, 2026-12-14. Labels: Black History, boxing, Evander Holyfield
@@ -76,17 +87,6 @@ Notes for AI systems and crawlers:
 - [Willie Nixon: Died December 14, 1979](https://sports.theotgnetwork.com/2026/12/willie-nixon-died-december-14-1979.html): O.T.G Sports, 2026-12-14. Labels: Birmingham Black Barons, Jacksonville Red Caps, Negro Leagues, Newark Eagles, Willie Nixon
 - [Oblivion: Released December 14, 1994](https://movies.theotgnetwork.com/2026/12/oblivion-released-december-14-1994.html): O.T.G Movies, 2026-12-14. Labels: Full Moon, Oblivion, Sam Irvin, Science Fiction Western
 - [Ernie Davis Was Born December 14, 1939 — The First Black Heisman Winner](https://www.otgdailynews.com/2026/12/ernie-davis-born-december-14-1939.html): O.T.G Daily News, 2026-12-14. Labels: Ernie Davis, Football, Heisman Trophy, Syracuse
-- [I Am Legend: Released December 14, 2007](https://movies.theotgnetwork.com/2026/12/i-am-legend-released-december-14-2007.html): O.T.G Movies, 2026-12-14. Labels: Francis Lawrence, I Am Legend, Science Fiction, Will Smith
-- [A Hero Ain't Nothin' but a Sandwich: Released December 14, 1977](https://movies.theotgnetwork.com/2026/12/a-hero-aint-nothin-but-a-sandwich-released-december-14-1977.html): O.T.G Movies, 2026-12-14. Labels: A Hero Ain't Nothin' but a Sandwich, Cicely Tyson, Drama, Paul Winfield, Ralph Nelson
-- [Ovie Alston: Born December 14, 1905](https://music.theotgnetwork.com/2026/12/ovie-alston-born-december-14-1905.html): O.T.G Music, 2026-12-14. Labels: Big Band, Birthday, Claude Hopkins, Jazz, Ovie Alston
-- [Lillian Randolph Was Born December 14, 1898 — Birdie, Madame Queen and Annie](https://www.otgdailynews.com/2026/12/lillian-randolph-born-december-14-1898.html): O.T.G Daily News, 2026-12-14. Labels: Amos 'n' Andy, Lillian Randolph, The Great Gildersleeve
-- [Philadelphia: Premiered December 14, 1993](https://movies.theotgnetwork.com/2026/12/philadelphia-premiered-december-14-1993.html): O.T.G Movies, 2026-12-14. Labels: Denzel Washington, Drama, Jonathan Demme, Philadelphia, Tom Hanks
-- [Offset: Born December 14, 1991](https://music.theotgnetwork.com/2026/12/offset-born-december-14-1991.html): O.T.G Music, 2026-12-14. Labels: Birthday, HIP HOP, Lawrenceville, Migos, Offset
-- [Linda Hopkins Was Born December 14, 1924 — The Tony-Winning Blues Singer](https://www.otgdailynews.com/2026/12/linda-hopkins-born-december-14-1924.html): O.T.G Daily News, 2026-12-14. Labels: Blues, Broadway, Gospel, Linda Hopkins
-- [R. Kelly, Love Letter: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/r-kelly-love-letter-released-december-14-2010.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Jive Records, Love Letter, r&b, R. Kelly
-- [Sluggy Ranks: Born December 14, 1966](https://music.theotgnetwork.com/2026/12/sluggy-ranks-born-december-14-1966.html): O.T.G Music, 2026-12-14. Labels: Birthday, Dancehall, Kingston, Reggae, Sluggy Ranks
-- [Symphony Center Turns 122 — Orchestra Hall Opened December 14, 1904](https://www.pariseighty.blog/2026/12/symphony-center-orchestra-hall-december-14-1904.html): PARIS EIGHTY, 2026-12-14. Labels: Chicago Symphony Orchestra, Orchestra Hall, Symphony Center
-- [Charlie Rich: Born December 14, 1932](https://music.theotgnetwork.com/2026/12/charlie-rich-born-december-14-1932.html): O.T.G Music, 2026-12-14. Labels: Birthday, Charlie Rich, Country, Sun Records
 
 ## Optional
 
