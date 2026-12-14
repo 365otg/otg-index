@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T03:03:51Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T04:02:57Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,11 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 47.
 
+- [A Diva's Christmas Carol Turns 26 — The VH1 Holiday Film That Premiered December 13, 2000](https://www.otgdailynews.com/2026/12/a-divas-christmas-carol-december-13-2000.html) | 2026-12-14 | Labels: A Diva's Christmas Carol, Christmas, Vanessa Williams, VH1
+- [Earthsea Turns 22 — The Miniseries That Aired December 13, 2004](https://www.otgdailynews.com/2026/12/earthsea-miniseries-december-13-2004.html) | 2026-12-14 | Labels: Earthsea, Fantasy, Television, Ursula K. Le Guin
+- [Dexter: Original Sin Turns 2 — The Prequel That Premiered December 13, 2024](https://www.otgdailynews.com/2026/12/dexter-original-sin-premiered-december-13-2024.html) | 2026-12-14 | Labels: Dexter, Dexter: Original Sin, drama, Television
+- [Dick Van Dyke Turns 101 — Born December 13, 1925 in West Plains, Missouri](https://www.otgdailynews.com/2026/12/dick-van-dyke-born-december-13-1925.html) | 2026-12-14 | Labels: Actors, Dick Van Dyke, Mary Poppins, Television
+- [Archie Moore Was Born December 13, 1913 — The Longest-Reigning Light Heavyweight Champion](https://www.otgdailynews.com/2026/12/archie-moore-born-december-13-1913-boxer.html) | 2026-12-14 | Labels: Archie Moore, boxing, Champions, Light Heavyweight
 - [Beyoncé's Surprise Drop Turns 13 — The Midnight Album That Moved Release Day to Friday](https://www.otgdailynews.com/2026/12/beyonce-surprise-drop-december-13-2013-friday-release-day.html) | 2026-12-14 | Labels: Albums, Beyoncé, Music, Surprise Album
 - [Rufus Lewis Was Born December 13, 1919 — The Pitcher Who Won Game 7 of the 1946 Negro World Series](https://www.otgdailynews.com/2026/12/rufus-lewis-born-december-13-1919-newark-eagles.html) | 2026-12-14 | Labels: Baseball, Negro Leagues, Newark Eagles, Rufus Lewis
 - [Archie Ware Died December 13, 1990 — The Cleveland Buckeyes First Baseman, Remembered](https://www.otgdailynews.com/2026/12/archie-ware-died-december-13-1990-cleveland-buckeyes.html) | 2026-12-14 | Labels: Archie Ware, Baseball, Cleveland Buckeyes, Negro Leagues
@@ -56,11 +61,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [James Baldwin — Completed Another Country December 10, 1961](https://www.otgdailynews.com/2026/12/james-baldwin-completed-another-country.html) | 2026-12-10
 - [Roy Jones Jr. — Beat Max Alexander on December 10, 2011](https://www.otgdailynews.com/2026/12/roy-jones-jr-beat-max-alexander-on.html) | 2026-12-10
 - [Martin Luther King Jr. — Nobel Peace Prize December 10, 1964](https://www.otgdailynews.com/2026/12/martin-luther-king-jr-nobel-peace-prize.html) | 2026-12-10
-- [Mabel Houze Hubbard — Died December 9, 2006](https://www.otgdailynews.com/2026/12/mabel-houze-hubbard-died-december-9-2006.html) | 2026-12-10 | Labels: Remembering
-- [Toni Cade Bambara — Died December 9, 1995](https://www.otgdailynews.com/2026/12/toni-cade-bambara-died-december-9-1995.html) | 2026-12-10 | Labels: Remembering
-- [Rod Paige — Died December 9, 2025](https://www.otgdailynews.com/2026/12/rod-paige-died-december-9-2025.html) | 2026-12-10 | Labels: Remembering
-- [Rube Foster — Died December 9, 1930](https://www.otgdailynews.com/2026/12/rube-foster-died-december-9-1930.html) | 2026-12-10 | Labels: Remembering
-- [Charles Price Jones — Born December 9, 1865](https://www.otgdailynews.com/2026/12/charles-price-jones-born-december-9-1865.html) | 2026-12-09 | Labels: Birthday
 
 ## Paris Eighty (House blog)
 
@@ -148,6 +148,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 44.
 
+- [Archie Moore: Born December 13, 1913](https://sports.theotgnetwork.com/2026/12/archie-moore-born-december-13-1913.html) | 2026-12-14 | Labels: Archie Moore, Birthday, Boxing, Light Heavyweight, Mississippi
 - [Eddie Daniels: Died December 13, 1992](https://sports.theotgnetwork.com/2026/12/eddie-daniels-died-december-13-1992.html) | 2026-12-14 | Labels: Baseball, Eddie Daniels, Negro Leagues, New York Cubans
 - [Alex Herman: Died December 13, 1975](https://sports.theotgnetwork.com/2026/12/alex-herman-died-december-13-1975.html) | 2026-12-14 | Labels: Alex Herman, Memphis Red Sox, Negro Leagues, Satchel Paige
 - [Rufus Lewis: Born December 13, 1919](https://sports.theotgnetwork.com/2026/12/rufus-lewis-born-december-13-1919.html) | 2026-12-14 | Labels: Birthday, Negro Leagues, Newark Eagles, Rufus Lewis
@@ -191,7 +192,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Red Haley — Died December 9, 1976](https://sports.theotgnetwork.com/2026/12/red-haley-died-december-9-1976.html) | 2026-12-10 | Labels: Baseball, Chicago American Giants, Negro Leagues, Red Haley, Sports History
 - [Luke Archer — Died December 9, 1988](https://sports.theotgnetwork.com/2026/12/luke-archer-died-december-9-1988.html) | 2026-12-10 | Labels: Baseball, Lincoln Giants, Luke Archer, Negro Leagues, Sports History
 - [Goldie Cephus — Died December 9, 1983](https://sports.theotgnetwork.com/2026/12/goldie-cephus-died-december-9-1983.html) | 2026-12-10 | Labels: Baseball, Cleveland Tigers, Goldie Cephus, Negro Leagues, Sports History
-- [Charles Dunklin — Died December 9, 1975](https://sports.theotgnetwork.com/2026/12/charles-dunklin-died-december-9-1975.html) | 2026-12-10 | Labels: Baseball, Charles Dunklin, Negro Leagues, Pittsburgh Crawfords, Sports History
 
 ## O.T.G Travel (Lane blog)
 
@@ -283,6 +283,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 28.
 
+- [Dick Van Dyke: Born December 13, 1925](https://culture.theotgnetwork.com/2026/12/dick-van-dyke-born-december-13-1925.html) | 2026-12-14 | Labels: Birthday, Dick Van Dyke, Mary Poppins, Missouri, Television
 - [Walter Latham: Born December 13, 1970](https://culture.theotgnetwork.com/2026/12/walter-latham-born-december-13-1970.html) | 2026-12-13 | Labels: Birthday, Brooklyn, Latham Entertainment, The Original Kings of Comedy, Walter Latham
 - [Tim Moore: Died December 13, 1958](https://culture.theotgnetwork.com/2026/12/tim-moore-died-december-13-1958.html) | 2026-12-13 | Labels: Comedy, The Amos 'n' Andy Show, Tim Moore, Vaudeville
 - [Jamie Foxx: Born December 13, 1967](https://culture.theotgnetwork.com/2026/12/jamie-foxx-born-1967.html) | 2026-12-13 | Labels: Birthday, In Living Color, Jamie Foxx, Ray, Terrell
@@ -310,7 +311,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Grace Hopper — Born December 9, 1906](https://culture.theotgnetwork.com/2026/12/grace-hopper-born-december-9-1906.html) | 2026-12-10 | Labels: Birthday, Culture, History
 - [Archie Moore — Died December 9, 1998](https://culture.theotgnetwork.com/2026/12/archie-moore-died-december-9-1998.html) | 2026-12-10 | Labels: Black History, Culture, History
 - [Eddie Jack Jordan — Died December 9, 1999](https://culture.theotgnetwork.com/2026/12/eddie-jack-jordan-died-december-9-1999.html) | 2026-12-10 | Labels: Black History, Culture, History, Painting
-- [Executive Order 13754 — Signed December 9, 2016](https://culture.theotgnetwork.com/2026/12/executive-order-13754-signed-december-9.html) | 2026-12-09 | Labels: Barack Obama, Culture, History
 
 ## O.T.G Games (Lane blog)
 
