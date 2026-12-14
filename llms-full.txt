@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T04:59:49Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T06:00:19Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,8 +12,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 48.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 49.
 
+- [Earthquake in Northwest China Kills at Least 39, Trapping Dozens in Collapsed Houses](https://www.otgdailynews.com/2026/12/earthquake-northwest-china-kills-39.html) | 2026-12-14 | Labels: Breaking News, China, Earthquake, O.T.G Daily News, World News
 - [Santa Fe Trail Turns 86 — The Western That Premiered December 13, 1940](https://www.otgdailynews.com/2026/12/santa-fe-trail-december-13-1940-errol-flynn.html) | 2026-12-14 | Labels: Errol Flynn, Films, Santa Fe Trail, Western
 - [A Diva's Christmas Carol Turns 26 — The VH1 Holiday Film That Premiered December 13, 2000](https://www.otgdailynews.com/2026/12/a-divas-christmas-carol-december-13-2000.html) | 2026-12-14 | Labels: A Diva's Christmas Carol, Christmas, Vanessa Williams, VH1
 - [Earthsea Turns 22 — The Miniseries That Aired December 13, 2004](https://www.otgdailynews.com/2026/12/earthsea-miniseries-december-13-2004.html) | 2026-12-14 | Labels: Earthsea, Fantasy, Television, Ursula K. Le Guin
@@ -65,8 +66,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 33.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 37.
 
+- [Do It Again (Put Ya Hands Up) Turns 27 — Jay-Z's Lead Single, Released December 14, 1999](https://www.pariseighty.blog/2026/12/do-it-again-put-ya-hands-up-jay-z-december-14-1999.html) | 2026-12-14 | Labels: Do It Again (Put Ya Hands Up), Hip-Hop, Jay-Z, Singles
+- [Loyal to the Game Turns 22 — 2Pac's Posthumous No. 1, Released December 14, 2004](https://www.pariseighty.blog/2026/12/loyal-to-the-game-2pac-december-14-2004.html) | 2026-12-14 | Labels: 2pac, albums, Hip-Hop, Loyal to the Game
+- [Dying to Live Turns 8 — Kodak Black's No. 1 Album, Released December 14, 2018](https://www.pariseighty.blog/2026/12/dying-to-live-kodak-black-december-14-2018.html) | 2026-12-14 | Labels: albums, Dying to Live, Hip-Hop, Kodak Black
+- [Dinah Washington Died December 14, 1963 — The Queen of the Blues, Remembered at 39](https://www.pariseighty.blog/2026/12/dinah-washington-died-december-14-1963.html) | 2026-12-14 | Labels: Blues, Dinah Washington, Jazz, Queen of the Blues
 - [Tom DeLonge Turns 51 — Blink-182's Co-Founder, Born December 13, 1975](https://www.pariseighty.blog/2026/12/tom-delonge-born-december-13-1975.html) | 2026-12-14 | Labels: Birthdays, Blink-182, Rock, Tom DeLonge
 - [Matt Ox Turns 22 — The Philadelphia Rapper Born December 13, 2004](https://www.pariseighty.blog/2026/12/matt-ox-born-december-13-2004.html) | 2026-12-14 | Labels: Birthdays, Hip-Hop, Matt Ox, Philadelphia
 - [Straight Up Turns 55 — Badfinger's Power-Pop Classic, Released December 13, 1971](https://www.pariseighty.blog/2026/12/straight-up-badfinger-december-13-1971.html) | 2026-12-14 | Labels: albums, Badfinger, Rock, Straight Up
@@ -122,8 +127,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 20.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 21.
 
+- [Ann Lowe: Born December 14, 1898](https://history.theotgnetwork.com/2026/12/ann-lowe-born-december-14-1898.html) | 2026-12-14 | Labels: Ann Lowe, Black History, Fashion Designer, Jacqueline Kennedy, Wedding Dress
 - [Dartmouth College: Chartered December 13, 1769](https://history.theotgnetwork.com/2026/12/dartmouth-college-chartered-december-13-1769.html) | 2026-12-13 | Labels: Black History, Dartmouth College, Ernest Everett Just, New Hampshire
 - [Kuwasi Balagoon: Died December 13, 1986](https://history.theotgnetwork.com/2026/12/kuwasi-balagoon-died-1986.html) | 2026-12-13 | Labels: Black History, Black Liberation Army, Black Panther Party, History, Kuwasi Balagoon
 - [Stanley Tookie Williams: Died December 13, 2005](https://history.theotgnetwork.com/2026/12/stanley-tookie-williams-died.html) | 2026-12-13 | Labels: Black History, History, Los Angeles, Stanley Tookie Williams
@@ -147,7 +153,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 42.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
 - [Archie Moore: Born December 13, 1913](https://sports.theotgnetwork.com/2026/12/archie-moore-born-december-13-1913.html) | 2026-12-14 | Labels: Archie Moore, Birthday, Boxing, Light Heavyweight, Mississippi
 - [Eddie Daniels: Died December 13, 1992](https://sports.theotgnetwork.com/2026/12/eddie-daniels-died-december-13-1992.html) | 2026-12-14 | Labels: Baseball, Eddie Daniels, Negro Leagues, New York Cubans
@@ -186,11 +192,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Ray Sheppard: Born December 10, 1902](https://sports.theotgnetwork.com/2026/12/ray-sheppard-born-december-10-1902.html) | 2026-12-10 | Labels: Baseball, Birmingham Black Barons, Negro Leagues, Ray Sheppard, Sports History
 - [Cliff Carter: Born December 10, 1898](https://sports.theotgnetwork.com/2026/12/cliff-carter-born-december-10-1898.html) | 2026-12-10 | Labels: Baseball, Cliff Carter, Hilldale Club, Negro Leagues, Sports History
 - [Six Baseball Players Died on the Same Day — Across 33 Years](https://sports.theotgnetwork.com/2026/12/six-negro-league-players-died-on.html) | 2026-12-10 | Labels: Baseball, Negro Leagues, Sports History
-- [Tincy Jamerson — Died December 9, 1975](https://sports.theotgnetwork.com/2026/12/tincy-jamerson-died-december-9-1975.html) | 2026-12-10 | Labels: Baseball, Kansas City Monarchs, Negro Leagues, Sports History, Tincy Jamerson
-- [Benny Felder — Born December 9, 1926](https://sports.theotgnetwork.com/2026/12/benny-felder-born-december-9-1926.html) | 2026-12-10 | Labels: Baseball, Benny Felder, Negro Leagues, Newark Eagles, Sports History
-- [Eddie Ducy — Died December 9, 2008](https://sports.theotgnetwork.com/2026/12/eddie-ducy-died-december-9-2008.html) | 2026-12-10 | Labels: Baseball, Eddie Ducy, Homestead Grays, Negro Leagues, Sports History
-- [Pepper Sharpe — Born December 9, 1918](https://sports.theotgnetwork.com/2026/12/pepper-sharpe-born-december-9-1918.html) | 2026-12-10 | Labels: Baseball, Memphis Red Sox, Negro Leagues, Pepper Sharpe, Sports History
-- [Red Haley — Died December 9, 1976](https://sports.theotgnetwork.com/2026/12/red-haley-died-december-9-1976.html) | 2026-12-10 | Labels: Baseball, Chicago American Giants, Negro Leagues, Red Haley, Sports History
 
 ## O.T.G Travel (Lane blog)
 
@@ -216,6 +217,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Santa Fe Trail: Premiered December 13, 1940](https://movies.theotgnetwork.com/2026/12/santa-fe-trail-premiered-december-13-1940.html) | 2026-12-14 | Labels: Errol Flynn, Michael Curtiz, Olivia de Havilland, Santa Fe Trail, Westerns
 - [A Diva's Christmas Carol: Premiered December 13, 2000](https://movies.theotgnetwork.com/2026/12/a-divas-christmas-carol-premiered-december-13-2000.html) | 2026-12-14 | Labels: A Diva's Christmas Carol, Christmas Movies, Vanessa Williams, VH1
 - [Earthsea: Premiered December 13, 2004](https://movies.theotgnetwork.com/2026/12/earthsea-premiered-december-13-2004.html) | 2026-12-14 | Labels: Earthsea, Fantasy, Miniseries, Shawn Ashmore, Ursula K. Le Guin
 - [Dexter: Original Sin: Premiered December 13, 2024](https://movies.theotgnetwork.com/2026/12/dexter-original-sin-premiered-december-13-2024.html) | 2026-12-14 | Labels: Crime Drama, Dexter: Original Sin, Patrick Gibson, Showtime
@@ -265,7 +267,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Songbird: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/songbird-released-december-11-2020.html) | 2026-12-11 | Labels: Actor, Actress, Film, Movie Anniversary
 - [Django Unchained: Premiered December 11, 2012](https://movies.theotgnetwork.com/2026/12/django-unchained-premiered-december-11.html) | 2026-12-11 | Labels: Actor, Columbia Pictures, Film, Westerns
 - [The Stand In: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/the-stand-in-released-december-11-2020.html) | 2026-12-11 | Labels: Actress, Comedy, Film, Movie Anniversary
-- [The Palm Beach Story: Released December 10, 1942](https://movies.theotgnetwork.com/2026/12/the-palm-beach-story-released-december.html) | 2026-12-11 | Labels: Actor, Actress, Comedy, Film
 
 ## The Journeyman Guild (Lane blog)
 
@@ -274,14 +275,13 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 2.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
 - [Crisis on Infinite Earths — December 11, 1984, the Day DC Put Its Worlds on the Line](https://comics.theotgnetwork.com/2026/12/crisis-on-infinite-earths-december-11.html) | 2026-12-11 | Labels: Crisis on Infinite Earths, DC, George Pérez, Marv Wolfman
-- [Iron Man — First Appearance December 10, 1962](https://comics.theotgnetwork.com/2026/12/iron-man-first-appearance-december-10.html) | 2026-12-10 | Labels: Iron Man, Jack Kirby, Stan Lee, Tony Stark
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 28.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
 - [Dick Van Dyke: Born December 13, 1925](https://culture.theotgnetwork.com/2026/12/dick-van-dyke-born-december-13-1925.html) | 2026-12-14 | Labels: Birthday, Dick Van Dyke, Mary Poppins, Missouri, Television
 - [Walter Latham: Born December 13, 1970](https://culture.theotgnetwork.com/2026/12/walter-latham-born-december-13-1970.html) | 2026-12-13 | Labels: Birthday, Brooklyn, Latham Entertainment, The Original Kings of Comedy, Walter Latham
@@ -310,15 +310,13 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [John Malkovich — Born December 9, 1953](https://culture.theotgnetwork.com/2026/12/john-malkovich-born-december-9-1953.html) | 2026-12-10 | Labels: Birthday, Culture, History
 - [Grace Hopper — Born December 9, 1906](https://culture.theotgnetwork.com/2026/12/grace-hopper-born-december-9-1906.html) | 2026-12-10 | Labels: Birthday, Culture, History
 - [Archie Moore — Died December 9, 1998](https://culture.theotgnetwork.com/2026/12/archie-moore-died-december-9-1998.html) | 2026-12-10 | Labels: Black History, Culture, History
-- [Eddie Jack Jordan — Died December 9, 1999](https://culture.theotgnetwork.com/2026/12/eddie-jack-jordan-died-december-9-1999.html) | 2026-12-10 | Labels: Black History, Culture, History, Painting
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 3.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
 - [The Legend of Zelda: The Wind Waker: Released in Japan December 13, 2002](https://games.theotgnetwork.com/2026/12/the-legend-of-zelda-the-wind-waker-released-in-japan-december-13-2002.html) | 2026-12-14 | Labels: Nintendo GameCube, The Legend of Zelda: The Wind Waker, Video Game Anniversary, Zelda
 - [Cyberpunk 2077 — Released December 10, 2020](https://games.theotgnetwork.com/2026/12/cyberpunk-2077-released-december-10-2020.html) | 2026-12-10 | Labels: CD Projekt Red, Cyberpunk 2077, RPGs, Video Games
-- [Doom — Released December 10, 1993](https://games.theotgnetwork.com/2026/12/doom-released-december-10-1993.html) | 2026-12-10 | Labels: Doom, First-Person Shooters, id Software, Retro Games
 
 ## O.T.G Gear (Lane blog)
 
@@ -330,6 +328,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Dinah Washington: Died December 14, 1963](https://music.theotgnetwork.com/2026/12/dinah-washington-died-december-14-1963.html) | 2026-12-14 | Labels: Blues, Detroit, Dinah Washington, Jazz, Queen of the Blues
 - [Tom DeLonge: Born December 13, 1975](https://music.theotgnetwork.com/2026/12/tom-delonge-born-december-13-1975.html) | 2026-12-14 | Labels: Birthday, Blink-182, Punk Rock, Tom DeLonge
 - [Matt Ox: Born December 13, 2004](https://music.theotgnetwork.com/2026/12/matt-ox-born-december-13-2004.html) | 2026-12-14 | Labels: Birthday, HIP HOP, Matt Ox, Philadelphia
 - [Joe Simon: Died December 13, 2021](https://music.theotgnetwork.com/2026/12/joe-simon-died-december-13-2021.html) | 2026-12-14 | Labels: Joe Simon, Louisiana, r&b, Soul Music
@@ -379,7 +378,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Etta James, Matriarch of the Blues: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/etta-james-matriarch-of-blues-released.html) | 2026-12-12 | Labels: Album Anniversary, Blues, Etta James
 - [Mary J. Blige, Reflections (A Retrospective): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/mary-j-blige-reflections-retrospective.html) | 2026-12-12 | Labels: Album Anniversary, Greatest Hits, r&b
 - [YoungBoy Never Broke Again, Dirty Iyanna: Released December 12, 2019](https://music.theotgnetwork.com/2026/12/youngboy-never-broke-again-dirty-iyanna.html) | 2026-12-12 | Labels: Michael Jackson
-- [Mystikal, Danger (Been So Long): Released December 12, 2000](https://music.theotgnetwork.com/2026/12/mystikal-danger-been-so-long-released.html) | 2026-12-12 | Labels: Hip-Hop, Mystikal, New Orleans, The Neptunes
 
 ## O.T.G Shoes (Lane blog)
 
@@ -389,7 +387,9 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 2.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 4.
 
+- [Solar Eclipse of December 14, 2020](https://space.theotgnetwork.com/2026/12/solar-eclipse-december-14-2020.html) | 2026-12-14 | Labels: Argentina, Astronomy, Chile, Solar Eclipse, Total Solar Eclipse
+- [Mariner 2: Venus Flyby on December 14, 1962](https://space.theotgnetwork.com/2026/12/mariner-2-venus-flyby-december-14-1962.html) | 2026-12-14 | Labels: 1962, Mariner 2, NASA, Space Exploration, Venus
 - [Apollo 17: Landed on the Moon December 11, 1972](https://space.theotgnetwork.com/2026/12/apollo-17-landed-on-moon-december-11.html) | 2026-12-11 | Labels: Apollo 17, Astronomy, Moon Landing, NASA
 - [December 1992 Lunar Eclipse](https://space.theotgnetwork.com/2026/12/december-1992-lunar-eclipse.html) | 2026-12-10 | Labels: Astronomy, Lunar Eclipse, Moon, Saros 125

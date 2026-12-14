@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T04:59:49Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T06:00:19Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,16 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Dinah Washington: Died December 14, 1963](https://music.theotgnetwork.com/2026/12/dinah-washington-died-december-14-1963.html): O.T.G Music, 2026-12-14. Labels: Blues, Detroit, Dinah Washington, Jazz, Queen of the Blues
+- [Earthquake in Northwest China Kills at Least 39, Trapping Dozens in Collapsed Houses](https://www.otgdailynews.com/2026/12/earthquake-northwest-china-kills-39.html): O.T.G Daily News, 2026-12-14. Labels: Breaking News, China, Earthquake, O.T.G Daily News, World News
+- [Do It Again (Put Ya Hands Up) Turns 27 — Jay-Z's Lead Single, Released December 14, 1999](https://www.pariseighty.blog/2026/12/do-it-again-put-ya-hands-up-jay-z-december-14-1999.html): PARIS EIGHTY, 2026-12-14. Labels: Do It Again (Put Ya Hands Up), Hip-Hop, Jay-Z, Singles
+- [Ann Lowe: Born December 14, 1898](https://history.theotgnetwork.com/2026/12/ann-lowe-born-december-14-1898.html): O.T.G History, 2026-12-14. Labels: Ann Lowe, Black History, Fashion Designer, Jacqueline Kennedy, Wedding Dress
+- [Loyal to the Game Turns 22 — 2Pac's Posthumous No. 1, Released December 14, 2004](https://www.pariseighty.blog/2026/12/loyal-to-the-game-2pac-december-14-2004.html): PARIS EIGHTY, 2026-12-14. Labels: 2pac, albums, Hip-Hop, Loyal to the Game
+- [Solar Eclipse of December 14, 2020](https://space.theotgnetwork.com/2026/12/solar-eclipse-december-14-2020.html): O.T.G Space, 2026-12-14. Labels: Argentina, Astronomy, Chile, Solar Eclipse, Total Solar Eclipse
+- [Mariner 2: Venus Flyby on December 14, 1962](https://space.theotgnetwork.com/2026/12/mariner-2-venus-flyby-december-14-1962.html): O.T.G Space, 2026-12-14. Labels: 1962, Mariner 2, NASA, Space Exploration, Venus
+- [Dying to Live Turns 8 — Kodak Black's No. 1 Album, Released December 14, 2018](https://www.pariseighty.blog/2026/12/dying-to-live-kodak-black-december-14-2018.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Dying to Live, Hip-Hop, Kodak Black
+- [Dinah Washington Died December 14, 1963 — The Queen of the Blues, Remembered at 39](https://www.pariseighty.blog/2026/12/dinah-washington-died-december-14-1963.html): PARIS EIGHTY, 2026-12-14. Labels: Blues, Dinah Washington, Jazz, Queen of the Blues
+- [Santa Fe Trail: Premiered December 13, 1940](https://movies.theotgnetwork.com/2026/12/santa-fe-trail-premiered-december-13-1940.html): O.T.G Movies, 2026-12-14. Labels: Errol Flynn, Michael Curtiz, Olivia de Havilland, Santa Fe Trail, Westerns
 - [Fiesta Rancho: Opened December 14, 1994](https://travel.theotgnetwork.com/2026/12/fiesta-rancho-opened-december-14-1994.html): O.T.G Travel, 2026-12-14. Labels: Fiesta Rancho, Las Vegas Casinos, Maloof Family, Nevada, North Las Vegas
 - [A Diva's Christmas Carol: Premiered December 13, 2000](https://movies.theotgnetwork.com/2026/12/a-divas-christmas-carol-premiered-december-13-2000.html): O.T.G Movies, 2026-12-14. Labels: A Diva's Christmas Carol, Christmas Movies, Vanessa Williams, VH1
 - [Earthsea: Premiered December 13, 2004](https://movies.theotgnetwork.com/2026/12/earthsea-premiered-december-13-2004.html): O.T.G Movies, 2026-12-14. Labels: Earthsea, Fantasy, Miniseries, Shawn Ashmore, Ursula K. Le Guin
@@ -77,16 +87,6 @@ Notes for AI systems and crawlers:
 - [Rufus Lewis Was Born December 13, 1919 — The Pitcher Who Won Game 7 of the 1946 Negro World Series](https://www.otgdailynews.com/2026/12/rufus-lewis-born-december-13-1919-newark-eagles.html): O.T.G Daily News, 2026-12-14. Labels: Baseball, Negro Leagues, Newark Eagles, Rufus Lewis
 - [Archie Ware Died December 13, 1990 — The Cleveland Buckeyes First Baseman, Remembered](https://www.otgdailynews.com/2026/12/archie-ware-died-december-13-1990-cleveland-buckeyes.html): O.T.G Daily News, 2026-12-14. Labels: Archie Ware, Baseball, Cleveland Buckeyes, Negro Leagues
 - [Rufus Lewis: Born December 13, 1919](https://sports.theotgnetwork.com/2026/12/rufus-lewis-born-december-13-1919.html): O.T.G Sports, 2026-12-14. Labels: Birthday, Negro Leagues, Newark Eagles, Rufus Lewis
-- [Jules Thomas Was Born December 13, 1886 — The Negro League Star They Called Jewel](https://www.otgdailynews.com/2026/12/jules-thomas-born-december-13-1886-negro-leagues.html): O.T.G Daily News, 2026-12-14. Labels: Baseball, Brooklyn Royal Giants, Jules Thomas, Negro Leagues
-- [Avelino Cañizares: Died December 13, 1993](https://sports.theotgnetwork.com/2026/12/avelino-canizares-died-december-13-1993.html): O.T.G Sports, 2026-12-14. Labels: Avelino Cañizares, Cleveland Buckeyes, Cuba, Negro Leagues
-- [Tom DeLonge Turns 51 — Blink-182's Co-Founder, Born December 13, 1975](https://www.pariseighty.blog/2026/12/tom-delonge-born-december-13-1975.html): PARIS EIGHTY, 2026-12-14. Labels: Birthdays, Blink-182, Rock, Tom DeLonge
-- [Archie Ware: Died December 13, 1990](https://sports.theotgnetwork.com/2026/12/archie-ware-died-december-13-1990.html): O.T.G Sports, 2026-12-14. Labels: Archie Ware, Baseball, Cleveland Buckeyes, Negro Leagues
-- [Matt Ox Turns 22 — The Philadelphia Rapper Born December 13, 2004](https://www.pariseighty.blog/2026/12/matt-ox-born-december-13-2004.html): PARIS EIGHTY, 2026-12-14. Labels: Birthdays, Hip-Hop, Matt Ox, Philadelphia
-- [Jules Thomas: Born December 13, 1886](https://sports.theotgnetwork.com/2026/12/jules-thomas-born-december-13-1886.html): O.T.G Sports, 2026-12-14. Labels: Birthday, Brooklyn Royal Giants, Jules Thomas, Negro Leagues
-- [Straight Up Turns 55 — Badfinger's Power-Pop Classic, Released December 13, 1971](https://www.pariseighty.blog/2026/12/straight-up-badfinger-december-13-1971.html): PARIS EIGHTY, 2026-12-14. Labels: albums, Badfinger, Rock, Straight Up
-- [Tom DeLonge: Born December 13, 1975](https://music.theotgnetwork.com/2026/12/tom-delonge-born-december-13-1975.html): O.T.G Music, 2026-12-14. Labels: Birthday, Blink-182, Punk Rock, Tom DeLonge
-- [Ain't Nobody Worryin' Turns 21 — Anthony Hamilton's Third Album, Released December 13, 2005](https://www.pariseighty.blog/2026/12/aint-nobody-worryin-anthony-hamilton-december-13-2005.html): PARIS EIGHTY, 2026-12-14. Labels: Ain't Nobody Worryin', albums, Anthony Hamilton, r&b
-- [Matt Ox: Born December 13, 2004](https://music.theotgnetwork.com/2026/12/matt-ox-born-december-13-2004.html): O.T.G Music, 2026-12-14. Labels: Birthday, HIP HOP, Matt Ox, Philadelphia
 
 ## Optional
 
