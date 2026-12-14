@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T22:06:08Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T22:58:53Z.
 
 ## The O.T.G Network blogs
 
