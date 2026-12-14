@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-14T06:00:19Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-14T07:07:10Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [I'll Still Kill Turns 19 — 50 Cent and Akon's Single, Released December 14, 2007](https://www.pariseighty.blog/2026/12/ill-still-kill-50-cent-akon-december-14-2007.html): PARIS EIGHTY, 2026-12-14. Labels: 50 Cent, Akon, Hip-Hop, I'll Still Kill
+- [The Cherokee Kid: Premiered December 14, 1996](https://movies.theotgnetwork.com/2026/12/the-cherokee-kid-premiered-december-14-1996.html): O.T.G Movies, 2026-12-14. Labels: HBO Film, Paris Barclay, Sinbad, The Cherokee Kid, Western
+- [Paradise Turns 24 — LL Cool J and Amerie's Single, Released December 14, 2002](https://www.pariseighty.blog/2026/12/paradise-ll-cool-j-amerie-december-14-2002.html): PARIS EIGHTY, 2026-12-14. Labels: Amerie, Hip-Hop, LL Cool J, Paradise
+- [In the Hive: Released December 14, 2012](https://movies.theotgnetwork.com/2026/12/in-the-hive-released-december-14-2012.html): O.T.G Movies, 2026-12-14. Labels: Drama Film, In the Hive, Loretta Devine, Michael Clarke Duncan, Robert Townsend
+- [Journey Back to Oz: Released December 14, 1972](https://movies.theotgnetwork.com/2026/12/journey-back-to-oz-released-december-14-1972.html): O.T.G Movies, 2026-12-14. Labels: Animation, Filmation, Journey Back to Oz, Liza Minnelli, Wizard of Oz
+- [All I Have Turns 24 — Jennifer Lopez and LL Cool J's No. 1, Released December 14, 2002](https://www.pariseighty.blog/2026/12/all-i-have-jennifer-lopez-ll-cool-j-december-14-2002.html): PARIS EIGHTY, 2026-12-14. Labels: All I Have, Jennifer Lopez, LL Cool J, r&b
+- [Ahmet Ertegun: Died December 14, 2006](https://music.theotgnetwork.com/2026/12/ahmet-ertegun-died-december-14-2006.html): O.T.G Music, 2026-12-14. Labels: Ahmet Ertegun, Atlantic Records, Record Executive, Rock and Roll Hall of Fame, Soul Music
+- [Rich Girl Turns 22 — Gwen Stefani and Eve's Dr. Dre Single, Released December 14, 2004](https://www.pariseighty.blog/2026/12/rich-girl-gwen-stefani-eve-december-14-2004.html): PARIS EIGHTY, 2026-12-14. Labels: Eve, Gwen Stefani, Pop, Rich Girl
 - [Dinah Washington: Died December 14, 1963](https://music.theotgnetwork.com/2026/12/dinah-washington-died-december-14-1963.html): O.T.G Music, 2026-12-14. Labels: Blues, Detroit, Dinah Washington, Jazz, Queen of the Blues
 - [Earthquake in Northwest China Kills at Least 39, Trapping Dozens in Collapsed Houses](https://www.otgdailynews.com/2026/12/earthquake-northwest-china-kills-39.html): O.T.G Daily News, 2026-12-14. Labels: Breaking News, China, Earthquake, O.T.G Daily News, World News
 - [Do It Again (Put Ya Hands Up) Turns 27 — Jay-Z's Lead Single, Released December 14, 1999](https://www.pariseighty.blog/2026/12/do-it-again-put-ya-hands-up-jay-z-december-14-1999.html): PARIS EIGHTY, 2026-12-14. Labels: Do It Again (Put Ya Hands Up), Hip-Hop, Jay-Z, Singles
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Dexter: Original Sin Turns 2 — The Prequel That Premiered December 13, 2024](https://www.otgdailynews.com/2026/12/dexter-original-sin-premiered-december-13-2024.html): O.T.G Daily News, 2026-12-14. Labels: Dexter, Dexter: Original Sin, drama, Television
 - [Dick Van Dyke Turns 101 — Born December 13, 1925 in West Plains, Missouri](https://www.otgdailynews.com/2026/12/dick-van-dyke-born-december-13-1925.html): O.T.G Daily News, 2026-12-14. Labels: Actors, Dick Van Dyke, Mary Poppins, Television
 - [Archie Moore Was Born December 13, 1913 — The Longest-Reigning Light Heavyweight Champion](https://www.otgdailynews.com/2026/12/archie-moore-born-december-13-1913-boxer.html): O.T.G Daily News, 2026-12-14. Labels: Archie Moore, boxing, Champions, Light Heavyweight
-- [The Legend of Zelda: The Wind Waker: Released in Japan December 13, 2002](https://games.theotgnetwork.com/2026/12/the-legend-of-zelda-the-wind-waker-released-in-japan-december-13-2002.html): O.T.G Games, 2026-12-14. Labels: Nintendo GameCube, The Legend of Zelda: The Wind Waker, Video Game Anniversary, Zelda
-- [Beyoncé's Surprise Drop Turns 13 — The Midnight Album That Moved Release Day to Friday](https://www.otgdailynews.com/2026/12/beyonce-surprise-drop-december-13-2013-friday-release-day.html): O.T.G Daily News, 2026-12-14. Labels: Albums, Beyoncé, Music, Surprise Album
-- [Eddie Daniels: Died December 13, 1992](https://sports.theotgnetwork.com/2026/12/eddie-daniels-died-december-13-1992.html): O.T.G Sports, 2026-12-14. Labels: Baseball, Eddie Daniels, Negro Leagues, New York Cubans
-- [The Legend of Zelda: The Wind Waker Turns 24 — The Game That Sailed Out of Japan on December 13, 2002](https://www.supplythework.xyz/2026/12/legend-of-zelda-wind-waker-december-13-2002-gamecube.html): Supply The Work, 2026-12-14. Labels: GameCube, Nintendo, The Wind Waker, Zelda
-- [Alex Herman: Died December 13, 1975](https://sports.theotgnetwork.com/2026/12/alex-herman-died-december-13-1975.html): O.T.G Sports, 2026-12-14. Labels: Alex Herman, Memphis Red Sox, Negro Leagues, Satchel Paige
-- [Rufus Lewis Was Born December 13, 1919 — The Pitcher Who Won Game 7 of the 1946 Negro World Series](https://www.otgdailynews.com/2026/12/rufus-lewis-born-december-13-1919-newark-eagles.html): O.T.G Daily News, 2026-12-14. Labels: Baseball, Negro Leagues, Newark Eagles, Rufus Lewis
-- [Archie Ware Died December 13, 1990 — The Cleveland Buckeyes First Baseman, Remembered](https://www.otgdailynews.com/2026/12/archie-ware-died-december-13-1990-cleveland-buckeyes.html): O.T.G Daily News, 2026-12-14. Labels: Archie Ware, Baseball, Cleveland Buckeyes, Negro Leagues
-- [Rufus Lewis: Born December 13, 1919](https://sports.theotgnetwork.com/2026/12/rufus-lewis-born-december-13-1919.html): O.T.G Sports, 2026-12-14. Labels: Birthday, Negro Leagues, Newark Eagles, Rufus Lewis
 
 ## Optional
 

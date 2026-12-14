@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T06:00:19Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T07:07:10Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -12,7 +12,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 49.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 48.
 
 - [Earthquake in Northwest China Kills at Least 39, Trapping Dozens in Collapsed Houses](https://www.otgdailynews.com/2026/12/earthquake-northwest-china-kills-39.html) | 2026-12-14 | Labels: Breaking News, China, Earthquake, O.T.G Daily News, World News
 - [Santa Fe Trail Turns 86 — The Western That Premiered December 13, 1940](https://www.otgdailynews.com/2026/12/santa-fe-trail-december-13-1940-errol-flynn.html) | 2026-12-14 | Labels: Errol Flynn, Films, Santa Fe Trail, Western
@@ -62,12 +62,15 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Richard Pryor — Died December 10, 2005](https://www.otgdailynews.com/2026/12/richard-pryor-died-december-10-2005.html) | 2026-12-10 | Labels: Remembering
 - [James Baldwin — Completed Another Country December 10, 1961](https://www.otgdailynews.com/2026/12/james-baldwin-completed-another-country.html) | 2026-12-10
 - [Roy Jones Jr. — Beat Max Alexander on December 10, 2011](https://www.otgdailynews.com/2026/12/roy-jones-jr-beat-max-alexander-on.html) | 2026-12-10
-- [Martin Luther King Jr. — Nobel Peace Prize December 10, 1964](https://www.otgdailynews.com/2026/12/martin-luther-king-jr-nobel-peace-prize.html) | 2026-12-10
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 37.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 41.
 
+- [I'll Still Kill Turns 19 — 50 Cent and Akon's Single, Released December 14, 2007](https://www.pariseighty.blog/2026/12/ill-still-kill-50-cent-akon-december-14-2007.html) | 2026-12-14 | Labels: 50 Cent, Akon, Hip-Hop, I'll Still Kill
+- [Paradise Turns 24 — LL Cool J and Amerie's Single, Released December 14, 2002](https://www.pariseighty.blog/2026/12/paradise-ll-cool-j-amerie-december-14-2002.html) | 2026-12-14 | Labels: Amerie, Hip-Hop, LL Cool J, Paradise
+- [All I Have Turns 24 — Jennifer Lopez and LL Cool J's No. 1, Released December 14, 2002](https://www.pariseighty.blog/2026/12/all-i-have-jennifer-lopez-ll-cool-j-december-14-2002.html) | 2026-12-14 | Labels: All I Have, Jennifer Lopez, LL Cool J, r&b
+- [Rich Girl Turns 22 — Gwen Stefani and Eve's Dr. Dre Single, Released December 14, 2004](https://www.pariseighty.blog/2026/12/rich-girl-gwen-stefani-eve-december-14-2004.html) | 2026-12-14 | Labels: Eve, Gwen Stefani, Pop, Rich Girl
 - [Do It Again (Put Ya Hands Up) Turns 27 — Jay-Z's Lead Single, Released December 14, 1999](https://www.pariseighty.blog/2026/12/do-it-again-put-ya-hands-up-jay-z-december-14-1999.html) | 2026-12-14 | Labels: Do It Again (Put Ya Hands Up), Hip-Hop, Jay-Z, Singles
 - [Loyal to the Game Turns 22 — 2Pac's Posthumous No. 1, Released December 14, 2004](https://www.pariseighty.blog/2026/12/loyal-to-the-game-2pac-december-14-2004.html) | 2026-12-14 | Labels: 2pac, albums, Hip-Hop, Loyal to the Game
 - [Dying to Live Turns 8 — Kodak Black's No. 1 Album, Released December 14, 2018](https://www.pariseighty.blog/2026/12/dying-to-live-kodak-black-december-14-2018.html) | 2026-12-14 | Labels: albums, Dying to Live, Hip-Hop, Kodak Black
@@ -208,15 +211,17 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 2.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
 - [Ram 1500 TRX](https://cars.theotgnetwork.com/2026/12/ram-1500-trx.html) | 2026-12-10 | Labels: Hellcat, Ram 1500 TRX, Ram Trucks, Trucks
-- [Dodge Ram 2500 / 3500 Cummins](https://cars.theotgnetwork.com/2026/12/dodge-ram-2500-3500-cummins.html) | 2026-12-10 | Labels: Cummins, Ram 2500, Ram 3500, Trucks
 
 ## O.T.G Movies (Lane blog)
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [The Cherokee Kid: Premiered December 14, 1996](https://movies.theotgnetwork.com/2026/12/the-cherokee-kid-premiered-december-14-1996.html) | 2026-12-14 | Labels: HBO Film, Paris Barclay, Sinbad, The Cherokee Kid, Western
+- [In the Hive: Released December 14, 2012](https://movies.theotgnetwork.com/2026/12/in-the-hive-released-december-14-2012.html) | 2026-12-14 | Labels: Drama Film, In the Hive, Loretta Devine, Michael Clarke Duncan, Robert Townsend
+- [Journey Back to Oz: Released December 14, 1972](https://movies.theotgnetwork.com/2026/12/journey-back-to-oz-released-december-14-1972.html) | 2026-12-14 | Labels: Animation, Filmation, Journey Back to Oz, Liza Minnelli, Wizard of Oz
 - [Santa Fe Trail: Premiered December 13, 1940](https://movies.theotgnetwork.com/2026/12/santa-fe-trail-premiered-december-13-1940.html) | 2026-12-14 | Labels: Errol Flynn, Michael Curtiz, Olivia de Havilland, Santa Fe Trail, Westerns
 - [A Diva's Christmas Carol: Premiered December 13, 2000](https://movies.theotgnetwork.com/2026/12/a-divas-christmas-carol-premiered-december-13-2000.html) | 2026-12-14 | Labels: A Diva's Christmas Carol, Christmas Movies, Vanessa Williams, VH1
 - [Earthsea: Premiered December 13, 2004](https://movies.theotgnetwork.com/2026/12/earthsea-premiered-december-13-2004.html) | 2026-12-14 | Labels: Earthsea, Fantasy, Miniseries, Shawn Ashmore, Ursula K. Le Guin
@@ -264,9 +269,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Booky and the Secret Santa: Premiered December 11, 2007](https://movies.theotgnetwork.com/2026/12/booky-and-secret-santa-premiered.html) | 2026-12-11 | Labels: Actress, Christmas Movies, Film, Movie Anniversary
 - [Trouble in Mind: Released December 11, 1985](https://movies.theotgnetwork.com/2026/12/trouble-in-mind-released-december-11.html) | 2026-12-11 | Labels: Actor, Actress, Film, Movie Anniversary
 - [Invictus: Released December 11, 2009](https://movies.theotgnetwork.com/2026/12/invictus-released-december-11-2009.html) | 2026-12-11 | Labels: Actor, Clint Eastwood, Film, Movie Anniversary
-- [Songbird: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/songbird-released-december-11-2020.html) | 2026-12-11 | Labels: Actor, Actress, Film, Movie Anniversary
-- [Django Unchained: Premiered December 11, 2012](https://movies.theotgnetwork.com/2026/12/django-unchained-premiered-december-11.html) | 2026-12-11 | Labels: Actor, Columbia Pictures, Film, Westerns
-- [The Stand In: Released December 11, 2020](https://movies.theotgnetwork.com/2026/12/the-stand-in-released-december-11-2020.html) | 2026-12-11 | Labels: Actress, Comedy, Film, Movie Anniversary
 
 ## The Journeyman Guild (Lane blog)
 
@@ -328,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Ahmet Ertegun: Died December 14, 2006](https://music.theotgnetwork.com/2026/12/ahmet-ertegun-died-december-14-2006.html) | 2026-12-14 | Labels: Ahmet Ertegun, Atlantic Records, Record Executive, Rock and Roll Hall of Fame, Soul Music
 - [Dinah Washington: Died December 14, 1963](https://music.theotgnetwork.com/2026/12/dinah-washington-died-december-14-1963.html) | 2026-12-14 | Labels: Blues, Detroit, Dinah Washington, Jazz, Queen of the Blues
 - [Tom DeLonge: Born December 13, 1975](https://music.theotgnetwork.com/2026/12/tom-delonge-born-december-13-1975.html) | 2026-12-14 | Labels: Birthday, Blink-182, Punk Rock, Tom DeLonge
 - [Matt Ox: Born December 13, 2004](https://music.theotgnetwork.com/2026/12/matt-ox-born-december-13-2004.html) | 2026-12-14 | Labels: Birthday, HIP HOP, Matt Ox, Philadelphia
@@ -377,19 +380,16 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Janet Jackson, Feedback: Released December 12, 2007](https://music.theotgnetwork.com/2026/12/janet-jackson-feedback-released.html) | 2026-12-12 | Labels: Janet Jackson, Single Anniversary
 - [Etta James, Matriarch of the Blues: Released December 12, 2000](https://music.theotgnetwork.com/2026/12/etta-james-matriarch-of-blues-released.html) | 2026-12-12 | Labels: Album Anniversary, Blues, Etta James
 - [Mary J. Blige, Reflections (A Retrospective): Released December 12, 2006](https://music.theotgnetwork.com/2026/12/mary-j-blige-reflections-retrospective.html) | 2026-12-12 | Labels: Album Anniversary, Greatest Hits, r&b
-- [YoungBoy Never Broke Again, Dirty Iyanna: Released December 12, 2019](https://music.theotgnetwork.com/2026/12/youngboy-never-broke-again-dirty-iyanna.html) | 2026-12-12 | Labels: Michael Jackson
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
 
-- [Air Jordan 11 'Space Jam' — Released December 10, 2016](https://shoes.theotgnetwork.com/2026/12/air-jordan-11-space-jam-released.html) | 2026-12-10 | Labels: Air Jordan 11, Basketball Shoes, Nike, Space Jam
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 4.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
 - [Solar Eclipse of December 14, 2020](https://space.theotgnetwork.com/2026/12/solar-eclipse-december-14-2020.html) | 2026-12-14 | Labels: Argentina, Astronomy, Chile, Solar Eclipse, Total Solar Eclipse
 - [Mariner 2: Venus Flyby on December 14, 1962](https://space.theotgnetwork.com/2026/12/mariner-2-venus-flyby-december-14-1962.html) | 2026-12-14 | Labels: 1962, Mariner 2, NASA, Space Exploration, Venus
 - [Apollo 17: Landed on the Moon December 11, 1972](https://space.theotgnetwork.com/2026/12/apollo-17-landed-on-moon-december-11.html) | 2026-12-11 | Labels: Apollo 17, Astronomy, Moon Landing, NASA
-- [December 1992 Lunar Eclipse](https://space.theotgnetwork.com/2026/12/december-1992-lunar-eclipse.html) | 2026-12-10 | Labels: Astronomy, Lunar Eclipse, Moon, Saros 125
