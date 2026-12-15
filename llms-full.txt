@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T07:58:42Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T08:59:20Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,10 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Pride of the Bowery Turns 86 — The East Side Kids, Released December 15, 1940](https://www.otgdailynews.com/2026/12/pride-of-the-bowery-december-15-1940.html) | 2026-12-15 | Labels: East Side Kids, Films, Leo Gorcey, Pride of the Bowery
+- [The Bucket List Turns 19 — Nicholson and Freeman's Last Trip, Premiered December 15, 2007](https://www.otgdailynews.com/2026/12/the-bucket-list-december-15-2007.html) | 2026-12-15 | Labels: Films, Jack Nicholson, Morgan Freeman, The Bucket List
+- [Glory Turns 37 — The 54th Massachusetts, Released December 15, 1989](https://www.otgdailynews.com/2026/12/glory-december-15-1989.html) | 2026-12-15 | Labels: Civil War, Denzel Washington, Films, Glory
+- [The Pursuit of Happyness Turns 20 — Will Smith's True Story, Released December 15, 2006](https://www.otgdailynews.com/2026/12/the-pursuit-of-happyness-december-15-2006.html) | 2026-12-15 | Labels: Films, The Pursuit of Happyness, True Stories, Will Smith
 - [Wallace Rice Died December 15, 1939 — The Man Who Designed the Flag of Chicago](https://www.otgdailynews.com/2026/12/wallace-rice-died-december-15-1939.html) | 2026-12-15 | Labels: Chicago, Flag of Chicago, Wallace Rice, Writers
 - [Maggie Lena Walker Died December 15, 1934 — The First Black Woman to Charter a Bank](https://www.otgdailynews.com/2026/12/maggie-lena-walker-died-december-15-1934.html) | 2026-12-15 | Labels: Black History, Maggie Lena Walker, Richmond, St. Luke Penny Savings Bank
 - [The Green-Eyed Blonde Turns 69 — Susan Oliver's First Film, Released December 14, 1957](https://www.otgdailynews.com/2026/12/the-green-eyed-blonde-december-14-1957-susan-oliver.html) | 2026-12-15 | Labels: Dalton Trumbo, Film, Susan Oliver, The Green-Eyed Blonde
@@ -60,10 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Archie Moore Was Born December 13, 1913 — The Longest-Reigning Light Heavyweight Champion](https://www.otgdailynews.com/2026/12/archie-moore-born-december-13-1913-boxer.html) | 2026-12-14 | Labels: Archie Moore, boxing, Champions, Light Heavyweight
 - [Beyoncé's Surprise Drop Turns 13 — The Midnight Album That Moved Release Day to Friday](https://www.otgdailynews.com/2026/12/beyonce-surprise-drop-december-13-2013-friday-release-day.html) | 2026-12-14 | Labels: Albums, Beyoncé, Music, Surprise Album
 - [Rufus Lewis Was Born December 13, 1919 — The Pitcher Who Won Game 7 of the 1946 Negro World Series](https://www.otgdailynews.com/2026/12/rufus-lewis-born-december-13-1919-newark-eagles.html) | 2026-12-14 | Labels: Baseball, Negro Leagues, Newark Eagles, Rufus Lewis
-- [Archie Ware Died December 13, 1990 — The Cleveland Buckeyes First Baseman, Remembered](https://www.otgdailynews.com/2026/12/archie-ware-died-december-13-1990-cleveland-buckeyes.html) | 2026-12-14 | Labels: Archie Ware, Baseball, Cleveland Buckeyes, Negro Leagues
-- [Jules Thomas Was Born December 13, 1886 — The Negro League Star They Called Jewel](https://www.otgdailynews.com/2026/12/jules-thomas-born-december-13-1886-negro-leagues.html) | 2026-12-14 | Labels: Baseball, Brooklyn Royal Giants, Jules Thomas, Negro Leagues
-- [Nancy Wilson Died December 13, 2018 — The Song Stylist Who Sang Jazz, Pop and Soul for Five Decades](https://www.otgdailynews.com/2026/12/nancy-wilson-died-december-13-2018-jazz-singer.html) | 2026-12-14 | Labels: Black History, Jazz, Nancy Wilson, Soul
-- [Rahmi M. Koç Museum Turns 32 — Istanbul's Museum of Transport and Industry, Opened December 13, 1994](https://www.otgdailynews.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html) | 2026-12-13 | Labels: Black History, Istanbul, Museums, Rahmi M. Koç Museum
 
 ## Paris Eighty (House blog)
 
@@ -330,6 +330,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Talib Kweli, Gravitas: Released December 15, 2013](https://music.theotgnetwork.com/2026/12/talib-kweli-gravitas-released-december-15-2013.html) | 2026-12-15 | Labels: Album Anniversary, HIP HOP, Javotti Media, Talib Kweli
+- [Wiz Khalifa, Cabin Fever 3: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/wiz-khalifa-cabin-fever-3-released-december-15-2015.html) | 2026-12-15 | Labels: HIP HOP, Mixtape Anniversary, Taylor Gang, Wiz Khalifa
+- [Eazy-E, 5150: Home 4 tha Sick: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/eazy-e-5150-home-4-tha-sick-released-december-15-1992.html) | 2026-12-15 | Labels: Album Anniversary, Eazy-E, HIP HOP, Ruthless Records
+- [Ludacris, Good Lovin: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/ludacris-good-lovin-released-december-15-2014.html) | 2026-12-15 | Labels: HIP HOP, Ludacris, Miguel, Single Anniversary
 - [Busta Rhymes, Extinction Level Event: The Final World Front: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/busta-rhymes-extinction-level-event-released-december-15-1998.html) | 2026-12-15 | Labels: Album Anniversary, Busta Rhymes, Extinction Level Event, HIP HOP
 - [Eminem, River: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/river-released-december-15-2017.html) | 2026-12-15 | Labels: Ed Sheeran, Eminem, HIP HOP, Revival, River
 - [Eminem, Revival: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/revival-released-december-15-2017.html) | 2026-12-15 | Labels: Album Anniversary, Eminem, HIP HOP, Revival, Shady Records
@@ -376,10 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Kodak Black, Dying to Live: Released December 14, 2018](https://music.theotgnetwork.com/2026/12/kodak-black-dying-to-live-released-december-14-2018.html) | 2026-12-14 | Labels: Album Anniversary, Atlantic Records, Hip-Hop Albums, Kodak Black
 - [Clark Terry: Born December 14, 1920](https://music.theotgnetwork.com/2026/12/clark-terry-born-december-14-1920.html) | 2026-12-14 | Labels: Clark Terry, Jazz, NEA Jazz Master, St. Louis, Trumpet
 - [Ahmet Ertegun: Died December 14, 2006](https://music.theotgnetwork.com/2026/12/ahmet-ertegun-died-december-14-2006.html) | 2026-12-14 | Labels: Ahmet Ertegun, Atlantic Records, Record Executive, Rock and Roll Hall of Fame, Soul Music
-- [Dinah Washington: Died December 14, 1963](https://music.theotgnetwork.com/2026/12/dinah-washington-died-december-14-1963.html) | 2026-12-14 | Labels: Blues, Detroit, Dinah Washington, Jazz, Queen of the Blues
-- [Tom DeLonge: Born December 13, 1975](https://music.theotgnetwork.com/2026/12/tom-delonge-born-december-13-1975.html) | 2026-12-14 | Labels: Birthday, Blink-182, Punk Rock, Tom DeLonge
-- [Matt Ox: Born December 13, 2004](https://music.theotgnetwork.com/2026/12/matt-ox-born-december-13-2004.html) | 2026-12-14 | Labels: Birthday, HIP HOP, Matt Ox, Philadelphia
-- [Joe Simon: Died December 13, 2021](https://music.theotgnetwork.com/2026/12/joe-simon-died-december-13-2021.html) | 2026-12-14 | Labels: Joe Simon, Louisiana, r&b, Soul Music
 
 ## O.T.G Shoes (Lane blog)
 

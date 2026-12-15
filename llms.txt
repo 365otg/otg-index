@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T07:58:42Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T08:59:20Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Pride of the Bowery Turns 86 — The East Side Kids, Released December 15, 1940](https://www.otgdailynews.com/2026/12/pride-of-the-bowery-december-15-1940.html): O.T.G Daily News, 2026-12-15. Labels: East Side Kids, Films, Leo Gorcey, Pride of the Bowery
+- [Talib Kweli, Gravitas: Released December 15, 2013](https://music.theotgnetwork.com/2026/12/talib-kweli-gravitas-released-december-15-2013.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, HIP HOP, Javotti Media, Talib Kweli
+- [The Bucket List Turns 19 — Nicholson and Freeman's Last Trip, Premiered December 15, 2007](https://www.otgdailynews.com/2026/12/the-bucket-list-december-15-2007.html): O.T.G Daily News, 2026-12-15. Labels: Films, Jack Nicholson, Morgan Freeman, The Bucket List
+- [Wiz Khalifa, Cabin Fever 3: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/wiz-khalifa-cabin-fever-3-released-december-15-2015.html): O.T.G Music, 2026-12-15. Labels: HIP HOP, Mixtape Anniversary, Taylor Gang, Wiz Khalifa
+- [Glory Turns 37 — The 54th Massachusetts, Released December 15, 1989](https://www.otgdailynews.com/2026/12/glory-december-15-1989.html): O.T.G Daily News, 2026-12-15. Labels: Civil War, Denzel Washington, Films, Glory
+- [Eazy-E, 5150: Home 4 tha Sick: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/eazy-e-5150-home-4-tha-sick-released-december-15-1992.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Eazy-E, HIP HOP, Ruthless Records
+- [The Pursuit of Happyness Turns 20 — Will Smith's True Story, Released December 15, 2006](https://www.otgdailynews.com/2026/12/the-pursuit-of-happyness-december-15-2006.html): O.T.G Daily News, 2026-12-15. Labels: Films, The Pursuit of Happyness, True Stories, Will Smith
+- [Ludacris, Good Lovin: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/ludacris-good-lovin-released-december-15-2014.html): O.T.G Music, 2026-12-15. Labels: HIP HOP, Ludacris, Miguel, Single Anniversary
 - [Busta Rhymes, Extinction Level Event: The Final World Front: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/busta-rhymes-extinction-level-event-released-december-15-1998.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Busta Rhymes, Extinction Level Event, HIP HOP
 - [Wallace Rice Died December 15, 1939 — The Man Who Designed the Flag of Chicago](https://www.otgdailynews.com/2026/12/wallace-rice-died-december-15-1939.html): O.T.G Daily News, 2026-12-15. Labels: Chicago, Flag of Chicago, Wallace Rice, Writers
 - [Mothership Connection Turns 51 — Parliament's Funk Classic, Released December 15, 1975](https://www.pariseighty.blog/2026/12/mothership-connection-parliament-december-15-1975.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Funk, Mothership Connection, Parliament
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [CARIFTA Agreement Signed December 15, 1965](https://history.theotgnetwork.com/2026/12/carifta-agreement-signed-december-15-1965.html): O.T.G History, 2026-12-15. Labels: Antigua, Caribbean Free Trade Association, Caribbean History, CARIFTA
 - [Santa Clarita, California: Incorporated December 15, 1987](https://travel.theotgnetwork.com/2026/12/santa-clarita-incorporated-december-15-1987.html): O.T.G Travel, 2026-12-15. Labels: California Cities, City Incorporation, Los Angeles County, Santa Clarita
 - [The Green-Eyed Blonde Turns 69 — Susan Oliver's First Film, Released December 14, 1957](https://www.otgdailynews.com/2026/12/the-green-eyed-blonde-december-14-1957-susan-oliver.html): O.T.G Daily News, 2026-12-15. Labels: Dalton Trumbo, Film, Susan Oliver, The Green-Eyed Blonde
-- [Pride of the Bowery: Released December 15, 1940](https://movies.theotgnetwork.com/2026/12/pride-of-the-bowery-released-1940.html): O.T.G Movies, 2026-12-15. Labels: East Side Kids, Leo Gorcey, Monogram Pictures, Pride of the Bowery
-- [Passengers Premiered December 14, 2016 — Jennifer Lawrence and Chris Pratt Adrift in Space](https://www.otgdailynews.com/2026/12/passengers-premiered-december-14-2016-jennifer-lawrence.html): O.T.G Daily News, 2026-12-15. Labels: Chris Pratt, Film, Jennifer Lawrence, Passengers
-- [Glory: Limited Release December 15, 1989](https://movies.theotgnetwork.com/2026/12/glory-limited-release-december-15-1989.html): O.T.G Movies, 2026-12-15. Labels: 54th Massachusetts, Civil War Film, Denzel Washington, Glory
-- [The Cotton Club Turns 42 — Coppola's Harlem Jazz Epic, Released December 14, 1984](https://www.otgdailynews.com/2026/12/the-cotton-club-december-14-1984-francis-ford-coppola.html): O.T.G Daily News, 2026-12-15. Labels: Film, Gregory Hines, Richard Gere, The Cotton Club
-- [The Pursuit of Happyness: Released December 15, 2006](https://movies.theotgnetwork.com/2026/12/the-pursuit-of-happyness-released-2006.html): O.T.G Movies, 2026-12-15. Labels: Biographical Drama, Chris Gardner, The Pursuit of Happyness, Will Smith
-- [Oblivion Turns 32 — Cowboys and Aliens in Sam Irvin's Space Western, Released December 14, 1994](https://www.otgdailynews.com/2026/12/oblivion-december-14-1994-sam-irvin.html): O.T.G Daily News, 2026-12-15. Labels: Film, George Takei, Julie Newmar, Oblivion
-- [George O. Gore II: Born December 15, 1982](https://culture.theotgnetwork.com/2026/12/george-o-gore-ii-born-december-15-1982.html): O.T.G Culture, 2026-12-15. Labels: Actor Birthday, George O. Gore II, My Wife and Kids, New York Undercover
-- [I Am Legend Turns 19 — Will Smith Alone in New York, Released December 14, 2007](https://www.otgdailynews.com/2026/12/i-am-legend-december-14-2007-will-smith.html): O.T.G Daily News, 2026-12-15. Labels: Film, Francis Lawrence, I Am Legend, Will Smith
 
 ## Optional
 
