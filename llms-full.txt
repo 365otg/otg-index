@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T03:02:16Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T03:59:04Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Passengers Premiered December 14, 2016 — Jennifer Lawrence and Chris Pratt Adrift in Space](https://www.otgdailynews.com/2026/12/passengers-premiered-december-14-2016-jennifer-lawrence.html) | 2026-12-15 | Labels: Chris Pratt, Film, Jennifer Lawrence, Passengers
+- [The Cotton Club Turns 42 — Coppola's Harlem Jazz Epic, Released December 14, 1984](https://www.otgdailynews.com/2026/12/the-cotton-club-december-14-1984-francis-ford-coppola.html) | 2026-12-15 | Labels: Film, Gregory Hines, Richard Gere, The Cotton Club
+- [Oblivion Turns 32 — Cowboys and Aliens in Sam Irvin's Space Western, Released December 14, 1994](https://www.otgdailynews.com/2026/12/oblivion-december-14-1994-sam-irvin.html) | 2026-12-15 | Labels: Film, George Takei, Julie Newmar, Oblivion
 - [I Am Legend Turns 19 — Will Smith Alone in New York, Released December 14, 2007](https://www.otgdailynews.com/2026/12/i-am-legend-december-14-2007-will-smith.html) | 2026-12-15 | Labels: Film, Francis Lawrence, I Am Legend, Will Smith
 - [A Hero Ain't Nothin' but a Sandwich Opened December 14, 1977 — Cicely Tyson and Paul Winfield in Alice Childress' Story](https://www.otgdailynews.com/2026/12/a-hero-aint-nothin-but-a-sandwich-december-14-1977-cicely-tyson.html) | 2026-12-15 | Labels: A Hero Ain't Nothin' but a Sandwich, Cicely Tyson, Film, Paul Winfield
 - [Philadelphia Premiered December 14, 1993 — Tom Hanks and Denzel Washington Took on AIDS and the Law](https://www.otgdailynews.com/2026/12/philadelphia-premiered-december-14-1993-tom-hanks.html) | 2026-12-15 | Labels: Denzel Washington, Film, Philadelphia, Tom Hanks
@@ -61,9 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Bright Premiered December 13, 2017 — Will Smith and Joel Edgerton's Orc Cop Fantasy](https://www.otgdailynews.com/2026/12/bright-premiered-december-13-2017-will-smith.html) | 2026-12-13 | Labels: Bright, Film, Joel Edgerton, Will Smith
 - [Collateral Beauty Premiered December 13, 2016 — Will Smith's Drama of Loss, Love, Time and Death](https://www.otgdailynews.com/2026/12/collateral-beauty-premiered-december-13-2016-will-smith.html) | 2026-12-13 | Labels: Collateral Beauty, drama, Film, Will Smith
 - [The War You Don't See Turns 16 — John Pilger's Documentary on War Reporting, Released December 13, 2010](https://www.otgdailynews.com/2026/12/the-war-you-dont-see-december-13-2010-john-pilger.html) | 2026-12-13 | Labels: Documentaries, Film, John Pilger, The War You Don't See
-- [Whitney Houston: I Wanna Dance with Somebody Premiered December 13, 2022 — Naomi Ackie as the Voice](https://www.otgdailynews.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html) | 2026-12-13 | Labels: Film, I Wanna Dance with Somebody, Naomi Ackie, Whitney Houston
-- [Larry Doby Was Born December 13, 1923 — The American League's First Black Player](https://www.otgdailynews.com/2026/12/larry-doby-born-december-13-1923.html) | 2026-12-13 | Labels: Baseball, Black History, Cleveland Indians, Larry Doby
-- [Fontainebleau Las Vegas Turns 3 — Opened December 13, 2023, After 16 Years in the Making](https://www.otgdailynews.com/2026/12/fontainebleau-las-vegas-opened-december-13-2023.html) | 2026-12-13 | Labels: Black History, Fontainebleau Las Vegas, Hotels, Las Vegas
 
 ## Paris Eighty (House blog)
 
@@ -230,6 +230,8 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Glory: Limited Release December 15, 1989](https://movies.theotgnetwork.com/2026/12/glory-limited-release-december-15-1989.html) | 2026-12-15 | Labels: 54th Massachusetts, Civil War Film, Denzel Washington, Glory
+- [The Pursuit of Happyness: Released December 15, 2006](https://movies.theotgnetwork.com/2026/12/the-pursuit-of-happyness-released-2006.html) | 2026-12-15 | Labels: Biographical Drama, Chris Gardner, The Pursuit of Happyness, Will Smith
 - [The Green-Eyed Blonde: Released December 14, 1957](https://movies.theotgnetwork.com/2026/12/the-green-eyed-blonde-released-december-14-1957.html) | 2026-12-14 | Labels: Dalton Trumbo, Drama, Susan Oliver, The Green-Eyed Blonde
 - [Passengers: Premiered December 14, 2016](https://movies.theotgnetwork.com/2026/12/passengers-premiered-december-14-2016.html) | 2026-12-14 | Labels: Chris Pratt, Jennifer Lawrence, Passengers, Science Fiction
 - [The Cotton Club: Released December 14, 1984](https://movies.theotgnetwork.com/2026/12/the-cotton-club-released-december-14-1984.html) | 2026-12-14 | Labels: Francis Ford Coppola, Gregory Hines, Musical Drama, The Cotton Club
@@ -278,8 +280,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Perfect Holiday: Released December 12, 2007](https://movies.theotgnetwork.com/2026/12/the-perfect-holiday-released-december.html) | 2026-12-12 | Labels: Christmas Movies, Comedy, Film, Gabrielle Union
 - [Lennon or McCartney: Released December 12, 2014](https://movies.theotgnetwork.com/2026/12/lennon-or-mccartney-released-december.html) | 2026-12-12 | Labels: Documentary, Film, Music
 - [Love Don't Cost a Thing: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/love-dont-cost-thing-released-december.html) | 2026-12-12 | Labels: Comedy, Film, Nick Cannon, Romance
-- [General Spanky: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/general-spanky-released-december-11-1936.html) | 2026-12-12 | Labels: Comedy, Film, Hal Roach, Our Gang
-- [Banjo on My Knee: Released December 11, 1936](https://movies.theotgnetwork.com/2026/12/banjo-on-my-knee-released-december-11.html) | 2026-12-12 | Labels: Barbara Stanwyck, Comedy, Film, Musical
 
 ## The Journeyman Guild (Lane blog)
 
