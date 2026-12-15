@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T13:01:33Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T14:07:44Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -69,6 +69,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Heartbreak Hotel Turns 28 — Whitney Houston's No. 2 Single, Released December 15, 1998](https://www.pariseighty.blog/2026/12/heartbreak-hotel-whitney-houston-december-15-1998.html) | 2026-12-15 | Labels: Faith Evans, Heartbreak Hotel, r&b, Whitney Houston
+- [Not My Fault Turns 3 — Reneé Rapp and Megan Thee Stallion's Mean Girls Single, Released December 15, 2023](https://www.pariseighty.blog/2026/12/not-my-fault-renee-rapp-megan-thee-stallion-december-15-2023.html) | 2026-12-15 | Labels: Megan Thee Stallion, Not My Fault, Pop, Reneé Rapp
+- [Pressure Turns 9 — Jeezy's Tenth Album, Released December 15, 2017](https://www.pariseighty.blog/2026/12/pressure-jeezy-december-15-2017.html) | 2026-12-15 | Labels: albums, Hip-Hop, Jeezy, Pressure
+- [Gravitas Turns 13 — Talib Kweli's Independent Album, Released December 15, 2013](https://www.pariseighty.blog/2026/12/gravitas-talib-kweli-december-15-2013.html) | 2026-12-15 | Labels: albums, Gravitas, Hip-Hop, Talib Kweli
 - [Cabin Fever 3 Turns 11 — Wiz Khalifa's Mixtape, Released December 15, 2015](https://www.pariseighty.blog/2026/12/cabin-fever-3-wiz-khalifa-december-15-2015.html) | 2026-12-15 | Labels: Cabin Fever 3, Hip-Hop, Mixtapes, Wiz Khalifa
 - [5150: Home 4 tha Sick Turns 34 — Eazy-E's Debut EP, Released December 15, 1992](https://www.pariseighty.blog/2026/12/5150-home-4-tha-sick-eazy-e-december-15-1992.html) | 2026-12-15 | Labels: 5150: Home 4 tha Sick, Eazy-E, EPs, Hip-Hop
 - [Good Lovin Turns 12 — Ludacris and Miguel's Single, Released December 15, 2014](https://www.pariseighty.blog/2026/12/good-lovin-ludacris-miguel-december-15-2014.html) | 2026-12-15 | Labels: Good Lovin, Hip-Hop, Ludacris, Miguel
@@ -115,10 +119,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Dinah Washington Died December 14, 1963 — The Queen of the Blues, Remembered at 39](https://www.pariseighty.blog/2026/12/dinah-washington-died-december-14-1963.html) | 2026-12-14 | Labels: Blues, Dinah Washington, Jazz, Queen of the Blues
 - [Tom DeLonge Turns 51 — Blink-182's Co-Founder, Born December 13, 1975](https://www.pariseighty.blog/2026/12/tom-delonge-born-december-13-1975.html) | 2026-12-14 | Labels: Birthdays, Blink-182, Rock, Tom DeLonge
 - [Matt Ox Turns 22 — The Philadelphia Rapper Born December 13, 2004](https://www.pariseighty.blog/2026/12/matt-ox-born-december-13-2004.html) | 2026-12-14 | Labels: Birthdays, Hip-Hop, Matt Ox, Philadelphia
-- [Straight Up Turns 55 — Badfinger's Power-Pop Classic, Released December 13, 1971](https://www.pariseighty.blog/2026/12/straight-up-badfinger-december-13-1971.html) | 2026-12-14 | Labels: albums, Badfinger, Rock, Straight Up
-- [Ain't Nobody Worryin' Turns 21 — Anthony Hamilton's Third Album, Released December 13, 2005](https://www.pariseighty.blog/2026/12/aint-nobody-worryin-anthony-hamilton-december-13-2005.html) | 2026-12-14 | Labels: Ain't Nobody Worryin', albums, Anthony Hamilton, r&b
-- [Whenever Turns 7 — Atmosphere's Surprise Tenth Album, Released December 13, 2019](https://www.pariseighty.blog/2026/12/whenever-atmosphere-december-13-2019.html) | 2026-12-14 | Labels: albums, Atmosphere, Hip-Hop, Whenever
-- [Free Nationals Turns 7 — Anderson .Paak's Band Steps Out, Released December 13, 2019](https://www.pariseighty.blog/2026/12/free-nationals-december-13-2019-debut-album.html) | 2026-12-14 | Labels: albums, Anderson .Paak, Free Nationals, r&b
 
 ## Supply The Work (House blog)
 
@@ -137,7 +137,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 28.
 
 - [Donna Brazile: Born December 15, 1959](https://history.theotgnetwork.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Democratic National Committee, Donna Brazile, New Orleans, Politics
 - [bell hooks: Died December 15, 2021](https://history.theotgnetwork.com/2026/12/bell-hooks-died-december-15-2021.html) | 2026-12-15 | Labels: Authors, bell hooks, Black History, Feminism, Kentucky
@@ -167,13 +167,14 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Daughters of Union Veterans of the Civil War: Incorporated December 12, 1885](https://history.theotgnetwork.com/2026/12/daughters-of-union-veterans-of-civil.html) | 2026-12-12 | Labels: History
 - [Benedict College: Opened December 12, 1870](https://history.theotgnetwork.com/2026/12/benedict-college-opened-december-12-1870.html) | 2026-12-12 | Labels: Black History, South Carolina
 - [Joseph Rainey: Seated in the U.S. House December 12, 1870](https://history.theotgnetwork.com/2026/12/joseph-rainey-seated-in-us-house.html) | 2026-12-12 | Labels: Black History, History, South Carolina
-- [Garner v. Louisiana: Decided December 11, 1961](https://history.theotgnetwork.com/2026/12/garner-v-louisiana-decided-december-11.html) | 2026-12-11 | Labels: History
-- [Commonwealth of Nations: The Statute of Westminster, December 11, 1931](https://history.theotgnetwork.com/2026/12/commonwealth-of-nations-statute-of.html) | 2026-12-11 | Labels: History
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 36.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 39.
 
+- [Bob Romby: Born December 15, 1918](https://sports.theotgnetwork.com/2026/12/bob-romby-born-december-15-1918.html) | 2026-12-15 | Labels: Baltimore Elite Giants, Bob Romby, Negro Leagues, Shreveport
+- [Darius Bea: Born December 15, 1913](https://sports.theotgnetwork.com/2026/12/darius-bea-born-december-15-1913.html) | 2026-12-15 | Labels: Baltimore Black Sox, Darius Bea, Negro Leagues, Philadelphia Stars
+- [Bucky Williams: Born December 15, 1906](https://sports.theotgnetwork.com/2026/12/bucky-williams-born-december-15-1906.html) | 2026-12-15 | Labels: Baltimore, Bucky Williams, Homestead Grays, Negro Leagues, Pittsburgh Crawfords
 - [Madison Square Garden: Opened December 15, 1925](https://sports.theotgnetwork.com/2026/12/madison-square-garden-opened-december-15-1925.html) | 2026-12-15 | Labels: Madison Square Garden, Montreal Canadiens, New York Americans, NHL History, Tex Rickard
 - [Lewis Means: Born December 14, 1898](https://sports.theotgnetwork.com/2026/12/lewis-means-born-december-14-1898.html) | 2026-12-14 | Labels: Bacharach Giants, Birmingham Black Barons, Birthday, Lewis Means, Negro Leagues
 - [Roger Maris: Died December 14, 1985](https://sports.theotgnetwork.com/2026/12/roger-maris-died-december-14-1985.html) | 2026-12-14 | Labels: Baseball History, Home Run Record, New York Yankees, Roger Maris
@@ -293,9 +294,8 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
 
-- [Crisis on Infinite Earths — December 11, 1984, the Day DC Put Its Worlds on the Line](https://comics.theotgnetwork.com/2026/12/crisis-on-infinite-earths-december-11.html) | 2026-12-11 | Labels: Crisis on Infinite Earths, DC, George Pérez, Marv Wolfman
 
 ## O.T.G Culture (Lane blog)
 
@@ -330,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Starlito: Born December 15, 1984](https://music.theotgnetwork.com/2026/12/starlito-born-december-15-1984.html) | 2026-12-15 | Labels: Cash Money Records, Don Trip, Nashville, Southern Hip Hop, Starlito
 - [Alana Haim: Born December 15, 1991](https://music.theotgnetwork.com/2026/12/alana-haim-born-december-15-1991.html) | 2026-12-15 | Labels: Alana Haim, Haim, Licorice Pizza, Los Angeles, Pop Rock
 - [Papa Celestin: Died December 15, 1954](https://music.theotgnetwork.com/2026/12/papa-celestin-died-december-15-1954.html) | 2026-12-15 | Labels: Dixieland, New Orleans, New Orleans Jazz, Papa Celestin, Tuxedo Brass Band
 - [Jackie Brenston: Died December 15, 1979](https://music.theotgnetwork.com/2026/12/jackie-brenston-died-december-15-1979.html) | 2026-12-15 | Labels: Chess Records, Clarksdale, Jackie Brenston, Rhythm and Blues, Rocket 88
@@ -379,7 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Juvenile, Tha G-Code: Released December 14, 1999](https://music.theotgnetwork.com/2026/12/tha-g-code-released-december-14-1999.html) | 2026-12-14 | Labels: Album Anniversary, Cash Money Records, Juvenile, Tha G-Code
 - [Juelz Santana, Back to the Crib: Released December 14, 2009](https://music.theotgnetwork.com/2026/12/juelz-santana-back-to-the-crib-released-december-14-2009.html) | 2026-12-14 | Labels: Back to the Crib, Chris Brown, HIP HOP, Juelz Santana, Single Anniversary
 - [Royce da 5'9", Boom: Released December 14, 1999](https://music.theotgnetwork.com/2026/12/royce-da-59-boom-released-december-14-1999.html) | 2026-12-14 | Labels: Boom, DJ Premier, HIP HOP, Royce da 5'9", Single Anniversary
-- [Next Friday Soundtrack: Released December 14, 1999](https://music.theotgnetwork.com/2026/12/next-friday-soundtrack-released-december-14-1999.html) | 2026-12-14 | Labels: Album Anniversary, Hip-Hop, Ice Cube, Next Friday, Soundtrack
 
 ## O.T.G Shoes (Lane blog)
 
