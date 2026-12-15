@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T12:07:40Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T13:01:33Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Cabin Fever 3 Turns 11 — Wiz Khalifa's Mixtape, Released December 15, 2015](https://www.pariseighty.blog/2026/12/cabin-fever-3-wiz-khalifa-december-15-2015.html): PARIS EIGHTY, 2026-12-15. Labels: Cabin Fever 3, Hip-Hop, Mixtapes, Wiz Khalifa
+- [Alana Haim: Born December 15, 1991](https://music.theotgnetwork.com/2026/12/alana-haim-born-december-15-1991.html): O.T.G Music, 2026-12-15. Labels: Alana Haim, Haim, Licorice Pizza, Los Angeles, Pop Rock
+- [5150: Home 4 tha Sick Turns 34 — Eazy-E's Debut EP, Released December 15, 1992](https://www.pariseighty.blog/2026/12/5150-home-4-tha-sick-eazy-e-december-15-1992.html): PARIS EIGHTY, 2026-12-15. Labels: 5150: Home 4 tha Sick, Eazy-E, EPs, Hip-Hop
+- [Papa Celestin: Died December 15, 1954](https://music.theotgnetwork.com/2026/12/papa-celestin-died-december-15-1954.html): O.T.G Music, 2026-12-15. Labels: Dixieland, New Orleans, New Orleans Jazz, Papa Celestin, Tuxedo Brass Band
+- [Good Lovin Turns 12 — Ludacris and Miguel's Single, Released December 15, 2014](https://www.pariseighty.blog/2026/12/good-lovin-ludacris-miguel-december-15-2014.html): PARIS EIGHTY, 2026-12-15. Labels: Good Lovin, Hip-Hop, Ludacris, Miguel
+- [Jackie Brenston: Died December 15, 1979](https://music.theotgnetwork.com/2026/12/jackie-brenston-died-december-15-1979.html): O.T.G Music, 2026-12-15. Labels: Chess Records, Clarksdale, Jackie Brenston, Rhythm and Blues, Rocket 88
+- [Extinction Level Event Turns 28 — Busta Rhymes' Apocalyptic Classic, Released December 15, 1998](https://www.pariseighty.blog/2026/12/extinction-level-event-busta-rhymes-december-15-1998.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Busta Rhymes, Extinction Level Event: The Final World Front, Hip-Hop
+- [Force M.D.'s, Chillin': Released December 15, 1985](https://music.theotgnetwork.com/2026/12/chillin-force-mds-released-december-15-1985.html): O.T.G Music, 2026-12-15. Labels: Chillin', Force MDs, R&B Albums, Tender Love, Tommy Boy Records
 - [Women Lie, Men Lie Turns 17 — Yo Gotti and Lil Wayne's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/women-lie-men-lie-yo-gotti-lil-wayne-december-15-2009.html): PARIS EIGHTY, 2026-12-15. Labels: Hip-Hop, Lil Wayne, Men Lie, Women Lie, Yo Gotti
 - [Robin Thicke, Sex Therapy: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/sex-therapy-the-session-released-december-15-2009.html): O.T.G Music, 2026-12-15. Labels: Jay-Z, R&B Albums, Robin Thicke, Sex Therapy The Session, Star Trak Entertainment
 - [River Turns 9 — Eminem and Ed Sheeran's Single, Released December 15, 2017](https://www.pariseighty.blog/2026/12/river-eminem-ed-sheeran-december-15-2017.html): PARIS EIGHTY, 2026-12-15. Labels: Ed Sheeran, Eminem, Hip-Hop, River
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Whitney Houston, Heartbreak Hotel: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/whitney-houston-heartbreak-hotel-released-december-15-1998.html): O.T.G Music, 2026-12-15. Labels: Faith Evans, r&b, Single Anniversary, Whitney Houston
 - [The Caribbean Free Trade Association Turns 61 — The Dickenson Bay Agreement, Signed December 15, 1965](https://www.otgdailynews.com/2026/12/caribbean-free-trade-association-december-15-1965.html): O.T.G Daily News, 2026-12-15. Labels: Caribbean, Caribbean Free Trade Association, CARIFTA, Trade
 - [Reneé Rapp, Not My Fault: Released December 15, 2023](https://music.theotgnetwork.com/2026/12/renee-rapp-not-my-fault-released-december-15-2023.html): O.T.G Music, 2026-12-15. Labels: Mean Girls, Megan Thee Stallion, Reneé Rapp, Single Anniversary
-- [Santa Clarita Turns 39 — The City That Became One on December 15, 1987](https://www.otgdailynews.com/2026/12/santa-clarita-california-december-15-1987.html): O.T.G Daily News, 2026-12-15. Labels: California, Cities, Santa Clarita, Travel
-- [Jeezy, Pressure: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/jeezy-pressure-released-december-15-2017.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Def Jam, HIP HOP, Jeezy
-- [Pride of the Bowery Turns 86 — The East Side Kids, Released December 15, 1940](https://www.otgdailynews.com/2026/12/pride-of-the-bowery-december-15-1940.html): O.T.G Daily News, 2026-12-15. Labels: East Side Kids, Films, Leo Gorcey, Pride of the Bowery
-- [Talib Kweli, Gravitas: Released December 15, 2013](https://music.theotgnetwork.com/2026/12/talib-kweli-gravitas-released-december-15-2013.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, HIP HOP, Javotti Media, Talib Kweli
-- [The Bucket List Turns 19 — Nicholson and Freeman's Last Trip, Premiered December 15, 2007](https://www.otgdailynews.com/2026/12/the-bucket-list-december-15-2007.html): O.T.G Daily News, 2026-12-15. Labels: Films, Jack Nicholson, Morgan Freeman, The Bucket List
-- [Wiz Khalifa, Cabin Fever 3: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/wiz-khalifa-cabin-fever-3-released-december-15-2015.html): O.T.G Music, 2026-12-15. Labels: HIP HOP, Mixtape Anniversary, Taylor Gang, Wiz Khalifa
-- [Glory Turns 37 — The 54th Massachusetts, Released December 15, 1989](https://www.otgdailynews.com/2026/12/glory-december-15-1989.html): O.T.G Daily News, 2026-12-15. Labels: Civil War, Denzel Washington, Films, Glory
-- [Eazy-E, 5150: Home 4 tha Sick: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/eazy-e-5150-home-4-tha-sick-released-december-15-1992.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Eazy-E, HIP HOP, Ruthless Records
 
 ## Optional
 

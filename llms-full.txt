@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T12:07:40Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T13:01:33Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -69,6 +69,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Cabin Fever 3 Turns 11 — Wiz Khalifa's Mixtape, Released December 15, 2015](https://www.pariseighty.blog/2026/12/cabin-fever-3-wiz-khalifa-december-15-2015.html) | 2026-12-15 | Labels: Cabin Fever 3, Hip-Hop, Mixtapes, Wiz Khalifa
+- [5150: Home 4 tha Sick Turns 34 — Eazy-E's Debut EP, Released December 15, 1992](https://www.pariseighty.blog/2026/12/5150-home-4-tha-sick-eazy-e-december-15-1992.html) | 2026-12-15 | Labels: 5150: Home 4 tha Sick, Eazy-E, EPs, Hip-Hop
+- [Good Lovin Turns 12 — Ludacris and Miguel's Single, Released December 15, 2014](https://www.pariseighty.blog/2026/12/good-lovin-ludacris-miguel-december-15-2014.html) | 2026-12-15 | Labels: Good Lovin, Hip-Hop, Ludacris, Miguel
+- [Extinction Level Event Turns 28 — Busta Rhymes' Apocalyptic Classic, Released December 15, 1998](https://www.pariseighty.blog/2026/12/extinction-level-event-busta-rhymes-december-15-1998.html) | 2026-12-15 | Labels: albums, Busta Rhymes, Extinction Level Event: The Final World Front, Hip-Hop
 - [Women Lie, Men Lie Turns 17 — Yo Gotti and Lil Wayne's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/women-lie-men-lie-yo-gotti-lil-wayne-december-15-2009.html) | 2026-12-15 | Labels: Hip-Hop, Lil Wayne, Men Lie, Women Lie, Yo Gotti
 - [River Turns 9 — Eminem and Ed Sheeran's Single, Released December 15, 2017](https://www.pariseighty.blog/2026/12/river-eminem-ed-sheeran-december-15-2017.html) | 2026-12-15 | Labels: Ed Sheeran, Eminem, Hip-Hop, River
 - [Revival Turns 9 — Eminem's Ninth Album, Released December 15, 2017](https://www.pariseighty.blog/2026/12/revival-eminem-december-15-2017.html) | 2026-12-15 | Labels: albums, Eminem, Hip-Hop, Revival
@@ -115,10 +119,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Ain't Nobody Worryin' Turns 21 — Anthony Hamilton's Third Album, Released December 13, 2005](https://www.pariseighty.blog/2026/12/aint-nobody-worryin-anthony-hamilton-december-13-2005.html) | 2026-12-14 | Labels: Ain't Nobody Worryin', albums, Anthony Hamilton, r&b
 - [Whenever Turns 7 — Atmosphere's Surprise Tenth Album, Released December 13, 2019](https://www.pariseighty.blog/2026/12/whenever-atmosphere-december-13-2019.html) | 2026-12-14 | Labels: albums, Atmosphere, Hip-Hop, Whenever
 - [Free Nationals Turns 7 — Anderson .Paak's Band Steps Out, Released December 13, 2019](https://www.pariseighty.blog/2026/12/free-nationals-december-13-2019-debut-album.html) | 2026-12-14 | Labels: albums, Anderson .Paak, Free Nationals, r&b
-- [Best of Decade I: 1995–2005 Turns 21 — Rawkus Records' First Ten Years, Released December 13, 2005](https://www.pariseighty.blog/2026/12/best-of-decade-i-1995-2005-rawkus-december-13-2005.html) | 2026-12-14 | Labels: Best of Decade I, Compilations, Hip-Hop, Rawkus Records
-- [Ev'rybody Know Me Turns 21 — YoungBloodZ's Third Album, Released December 13, 2005](https://www.pariseighty.blog/2026/12/evrybody-know-me-youngbloodz-december-13-2005.html) | 2026-12-14 | Labels: albums, Ev'rybody Know Me, Hip-Hop, YoungBloodZ
-- [Wait Til You See My Smile Turns 16 — Alicia Keys's Final Single From The Element of Freedom, Released December 13, 2010](https://www.pariseighty.blog/2026/12/wait-til-you-see-my-smile-alicia-keys-december-13-2010.html) | 2026-12-13 | Labels: Alicia Keys, r&b, Singles, Wait Til You See My Smile
-- [Blue Lights in the Basement Turns 49 — Roberta Flack's Sixth Album, Released December 13, 1977](https://www.pariseighty.blog/2026/12/blue-lights-in-the-basement-roberta-flack-december-13-1977.html) | 2026-12-13 | Labels: albums, Blue Lights in the Basement, r&b, Roberta Flack
 
 ## Supply The Work (House blog)
 
@@ -330,6 +330,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Alana Haim: Born December 15, 1991](https://music.theotgnetwork.com/2026/12/alana-haim-born-december-15-1991.html) | 2026-12-15 | Labels: Alana Haim, Haim, Licorice Pizza, Los Angeles, Pop Rock
+- [Papa Celestin: Died December 15, 1954](https://music.theotgnetwork.com/2026/12/papa-celestin-died-december-15-1954.html) | 2026-12-15 | Labels: Dixieland, New Orleans, New Orleans Jazz, Papa Celestin, Tuxedo Brass Band
+- [Jackie Brenston: Died December 15, 1979](https://music.theotgnetwork.com/2026/12/jackie-brenston-died-december-15-1979.html) | 2026-12-15 | Labels: Chess Records, Clarksdale, Jackie Brenston, Rhythm and Blues, Rocket 88
+- [Force M.D.'s, Chillin': Released December 15, 1985](https://music.theotgnetwork.com/2026/12/chillin-force-mds-released-december-15-1985.html) | 2026-12-15 | Labels: Chillin', Force MDs, R&B Albums, Tender Love, Tommy Boy Records
 - [Robin Thicke, Sex Therapy: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/sex-therapy-the-session-released-december-15-2009.html) | 2026-12-15 | Labels: Jay-Z, R&B Albums, Robin Thicke, Sex Therapy The Session, Star Trak Entertainment
 - [Nothin' on You: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/nothin-on-you-bob-bruno-mars.html) | 2026-12-15 | Labels: B.o.B, Bruno Mars, Grand Hustle Records, Hip Hop Singles, Nothin' on You
 - [SZA, Broken Clocks: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/sza-broken-clocks-radio-single.html) | 2026-12-15 | Labels: Broken Clocks, Ctrl, r&b, SZA, Top Dawg Entertainment
@@ -376,10 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Juelz Santana, Back to the Crib: Released December 14, 2009](https://music.theotgnetwork.com/2026/12/juelz-santana-back-to-the-crib-released-december-14-2009.html) | 2026-12-14 | Labels: Back to the Crib, Chris Brown, HIP HOP, Juelz Santana, Single Anniversary
 - [Royce da 5'9", Boom: Released December 14, 1999](https://music.theotgnetwork.com/2026/12/royce-da-59-boom-released-december-14-1999.html) | 2026-12-14 | Labels: Boom, DJ Premier, HIP HOP, Royce da 5'9", Single Anniversary
 - [Next Friday Soundtrack: Released December 14, 1999](https://music.theotgnetwork.com/2026/12/next-friday-soundtrack-released-december-14-1999.html) | 2026-12-14 | Labels: Album Anniversary, Hip-Hop, Ice Cube, Next Friday, Soundtrack
-- [Too Short, Respect the Pimpin': Released December 14, 2010](https://music.theotgnetwork.com/2026/12/too-short-respect-the-pimpin-released-december-14-2010.html) | 2026-12-14 | Labels: EP, HIP HOP, Respect the Pimpin', Snoop Dogg, Too Short
-- [Method Man, Meth Lab Season 2: The Lithium: Released December 14, 2018](https://music.theotgnetwork.com/2026/12/method-man-meth-lab-season-2-the-lithium-released-december-14-2018.html) | 2026-12-14 | Labels: Album Anniversary, HIP HOP, Meth Lab Season 2: The Lithium, Method Man, Wu-Tang Clan
-- [Lauryn Hill, Ex-Factor: Released December 14, 1998](https://music.theotgnetwork.com/2026/12/lauryn-hill-ex-factor-released-december-14-1998.html) | 2026-12-14 | Labels: Ex-Factor, Lauryn Hill, Neo soul, Single Anniversary, The Miseducation of Lauryn Hill
-- [50 Cent, I'll Still Kill: Released December 14, 2007](https://music.theotgnetwork.com/2026/12/50-cent-ill-still-kill-released-december-14-2007.html) | 2026-12-14 | Labels: 50 Cent, Akon, Shady Records, Single Anniversary
 
 ## O.T.G Shoes (Lane blog)
 
