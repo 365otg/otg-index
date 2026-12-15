@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T16:59:47Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T18:02:46Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -27,7 +27,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Caribbean Free Trade Association Turns 61 — The Dickenson Bay Agreement, Signed December 15, 1965](https://www.otgdailynews.com/2026/12/caribbean-free-trade-association-december-15-1965.html) | 2026-12-15 | Labels: Caribbean, Caribbean Free Trade Association, CARIFTA, Trade
 - [Santa Clarita Turns 39 — The City That Became One on December 15, 1987](https://www.otgdailynews.com/2026/12/santa-clarita-california-december-15-1987.html) | 2026-12-15 | Labels: California, Cities, Santa Clarita, Travel
 - [Pride of the Bowery Turns 86 — The East Side Kids, Released December 15, 1940](https://www.otgdailynews.com/2026/12/pride-of-the-bowery-december-15-1940.html) | 2026-12-15 | Labels: East Side Kids, Films, Leo Gorcey, Pride of the Bowery
-- [The Bucket List Turns 19 — Nicholson and Freeman's Last Trip, Premiered December 15, 2007](https://www.otgdailynews.com/2026/12/the-bucket-list-december-15-2007.html) | 2026-12-15 | Labels: Films, Jack Nicholson, Morgan Freeman, The Bucket List
 - [Glory Turns 37 — The 54th Massachusetts, Released December 15, 1989](https://www.otgdailynews.com/2026/12/glory-december-15-1989.html) | 2026-12-15 | Labels: Civil War, Denzel Washington, Films, Glory
 - [The Pursuit of Happyness Turns 20 — Will Smith's True Story, Released December 15, 2006](https://www.otgdailynews.com/2026/12/the-pursuit-of-happyness-december-15-2006.html) | 2026-12-15 | Labels: Films, The Pursuit of Happyness, True Stories, Will Smith
 - [Wallace Rice Died December 15, 1939 — The Man Who Designed the Flag of Chicago](https://www.otgdailynews.com/2026/12/wallace-rice-died-december-15-1939.html) | 2026-12-15 | Labels: Chicago, Flag of Chicago, Wallace Rice, Writers
@@ -64,15 +63,17 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Ernie Davis Was Born December 14, 1939 — The First Black Heisman Winner](https://www.otgdailynews.com/2026/12/ernie-davis-born-december-14-1939.html) | 2026-12-14 | Labels: Ernie Davis, Football, Heisman Trophy, Syracuse
 - [Lillian Randolph Was Born December 14, 1898 — Birdie, Madame Queen and Annie](https://www.otgdailynews.com/2026/12/lillian-randolph-born-december-14-1898.html) | 2026-12-14 | Labels: Amos 'n' Andy, Lillian Randolph, The Great Gildersleeve
 - [Linda Hopkins Was Born December 14, 1924 — The Tony-Winning Blues Singer](https://www.otgdailynews.com/2026/12/linda-hopkins-born-december-14-1924.html) | 2026-12-14 | Labels: Blues, Broadway, Gospel, Linda Hopkins
+- [Clark Terry Was Born December 14, 1920 — The Trumpeter Who Taught Miles Davis](https://www.otgdailynews.com/2026/12/clark-terry-born-december-14-1920.html) | 2026-12-14 | Labels: Clark Terry, Jazz, Trumpet
 
 ## Paris Eighty (House blog)
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Starlito Turns 42 — Nashville's Grind Hard Rapper, Born December 15, 1984](https://www.pariseighty.blog/2026/12/starlito-born-december-15-1984.html) | 2026-12-15 | Labels: Hip-Hop, Nashville, Rappers, Starlito
+- [Alana Haim Turns 35 — The Youngest Haim Sister, Born December 15, 1991](https://www.pariseighty.blog/2026/12/alana-haim-born-december-15-1991.html) | 2026-12-15 | Labels: Alana Haim, Haim, Pop, Rock
 - [Papa Celestin Died December 15, 1954 — The Tuxedo King of New Orleans Jazz, Gone at 70](https://www.pariseighty.blog/2026/12/papa-celestin-died-december-15-1954.html) | 2026-12-15 | Labels: Jazz, New Orleans Jazz, Papa Celestin, Tuxedo Orchestra
 - [Chillin' Turns 41 — Force MDs' Second Album, Released December 15, 1985](https://www.pariseighty.blog/2026/12/chillin-force-mds-december-15-1985.html) | 2026-12-15 | Labels: albums, Chillin', Force MDs, r&b
 - [Sex Therapy: The Session Turns 17 — Robin Thicke's Fourth Album, Released December 15, 2009](https://www.pariseighty.blog/2026/12/sex-therapy-the-session-robin-thicke-december-15-2009.html) | 2026-12-15 | Labels: albums, r&b, Robin Thicke, Sex Therapy: The Session
-- [Unleashed Turns 17 — Hurricane Chris's Second Album, Released December 15, 2009](https://www.pariseighty.blog/2026/12/unleashed-hurricane-chris-december-15-2009.html) | 2026-12-15 | Labels: albums, Hip-Hop, Hurricane Chris, Unleashed
 - [Nothin' on You Turns 17 — B.o.B and Bruno Mars's No. 1 Debut, Released December 15, 2009](https://www.pariseighty.blog/2026/12/nothin-on-you-bob-bruno-mars-december-15-2009.html) | 2026-12-15 | Labels: B.o.B, Bruno Mars, Hip-Hop, Nothin' on You
 - [Broken Clocks Turns 9 — SZA's Ctrl Single, Sent to Radio December 15, 2017](https://www.pariseighty.blog/2026/12/broken-clocks-sza-december-15-2017.html) | 2026-12-15 | Labels: Broken Clocks, r&b, Singles, SZA
 - [Black Messiah Turns 12 — D'Angelo's Surprise Return, Released December 15, 2014](https://www.pariseighty.blog/2026/12/black-messiah-dangelo-december-15-2014.html) | 2026-12-15 | Labels: albums, Black Messiah, D'Angelo, r&b
@@ -84,7 +85,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [5150: Home 4 tha Sick Turns 34 — Eazy-E's Debut EP, Released December 15, 1992](https://www.pariseighty.blog/2026/12/5150-home-4-tha-sick-eazy-e-december-15-1992.html) | 2026-12-15 | Labels: 5150: Home 4 tha Sick, Eazy-E, EPs, Hip-Hop
 - [Good Lovin Turns 12 — Ludacris and Miguel's Single, Released December 15, 2014](https://www.pariseighty.blog/2026/12/good-lovin-ludacris-miguel-december-15-2014.html) | 2026-12-15 | Labels: Good Lovin, Hip-Hop, Ludacris, Miguel
 - [Extinction Level Event Turns 28 — Busta Rhymes' Apocalyptic Classic, Released December 15, 1998](https://www.pariseighty.blog/2026/12/extinction-level-event-busta-rhymes-december-15-1998.html) | 2026-12-15 | Labels: albums, Busta Rhymes, Extinction Level Event: The Final World Front, Hip-Hop
-- [Women Lie, Men Lie Turns 17 — Yo Gotti and Lil Wayne's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/women-lie-men-lie-yo-gotti-lil-wayne-december-15-2009.html) | 2026-12-15 | Labels: Hip-Hop, Lil Wayne, Men Lie, Women Lie, Yo Gotti
 - [River Turns 9 — Eminem and Ed Sheeran's Single, Released December 15, 2017](https://www.pariseighty.blog/2026/12/river-eminem-ed-sheeran-december-15-2017.html) | 2026-12-15 | Labels: Ed Sheeran, Eminem, Hip-Hop, River
 - [Revival Turns 9 — Eminem's Ninth Album, Released December 15, 2017](https://www.pariseighty.blog/2026/12/revival-eminem-december-15-2017.html) | 2026-12-15 | Labels: albums, Eminem, Hip-Hop, Revival
 - [Elevator Turns 17 — Eminem's Promo Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/elevator-eminem-december-15-2009.html) | 2026-12-15 | Labels: Elevator, Eminem, Hip-Hop
@@ -137,7 +137,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 27.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
 - [Donna Brazile: Born December 15, 1959](https://history.theotgnetwork.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Democratic National Committee, Donna Brazile, New Orleans, Politics
 - [bell hooks: Died December 15, 2021](https://history.theotgnetwork.com/2026/12/bell-hooks-died-december-15-2021.html) | 2026-12-15 | Labels: Authors, bell hooks, Black History, Feminism, Kentucky
@@ -165,7 +165,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Barbara Christian: Born December 12, 1943](https://history.theotgnetwork.com/2026/12/barbara-christian-born-december-12-1943.html) | 2026-12-12 | Labels: Black History, History
 - [Robert Morris: Died December 12, 1882](https://history.theotgnetwork.com/2026/12/robert-morris-died-december-12-1882.html) | 2026-12-12 | Labels: Abolition, Black History, Boston, History
 - [Daughters of Union Veterans of the Civil War: Incorporated December 12, 1885](https://history.theotgnetwork.com/2026/12/daughters-of-union-veterans-of-civil.html) | 2026-12-12 | Labels: History
-- [Benedict College: Opened December 12, 1870](https://history.theotgnetwork.com/2026/12/benedict-college-opened-december-12-1870.html) | 2026-12-12 | Labels: Black History, South Carolina
 
 ## O.T.G Sports (Lane blog)
 
@@ -229,14 +228,18 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
+- [F-35 Lightning II: First Flight December 15, 2006](https://cars.theotgnetwork.com/2026/12/f-35-lightning-ii-first-flight-december-15-2006.html) | 2026-12-15 | Labels: F-35 Lightning II, First Flight, Fort Worth, Lockheed Martin
+- [Boeing 787 Dreamliner: First Flight December 15, 2009](https://cars.theotgnetwork.com/2026/12/boeing-787-dreamliner-first-flight-december-15-2009.html) | 2026-12-15 | Labels: Boeing, Boeing 787 Dreamliner, Everett, First Flight
 - [Mil Mi-26: First Flight December 14, 1977](https://cars.theotgnetwork.com/2026/12/mil-mi-26-first-flight-december-14-1977.html) | 2026-12-14 | Labels: First Flight, Helicopters, Mil Mi-26, Soviet Aviation
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 49.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 48.
 
+- [Heat: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/heat-released-december-15-1995.html) | 2026-12-15 | Labels: Al Pacino, Crime Film, Heat, Michael Mann, Robert De Niro
+- [Gone with the Wind: Premiered December 15, 1939](https://movies.theotgnetwork.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html) | 2026-12-15 | Labels: Atlanta, Clark Gable, Gone with the Wind, Victor Fleming, Vivien Leigh
 - [The Family Plan: Premiered December 15, 2023](https://movies.theotgnetwork.com/2026/12/the-family-plan-premiered-december-15-2023.html) | 2026-12-15 | Labels: Action Comedy, Apple TV+, Mark Wahlberg, Michelle Monaghan, The Family Plan
 - [Fences: Premiered December 15, 2016](https://movies.theotgnetwork.com/2026/12/fences-premiered-december-15-2016.html) | 2026-12-15 | Labels: August Wilson, Denzel Washington, Drama Films, Fences, Viola Davis
 - [Reginald Hudlin: Born December 15, 1961](https://movies.theotgnetwork.com/2026/12/reginald-hudlin-born-december-15-1961.html) | 2026-12-15 | Labels: Black Film, Boomerang, Directors, House Party, Reginald Hudlin
@@ -283,9 +286,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Prêt-à-Porter: Premiered December 12, 1994](https://movies.theotgnetwork.com/2026/12/pret-porter-premiered-december-12-1994.html) | 2026-12-12 | Labels: Comedy, Fashion, Film, Robert Altman
 - [Stuck on You: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/stuck-on-you-released-december-12-2003.html) | 2026-12-12 | Labels: Comedy, Film, Matt Damon
 - [Freud: The Secret Passion: Released December 12, 1962](https://movies.theotgnetwork.com/2026/12/freud-secret-passion-released-december.html) | 2026-12-12 | Labels: Biography, Drama, Film
-- [Turning Point: Premiered December 12, 2012](https://movies.theotgnetwork.com/2026/12/turning-point-premiered-december-12-2012.html) | 2026-12-12 | Labels: Comedy, Drama, Film, Nollywood
-- [We Bought a Zoo: Premiered December 12, 2011](https://movies.theotgnetwork.com/2026/12/we-bought-zoo-premiered-december-12-2011.html) | 2026-12-12 | Labels: Comedy, Drama, Film, Matt Damon
-- [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html) | 2026-12-12 | Labels: Comedy, Film, Gene Wilder, Richard Pryor
 
 ## The Journeyman Guild (Lane blog)
 
@@ -301,6 +301,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 13.
 
+- [Adam Brody: Born December 15, 1979](https://culture.theotgnetwork.com/2026/12/adam-brody-born-december-15-1979.html) | 2026-12-15 | Labels: Adam Brody, Birthday, Nobody Wants This, San Diego, The O.C.
 - [Rammellzee: Born December 15, 1960](https://culture.theotgnetwork.com/2026/12/rammellzee-born-december-15-1960.html) | 2026-12-15 | Labels: Gothic Futurism, Graffiti, Hip Hop, Queens, Rammellzee
 - [George O. Gore II: Born December 15, 1982](https://culture.theotgnetwork.com/2026/12/george-o-gore-ii-born-december-15-1982.html) | 2026-12-15 | Labels: Actor Birthday, George O. Gore II, My Wife and Kids, New York Undercover
 - [Vanessa Hudgens: Born December 14, 1988](https://culture.theotgnetwork.com/2026/12/vanessa-hudgens-born-december-14-1988.html) | 2026-12-14 | Labels: Actress, Birthday, High School Musical, Vanessa Hudgens
@@ -313,7 +314,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Jamie Foxx: Born December 13, 1967](https://culture.theotgnetwork.com/2026/12/jamie-foxx-born-1967.html) | 2026-12-13 | Labels: Birthday, In Living Color, Jamie Foxx, Ray, Terrell
 - [Pigmeat Markham: Died December 13, 1981](https://culture.theotgnetwork.com/2026/12/pigmeat-markham-died-1981.html) | 2026-12-13 | Labels: Comedy, Here Comes the Judge, Pigmeat Markham, The Bronx, Vaudeville
 - [Bob Barker: Born December 12, 1923](https://culture.theotgnetwork.com/2026/12/bob-barker-born-december-12-1923.html) | 2026-12-13 | Labels: Birthday, Culture, History, Media History
-- [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html) | 2026-12-12 | Labels: Culture, History, Media History, Newspapers
 
 ## O.T.G Games (Lane blog)
 

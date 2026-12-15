@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T16:59:47Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T18:02:46Z.
 
 ## The O.T.G Network blogs
 
@@ -57,11 +57,17 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Adam Brody: Born December 15, 1979](https://culture.theotgnetwork.com/2026/12/adam-brody-born-december-15-1979.html): O.T.G Culture, 2026-12-15. Labels: Adam Brody, Birthday, Nobody Wants This, San Diego, The O.C.
+- [Heat: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/heat-released-december-15-1995.html): O.T.G Movies, 2026-12-15. Labels: Al Pacino, Crime Film, Heat, Michael Mann, Robert De Niro
+- [Gone with the Wind: Premiered December 15, 1939](https://movies.theotgnetwork.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html): O.T.G Movies, 2026-12-15. Labels: Atlanta, Clark Gable, Gone with the Wind, Victor Fleming, Vivien Leigh
+- [Starlito Turns 42 — Nashville's Grind Hard Rapper, Born December 15, 1984](https://www.pariseighty.blog/2026/12/starlito-born-december-15-1984.html): PARIS EIGHTY, 2026-12-15. Labels: Hip-Hop, Nashville, Rappers, Starlito
+- [F-35 Lightning II: First Flight December 15, 2006](https://cars.theotgnetwork.com/2026/12/f-35-lightning-ii-first-flight-december-15-2006.html): O.T.G Cars, 2026-12-15. Labels: F-35 Lightning II, First Flight, Fort Worth, Lockheed Martin
+- [Alana Haim Turns 35 — The Youngest Haim Sister, Born December 15, 1991](https://www.pariseighty.blog/2026/12/alana-haim-born-december-15-1991.html): PARIS EIGHTY, 2026-12-15. Labels: Alana Haim, Haim, Pop, Rock
+- [Boeing 787 Dreamliner: First Flight December 15, 2009](https://cars.theotgnetwork.com/2026/12/boeing-787-dreamliner-first-flight-december-15-2009.html): O.T.G Cars, 2026-12-15. Labels: Boeing, Boeing 787 Dreamliner, Everett, First Flight
 - [Papa Celestin Died December 15, 1954 — The Tuxedo King of New Orleans Jazz, Gone at 70](https://www.pariseighty.blog/2026/12/papa-celestin-died-december-15-1954.html): PARIS EIGHTY, 2026-12-15. Labels: Jazz, New Orleans Jazz, Papa Celestin, Tuxedo Orchestra
 - [Two Planes Collide on the Ground at JFK Airport](https://www.otgdailynews.com/2026/12/two-planes-collide-jfk-airport.html): O.T.G Daily News, 2026-12-15. Labels: Breaking News, JFK Airport, New York, O.T.G Daily News, U.S. News
 - [Chillin' Turns 41 — Force MDs' Second Album, Released December 15, 1985](https://www.pariseighty.blog/2026/12/chillin-force-mds-december-15-1985.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Chillin', Force MDs, r&b
 - [Sex Therapy: The Session Turns 17 — Robin Thicke's Fourth Album, Released December 15, 2009](https://www.pariseighty.blog/2026/12/sex-therapy-the-session-robin-thicke-december-15-2009.html): PARIS EIGHTY, 2026-12-15. Labels: albums, r&b, Robin Thicke, Sex Therapy: The Session
-- [Unleashed Turns 17 — Hurricane Chris's Second Album, Released December 15, 2009](https://www.pariseighty.blog/2026/12/unleashed-hurricane-chris-december-15-2009.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Hip-Hop, Hurricane Chris, Unleashed
 - [Rammellzee: Born December 15, 1960](https://culture.theotgnetwork.com/2026/12/rammellzee-born-december-15-1960.html): O.T.G Culture, 2026-12-15. Labels: Gothic Futurism, Graffiti, Hip Hop, Queens, Rammellzee
 - [Madison Square Garden Turns 101 — The Third Garden Opened December 15, 1925](https://www.otgdailynews.com/2026/12/madison-square-garden-opened-december-15-1925.html): O.T.G Daily News, 2026-12-15. Labels: Madison Square Garden, New York Knicks, New York Rangers, Sports
 - [Calvin Clarke: Died December 15, 1995](https://sports.theotgnetwork.com/2026/12/calvin-clarke-died-december-15-1995.html): O.T.G Sports, 2026-12-15. Labels: Calvin Clarke, Negro Leagues, Newark Eagles, Washington Black Senators
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Not My Fault Turns 3 — Reneé Rapp and Megan Thee Stallion's Mean Girls Single, Released December 15, 2023](https://www.pariseighty.blog/2026/12/not-my-fault-renee-rapp-megan-thee-stallion-december-15-2023.html): PARIS EIGHTY, 2026-12-15. Labels: Megan Thee Stallion, Not My Fault, Pop, Reneé Rapp
 - [Bucky Williams: Born December 15, 1906](https://sports.theotgnetwork.com/2026/12/bucky-williams-born-december-15-1906.html): O.T.G Sports, 2026-12-15. Labels: Baltimore, Bucky Williams, Homestead Grays, Negro Leagues, Pittsburgh Crawfords
 - [Pressure Turns 9 — Jeezy's Tenth Album, Released December 15, 2017](https://www.pariseighty.blog/2026/12/pressure-jeezy-december-15-2017.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Hip-Hop, Jeezy, Pressure
-- [Gravitas Turns 13 — Talib Kweli's Independent Album, Released December 15, 2013](https://www.pariseighty.blog/2026/12/gravitas-talib-kweli-december-15-2013.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Gravitas, Hip-Hop, Talib Kweli
-- [Starlito: Born December 15, 1984](https://music.theotgnetwork.com/2026/12/starlito-born-december-15-1984.html): O.T.G Music, 2026-12-15. Labels: Cash Money Records, Don Trip, Nashville, Southern Hip Hop, Starlito
-- [Cabin Fever 3 Turns 11 — Wiz Khalifa's Mixtape, Released December 15, 2015](https://www.pariseighty.blog/2026/12/cabin-fever-3-wiz-khalifa-december-15-2015.html): PARIS EIGHTY, 2026-12-15. Labels: Cabin Fever 3, Hip-Hop, Mixtapes, Wiz Khalifa
-- [Alana Haim: Born December 15, 1991](https://music.theotgnetwork.com/2026/12/alana-haim-born-december-15-1991.html): O.T.G Music, 2026-12-15. Labels: Alana Haim, Haim, Licorice Pizza, Los Angeles, Pop Rock
-- [5150: Home 4 tha Sick Turns 34 — Eazy-E's Debut EP, Released December 15, 1992](https://www.pariseighty.blog/2026/12/5150-home-4-tha-sick-eazy-e-december-15-1992.html): PARIS EIGHTY, 2026-12-15. Labels: 5150: Home 4 tha Sick, Eazy-E, EPs, Hip-Hop
-- [Papa Celestin: Died December 15, 1954](https://music.theotgnetwork.com/2026/12/papa-celestin-died-december-15-1954.html): O.T.G Music, 2026-12-15. Labels: Dixieland, New Orleans, New Orleans Jazz, Papa Celestin, Tuxedo Brass Band
 
 ## Optional
 
