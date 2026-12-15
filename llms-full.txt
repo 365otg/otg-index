@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T10:59:54Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T12:07:40Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -69,6 +69,11 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Women Lie, Men Lie Turns 17 — Yo Gotti and Lil Wayne's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/women-lie-men-lie-yo-gotti-lil-wayne-december-15-2009.html) | 2026-12-15 | Labels: Hip-Hop, Lil Wayne, Men Lie, Women Lie, Yo Gotti
+- [River Turns 9 — Eminem and Ed Sheeran's Single, Released December 15, 2017](https://www.pariseighty.blog/2026/12/river-eminem-ed-sheeran-december-15-2017.html) | 2026-12-15 | Labels: Ed Sheeran, Eminem, Hip-Hop, River
+- [Revival Turns 9 — Eminem's Ninth Album, Released December 15, 2017](https://www.pariseighty.blog/2026/12/revival-eminem-december-15-2017.html) | 2026-12-15 | Labels: albums, Eminem, Hip-Hop, Revival
+- [Elevator Turns 17 — Eminem's Promo Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/elevator-eminem-december-15-2009.html) | 2026-12-15 | Labels: Elevator, Eminem, Hip-Hop
+- [Hell Breaks Loose Turns 17 — Eminem and Dr. Dre's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/hell-breaks-loose-eminem-december-15-2009.html) | 2026-12-15 | Labels: Dr. Dre, Eminem, Hell Breaks Loose, Hip-Hop
 - [On to the Next One Turns 17 — Jay-Z and Swizz Beatz's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/on-to-the-next-one-jay-z-december-15-2009.html) | 2026-12-15 | Labels: Hip-Hop, Jay-Z, On to the Next One, Swizz Beatz
 - [Mothership Connection Turns 51 — Parliament's Funk Classic, Released December 15, 1975](https://www.pariseighty.blog/2026/12/mothership-connection-parliament-december-15-1975.html) | 2026-12-15 | Labels: albums, Funk, Mothership Connection, Parliament
 - [Here, My Dear Turns 48 — Marvin Gaye's Divorce Album, Released December 15, 1978](https://www.pariseighty.blog/2026/12/here-my-dear-marvin-gaye-december-15-1978.html) | 2026-12-15 | Labels: albums, Here, Marvin Gaye, My Dear, Soul
@@ -114,11 +119,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Ev'rybody Know Me Turns 21 — YoungBloodZ's Third Album, Released December 13, 2005](https://www.pariseighty.blog/2026/12/evrybody-know-me-youngbloodz-december-13-2005.html) | 2026-12-14 | Labels: albums, Ev'rybody Know Me, Hip-Hop, YoungBloodZ
 - [Wait Til You See My Smile Turns 16 — Alicia Keys's Final Single From The Element of Freedom, Released December 13, 2010](https://www.pariseighty.blog/2026/12/wait-til-you-see-my-smile-alicia-keys-december-13-2010.html) | 2026-12-13 | Labels: Alicia Keys, r&b, Singles, Wait Til You See My Smile
 - [Blue Lights in the Basement Turns 49 — Roberta Flack's Sixth Album, Released December 13, 1977](https://www.pariseighty.blog/2026/12/blue-lights-in-the-basement-roberta-flack-december-13-1977.html) | 2026-12-13 | Labels: albums, Blue Lights in the Basement, r&b, Roberta Flack
-- [Etta James Rocks the House Turns 63 — Her First Live Album, Released December 13, 1963](https://www.pariseighty.blog/2026/12/etta-james-rocks-the-house-december-13-1963.html) | 2026-12-13 | Labels: Etta James, Etta James Rocks the House, Live Albums, r&b
-- [Grown Woman Turns 3 — Beyoncé's Long-Waited Bonus Track Finally Hit Streaming December 13, 2023](https://www.pariseighty.blog/2026/12/grown-woman-beyonce-december-13-2023.html) | 2026-12-13 | Labels: Beyoncé, Grown Woman, r&b, Singles
-- [Check on It Turns 21 — Beyoncé's Five-Week No. 1, Released December 13, 2005](https://www.pariseighty.blog/2026/12/check-on-it-beyonce-december-13-2005.html) | 2026-12-13 | Labels: Beyoncé, Check on It, r&b, Singles
-- [Beyoncé Turns 13 — The Surprise Album That Changed the Music Business, Released December 13, 2013](https://www.pariseighty.blog/2026/12/beyonce-surprise-album-december-13-2013.html) | 2026-12-13 | Labels: albums, Beyoncé, r&b, Visual Album
-- [Baby Turns 22 — Fabolous and Mike Shorey's Second Single From Real Talk, Released December 13, 2004](https://www.pariseighty.blog/2026/12/baby-fabolous-december-13-2004.html) | 2026-12-13 | Labels: Baby, Fabolous, Hip-Hop, Singles
 
 ## Supply The Work (House blog)
 
@@ -137,7 +137,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 31.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
 - [Donna Brazile: Born December 15, 1959](https://history.theotgnetwork.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Democratic National Committee, Donna Brazile, New Orleans, Politics
 - [bell hooks: Died December 15, 2021](https://history.theotgnetwork.com/2026/12/bell-hooks-died-december-15-2021.html) | 2026-12-15 | Labels: Authors, bell hooks, Black History, Feminism, Kentucky
@@ -169,12 +169,12 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Joseph Rainey: Seated in the U.S. House December 12, 1870](https://history.theotgnetwork.com/2026/12/joseph-rainey-seated-in-us-house.html) | 2026-12-12 | Labels: Black History, History, South Carolina
 - [Garner v. Louisiana: Decided December 11, 1961](https://history.theotgnetwork.com/2026/12/garner-v-louisiana-decided-december-11.html) | 2026-12-11 | Labels: History
 - [Commonwealth of Nations: The Statute of Westminster, December 11, 1931](https://history.theotgnetwork.com/2026/12/commonwealth-of-nations-statute-of.html) | 2026-12-11 | Labels: History
-- [UNICEF: Founded December 11, 1946](https://history.theotgnetwork.com/2026/12/unicef-founded-december-11-1946.html) | 2026-12-11 | Labels: History
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 35.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 36.
 
+- [Madison Square Garden: Opened December 15, 1925](https://sports.theotgnetwork.com/2026/12/madison-square-garden-opened-december-15-1925.html) | 2026-12-15 | Labels: Madison Square Garden, Montreal Canadiens, New York Americans, NHL History, Tex Rickard
 - [Lewis Means: Born December 14, 1898](https://sports.theotgnetwork.com/2026/12/lewis-means-born-december-14-1898.html) | 2026-12-14 | Labels: Bacharach Giants, Birmingham Black Barons, Birthday, Lewis Means, Negro Leagues
 - [Roger Maris: Died December 14, 1985](https://sports.theotgnetwork.com/2026/12/roger-maris-died-december-14-1985.html) | 2026-12-14 | Labels: Baseball History, Home Run Record, New York Yankees, Roger Maris
 - [Gacho Torres: Died December 14, 1963](https://sports.theotgnetwork.com/2026/12/gacho-torres-died-december-14-1963.html) | 2026-12-14 | Labels: Baseball History, Gacho Torres, Negro Leagues, Newark Stars
@@ -235,6 +235,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [The Family Plan: Premiered December 15, 2023](https://movies.theotgnetwork.com/2026/12/the-family-plan-premiered-december-15-2023.html) | 2026-12-15 | Labels: Action Comedy, Apple TV+, Mark Wahlberg, Michelle Monaghan, The Family Plan
 - [Fences: Premiered December 15, 2016](https://movies.theotgnetwork.com/2026/12/fences-premiered-december-15-2016.html) | 2026-12-15 | Labels: August Wilson, Denzel Washington, Drama Films, Fences, Viola Davis
 - [Reginald Hudlin: Born December 15, 1961](https://movies.theotgnetwork.com/2026/12/reginald-hudlin-born-december-15-1961.html) | 2026-12-15 | Labels: Black Film, Boomerang, Directors, House Party, Reginald Hudlin
 - [Pride of the Bowery: Released December 15, 1940](https://movies.theotgnetwork.com/2026/12/pride-of-the-bowery-released-1940.html) | 2026-12-15 | Labels: East Side Kids, Leo Gorcey, Monogram Pictures, Pride of the Bowery
@@ -284,7 +285,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [We Bought a Zoo: Premiered December 12, 2011](https://movies.theotgnetwork.com/2026/12/we-bought-zoo-premiered-december-12-2011.html) | 2026-12-12 | Labels: Comedy, Drama, Film, Matt Damon
 - [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html) | 2026-12-12 | Labels: Comedy, Film, Gene Wilder, Richard Pryor
 - [The Golden Child: Released December 12, 1986](https://movies.theotgnetwork.com/2026/12/the-golden-child-released-december-12.html) | 2026-12-12 | Labels: Comedy, Eddie Murphy, Fantasy, Film
-- [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html) | 2026-12-12 | Labels: Film, Keanu Reeves, Science Fiction
 
 ## The Journeyman Guild (Lane blog)
 
@@ -330,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Robin Thicke, Sex Therapy: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/sex-therapy-the-session-released-december-15-2009.html) | 2026-12-15 | Labels: Jay-Z, R&B Albums, Robin Thicke, Sex Therapy The Session, Star Trak Entertainment
 - [Nothin' on You: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/nothin-on-you-bob-bruno-mars.html) | 2026-12-15 | Labels: B.o.B, Bruno Mars, Grand Hustle Records, Hip Hop Singles, Nothin' on You
 - [SZA, Broken Clocks: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/sza-broken-clocks-radio-single.html) | 2026-12-15 | Labels: Broken Clocks, Ctrl, r&b, SZA, Top Dawg Entertainment
 - [D'Angelo, Black Messiah: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/dangelo-black-messiah-released-december-15-2014.html) | 2026-12-15 | Labels: Album Anniversary, Black Messiah, D'Angelo, r&b
@@ -379,7 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Method Man, Meth Lab Season 2: The Lithium: Released December 14, 2018](https://music.theotgnetwork.com/2026/12/method-man-meth-lab-season-2-the-lithium-released-december-14-2018.html) | 2026-12-14 | Labels: Album Anniversary, HIP HOP, Meth Lab Season 2: The Lithium, Method Man, Wu-Tang Clan
 - [Lauryn Hill, Ex-Factor: Released December 14, 1998](https://music.theotgnetwork.com/2026/12/lauryn-hill-ex-factor-released-december-14-1998.html) | 2026-12-14 | Labels: Ex-Factor, Lauryn Hill, Neo soul, Single Anniversary, The Miseducation of Lauryn Hill
 - [50 Cent, I'll Still Kill: Released December 14, 2007](https://music.theotgnetwork.com/2026/12/50-cent-ill-still-kill-released-december-14-2007.html) | 2026-12-14 | Labels: 50 Cent, Akon, Shady Records, Single Anniversary
-- [LL Cool J, Paradise: Released December 14, 2002](https://music.theotgnetwork.com/2026/12/ll-cool-j-paradise-released-december-14-2002.html) | 2026-12-14 | Labels: Amerie, Def Jam, LL Cool J, Single Anniversary
 
 ## O.T.G Shoes (Lane blog)
 

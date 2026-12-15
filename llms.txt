@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T10:59:54Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T12:07:40Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Women Lie, Men Lie Turns 17 — Yo Gotti and Lil Wayne's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/women-lie-men-lie-yo-gotti-lil-wayne-december-15-2009.html): PARIS EIGHTY, 2026-12-15. Labels: Hip-Hop, Lil Wayne, Men Lie, Women Lie, Yo Gotti
+- [Robin Thicke, Sex Therapy: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/sex-therapy-the-session-released-december-15-2009.html): O.T.G Music, 2026-12-15. Labels: Jay-Z, R&B Albums, Robin Thicke, Sex Therapy The Session, Star Trak Entertainment
+- [River Turns 9 — Eminem and Ed Sheeran's Single, Released December 15, 2017](https://www.pariseighty.blog/2026/12/river-eminem-ed-sheeran-december-15-2017.html): PARIS EIGHTY, 2026-12-15. Labels: Ed Sheeran, Eminem, Hip-Hop, River
+- [Revival Turns 9 — Eminem's Ninth Album, Released December 15, 2017](https://www.pariseighty.blog/2026/12/revival-eminem-december-15-2017.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Eminem, Hip-Hop, Revival
+- [Elevator Turns 17 — Eminem's Promo Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/elevator-eminem-december-15-2009.html): PARIS EIGHTY, 2026-12-15. Labels: Elevator, Eminem, Hip-Hop
+- [Madison Square Garden: Opened December 15, 1925](https://sports.theotgnetwork.com/2026/12/madison-square-garden-opened-december-15-1925.html): O.T.G Sports, 2026-12-15. Labels: Madison Square Garden, Montreal Canadiens, New York Americans, NHL History, Tex Rickard
+- [Hell Breaks Loose Turns 17 — Eminem and Dr. Dre's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/hell-breaks-loose-eminem-december-15-2009.html): PARIS EIGHTY, 2026-12-15. Labels: Dr. Dre, Eminem, Hell Breaks Loose, Hip-Hop
+- [The Family Plan: Premiered December 15, 2023](https://movies.theotgnetwork.com/2026/12/the-family-plan-premiered-december-15-2023.html): O.T.G Movies, 2026-12-15. Labels: Action Comedy, Apple TV+, Mark Wahlberg, Michelle Monaghan, The Family Plan
 - [On to the Next One Turns 17 — Jay-Z and Swizz Beatz's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/on-to-the-next-one-jay-z-december-15-2009.html): PARIS EIGHTY, 2026-12-15. Labels: Hip-Hop, Jay-Z, On to the Next One, Swizz Beatz
 - [Fences: Premiered December 15, 2016](https://movies.theotgnetwork.com/2026/12/fences-premiered-december-15-2016.html): O.T.G Movies, 2026-12-15. Labels: August Wilson, Denzel Washington, Drama Films, Fences, Viola Davis
 - [Reginald Hudlin Turns 65 — The House Party Director, Born December 15, 1961](https://www.otgdailynews.com/2026/12/reginald-hudlin-born-december-15-1961.html): O.T.G Daily News, 2026-12-15. Labels: Black History, Film, Reginald Hudlin
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Wiz Khalifa, Cabin Fever 3: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/wiz-khalifa-cabin-fever-3-released-december-15-2015.html): O.T.G Music, 2026-12-15. Labels: HIP HOP, Mixtape Anniversary, Taylor Gang, Wiz Khalifa
 - [Glory Turns 37 — The 54th Massachusetts, Released December 15, 1989](https://www.otgdailynews.com/2026/12/glory-december-15-1989.html): O.T.G Daily News, 2026-12-15. Labels: Civil War, Denzel Washington, Films, Glory
 - [Eazy-E, 5150: Home 4 tha Sick: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/eazy-e-5150-home-4-tha-sick-released-december-15-1992.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Eazy-E, HIP HOP, Ruthless Records
-- [The Pursuit of Happyness Turns 20 — Will Smith's True Story, Released December 15, 2006](https://www.otgdailynews.com/2026/12/the-pursuit-of-happyness-december-15-2006.html): O.T.G Daily News, 2026-12-15. Labels: Films, The Pursuit of Happyness, True Stories, Will Smith
-- [Ludacris, Good Lovin: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/ludacris-good-lovin-released-december-15-2014.html): O.T.G Music, 2026-12-15. Labels: HIP HOP, Ludacris, Miguel, Single Anniversary
-- [Busta Rhymes, Extinction Level Event: The Final World Front: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/busta-rhymes-extinction-level-event-released-december-15-1998.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Busta Rhymes, Extinction Level Event, HIP HOP
-- [Wallace Rice Died December 15, 1939 — The Man Who Designed the Flag of Chicago](https://www.otgdailynews.com/2026/12/wallace-rice-died-december-15-1939.html): O.T.G Daily News, 2026-12-15. Labels: Chicago, Flag of Chicago, Wallace Rice, Writers
-- [Mothership Connection Turns 51 — Parliament's Funk Classic, Released December 15, 1975](https://www.pariseighty.blog/2026/12/mothership-connection-parliament-december-15-1975.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Funk, Mothership Connection, Parliament
-- [Eminem, River: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/river-released-december-15-2017.html): O.T.G Music, 2026-12-15. Labels: Ed Sheeran, Eminem, HIP HOP, Revival, River
-- [Here, My Dear Turns 48 — Marvin Gaye's Divorce Album, Released December 15, 1978](https://www.pariseighty.blog/2026/12/here-my-dear-marvin-gaye-december-15-1978.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Here, Marvin Gaye, My Dear, Soul
-- [Eminem, Revival: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/revival-released-december-15-2017.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Eminem, HIP HOP, Revival, Shady Records
 
 ## Optional
 
