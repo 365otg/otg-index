@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T22:07:50Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T23:03:12Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Snowglobe Turns 19 — Christina Milian's Christmas Classic, First Aired December 15, 2007](https://www.otgdailynews.com/2026/12/snowglobe-christina-milian-december-15-2007.html) | 2026-12-15 | Labels: Christina Milian, Christmas, Film, Snowglobe
+- [Walt Disney Died December 15, 1966 — The Man Behind Mickey, Remembered at 65](https://www.otgdailynews.com/2026/12/walt-disney-died-december-15-1966.html) | 2026-12-15 | Labels: Animation, Disneyland, Mickey Mouse, Walt Disney
+- [J. Paul Getty Was Born December 15, 1892 — The Oil Man Who Built an Empire](https://www.otgdailynews.com/2026/12/j-paul-getty-born-december-15-1892.html) | 2026-12-15 | Labels: Art, Business, Getty Oil, J. Paul Getty
 - [Don Johnson Turns 77 — Miami Vice's Sonny Crockett, Born December 15, 1949](https://www.otgdailynews.com/2026/12/don-johnson-born-december-15-1949.html) | 2026-12-15 | Labels: Don Johnson, Miami Vice, Nash Bridges, Television
 - [Adam Brody Turns 47 — Seth Cohen and Nobody Wants This, Born December 15, 1979](https://www.otgdailynews.com/2026/12/adam-brody-born-december-15-1979.html) | 2026-12-15 | Labels: Adam Brody, Nobody Wants This, Television, The O.C.
 - [Rescuers Race to Reach Dozens Trapped Underground After India Coal Mine Explosion](https://www.otgdailynews.com/2026/12/india-coal-mine-explosion-rescue.html) | 2026-12-15 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
@@ -61,14 +64,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Roger Maris Died December 14, 1985 — The 61-Home-Run Man Who Broke Ruth's Record](https://www.otgdailynews.com/2026/12/roger-maris-died-december-14-1985.html) | 2026-12-14 | Labels: Baseball, Roger Maris, Yankees
 - [Patty Duke Was Born December 14, 1946 — The Oscar Winner Who Played Helen Keller](https://www.otgdailynews.com/2026/12/patty-duke-born-december-14-1946.html) | 2026-12-14 | Labels: Actress, Patty Duke, Television
 - [KTUU-TV Went on the Air December 14, 1953 — Anchorage's Channel 2, Three Days Late](https://www.otgdailynews.com/2026/12/ktuu-tv-first-aired-december-14-1953.html) | 2026-12-14 | Labels: Anchorage, Culture, KTUU-TV
-- [The Pitchfork Review Launched December 14, 2013 — Pitchfork Goes Into Print](https://www.otgdailynews.com/2026/12/the-pitchfork-review-launched-december-14-2013.html) | 2026-12-14 | Labels: Culture, Music, The Pitchfork Review
-- [Heart of Atlanta Motel Case Decided December 14, 1964 — The Court Upholds the Civil Rights Act](https://www.otgdailynews.com/2026/12/heart-of-atlanta-motel-decided-december-14-1964.html) | 2026-12-14 | Labels: Black History, Heart of Atlanta Motel, Supreme Court
-- [Fiesta Rancho Opened December 14, 1994 — North Las Vegas' First Hotel-Casino](https://www.otgdailynews.com/2026/12/fiesta-rancho-opened-december-14-1994.html) | 2026-12-14 | Labels: Black History, Fiesta Rancho, Las Vegas
 
 ## Paris Eighty (House blog)
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [The Professional Turns 28 — DJ Clue's All-Star Debut, Released December 15, 1998](https://www.pariseighty.blog/2026/12/the-professional-dj-clue-december-15-1998.html) | 2026-12-15 | Labels: albums, DJ Clue, Hip-Hop, The Professional
 - [Starlito Turns 42 — Nashville's Grind Hard Rapper, Born December 15, 1984](https://www.pariseighty.blog/2026/12/starlito-born-december-15-1984.html) | 2026-12-15 | Labels: Hip-Hop, Nashville, Rappers, Starlito
 - [Alana Haim Turns 35 — The Youngest Haim Sister, Born December 15, 1991](https://www.pariseighty.blog/2026/12/alana-haim-born-december-15-1991.html) | 2026-12-15 | Labels: Alana Haim, Haim, Pop, Rock
 - [Papa Celestin Died December 15, 1954 — The Tuxedo King of New Orleans Jazz, Gone at 70](https://www.pariseighty.blog/2026/12/papa-celestin-died-december-15-1954.html) | 2026-12-15 | Labels: Jazz, New Orleans Jazz, Papa Celestin, Tuxedo Orchestra
@@ -118,7 +119,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Ex-Factor Turns 28 — Lauryn Hill's Breakup Classic, Released December 14, 1998](https://www.pariseighty.blog/2026/12/ex-factor-lauryn-hill-december-14-1998.html) | 2026-12-14 | Labels: Ex-Factor, Lauryn Hill, r&b, Singles
 - [I'll Still Kill Turns 19 — 50 Cent and Akon's Single, Released December 14, 2007](https://www.pariseighty.blog/2026/12/ill-still-kill-50-cent-akon-december-14-2007.html) | 2026-12-14 | Labels: 50 Cent, Akon, Hip-Hop, I'll Still Kill
 - [Paradise Turns 24 — LL Cool J and Amerie's Single, Released December 14, 2002](https://www.pariseighty.blog/2026/12/paradise-ll-cool-j-amerie-december-14-2002.html) | 2026-12-14 | Labels: Amerie, Hip-Hop, LL Cool J, Paradise
-- [All I Have Turns 24 — Jennifer Lopez and LL Cool J's No. 1, Released December 14, 2002](https://www.pariseighty.blog/2026/12/all-i-have-jennifer-lopez-ll-cool-j-december-14-2002.html) | 2026-12-14 | Labels: All I Have, Jennifer Lopez, LL Cool J, r&b
 
 ## Supply The Work (House blog)
 
