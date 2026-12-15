@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T07:08:07Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T07:58:42Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Busta Rhymes, Extinction Level Event: The Final World Front: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/busta-rhymes-extinction-level-event-released-december-15-1998.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Busta Rhymes, Extinction Level Event, HIP HOP
+- [Wallace Rice Died December 15, 1939 — The Man Who Designed the Flag of Chicago](https://www.otgdailynews.com/2026/12/wallace-rice-died-december-15-1939.html): O.T.G Daily News, 2026-12-15. Labels: Chicago, Flag of Chicago, Wallace Rice, Writers
+- [Mothership Connection Turns 51 — Parliament's Funk Classic, Released December 15, 1975](https://www.pariseighty.blog/2026/12/mothership-connection-parliament-december-15-1975.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Funk, Mothership Connection, Parliament
+- [Eminem, River: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/river-released-december-15-2017.html): O.T.G Music, 2026-12-15. Labels: Ed Sheeran, Eminem, HIP HOP, Revival, River
+- [Here, My Dear Turns 48 — Marvin Gaye's Divorce Album, Released December 15, 1978](https://www.pariseighty.blog/2026/12/here-my-dear-marvin-gaye-december-15-1978.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Here, Marvin Gaye, My Dear, Soul
 - [Eminem, Revival: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/revival-released-december-15-2017.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Eminem, HIP HOP, Revival, Shady Records
 - [The Pinkprint Turns 12 — Nicki Minaj's Third Album, Released December 15, 2014](https://www.pariseighty.blog/2026/12/the-pinkprint-nicki-minaj-december-15-2014.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Hip-Hop, Nicki Minaj, The Pinkprint
 - [Eminem, Elevator: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/elevator-released-december-15-2009.html): O.T.G Music, 2026-12-15. Labels: Elevator, Eminem, HIP HOP, Relapse, Shady Records
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Oblivion Turns 32 — Cowboys and Aliens in Sam Irvin's Space Western, Released December 14, 1994](https://www.otgdailynews.com/2026/12/oblivion-december-14-1994-sam-irvin.html): O.T.G Daily News, 2026-12-15. Labels: Film, George Takei, Julie Newmar, Oblivion
 - [George O. Gore II: Born December 15, 1982](https://culture.theotgnetwork.com/2026/12/george-o-gore-ii-born-december-15-1982.html): O.T.G Culture, 2026-12-15. Labels: Actor Birthday, George O. Gore II, My Wife and Kids, New York Undercover
 - [I Am Legend Turns 19 — Will Smith Alone in New York, Released December 14, 2007](https://www.otgdailynews.com/2026/12/i-am-legend-december-14-2007-will-smith.html): O.T.G Daily News, 2026-12-15. Labels: Film, Francis Lawrence, I Am Legend, Will Smith
-- [Wallace Rice: Died December 15, 1939](https://history.theotgnetwork.com/2026/12/wallace-rice-died-december-15-1939.html): O.T.G History, 2026-12-15. Labels: Chicago History, Flag of Chicago, Vexillology, Wallace Rice
-- [A Hero Ain't Nothin' but a Sandwich Opened December 14, 1977 — Cicely Tyson and Paul Winfield in Alice Childress' Story](https://www.otgdailynews.com/2026/12/a-hero-aint-nothin-but-a-sandwich-december-14-1977-cicely-tyson.html): O.T.G Daily News, 2026-12-15. Labels: A Hero Ain't Nothin' but a Sandwich, Cicely Tyson, Film, Paul Winfield
-- [Philadelphia Premiered December 14, 1993 — Tom Hanks and Denzel Washington Took on AIDS and the Law](https://www.otgdailynews.com/2026/12/philadelphia-premiered-december-14-1993-tom-hanks.html): O.T.G Daily News, 2026-12-15. Labels: Denzel Washington, Film, Philadelphia, Tom Hanks
-- [Marvin Gaye, Here, My Dear: Released December 15, 1978](https://music.theotgnetwork.com/2026/12/marvin-gaye-here-my-dear-released-december-15-1978.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Here, Marvin Gaye, Motown, My Dear
-- [Star Premiered December 14, 2016 — Lee Daniels' Girl-Group Drama on Fox](https://www.otgdailynews.com/2026/12/star-premiered-december-14-2016-fox-lee-daniels.html): O.T.G Daily News, 2026-12-15. Labels: Lee Daniels, Queen Latifah, Star, Television
 
 ## Optional
 
