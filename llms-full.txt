@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T05:00:08Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T05:41:58Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Maggie Lena Walker Died December 15, 1934 — The First Black Woman to Charter a Bank](https://www.otgdailynews.com/2026/12/maggie-lena-walker-died-december-15-1934.html) | 2026-12-15 | Labels: Black History, Maggie Lena Walker, Richmond, St. Luke Penny Savings Bank
 - [The Green-Eyed Blonde Turns 69 — Susan Oliver's First Film, Released December 14, 1957](https://www.otgdailynews.com/2026/12/the-green-eyed-blonde-december-14-1957-susan-oliver.html) | 2026-12-15 | Labels: Dalton Trumbo, Film, Susan Oliver, The Green-Eyed Blonde
 - [Passengers Premiered December 14, 2016 — Jennifer Lawrence and Chris Pratt Adrift in Space](https://www.otgdailynews.com/2026/12/passengers-premiered-december-14-2016-jennifer-lawrence.html) | 2026-12-15 | Labels: Chris Pratt, Film, Jennifer Lawrence, Passengers
 - [The Cotton Club Turns 42 — Coppola's Harlem Jazz Epic, Released December 14, 1984](https://www.otgdailynews.com/2026/12/the-cotton-club-december-14-1984-francis-ford-coppola.html) | 2026-12-15 | Labels: Film, Gregory Hines, Richard Gere, The Cotton Club
@@ -63,7 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Nancy Wilson Died December 13, 2018 — The Song Stylist Who Sang Jazz, Pop and Soul for Five Decades](https://www.otgdailynews.com/2026/12/nancy-wilson-died-december-13-2018-jazz-singer.html) | 2026-12-14 | Labels: Black History, Jazz, Nancy Wilson, Soul
 - [Rahmi M. Koç Museum Turns 32 — Istanbul's Museum of Transport and Industry, Opened December 13, 1994](https://www.otgdailynews.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html) | 2026-12-13 | Labels: Black History, Istanbul, Museums, Rahmi M. Koç Museum
 - [Bright Premiered December 13, 2017 — Will Smith and Joel Edgerton's Orc Cop Fantasy](https://www.otgdailynews.com/2026/12/bright-premiered-december-13-2017-will-smith.html) | 2026-12-13 | Labels: Bright, Film, Joel Edgerton, Will Smith
-- [Collateral Beauty Premiered December 13, 2016 — Will Smith's Drama of Loss, Love, Time and Death](https://www.otgdailynews.com/2026/12/collateral-beauty-premiered-december-13-2016-will-smith.html) | 2026-12-13 | Labels: Collateral Beauty, drama, Film, Will Smith
 
 ## Paris Eighty (House blog)
 
@@ -136,8 +136,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
+- [bell hooks: Died December 15, 2021](https://history.theotgnetwork.com/2026/12/bell-hooks-died-december-15-2021.html) | 2026-12-15 | Labels: Authors, bell hooks, Black History, Feminism, Kentucky
 - [CARIFTA Agreement Signed December 15, 1965](https://history.theotgnetwork.com/2026/12/carifta-agreement-signed-december-15-1965.html) | 2026-12-15 | Labels: Antigua, Caribbean Free Trade Association, Caribbean History, CARIFTA
 - [Wallace Rice: Died December 15, 1939](https://history.theotgnetwork.com/2026/12/wallace-rice-died-december-15-1939.html) | 2026-12-15 | Labels: Chicago History, Flag of Chicago, Vexillology, Wallace Rice
 - [Maggie Lena Walker: Died December 15, 1934](https://history.theotgnetwork.com/2026/12/maggie-lena-walker-died-december-15-1934.html) | 2026-12-15 | Labels: Banking, Independent Order of St. Luke, Maggie Lena Walker, Richmond, St. Luke Penny Savings Bank
@@ -298,7 +299,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 13.
 
 - [George O. Gore II: Born December 15, 1982](https://culture.theotgnetwork.com/2026/12/george-o-gore-ii-born-december-15-1982.html) | 2026-12-15 | Labels: Actor Birthday, George O. Gore II, My Wife and Kids, New York Undercover
 - [Vanessa Hudgens: Born December 14, 1988](https://culture.theotgnetwork.com/2026/12/vanessa-hudgens-born-december-14-1988.html) | 2026-12-14 | Labels: Actress, Birthday, High School Musical, Vanessa Hudgens
@@ -313,7 +314,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Bob Barker: Born December 12, 1923](https://culture.theotgnetwork.com/2026/12/bob-barker-born-december-12-1923.html) | 2026-12-13 | Labels: Birthday, Culture, History, Media History
 - [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html) | 2026-12-12 | Labels: Culture, History, Media History, Newspapers
 - [Hailee Steinfeld: Born December 11, 1996](https://culture.theotgnetwork.com/2026/12/hailee-steinfeld-born-december-11-1996.html) | 2026-12-11 | Labels: Birthday, Culture, History
-- [Roy Wood Jr.: Born December 11, 1978](https://culture.theotgnetwork.com/2026/12/roy-wood-jr-born-december-11-1978.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
 
 ## O.T.G Games (Lane blog)
 
@@ -330,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Fats Waller: Died December 15, 1943](https://music.theotgnetwork.com/2026/12/fats-waller-died-december-15-1943.html) | 2026-12-15 | Labels: Fats Waller, Harlem, Jazz, Music History, Stride Piano
 - [Marvin Gaye, Here, My Dear: Released December 15, 1978](https://music.theotgnetwork.com/2026/12/marvin-gaye-here-my-dear-released-december-15-1978.html) | 2026-12-15 | Labels: Album Anniversary, Here, Marvin Gaye, Motown, My Dear
 - [Nicki Minaj, The Pinkprint: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/nicki-minaj-the-pinkprint-released-december-15-2014.html) | 2026-12-15 | Labels: Album Anniversary, HIP HOP, Nicki Minaj, The Pinkprint
 - [Rufus Thomas: Died December 15, 2001](https://music.theotgnetwork.com/2026/12/rufus-thomas-died-december-15-2001.html) | 2026-12-15 | Labels: Memphis, Rufus Thomas, Soul Music, Stax Records
@@ -379,7 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Free Nationals, Free Nationals: Released December 13, 2019](https://music.theotgnetwork.com/2026/12/free-nationals-released-december-13-2019.html) | 2026-12-13 | Labels: Album Anniversary, Anderson .Paak, Free Nationals, r&b
 - [Best of Decade I: 1995–2005: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/best-of-decade-i-1995-2005-released-december-13-2005.html) | 2026-12-13 | Labels: Album Anniversary, Hip-Hop, Mos Def, Rawkus Records
 - [YoungBloodZ, Ev'rybody Know Me: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/youngbloodz-evrybody-know-me-released-december-13-2005.html) | 2026-12-13 | Labels: Album Anniversary, Atlanta, Hip-Hop, YoungBloodZ
-- [Nancy Wilson: Died December 13, 2018](https://music.theotgnetwork.com/2026/12/nancy-wilson-died-december-13-2018.html) | 2026-12-13 | Labels: Cannonball Adderley, Capitol Records, Jazz, Nancy Wilson
 
 ## O.T.G Shoes (Lane blog)
 

@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T05:00:08Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T05:41:58Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Maggie Lena Walker Died December 15, 1934 — The First Black Woman to Charter a Bank](https://www.otgdailynews.com/2026/12/maggie-lena-walker-died-december-15-1934.html): O.T.G Daily News, 2026-12-15. Labels: Black History, Maggie Lena Walker, Richmond, St. Luke Penny Savings Bank
+- [Fats Waller: Died December 15, 1943](https://music.theotgnetwork.com/2026/12/fats-waller-died-december-15-1943.html): O.T.G Music, 2026-12-15. Labels: Fats Waller, Harlem, Jazz, Music History, Stride Piano
+- [bell hooks: Died December 15, 2021](https://history.theotgnetwork.com/2026/12/bell-hooks-died-december-15-2021.html): O.T.G History, 2026-12-15. Labels: Authors, bell hooks, Black History, Feminism, Kentucky
 - [Cosmopolitan of Las Vegas: Opened December 15, 2010](https://travel.theotgnetwork.com/2026/12/cosmopolitan-las-vegas-opened-december-15-2010.html): O.T.G Travel, 2026-12-15. Labels: Cosmopolitan of Las Vegas, Las Vegas Hotels, Las Vegas Strip, Resort Opening
 - [Sands Hotel and Casino: Opened December 15, 1952](https://travel.theotgnetwork.com/2026/12/sands-hotel-casino-opened-december-15-1952.html): O.T.G Travel, 2026-12-15. Labels: Las Vegas History, Las Vegas Strip, Rat Pack, Sands Hotel and Casino
 - [CARIFTA Agreement Signed December 15, 1965](https://history.theotgnetwork.com/2026/12/carifta-agreement-signed-december-15-1965.html): O.T.G History, 2026-12-15. Labels: Antigua, Caribbean Free Trade Association, Caribbean History, CARIFTA
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Dr. Dre, The Chronic: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/dr-dre-the-chronic-released-december-15-1992.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Death Row Records, Dr. Dre, G-Funk, The Chronic
 - [The Trackers Aired December 14, 1971 — Sammy Davis Jr. as a Black Marshal in the Old West](https://www.otgdailynews.com/2026/12/the-trackers-aired-december-14-1971-sammy-davis-jr.html): O.T.G Daily News, 2026-12-15. Labels: Ernest Borgnine, Film, Sammy Davis Jr., The Trackers
 - [Venera 7: Landed on Venus December 15, 1970](https://space.theotgnetwork.com/2026/12/venera-7-landed-on-venus-december-15-1970.html): O.T.G Space, 2026-12-15. Labels: Soviet Space Program, Space Exploration, Venera 7, Venus
-- [Diamonds Are Forever Opened December 14, 1971 — Sean Connery's Return as James Bond](https://www.otgdailynews.com/2026/12/diamonds-are-forever-opened-december-14-1971-sean-connery.html): O.T.G Daily News, 2026-12-15. Labels: Diamonds Are Forever, Film, James Bond, Sean Connery
-- [Maggie Lena Walker: Died December 15, 1934](https://history.theotgnetwork.com/2026/12/maggie-lena-walker-died-december-15-1934.html): O.T.G History, 2026-12-15. Labels: Banking, Independent Order of St. Luke, Maggie Lena Walker, Richmond, St. Luke Penny Savings Bank
-- [The Cherokee Kid Premiered December 14, 1996 — Sinbad's HBO Western](https://www.otgdailynews.com/2026/12/the-cherokee-kid-premiered-december-14-1996-sinbad.html): O.T.G Daily News, 2026-12-15. Labels: Film, Gregory Hines, Sinbad, The Cherokee Kid
 
 ## Optional
 
