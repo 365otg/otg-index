@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T06:06:40Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T07:08:07Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Eminem, Revival: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/revival-released-december-15-2017.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Eminem, HIP HOP, Revival, Shady Records
+- [The Pinkprint Turns 12 — Nicki Minaj's Third Album, Released December 15, 2014](https://www.pariseighty.blog/2026/12/the-pinkprint-nicki-minaj-december-15-2014.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Hip-Hop, Nicki Minaj, The Pinkprint
+- [Eminem, Elevator: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/elevator-released-december-15-2009.html): O.T.G Music, 2026-12-15. Labels: Elevator, Eminem, HIP HOP, Relapse, Shady Records
+- [The Chronic Turns 34 — Dr. Dre's Debut, Released December 15, 1992](https://www.pariseighty.blog/2026/12/the-chronic-dr-dre-december-15-1992.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Dr. Dre, Hip-Hop, The Chronic
+- [Eminem, Hell Breaks Loose: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/hell-breaks-loose-released-december-15-2009.html): O.T.G Music, 2026-12-15. Labels: Dr. Dre, Eminem, Hell Breaks Loose, HIP HOP, Relapse
+- [Jay-Z, On to the Next One: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/on-to-the-next-one-released-december-15-2009.html): O.T.G Music, 2026-12-15. Labels: HIP HOP, Jay-Z, On to the Next One, Swizz Beatz, The Blueprint 3
 - [Reginald Hudlin: Born December 15, 1961](https://movies.theotgnetwork.com/2026/12/reginald-hudlin-born-december-15-1961.html): O.T.G Movies, 2026-12-15. Labels: Black Film, Boomerang, Directors, House Party, Reginald Hudlin
 - [Venera 7 Landed on Venus December 15, 1970 — The First Soft Landing on Another Planet](https://www.supplythework.xyz/2026/12/venera-7-landed-venus-december-15-1970.html): Supply The Work, 2026-12-15. Labels: Soviet Union, Space, Venera 7, Venus
 - [Donna Brazile: Born December 15, 1959](https://history.theotgnetwork.com/2026/12/donna-brazile-born-december-15-1959.html): O.T.G History, 2026-12-15. Labels: Black History, Democratic National Committee, Donna Brazile, New Orleans, Politics
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Philadelphia Premiered December 14, 1993 — Tom Hanks and Denzel Washington Took on AIDS and the Law](https://www.otgdailynews.com/2026/12/philadelphia-premiered-december-14-1993-tom-hanks.html): O.T.G Daily News, 2026-12-15. Labels: Denzel Washington, Film, Philadelphia, Tom Hanks
 - [Marvin Gaye, Here, My Dear: Released December 15, 1978](https://music.theotgnetwork.com/2026/12/marvin-gaye-here-my-dear-released-december-15-1978.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Here, Marvin Gaye, Motown, My Dear
 - [Star Premiered December 14, 2016 — Lee Daniels' Girl-Group Drama on Fox](https://www.otgdailynews.com/2026/12/star-premiered-december-14-2016-fox-lee-daniels.html): O.T.G Daily News, 2026-12-15. Labels: Lee Daniels, Queen Latifah, Star, Television
-- [Nicki Minaj, The Pinkprint: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/nicki-minaj-the-pinkprint-released-december-15-2014.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, HIP HOP, Nicki Minaj, The Pinkprint
-- [Little Men Turns 92 — Louisa May Alcott's Plumfield School, Released December 14, 1934](https://www.otgdailynews.com/2026/12/little-men-december-14-1934-louisa-may-alcott.html): O.T.G Daily News, 2026-12-15. Labels: Film, Little Men, Louisa May Alcott, Ralph Morgan
-- [Rufus Thomas: Died December 15, 2001](https://music.theotgnetwork.com/2026/12/rufus-thomas-died-december-15-2001.html): O.T.G Music, 2026-12-15. Labels: Memphis, Rufus Thomas, Soul Music, Stax Records
-- [I'm Gonna Git You Sucka Turns 38 — Keenen Ivory Wayans' Blaxploitation Parody, Released December 14, 1988](https://www.otgdailynews.com/2026/12/im-gonna-git-you-sucka-december-14-1988-keenen-ivory-wayans.html): O.T.G Daily News, 2026-12-15. Labels: Film, I'm Gonna Git You Sucka, Jim Brown, Keenen Ivory Wayans
-- [Parliament, Mothership Connection: Released December 15, 1975](https://music.theotgnetwork.com/2026/12/parliament-mothership-connection-released-december-15-1975.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Funk, George Clinton, Mothership Connection, Parliament
-- [The Gay Bride Turns 92 — Carole Lombard's Gold-Digging Comedy, Released December 14, 1934](https://www.otgdailynews.com/2026/12/the-gay-bride-december-14-1934-carole-lombard.html): O.T.G Daily News, 2026-12-15. Labels: Carole Lombard, Chester Morris, Film, The Gay Bride
 
 ## Optional
 
