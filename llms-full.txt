@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T19:01:54Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T20:08:08Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Rammellzee Was Born December 15, 1960 — The Gothic Futurist of Far Rockaway](https://www.otgdailynews.com/2026/12/rammellzee-born-december-15-1960.html) | 2026-12-15 | Labels: Gothic Futurism, Graffiti, Hip-Hop, Rammellzee
 - [Bob Romby Was Born December 15, 1918 — The Elite Giants' Strikeout King](https://www.otgdailynews.com/2026/12/bob-romby-born-december-15-1918.html) | 2026-12-15 | Labels: Baltimore Elite Giants, Baseball, Bob Romby, Negro Leagues
 - [Two Planes Collide on the Ground at JFK Airport](https://www.otgdailynews.com/2026/12/two-planes-collide-jfk-airport.html) | 2026-12-15 | Labels: Breaking News, JFK Airport, New York, O.T.G Daily News, U.S. News
 - [Madison Square Garden Turns 101 — The Third Garden Opened December 15, 1925](https://www.otgdailynews.com/2026/12/madison-square-garden-opened-december-15-1925.html) | 2026-12-15 | Labels: Madison Square Garden, New York Knicks, New York Rangers, Sports
@@ -63,7 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [John Mercer Langston Was Born December 14, 1829 — Educator, Congressman, Howard's First Law Dean](https://www.otgdailynews.com/2026/12/john-mercer-langston-born-december-14-1829.html) | 2026-12-14 | Labels: Black History, Congress, John Mercer Langston
 - [Ernie Davis Was Born December 14, 1939 — The First Black Heisman Winner](https://www.otgdailynews.com/2026/12/ernie-davis-born-december-14-1939.html) | 2026-12-14 | Labels: Ernie Davis, Football, Heisman Trophy, Syracuse
 - [Lillian Randolph Was Born December 14, 1898 — Birdie, Madame Queen and Annie](https://www.otgdailynews.com/2026/12/lillian-randolph-born-december-14-1898.html) | 2026-12-14 | Labels: Amos 'n' Andy, Lillian Randolph, The Great Gildersleeve
-- [Linda Hopkins Was Born December 14, 1924 — The Tony-Winning Blues Singer](https://www.otgdailynews.com/2026/12/linda-hopkins-born-december-14-1924.html) | 2026-12-14 | Labels: Blues, Broadway, Gospel, Linda Hopkins
 
 ## Paris Eighty (House blog)
 
@@ -237,6 +237,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 46.
 
+- [Snowglobe: First Aired December 15, 2007](https://movies.theotgnetwork.com/2026/12/snowglobe-first-aired-december-15-2007.html) | 2026-12-15 | Labels: ABC Family, Christina Milian, Christmas Film, Snowglobe, Television Film
 - [Heat: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/heat-released-december-15-1995.html) | 2026-12-15 | Labels: Al Pacino, Crime Film, Heat, Michael Mann, Robert De Niro
 - [Gone with the Wind: Premiered December 15, 1939](https://movies.theotgnetwork.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html) | 2026-12-15 | Labels: Atlanta, Clark Gable, Gone with the Wind, Victor Fleming, Vivien Leigh
 - [The Family Plan: Premiered December 15, 2023](https://movies.theotgnetwork.com/2026/12/the-family-plan-premiered-december-15-2023.html) | 2026-12-15 | Labels: Action Comedy, Apple TV+, Mark Wahlberg, Michelle Monaghan, The Family Plan
@@ -282,7 +283,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Christmas Cupid: Premiered December 12, 2010](https://movies.theotgnetwork.com/2026/12/christmas-cupid-premiered-december-12.html) | 2026-12-13 | Labels: Christina Milian, Christmas Movies, Comedy, Film
 - [Jennifer Connelly: Born December 12, 1970](https://movies.theotgnetwork.com/2026/12/jennifer-connelly-born-december-12-1970.html) | 2026-12-13 | Labels: Actress, Biography, Comedy, Film
 - [Infernal Affairs: Released December 12, 2002](https://movies.theotgnetwork.com/2026/12/infernal-affairs-released-december-12.html) | 2026-12-13 | Labels: Comedy, Crime, Film, Hong Kong
-- [Prêt-à-Porter: Premiered December 12, 1994](https://movies.theotgnetwork.com/2026/12/pret-porter-premiered-december-12-1994.html) | 2026-12-12 | Labels: Comedy, Fashion, Film, Robert Altman
 
 ## The Journeyman Guild (Lane blog)
 
@@ -330,6 +330,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Billy Preston, Early Hits of 1965: Released December 15, 1965](https://music.theotgnetwork.com/2026/12/early-hits-of-1965-released-december-15-1965.html) | 2026-12-15 | Labels: Billy Preston, Early Hits of 1965, Soul, Vee-Jay Records
+- [YG, Blame It On the Streets: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/blame-it-on-the-streets-released-december-15-2014.html) | 2026-12-15 | Labels: Blame It On the Streets, Compton, Def Jam, HIP HOP, YG
+- [Desiigner, Panda: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/panda-released-december-15-2015.html) | 2026-12-15 | Labels: Desiigner, GOOD Music, HIP HOP, Panda, Single Anniversary
 - [DJ Clue, The Professional: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/the-professional-released-december-15-1998.html) | 2026-12-15 | Labels: Album Anniversary, Def Jam, DJ Clue, HIP HOP, The Professional
 - [Starlito: Born December 15, 1984](https://music.theotgnetwork.com/2026/12/starlito-born-december-15-1984.html) | 2026-12-15 | Labels: Cash Money Records, Don Trip, Nashville, Southern Hip Hop, Starlito
 - [Alana Haim: Born December 15, 1991](https://music.theotgnetwork.com/2026/12/alana-haim-born-december-15-1991.html) | 2026-12-15 | Labels: Alana Haim, Haim, Licorice Pizza, Los Angeles, Pop Rock
@@ -377,9 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Isaac Hayes, Chocolate Salty Balls: Released December 14, 1998](https://music.theotgnetwork.com/2026/12/isaac-hayes-chocolate-salty-balls-released-december-14-1998.html) | 2026-12-14 | Labels: Chef Aid, Chocolate Salty Balls, Isaac Hayes, Novelty Single, South Park
 - [King T: Born December 14, 1968](https://music.theotgnetwork.com/2026/12/king-t-born-december-14-1968.html) | 2026-12-14 | Labels: Birthday, Compton, King T, West Coast Hip-Hop
 - [Mariah Carey, Auld Lang Syne (The New Year's Anthem): Released December 14, 2010](https://music.theotgnetwork.com/2026/12/mariah-carey-auld-lang-syne-released-december-14-2010.html) | 2026-12-14 | Labels: Auld Lang Syne (The New Year's Anthem), Christmas Music, Mariah Carey, Merry Christmas II You
-- [Nirvana, Incesticide: Released December 14, 1992](https://music.theotgnetwork.com/2026/12/incesticide-released-december-14-1992.html) | 2026-12-14 | Labels: Album Anniversary, Incesticide, Nirvana, Rock
-- [Juvenile, Tha G-Code: Released December 14, 1999](https://music.theotgnetwork.com/2026/12/tha-g-code-released-december-14-1999.html) | 2026-12-14 | Labels: Album Anniversary, Cash Money Records, Juvenile, Tha G-Code
-- [Juelz Santana, Back to the Crib: Released December 14, 2009](https://music.theotgnetwork.com/2026/12/juelz-santana-back-to-the-crib-released-december-14-2009.html) | 2026-12-14 | Labels: Back to the Crib, Chris Brown, HIP HOP, Juelz Santana, Single Anniversary
 
 ## O.T.G Shoes (Lane blog)
 
