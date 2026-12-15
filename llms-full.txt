@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T20:08:08Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T21:02:19Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -122,8 +122,9 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 5.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 6.
 
+- [Boeing 787 Dreamliner First Flew December 15, 2009 — Three Hours That Changed Air Travel](https://www.supplythework.xyz/2026/12/boeing-787-dreamliner-first-flight-december-15-2009.html) | 2026-12-15 | Labels: Aviation, Boeing, Boeing 787 Dreamliner, First Flight
 - [Venera 7 Landed on Venus December 15, 1970 — The First Soft Landing on Another Planet](https://www.supplythework.xyz/2026/12/venera-7-landed-venus-december-15-1970.html) | 2026-12-15 | Labels: Soviet Union, Space, Venera 7, Venus
 - [Mil Mi-26 Halo First Flew December 14, 1977 — The Biggest Helicopter in Serial Production](https://www.supplythework.xyz/2026/12/mil-mi-26-halo-first-flight-december-14-1977.html) | 2026-12-14 | Labels: Aviation, Halo, Helicopters, Mil Mi-26
 - [The Total Solar Eclipse of December 14, 2020 — Two Minutes of Night Over Patagonia](https://www.supplythework.xyz/2026/12/solar-eclipse-december-14-2020-total-eclipse.html) | 2026-12-14 | Labels: Astronomy, Solar Eclipse, Space
@@ -168,7 +169,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 41.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 40.
 
 - [Calvin Clarke: Died December 15, 1995](https://sports.theotgnetwork.com/2026/12/calvin-clarke-died-december-15-1995.html) | 2026-12-15 | Labels: Calvin Clarke, Negro Leagues, Newark Eagles, Washington Black Senators
 - [Leroy Cromartie: Born December 15, 1922](https://sports.theotgnetwork.com/2026/12/leroy-cromartie-born-december-15-1922.html) | 2026-12-15 | Labels: Indianapolis Clowns, Leroy Cromartie, Miami, Negro Leagues
@@ -210,7 +211,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Nip Winters: Died December 12, 1971](https://sports.theotgnetwork.com/2026/12/nip-winters-died-december-12-1971.html) | 2026-12-13 | Labels: Baseball, Negro Leagues, Nip Winters, Sports History
 - [Joe Gomes: Born December 12, 1908](https://sports.theotgnetwork.com/2026/12/joe-gomes-born-december-12-1908.html) | 2026-12-12 | Labels: Baseball, Joe Gomes, Negro Leagues, Sports History
 - [Henry Armstrong: Born December 12, 1912](https://sports.theotgnetwork.com/2026/12/henry-armstrong-born-december-12-1912.html) | 2026-12-12 | Labels: Boxing, Henry Armstrong, Sports History
-- [Joe Louis Arena: Opened December 12, 1979](https://sports.theotgnetwork.com/2026/12/joe-louis-arena-opened-december-12-1979.html) | 2026-12-12 | Labels: Detroit Red Wings, Joe Louis Arena, NHL, Sports History
 
 ## O.T.G Travel (Lane blog)
 
@@ -330,6 +330,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Grover Washington Jr., A Secret Place: Released December 15, 1976](https://music.theotgnetwork.com/2026/12/a-secret-place-released-december-15-1976.html) | 2026-12-15 | Labels: A Secret Place, Grover Washington Jr., Jazz, Kudu Records
+- [Joe Budden, Mood Muzik 3: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/mood-muzik-3-released-december-15-2007.html) | 2026-12-15 | Labels: HIP HOP, Joe Budden, Mixtape, Mood Muzik 3
+- [4Batz, Act II: Date @ 8: Released December 15, 2023](https://music.theotgnetwork.com/2026/12/act-ii-date-at-8-released-december-15-2023.html) | 2026-12-15 | Labels: 4Batz, Act II: Date @ 8, Dallas, r&b
+- [Obie Trice, Special Reserve: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/special-reserve-released-december-15-2009.html) | 2026-12-15 | Labels: Detroit, HIP HOP, MoSS, Obie Trice, Special Reserve
 - [Billy Preston, Early Hits of 1965: Released December 15, 1965](https://music.theotgnetwork.com/2026/12/early-hits-of-1965-released-december-15-1965.html) | 2026-12-15 | Labels: Billy Preston, Early Hits of 1965, Soul, Vee-Jay Records
 - [YG, Blame It On the Streets: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/blame-it-on-the-streets-released-december-15-2014.html) | 2026-12-15 | Labels: Blame It On the Streets, Compton, Def Jam, HIP HOP, YG
 - [Desiigner, Panda: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/panda-released-december-15-2015.html) | 2026-12-15 | Labels: Desiigner, GOOD Music, HIP HOP, Panda, Single Anniversary
@@ -376,10 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Offset: Born December 14, 1991](https://music.theotgnetwork.com/2026/12/offset-born-december-14-1991.html) | 2026-12-14 | Labels: Birthday, HIP HOP, Lawrenceville, Migos, Offset
 - [R. Kelly, Love Letter: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/r-kelly-love-letter-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Jive Records, Love Letter, r&b, R. Kelly
 - [Sluggy Ranks: Born December 14, 1966](https://music.theotgnetwork.com/2026/12/sluggy-ranks-born-december-14-1966.html) | 2026-12-14 | Labels: Birthday, Dancehall, Kingston, Reggae, Sluggy Ranks
-- [Charlie Rich: Born December 14, 1932](https://music.theotgnetwork.com/2026/12/charlie-rich-born-december-14-1932.html) | 2026-12-14 | Labels: Birthday, Charlie Rich, Country, Sun Records
-- [Isaac Hayes, Chocolate Salty Balls: Released December 14, 1998](https://music.theotgnetwork.com/2026/12/isaac-hayes-chocolate-salty-balls-released-december-14-1998.html) | 2026-12-14 | Labels: Chef Aid, Chocolate Salty Balls, Isaac Hayes, Novelty Single, South Park
-- [King T: Born December 14, 1968](https://music.theotgnetwork.com/2026/12/king-t-born-december-14-1968.html) | 2026-12-14 | Labels: Birthday, Compton, King T, West Coast Hip-Hop
-- [Mariah Carey, Auld Lang Syne (The New Year's Anthem): Released December 14, 2010](https://music.theotgnetwork.com/2026/12/mariah-carey-auld-lang-syne-released-december-14-2010.html) | 2026-12-14 | Labels: Auld Lang Syne (The New Year's Anthem), Christmas Music, Mariah Carey, Merry Christmas II You
 
 ## O.T.G Shoes (Lane blog)
 

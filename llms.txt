@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T20:08:08Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T21:02:19Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Grover Washington Jr., A Secret Place: Released December 15, 1976](https://music.theotgnetwork.com/2026/12/a-secret-place-released-december-15-1976.html): O.T.G Music, 2026-12-15. Labels: A Secret Place, Grover Washington Jr., Jazz, Kudu Records
+- [Boeing 787 Dreamliner First Flew December 15, 2009 — Three Hours That Changed Air Travel](https://www.supplythework.xyz/2026/12/boeing-787-dreamliner-first-flight-december-15-2009.html): Supply The Work, 2026-12-15. Labels: Aviation, Boeing, Boeing 787 Dreamliner, First Flight
+- [Joe Budden, Mood Muzik 3: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/mood-muzik-3-released-december-15-2007.html): O.T.G Music, 2026-12-15. Labels: HIP HOP, Joe Budden, Mixtape, Mood Muzik 3
+- [4Batz, Act II: Date @ 8: Released December 15, 2023](https://music.theotgnetwork.com/2026/12/act-ii-date-at-8-released-december-15-2023.html): O.T.G Music, 2026-12-15. Labels: 4Batz, Act II: Date @ 8, Dallas, r&b
+- [Obie Trice, Special Reserve: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/special-reserve-released-december-15-2009.html): O.T.G Music, 2026-12-15. Labels: Detroit, HIP HOP, MoSS, Obie Trice, Special Reserve
 - [Billy Preston, Early Hits of 1965: Released December 15, 1965](https://music.theotgnetwork.com/2026/12/early-hits-of-1965-released-december-15-1965.html): O.T.G Music, 2026-12-15. Labels: Billy Preston, Early Hits of 1965, Soul, Vee-Jay Records
 - [Rammellzee Was Born December 15, 1960 — The Gothic Futurist of Far Rockaway](https://www.otgdailynews.com/2026/12/rammellzee-born-december-15-1960.html): O.T.G Daily News, 2026-12-15. Labels: Gothic Futurism, Graffiti, Hip-Hop, Rammellzee
 - [YG, Blame It On the Streets: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/blame-it-on-the-streets-released-december-15-2014.html): O.T.G Music, 2026-12-15. Labels: Blame It On the Streets, Compton, Def Jam, HIP HOP, YG
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Madison Square Garden Turns 101 — The Third Garden Opened December 15, 1925](https://www.otgdailynews.com/2026/12/madison-square-garden-opened-december-15-1925.html): O.T.G Daily News, 2026-12-15. Labels: Madison Square Garden, New York Knicks, New York Rangers, Sports
 - [Calvin Clarke: Died December 15, 1995](https://sports.theotgnetwork.com/2026/12/calvin-clarke-died-december-15-1995.html): O.T.G Sports, 2026-12-15. Labels: Calvin Clarke, Negro Leagues, Newark Eagles, Washington Black Senators
 - [The Family Plan Turns 3 — Mark Wahlberg's Assassin-Dad Comedy, Released December 15, 2023](https://www.otgdailynews.com/2026/12/the-family-plan-mark-wahlberg-december-15-2023.html): O.T.G Daily News, 2026-12-15. Labels: Film, Mark Wahlberg, Michelle Monaghan, The Family Plan
-- [Leroy Cromartie: Born December 15, 1922](https://sports.theotgnetwork.com/2026/12/leroy-cromartie-born-december-15-1922.html): O.T.G Sports, 2026-12-15. Labels: Indianapolis Clowns, Leroy Cromartie, Miami, Negro Leagues
-- [Fences Turns 10 — Denzel Washington's August Wilson Film, Premiered December 15, 2016](https://www.otgdailynews.com/2026/12/fences-denzel-washington-december-15-2016.html): O.T.G Daily News, 2026-12-15. Labels: Denzel Washington, Fences, Film, Viola Davis
-- [Charley Wilson: Died December 15, 1965](https://sports.theotgnetwork.com/2026/12/charley-wilson-died-december-15-1965.html): O.T.G Sports, 2026-12-15. Labels: Charley Wilson, Dayton Marcos, Detroit Stars, Negro Leagues
-- [Nothin' on You Turns 17 — B.o.B and Bruno Mars's No. 1 Debut, Released December 15, 2009](https://www.pariseighty.blog/2026/12/nothin-on-you-bob-bruno-mars-december-15-2009.html): PARIS EIGHTY, 2026-12-15. Labels: B.o.B, Bruno Mars, Hip-Hop, Nothin' on You
-- [Clyde McNeal: Born December 15, 1928](https://sports.theotgnetwork.com/2026/12/clyde-mcneal-born-december-15-1928.html): O.T.G Sports, 2026-12-15. Labels: Chicago American Giants, Clyde McNeal, Negro Leagues
 
 ## Optional
 
