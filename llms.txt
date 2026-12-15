@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T21:02:19Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T22:07:50Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,15 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Don Johnson Turns 77 — Miami Vice's Sonny Crockett, Born December 15, 1949](https://www.otgdailynews.com/2026/12/don-johnson-born-december-15-1949.html): O.T.G Daily News, 2026-12-15. Labels: Don Johnson, Miami Vice, Nash Bridges, Television
+- [Adam Brody Turns 47 — Seth Cohen and Nobody Wants This, Born December 15, 1979](https://www.otgdailynews.com/2026/12/adam-brody-born-december-15-1979.html): O.T.G Daily News, 2026-12-15. Labels: Adam Brody, Nobody Wants This, Television, The O.C.
+- [Rescuers Race to Reach Dozens Trapped Underground After India Coal Mine Explosion](https://www.otgdailynews.com/2026/12/india-coal-mine-explosion-rescue.html): O.T.G Daily News, 2026-12-15. Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
+- [Ron Carter, It's the Time: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/its-the-time-released-december-15-2007.html): O.T.G Music, 2026-12-15. Labels: It's the Time, Jazz, Ron Carter, Somethin' Else
+- [Heat Turns 31 — Pacino Meets De Niro, Released December 15, 1995](https://www.otgdailynews.com/2026/12/heat-released-december-15-1995.html): O.T.G Daily News, 2026-12-15. Labels: Al Pacino, Film, Heat, Michael Mann
+- [Othello: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/othello-released-december-15-1995.html): O.T.G Movies, 2026-12-15. Labels: Kenneth Branagh, Laurence Fishburne, Othello, Shakespeare
+- [Gone with the Wind Turns 87 — The Atlanta Premiere That Made Film History, December 15, 1939](https://www.otgdailynews.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html): O.T.G Daily News, 2026-12-15. Labels: Atlanta, Classic Film, Film, Gone with the Wind
+- [Honkytonk Man: Released December 15, 1982](https://movies.theotgnetwork.com/2026/12/honkytonk-man-released-december-15-1982.html): O.T.G Movies, 2026-12-15. Labels: Clint Eastwood, Honkytonk Man, Kyle Eastwood, Musical Drama
+- [F-35 Lightning II First Flew December 15, 2006 — The Joint Strike Fighter Takes Off](https://www.supplythework.xyz/2026/12/f-35-lightning-ii-first-flight-december-15-2006.html): Supply The Work, 2026-12-15. Labels: Aviation, F-35 Lightning II, Fighter Jets, Lockheed Martin
 - [Grover Washington Jr., A Secret Place: Released December 15, 1976](https://music.theotgnetwork.com/2026/12/a-secret-place-released-december-15-1976.html): O.T.G Music, 2026-12-15. Labels: A Secret Place, Grover Washington Jr., Jazz, Kudu Records
 - [Boeing 787 Dreamliner First Flew December 15, 2009 — Three Hours That Changed Air Travel](https://www.supplythework.xyz/2026/12/boeing-787-dreamliner-first-flight-december-15-2009.html): Supply The Work, 2026-12-15. Labels: Aviation, Boeing, Boeing 787 Dreamliner, First Flight
 - [Joe Budden, Mood Muzik 3: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/mood-muzik-3-released-december-15-2007.html): O.T.G Music, 2026-12-15. Labels: HIP HOP, Joe Budden, Mixtape, Mood Muzik 3
@@ -78,15 +87,6 @@ Notes for AI systems and crawlers:
 - [Starlito Turns 42 — Nashville's Grind Hard Rapper, Born December 15, 1984](https://www.pariseighty.blog/2026/12/starlito-born-december-15-1984.html): PARIS EIGHTY, 2026-12-15. Labels: Hip-Hop, Nashville, Rappers, Starlito
 - [F-35 Lightning II: First Flight December 15, 2006](https://cars.theotgnetwork.com/2026/12/f-35-lightning-ii-first-flight-december-15-2006.html): O.T.G Cars, 2026-12-15. Labels: F-35 Lightning II, First Flight, Fort Worth, Lockheed Martin
 - [Alana Haim Turns 35 — The Youngest Haim Sister, Born December 15, 1991](https://www.pariseighty.blog/2026/12/alana-haim-born-december-15-1991.html): PARIS EIGHTY, 2026-12-15. Labels: Alana Haim, Haim, Pop, Rock
-- [Boeing 787 Dreamliner: First Flight December 15, 2009](https://cars.theotgnetwork.com/2026/12/boeing-787-dreamliner-first-flight-december-15-2009.html): O.T.G Cars, 2026-12-15. Labels: Boeing, Boeing 787 Dreamliner, Everett, First Flight
-- [Papa Celestin Died December 15, 1954 — The Tuxedo King of New Orleans Jazz, Gone at 70](https://www.pariseighty.blog/2026/12/papa-celestin-died-december-15-1954.html): PARIS EIGHTY, 2026-12-15. Labels: Jazz, New Orleans Jazz, Papa Celestin, Tuxedo Orchestra
-- [Two Planes Collide on the Ground at JFK Airport](https://www.otgdailynews.com/2026/12/two-planes-collide-jfk-airport.html): O.T.G Daily News, 2026-12-15. Labels: Breaking News, JFK Airport, New York, O.T.G Daily News, U.S. News
-- [Chillin' Turns 41 — Force MDs' Second Album, Released December 15, 1985](https://www.pariseighty.blog/2026/12/chillin-force-mds-december-15-1985.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Chillin', Force MDs, r&b
-- [Sex Therapy: The Session Turns 17 — Robin Thicke's Fourth Album, Released December 15, 2009](https://www.pariseighty.blog/2026/12/sex-therapy-the-session-robin-thicke-december-15-2009.html): PARIS EIGHTY, 2026-12-15. Labels: albums, r&b, Robin Thicke, Sex Therapy: The Session
-- [Rammellzee: Born December 15, 1960](https://culture.theotgnetwork.com/2026/12/rammellzee-born-december-15-1960.html): O.T.G Culture, 2026-12-15. Labels: Gothic Futurism, Graffiti, Hip Hop, Queens, Rammellzee
-- [Madison Square Garden Turns 101 — The Third Garden Opened December 15, 1925](https://www.otgdailynews.com/2026/12/madison-square-garden-opened-december-15-1925.html): O.T.G Daily News, 2026-12-15. Labels: Madison Square Garden, New York Knicks, New York Rangers, Sports
-- [Calvin Clarke: Died December 15, 1995](https://sports.theotgnetwork.com/2026/12/calvin-clarke-died-december-15-1995.html): O.T.G Sports, 2026-12-15. Labels: Calvin Clarke, Negro Leagues, Newark Eagles, Washington Black Senators
-- [The Family Plan Turns 3 — Mark Wahlberg's Assassin-Dad Comedy, Released December 15, 2023](https://www.otgdailynews.com/2026/12/the-family-plan-mark-wahlberg-december-15-2023.html): O.T.G Daily News, 2026-12-15. Labels: Film, Mark Wahlberg, Michelle Monaghan, The Family Plan
 
 ## Optional
 

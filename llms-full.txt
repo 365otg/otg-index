@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T21:02:19Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T22:07:50Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,11 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Don Johnson Turns 77 — Miami Vice's Sonny Crockett, Born December 15, 1949](https://www.otgdailynews.com/2026/12/don-johnson-born-december-15-1949.html) | 2026-12-15 | Labels: Don Johnson, Miami Vice, Nash Bridges, Television
+- [Adam Brody Turns 47 — Seth Cohen and Nobody Wants This, Born December 15, 1979](https://www.otgdailynews.com/2026/12/adam-brody-born-december-15-1979.html) | 2026-12-15 | Labels: Adam Brody, Nobody Wants This, Television, The O.C.
+- [Rescuers Race to Reach Dozens Trapped Underground After India Coal Mine Explosion](https://www.otgdailynews.com/2026/12/india-coal-mine-explosion-rescue.html) | 2026-12-15 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
+- [Heat Turns 31 — Pacino Meets De Niro, Released December 15, 1995](https://www.otgdailynews.com/2026/12/heat-released-december-15-1995.html) | 2026-12-15 | Labels: Al Pacino, Film, Heat, Michael Mann
+- [Gone with the Wind Turns 87 — The Atlanta Premiere That Made Film History, December 15, 1939](https://www.otgdailynews.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html) | 2026-12-15 | Labels: Atlanta, Classic Film, Film, Gone with the Wind
 - [Rammellzee Was Born December 15, 1960 — The Gothic Futurist of Far Rockaway](https://www.otgdailynews.com/2026/12/rammellzee-born-december-15-1960.html) | 2026-12-15 | Labels: Gothic Futurism, Graffiti, Hip-Hop, Rammellzee
 - [Bob Romby Was Born December 15, 1918 — The Elite Giants' Strikeout King](https://www.otgdailynews.com/2026/12/bob-romby-born-december-15-1918.html) | 2026-12-15 | Labels: Baltimore Elite Giants, Baseball, Bob Romby, Negro Leagues
 - [Two Planes Collide on the Ground at JFK Airport](https://www.otgdailynews.com/2026/12/two-planes-collide-jfk-airport.html) | 2026-12-15 | Labels: Breaking News, JFK Airport, New York, O.T.G Daily News, U.S. News
@@ -59,11 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Pitchfork Review Launched December 14, 2013 — Pitchfork Goes Into Print](https://www.otgdailynews.com/2026/12/the-pitchfork-review-launched-december-14-2013.html) | 2026-12-14 | Labels: Culture, Music, The Pitchfork Review
 - [Heart of Atlanta Motel Case Decided December 14, 1964 — The Court Upholds the Civil Rights Act](https://www.otgdailynews.com/2026/12/heart-of-atlanta-motel-decided-december-14-1964.html) | 2026-12-14 | Labels: Black History, Heart of Atlanta Motel, Supreme Court
 - [Fiesta Rancho Opened December 14, 1994 — North Las Vegas' First Hotel-Casino](https://www.otgdailynews.com/2026/12/fiesta-rancho-opened-december-14-1994.html) | 2026-12-14 | Labels: Black History, Fiesta Rancho, Las Vegas
-- [Pace University Turns 120 — Founded December 14, 1906 by Two Brothers and $600](https://www.otgdailynews.com/2026/12/pace-university-founded-december-14-1906.html) | 2026-12-14 | Labels: Black History, education, Pace University
-- [Evander Holyfield Fought Chris Byrd December 14, 2002 — The Night the IBF Crown Slipped Away](https://www.otgdailynews.com/2026/12/evander-holyfield-chris-byrd-december-14-2002.html) | 2026-12-14 | Labels: Black History, boxing, Evander Holyfield
-- [John Mercer Langston Was Born December 14, 1829 — Educator, Congressman, Howard's First Law Dean](https://www.otgdailynews.com/2026/12/john-mercer-langston-born-december-14-1829.html) | 2026-12-14 | Labels: Black History, Congress, John Mercer Langston
-- [Ernie Davis Was Born December 14, 1939 — The First Black Heisman Winner](https://www.otgdailynews.com/2026/12/ernie-davis-born-december-14-1939.html) | 2026-12-14 | Labels: Ernie Davis, Football, Heisman Trophy, Syracuse
-- [Lillian Randolph Was Born December 14, 1898 — Birdie, Madame Queen and Annie](https://www.otgdailynews.com/2026/12/lillian-randolph-born-december-14-1898.html) | 2026-12-14 | Labels: Amos 'n' Andy, Lillian Randolph, The Great Gildersleeve
 
 ## Paris Eighty (House blog)
 
@@ -122,8 +122,9 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 6.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 7.
 
+- [F-35 Lightning II First Flew December 15, 2006 — The Joint Strike Fighter Takes Off](https://www.supplythework.xyz/2026/12/f-35-lightning-ii-first-flight-december-15-2006.html) | 2026-12-15 | Labels: Aviation, F-35 Lightning II, Fighter Jets, Lockheed Martin
 - [Boeing 787 Dreamliner First Flew December 15, 2009 — Three Hours That Changed Air Travel](https://www.supplythework.xyz/2026/12/boeing-787-dreamliner-first-flight-december-15-2009.html) | 2026-12-15 | Labels: Aviation, Boeing, Boeing 787 Dreamliner, First Flight
 - [Venera 7 Landed on Venus December 15, 1970 — The First Soft Landing on Another Planet](https://www.supplythework.xyz/2026/12/venera-7-landed-venus-december-15-1970.html) | 2026-12-15 | Labels: Soviet Union, Space, Venera 7, Venus
 - [Mil Mi-26 Halo First Flew December 14, 1977 — The Biggest Helicopter in Serial Production](https://www.supplythework.xyz/2026/12/mil-mi-26-halo-first-flight-december-14-1977.html) | 2026-12-14 | Labels: Aviation, Halo, Helicopters, Mil Mi-26
@@ -138,7 +139,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 26.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 23.
 
 - [Donna Brazile: Born December 15, 1959](https://history.theotgnetwork.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Democratic National Committee, Donna Brazile, New Orleans, Politics
 - [bell hooks: Died December 15, 2021](https://history.theotgnetwork.com/2026/12/bell-hooks-died-december-15-2021.html) | 2026-12-15 | Labels: Authors, bell hooks, Black History, Feminism, Kentucky
@@ -163,9 +164,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Emmett Jay Scott: Died December 12, 1957](https://history.theotgnetwork.com/2026/12/emmett-jay-scott-died-december-12-1957.html) | 2026-12-12 | Labels: Black History, History
 - [Colleen J. McElroy: Died December 12, 2023](https://history.theotgnetwork.com/2026/12/colleen-j-mcelroy-died-december-12-2023.html) | 2026-12-12 | Labels: Black History, History, Poetry
 - [Brenda Marie Osbey: Born December 12, 1957](https://history.theotgnetwork.com/2026/12/brenda-marie-osbey-born-december-12-1957.html) | 2026-12-12 | Labels: Black History, History, Poetry
-- [Barbara Christian: Born December 12, 1943](https://history.theotgnetwork.com/2026/12/barbara-christian-born-december-12-1943.html) | 2026-12-12 | Labels: Black History, History
-- [Robert Morris: Died December 12, 1882](https://history.theotgnetwork.com/2026/12/robert-morris-died-december-12-1882.html) | 2026-12-12 | Labels: Abolition, Black History, Boston, History
-- [Daughters of Union Veterans of the Civil War: Incorporated December 12, 1885](https://history.theotgnetwork.com/2026/12/daughters-of-union-veterans-of-civil.html) | 2026-12-12 | Labels: History
 
 ## O.T.G Sports (Lane blog)
 
@@ -235,8 +233,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 46.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 48.
 
+- [Othello: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/othello-released-december-15-1995.html) | 2026-12-15 | Labels: Kenneth Branagh, Laurence Fishburne, Othello, Shakespeare
+- [Honkytonk Man: Released December 15, 1982](https://movies.theotgnetwork.com/2026/12/honkytonk-man-released-december-15-1982.html) | 2026-12-15 | Labels: Clint Eastwood, Honkytonk Man, Kyle Eastwood, Musical Drama
 - [Snowglobe: First Aired December 15, 2007](https://movies.theotgnetwork.com/2026/12/snowglobe-first-aired-december-15-2007.html) | 2026-12-15 | Labels: ABC Family, Christina Milian, Christmas Film, Snowglobe, Television Film
 - [Heat: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/heat-released-december-15-1995.html) | 2026-12-15 | Labels: Al Pacino, Crime Film, Heat, Michael Mann, Robert De Niro
 - [Gone with the Wind: Premiered December 15, 1939](https://movies.theotgnetwork.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html) | 2026-12-15 | Labels: Atlanta, Clark Gable, Gone with the Wind, Victor Fleming, Vivien Leigh
@@ -330,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Ron Carter, It's the Time: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/its-the-time-released-december-15-2007.html) | 2026-12-15 | Labels: It's the Time, Jazz, Ron Carter, Somethin' Else
 - [Grover Washington Jr., A Secret Place: Released December 15, 1976](https://music.theotgnetwork.com/2026/12/a-secret-place-released-december-15-1976.html) | 2026-12-15 | Labels: A Secret Place, Grover Washington Jr., Jazz, Kudu Records
 - [Joe Budden, Mood Muzik 3: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/mood-muzik-3-released-december-15-2007.html) | 2026-12-15 | Labels: HIP HOP, Joe Budden, Mixtape, Mood Muzik 3
 - [4Batz, Act II: Date @ 8: Released December 15, 2023](https://music.theotgnetwork.com/2026/12/act-ii-date-at-8-released-december-15-2023.html) | 2026-12-15 | Labels: 4Batz, Act II: Date @ 8, Dallas, r&b
@@ -379,7 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Ovie Alston: Born December 14, 1905](https://music.theotgnetwork.com/2026/12/ovie-alston-born-december-14-1905.html) | 2026-12-14 | Labels: Big Band, Birthday, Claude Hopkins, Jazz, Ovie Alston
 - [Offset: Born December 14, 1991](https://music.theotgnetwork.com/2026/12/offset-born-december-14-1991.html) | 2026-12-14 | Labels: Birthday, HIP HOP, Lawrenceville, Migos, Offset
 - [R. Kelly, Love Letter: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/r-kelly-love-letter-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Jive Records, Love Letter, r&b, R. Kelly
-- [Sluggy Ranks: Born December 14, 1966](https://music.theotgnetwork.com/2026/12/sluggy-ranks-born-december-14-1966.html) | 2026-12-14 | Labels: Birthday, Dancehall, Kingston, Reggae, Sluggy Ranks
 
 ## O.T.G Shoes (Lane blog)
 
