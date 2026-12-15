@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T10:07:52Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T10:59:54Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Reginald Hudlin Turns 65 — The House Party Director, Born December 15, 1961](https://www.otgdailynews.com/2026/12/reginald-hudlin-born-december-15-1961.html) | 2026-12-15 | Labels: Black History, Film, Reginald Hudlin
+- [Donna Brazile Turns 67 — The Strategist Who Ran Gore's Campaign, Born December 15, 1959](https://www.otgdailynews.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Donna Brazile, POLITICS
+- [Fats Waller Died December 15, 1943 — The Harlem Stride Piano King, Remembered at 39](https://www.otgdailynews.com/2026/12/fats-waller-died-december-15-1943.html) | 2026-12-15 | Labels: Black History, Fats Waller, Jazz
 - [bell hooks Died December 15, 2021 — The Thinker Who Wrote About Love, Race and Class, Remembered at 69](https://www.otgdailynews.com/2026/12/bell-hooks-died-december-15-2021.html) | 2026-12-15 | Labels: Authors, bell hooks, Black History
 - [The Cosmopolitan of Las Vegas Turns 16 — The $3.9 Billion Resort That Opened December 15, 2010](https://www.otgdailynews.com/2026/12/cosmopolitan-of-las-vegas-opened-december-15-2010.html) | 2026-12-15 | Labels: Black History, Cosmopolitan of Las Vegas, Las Vegas
 - [The Sands Hotel and Casino Opened December 15, 1952 — The Rat Pack's Las Vegas Home](https://www.otgdailynews.com/2026/12/sands-hotel-and-casino-december-15-1952.html) | 2026-12-15 | Labels: Hotels, Las Vegas, Rat Pack, Sands Hotel and Casino
@@ -61,14 +64,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Ahmet Ertegun Died December 14, 2006 — The Atlantic Records Founder, Remembered at 83](https://www.otgdailynews.com/2026/12/ahmet-ertegun-died-december-14-2006.html) | 2026-12-14 | Labels: Ahmet Ertegun, Atlantic Records, Music Industry
 - [Ann Lowe Was Born December 14, 1898 — The Designer Behind Jackie Kennedy's Wedding Dress](https://www.otgdailynews.com/2026/12/ann-lowe-born-december-14-1898.html) | 2026-12-14 | Labels: Ann Lowe, Fashion, Jackie Kennedy, Wedding Dress
 - [Earthquake in Northwest China Kills at Least 39, Trapping Dozens in Collapsed Houses](https://www.otgdailynews.com/2026/12/earthquake-northwest-china-kills-39.html) | 2026-12-14 | Labels: Breaking News, China, Earthquake, O.T.G Daily News, World News
-- [Santa Fe Trail Turns 86 — The Western That Premiered December 13, 1940](https://www.otgdailynews.com/2026/12/santa-fe-trail-december-13-1940-errol-flynn.html) | 2026-12-14 | Labels: Errol Flynn, Films, Santa Fe Trail, Western
-- [A Diva's Christmas Carol Turns 26 — The VH1 Holiday Film That Premiered December 13, 2000](https://www.otgdailynews.com/2026/12/a-divas-christmas-carol-december-13-2000.html) | 2026-12-14 | Labels: A Diva's Christmas Carol, Christmas, Vanessa Williams, VH1
-- [Earthsea Turns 22 — The Miniseries That Aired December 13, 2004](https://www.otgdailynews.com/2026/12/earthsea-miniseries-december-13-2004.html) | 2026-12-14 | Labels: Earthsea, Fantasy, Television, Ursula K. Le Guin
 
 ## Paris Eighty (House blog)
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [On to the Next One Turns 17 — Jay-Z and Swizz Beatz's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/on-to-the-next-one-jay-z-december-15-2009.html) | 2026-12-15 | Labels: Hip-Hop, Jay-Z, On to the Next One, Swizz Beatz
 - [Mothership Connection Turns 51 — Parliament's Funk Classic, Released December 15, 1975](https://www.pariseighty.blog/2026/12/mothership-connection-parliament-december-15-1975.html) | 2026-12-15 | Labels: albums, Funk, Mothership Connection, Parliament
 - [Here, My Dear Turns 48 — Marvin Gaye's Divorce Album, Released December 15, 1978](https://www.pariseighty.blog/2026/12/here-my-dear-marvin-gaye-december-15-1978.html) | 2026-12-15 | Labels: albums, Here, Marvin Gaye, My Dear, Soul
 - [The Pinkprint Turns 12 — Nicki Minaj's Third Album, Released December 15, 2014](https://www.pariseighty.blog/2026/12/the-pinkprint-nicki-minaj-december-15-2014.html) | 2026-12-15 | Labels: albums, Hip-Hop, Nicki Minaj, The Pinkprint
@@ -118,7 +119,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Check on It Turns 21 — Beyoncé's Five-Week No. 1, Released December 13, 2005](https://www.pariseighty.blog/2026/12/check-on-it-beyonce-december-13-2005.html) | 2026-12-13 | Labels: Beyoncé, Check on It, r&b, Singles
 - [Beyoncé Turns 13 — The Surprise Album That Changed the Music Business, Released December 13, 2013](https://www.pariseighty.blog/2026/12/beyonce-surprise-album-december-13-2013.html) | 2026-12-13 | Labels: albums, Beyoncé, r&b, Visual Album
 - [Baby Turns 22 — Fabolous and Mike Shorey's Second Single From Real Talk, Released December 13, 2004](https://www.pariseighty.blog/2026/12/baby-fabolous-december-13-2004.html) | 2026-12-13 | Labels: Baby, Fabolous, Hip-Hop, Singles
-- [Conceited Turns 21 — Remy Ma's Breakout Single, Released December 13, 2005](https://www.pariseighty.blog/2026/12/conceited-remy-ma-december-13-2005.html) | 2026-12-13 | Labels: Conceited, Hip-Hop, Remy Ma, Singles
 
 ## Supply The Work (House blog)
 
@@ -235,6 +235,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Fences: Premiered December 15, 2016](https://movies.theotgnetwork.com/2026/12/fences-premiered-december-15-2016.html) | 2026-12-15 | Labels: August Wilson, Denzel Washington, Drama Films, Fences, Viola Davis
 - [Reginald Hudlin: Born December 15, 1961](https://movies.theotgnetwork.com/2026/12/reginald-hudlin-born-december-15-1961.html) | 2026-12-15 | Labels: Black Film, Boomerang, Directors, House Party, Reginald Hudlin
 - [Pride of the Bowery: Released December 15, 1940](https://movies.theotgnetwork.com/2026/12/pride-of-the-bowery-released-1940.html) | 2026-12-15 | Labels: East Side Kids, Leo Gorcey, Monogram Pictures, Pride of the Bowery
 - [Glory: Limited Release December 15, 1989](https://movies.theotgnetwork.com/2026/12/glory-limited-release-december-15-1989.html) | 2026-12-15 | Labels: 54th Massachusetts, Civil War Film, Denzel Washington, Glory
@@ -284,7 +285,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html) | 2026-12-12 | Labels: Comedy, Film, Gene Wilder, Richard Pryor
 - [The Golden Child: Released December 12, 1986](https://movies.theotgnetwork.com/2026/12/the-golden-child-released-december-12.html) | 2026-12-12 | Labels: Comedy, Eddie Murphy, Fantasy, Film
 - [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html) | 2026-12-12 | Labels: Film, Keanu Reeves, Science Fiction
-- [The Perfect Holiday: Released December 12, 2007](https://movies.theotgnetwork.com/2026/12/the-perfect-holiday-released-december.html) | 2026-12-12 | Labels: Christmas Movies, Comedy, Film, Gabrielle Union
 
 ## The Journeyman Guild (Lane blog)
 
@@ -330,6 +330,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Nothin' on You: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/nothin-on-you-bob-bruno-mars.html) | 2026-12-15 | Labels: B.o.B, Bruno Mars, Grand Hustle Records, Hip Hop Singles, Nothin' on You
+- [SZA, Broken Clocks: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/sza-broken-clocks-radio-single.html) | 2026-12-15 | Labels: Broken Clocks, Ctrl, r&b, SZA, Top Dawg Entertainment
 - [D'Angelo, Black Messiah: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/dangelo-black-messiah-released-december-15-2014.html) | 2026-12-15 | Labels: Album Anniversary, Black Messiah, D'Angelo, r&b
 - [Whitney Houston, Heartbreak Hotel: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/whitney-houston-heartbreak-hotel-released-december-15-1998.html) | 2026-12-15 | Labels: Faith Evans, r&b, Single Anniversary, Whitney Houston
 - [Reneé Rapp, Not My Fault: Released December 15, 2023](https://music.theotgnetwork.com/2026/12/renee-rapp-not-my-fault-released-december-15-2023.html) | 2026-12-15 | Labels: Mean Girls, Megan Thee Stallion, Reneé Rapp, Single Anniversary
@@ -378,8 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Lauryn Hill, Ex-Factor: Released December 14, 1998](https://music.theotgnetwork.com/2026/12/lauryn-hill-ex-factor-released-december-14-1998.html) | 2026-12-14 | Labels: Ex-Factor, Lauryn Hill, Neo soul, Single Anniversary, The Miseducation of Lauryn Hill
 - [50 Cent, I'll Still Kill: Released December 14, 2007](https://music.theotgnetwork.com/2026/12/50-cent-ill-still-kill-released-december-14-2007.html) | 2026-12-14 | Labels: 50 Cent, Akon, Shady Records, Single Anniversary
 - [LL Cool J, Paradise: Released December 14, 2002](https://music.theotgnetwork.com/2026/12/ll-cool-j-paradise-released-december-14-2002.html) | 2026-12-14 | Labels: Amerie, Def Jam, LL Cool J, Single Anniversary
-- [Jennifer Lopez, All I Have: Released December 14, 2002](https://music.theotgnetwork.com/2026/12/jennifer-lopez-all-i-have-released-december-14-2002.html) | 2026-12-14 | Labels: Jennifer Lopez, LL Cool J, R&B Duets, Single Anniversary
-- [Gwen Stefani, Rich Girl: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/gwen-stefani-rich-girl-released-december-14-2004.html) | 2026-12-14 | Labels: Dr. Dre, Eve, Gwen Stefani, Rich Girl
 
 ## O.T.G Shoes (Lane blog)
 

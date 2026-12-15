@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T10:07:52Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T10:59:54Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [On to the Next One Turns 17 — Jay-Z and Swizz Beatz's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/on-to-the-next-one-jay-z-december-15-2009.html): PARIS EIGHTY, 2026-12-15. Labels: Hip-Hop, Jay-Z, On to the Next One, Swizz Beatz
+- [Fences: Premiered December 15, 2016](https://movies.theotgnetwork.com/2026/12/fences-premiered-december-15-2016.html): O.T.G Movies, 2026-12-15. Labels: August Wilson, Denzel Washington, Drama Films, Fences, Viola Davis
+- [Reginald Hudlin Turns 65 — The House Party Director, Born December 15, 1961](https://www.otgdailynews.com/2026/12/reginald-hudlin-born-december-15-1961.html): O.T.G Daily News, 2026-12-15. Labels: Black History, Film, Reginald Hudlin
+- [Nothin' on You: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/nothin-on-you-bob-bruno-mars.html): O.T.G Music, 2026-12-15. Labels: B.o.B, Bruno Mars, Grand Hustle Records, Hip Hop Singles, Nothin' on You
+- [Donna Brazile Turns 67 — The Strategist Who Ran Gore's Campaign, Born December 15, 1959](https://www.otgdailynews.com/2026/12/donna-brazile-born-december-15-1959.html): O.T.G Daily News, 2026-12-15. Labels: Black History, Donna Brazile, POLITICS
+- [SZA, Broken Clocks: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/sza-broken-clocks-radio-single.html): O.T.G Music, 2026-12-15. Labels: Broken Clocks, Ctrl, r&b, SZA, Top Dawg Entertainment
+- [Fats Waller Died December 15, 1943 — The Harlem Stride Piano King, Remembered at 39](https://www.otgdailynews.com/2026/12/fats-waller-died-december-15-1943.html): O.T.G Daily News, 2026-12-15. Labels: Black History, Fats Waller, Jazz
 - [bell hooks Died December 15, 2021 — The Thinker Who Wrote About Love, Race and Class, Remembered at 69](https://www.otgdailynews.com/2026/12/bell-hooks-died-december-15-2021.html): O.T.G Daily News, 2026-12-15. Labels: Authors, bell hooks, Black History
 - [The Cosmopolitan of Las Vegas Turns 16 — The $3.9 Billion Resort That Opened December 15, 2010](https://www.otgdailynews.com/2026/12/cosmopolitan-of-las-vegas-opened-december-15-2010.html): O.T.G Daily News, 2026-12-15. Labels: Black History, Cosmopolitan of Las Vegas, Las Vegas
 - [D'Angelo, Black Messiah: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/dangelo-black-messiah-released-december-15-2014.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Black Messiah, D'Angelo, r&b
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [Eminem, River: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/river-released-december-15-2017.html): O.T.G Music, 2026-12-15. Labels: Ed Sheeran, Eminem, HIP HOP, Revival, River
 - [Here, My Dear Turns 48 — Marvin Gaye's Divorce Album, Released December 15, 1978](https://www.pariseighty.blog/2026/12/here-my-dear-marvin-gaye-december-15-1978.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Here, Marvin Gaye, My Dear, Soul
 - [Eminem, Revival: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/revival-released-december-15-2017.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Eminem, HIP HOP, Revival, Shady Records
-- [The Pinkprint Turns 12 — Nicki Minaj's Third Album, Released December 15, 2014](https://www.pariseighty.blog/2026/12/the-pinkprint-nicki-minaj-december-15-2014.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Hip-Hop, Nicki Minaj, The Pinkprint
-- [Eminem, Elevator: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/elevator-released-december-15-2009.html): O.T.G Music, 2026-12-15. Labels: Elevator, Eminem, HIP HOP, Relapse, Shady Records
-- [The Chronic Turns 34 — Dr. Dre's Debut, Released December 15, 1992](https://www.pariseighty.blog/2026/12/the-chronic-dr-dre-december-15-1992.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Dr. Dre, Hip-Hop, The Chronic
-- [Eminem, Hell Breaks Loose: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/hell-breaks-loose-released-december-15-2009.html): O.T.G Music, 2026-12-15. Labels: Dr. Dre, Eminem, Hell Breaks Loose, HIP HOP, Relapse
-- [Jay-Z, On to the Next One: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/on-to-the-next-one-released-december-15-2009.html): O.T.G Music, 2026-12-15. Labels: HIP HOP, Jay-Z, On to the Next One, Swizz Beatz, The Blueprint 3
-- [Reginald Hudlin: Born December 15, 1961](https://movies.theotgnetwork.com/2026/12/reginald-hudlin-born-december-15-1961.html): O.T.G Movies, 2026-12-15. Labels: Black Film, Boomerang, Directors, House Party, Reginald Hudlin
-- [Venera 7 Landed on Venus December 15, 1970 — The First Soft Landing on Another Planet](https://www.supplythework.xyz/2026/12/venera-7-landed-venus-december-15-1970.html): Supply The Work, 2026-12-15. Labels: Soviet Union, Space, Venera 7, Venus
 
 ## Optional
 
