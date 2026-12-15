@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T05:41:58Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T06:06:40Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Reginald Hudlin: Born December 15, 1961](https://movies.theotgnetwork.com/2026/12/reginald-hudlin-born-december-15-1961.html): O.T.G Movies, 2026-12-15. Labels: Black Film, Boomerang, Directors, House Party, Reginald Hudlin
+- [Venera 7 Landed on Venus December 15, 1970 — The First Soft Landing on Another Planet](https://www.supplythework.xyz/2026/12/venera-7-landed-venus-december-15-1970.html): Supply The Work, 2026-12-15. Labels: Soviet Union, Space, Venera 7, Venus
+- [Donna Brazile: Born December 15, 1959](https://history.theotgnetwork.com/2026/12/donna-brazile-born-december-15-1959.html): O.T.G History, 2026-12-15. Labels: Black History, Democratic National Committee, Donna Brazile, New Orleans, Politics
 - [Maggie Lena Walker Died December 15, 1934 — The First Black Woman to Charter a Bank](https://www.otgdailynews.com/2026/12/maggie-lena-walker-died-december-15-1934.html): O.T.G Daily News, 2026-12-15. Labels: Black History, Maggie Lena Walker, Richmond, St. Luke Penny Savings Bank
 - [Fats Waller: Died December 15, 1943](https://music.theotgnetwork.com/2026/12/fats-waller-died-december-15-1943.html): O.T.G Music, 2026-12-15. Labels: Fats Waller, Harlem, Jazz, Music History, Stride Piano
 - [bell hooks: Died December 15, 2021](https://history.theotgnetwork.com/2026/12/bell-hooks-died-december-15-2021.html): O.T.G History, 2026-12-15. Labels: Authors, bell hooks, Black History, Feminism, Kentucky
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [I'm Gonna Git You Sucka Turns 38 — Keenen Ivory Wayans' Blaxploitation Parody, Released December 14, 1988](https://www.otgdailynews.com/2026/12/im-gonna-git-you-sucka-december-14-1988-keenen-ivory-wayans.html): O.T.G Daily News, 2026-12-15. Labels: Film, I'm Gonna Git You Sucka, Jim Brown, Keenen Ivory Wayans
 - [Parliament, Mothership Connection: Released December 15, 1975](https://music.theotgnetwork.com/2026/12/parliament-mothership-connection-released-december-15-1975.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Funk, George Clinton, Mothership Connection, Parliament
 - [The Gay Bride Turns 92 — Carole Lombard's Gold-Digging Comedy, Released December 14, 1934](https://www.otgdailynews.com/2026/12/the-gay-bride-december-14-1934-carole-lombard.html): O.T.G Daily News, 2026-12-15. Labels: Carole Lombard, Chester Morris, Film, The Gay Bride
-- [Dr. Dre, The Chronic: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/dr-dre-the-chronic-released-december-15-1992.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Death Row Records, Dr. Dre, G-Funk, The Chronic
-- [The Trackers Aired December 14, 1971 — Sammy Davis Jr. as a Black Marshal in the Old West](https://www.otgdailynews.com/2026/12/the-trackers-aired-december-14-1971-sammy-davis-jr.html): O.T.G Daily News, 2026-12-15. Labels: Ernest Borgnine, Film, Sammy Davis Jr., The Trackers
-- [Venera 7: Landed on Venus December 15, 1970](https://space.theotgnetwork.com/2026/12/venera-7-landed-on-venus-december-15-1970.html): O.T.G Space, 2026-12-15. Labels: Soviet Space Program, Space Exploration, Venera 7, Venus
 
 ## Optional
 

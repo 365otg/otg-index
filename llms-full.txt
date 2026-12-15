@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T05:41:58Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T06:06:40Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -122,8 +122,9 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 4.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 5.
 
+- [Venera 7 Landed on Venus December 15, 1970 — The First Soft Landing on Another Planet](https://www.supplythework.xyz/2026/12/venera-7-landed-venus-december-15-1970.html) | 2026-12-15 | Labels: Soviet Union, Space, Venera 7, Venus
 - [Mil Mi-26 Halo First Flew December 14, 1977 — The Biggest Helicopter in Serial Production](https://www.supplythework.xyz/2026/12/mil-mi-26-halo-first-flight-december-14-1977.html) | 2026-12-14 | Labels: Aviation, Halo, Helicopters, Mil Mi-26
 - [The Total Solar Eclipse of December 14, 2020 — Two Minutes of Night Over Patagonia](https://www.supplythework.xyz/2026/12/solar-eclipse-december-14-2020-total-eclipse.html) | 2026-12-14 | Labels: Astronomy, Solar Eclipse, Space
 - [Mariner 2 Flew Past Venus December 14, 1962 — The First Successful Planetary Flyby](https://www.supplythework.xyz/2026/12/mariner-2-venus-flyby-december-14-1962.html) | 2026-12-14 | Labels: Mariner 2, Space, Venus
@@ -138,6 +139,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
+- [Donna Brazile: Born December 15, 1959](https://history.theotgnetwork.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Democratic National Committee, Donna Brazile, New Orleans, Politics
 - [bell hooks: Died December 15, 2021](https://history.theotgnetwork.com/2026/12/bell-hooks-died-december-15-2021.html) | 2026-12-15 | Labels: Authors, bell hooks, Black History, Feminism, Kentucky
 - [CARIFTA Agreement Signed December 15, 1965](https://history.theotgnetwork.com/2026/12/carifta-agreement-signed-december-15-1965.html) | 2026-12-15 | Labels: Antigua, Caribbean Free Trade Association, Caribbean History, CARIFTA
 - [Wallace Rice: Died December 15, 1939](https://history.theotgnetwork.com/2026/12/wallace-rice-died-december-15-1939.html) | 2026-12-15 | Labels: Chicago History, Flag of Chicago, Vexillology, Wallace Rice
@@ -168,7 +170,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Garner v. Louisiana: Decided December 11, 1961](https://history.theotgnetwork.com/2026/12/garner-v-louisiana-decided-december-11.html) | 2026-12-11 | Labels: History
 - [Commonwealth of Nations: The Statute of Westminster, December 11, 1931](https://history.theotgnetwork.com/2026/12/commonwealth-of-nations-statute-of.html) | 2026-12-11 | Labels: History
 - [UNICEF: Founded December 11, 1946](https://history.theotgnetwork.com/2026/12/unicef-founded-december-11-1946.html) | 2026-12-11 | Labels: History
-- [University of North Carolina at Chapel Hill: Chartered December 11, 1789](https://history.theotgnetwork.com/2026/12/university-of-north-carolina-at-chapel.html) | 2026-12-11 | Labels: History
 
 ## O.T.G Sports (Lane blog)
 
@@ -212,7 +213,7 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 10.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 9.
 
 - [Cosmopolitan of Las Vegas: Opened December 15, 2010](https://travel.theotgnetwork.com/2026/12/cosmopolitan-las-vegas-opened-december-15-2010.html) | 2026-12-15 | Labels: Cosmopolitan of Las Vegas, Las Vegas Hotels, Las Vegas Strip, Resort Opening
 - [Sands Hotel and Casino: Opened December 15, 1952](https://travel.theotgnetwork.com/2026/12/sands-hotel-casino-opened-december-15-1952.html) | 2026-12-15 | Labels: Las Vegas History, Las Vegas Strip, Rat Pack, Sands Hotel and Casino
@@ -223,7 +224,6 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [Fontainebleau Las Vegas: Opened December 13, 2023](https://travel.theotgnetwork.com/2026/12/fontainebleau-las-vegas-opened-december-13-2023.html) | 2026-12-13 | Labels: Fontainebleau Las Vegas, Hotels, Las Vegas, Las Vegas Strip
 - [Pennsylvania: Admitted to the Union December 12, 1787](https://travel.theotgnetwork.com/2026/12/pennsylvania-admitted-to-union-december.html) | 2026-12-13 | Labels: Pennsylvania, Statehood, Travel
 - [New Delhi: Founded December 12, 1911](https://travel.theotgnetwork.com/2026/12/new-delhi-founded-december-12-1911.html) | 2026-12-12 | Labels: India, New Delhi, Travel
-- [Indiana: Admitted December 11, 1816 as the 19th State](https://travel.theotgnetwork.com/2026/12/indiana-admitted-december-11-1816-as.html) | 2026-12-11 | Labels: Indiana, Statehood, Travel
 
 ## O.T.G Cars (Lane blog)
 
@@ -235,6 +235,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Reginald Hudlin: Born December 15, 1961](https://movies.theotgnetwork.com/2026/12/reginald-hudlin-born-december-15-1961.html) | 2026-12-15 | Labels: Black Film, Boomerang, Directors, House Party, Reginald Hudlin
 - [Pride of the Bowery: Released December 15, 1940](https://movies.theotgnetwork.com/2026/12/pride-of-the-bowery-released-1940.html) | 2026-12-15 | Labels: East Side Kids, Leo Gorcey, Monogram Pictures, Pride of the Bowery
 - [Glory: Limited Release December 15, 1989](https://movies.theotgnetwork.com/2026/12/glory-limited-release-december-15-1989.html) | 2026-12-15 | Labels: 54th Massachusetts, Civil War Film, Denzel Washington, Glory
 - [The Pursuit of Happyness: Released December 15, 2006](https://movies.theotgnetwork.com/2026/12/the-pursuit-of-happyness-released-2006.html) | 2026-12-15 | Labels: Biographical Drama, Chris Gardner, The Pursuit of Happyness, Will Smith
@@ -284,7 +285,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Golden Child: Released December 12, 1986](https://movies.theotgnetwork.com/2026/12/the-golden-child-released-december-12.html) | 2026-12-12 | Labels: Comedy, Eddie Murphy, Fantasy, Film
 - [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html) | 2026-12-12 | Labels: Film, Keanu Reeves, Science Fiction
 - [The Perfect Holiday: Released December 12, 2007](https://movies.theotgnetwork.com/2026/12/the-perfect-holiday-released-december.html) | 2026-12-12 | Labels: Christmas Movies, Comedy, Film, Gabrielle Union
-- [Lennon or McCartney: Released December 12, 2014](https://movies.theotgnetwork.com/2026/12/lennon-or-mccartney-released-december.html) | 2026-12-12 | Labels: Documentary, Film, Music
 
 ## The Journeyman Guild (Lane blog)
 
