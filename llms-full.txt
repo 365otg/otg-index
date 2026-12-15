@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-14T22:58:53Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T00:09:13Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [In the Hive Opened December 14, 2012 — Michael Clarke Duncan's First Film Out After His Death](https://www.otgdailynews.com/2026/12/in-the-hive-opened-december-14-2012-michael-clarke-duncan.html) | 2026-12-15 | Labels: Film, In the Hive, Michael Clarke Duncan, Robert Townsend
+- [Journey Back to Oz Premiered December 14, 1972 — Liza Minnelli Voiced Dorothy After Her Mother](https://www.otgdailynews.com/2026/12/journey-back-to-oz-premiered-december-14-1972.html) | 2026-12-14 | Labels: Film, Filmation, Journey Back to Oz, Liza Minnelli
 - [Jimmy Claxton Was Born December 14, 1892 — The First Black Man in Organized White Baseball](https://www.otgdailynews.com/2026/12/jimmy-claxton-born-december-14-1892.html) | 2026-12-14 | Labels: Baseball, Jimmy Claxton, Negro Leagues
 - [Elston Howard Died December 14, 1980 — The First Black Yankee and 1963 AL MVP](https://www.otgdailynews.com/2026/12/elston-howard-died-december-14-1980.html) | 2026-12-14 | Labels: Baseball, Elston Howard, Yankees
 - [Sam Jones Was Born December 14, 1925 — The Curveball Ace and First Black No-Hit Pitcher](https://www.otgdailynews.com/2026/12/sam-jones-born-december-14-1925.html) | 2026-12-14 | Labels: Baseball, Pitcher, Sam Jones
@@ -62,8 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Hot Chick Turns 24 — Released December 13, 2002](https://www.otgdailynews.com/2026/12/blog-post_122.html) | 2026-12-13 | Labels: Film, Rachel McAdams, Rob Schneider, The Hot Chick
 - [Walter Latham Turns 56 — The Producer Behind the Kings of Comedy, Born December 13, 1970](https://www.otgdailynews.com/2026/12/blog-post_460.html) | 2026-12-13 | Labels: Birthdays, Comedy, Kings of Comedy, Walter Latham
 - [Tim Moore Died December 13, 1958 — Television's Kingfish](https://www.otgdailynews.com/2026/12/tim-moore-december-13-.html) | 2026-12-13 | Labels: Comedy, Kingfish, Television, Tim Moore
-- [Jamie Foxx Turns 59 — Born December 13, 1967, in Terrell, Texas](https://www.otgdailynews.com/2026/12/blog-post_345.html) | 2026-12-13 | Labels: Birthdays, Comedy, Film, Jamie Foxx
-- [Pigmeat Markham Died December 13, 1981 — Here Comes the Judge](https://www.otgdailynews.com/2026/12/blog-post_766.html) | 2026-12-13 | Labels: Black History, Comedy, Laugh-In, Pigmeat Markham
 
 ## Paris Eighty (House blog)
 
@@ -122,8 +122,9 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 3.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 4.
 
+- [Mil Mi-26 Halo First Flew December 14, 1977 — The Biggest Helicopter in Serial Production](https://www.supplythework.xyz/2026/12/mil-mi-26-halo-first-flight-december-14-1977.html) | 2026-12-14 | Labels: Aviation, Halo, Helicopters, Mil Mi-26
 - [The Total Solar Eclipse of December 14, 2020 — Two Minutes of Night Over Patagonia](https://www.supplythework.xyz/2026/12/solar-eclipse-december-14-2020-total-eclipse.html) | 2026-12-14 | Labels: Astronomy, Solar Eclipse, Space
 - [Mariner 2 Flew Past Venus December 14, 1962 — The First Successful Planetary Flyby](https://www.supplythework.xyz/2026/12/mariner-2-venus-flyby-december-14-1962.html) | 2026-12-14 | Labels: Mariner 2, Space, Venus
 - [The Legend of Zelda: The Wind Waker Turns 24 — The Game That Sailed Out of Japan on December 13, 2002](https://www.supplythework.xyz/2026/12/legend-of-zelda-wind-waker-december-13-2002-gamecube.html) | 2026-12-14 | Labels: GameCube, Nintendo, The Wind Waker, Zelda
@@ -135,8 +136,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 25.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
+- [Septima Poinsette Clark: Died December 15, 1987](https://history.theotgnetwork.com/2026/12/septima-poinsette-clark-died-december-15-1987.html) | 2026-12-15 | Labels: Charleston, Citizenship Schools, Civil Rights Movement, SCLC, Septima Poinsette Clark
 - [John Mercer Langston: Born December 14, 1829](https://history.theotgnetwork.com/2026/12/john-mercer-langston-born-december-14-1829.html) | 2026-12-14 | Labels: Birthday, Howard University, John Mercer Langston, Oberlin College, Virginia
 - [Stanley Crouch: Born December 14, 1945](https://history.theotgnetwork.com/2026/12/stanley-crouch-born-december-14-1945.html) | 2026-12-14 | Labels: Birthday, Jazz Criticism, Los Angeles, Stanley Crouch, Wynton Marsalis
 - [Lillian Randolph: Born December 14, 1898](https://history.theotgnetwork.com/2026/12/lillian-randolph-born-december-14-1898.html) | 2026-12-14 | Labels: Birthday, It's a Wonderful Life, Knoxville, Lillian Randolph, Radio History
@@ -291,7 +293,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 20.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 18.
 
 - [Vanessa Hudgens: Born December 14, 1988](https://culture.theotgnetwork.com/2026/12/vanessa-hudgens-born-december-14-1988.html) | 2026-12-14 | Labels: Actress, Birthday, High School Musical, Vanessa Hudgens
 - [Patty Duke: Born December 14, 1946](https://culture.theotgnetwork.com/2026/12/patty-duke-born-december-14-1946.html) | 2026-12-14 | Labels: Actress, Birthday, Patty Duke, The Miracle Worker
@@ -311,8 +313,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Raven-Symoné: Born December 10, 1985](https://culture.theotgnetwork.com/2026/12/raven-symone-born-december-10-1985.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
 - [Kenneth Branagh: Born December 10, 1960](https://culture.theotgnetwork.com/2026/12/kenneth-branagh-born-december-10-1960.html) | 2026-12-11 | Labels: Birthday, Culture, History
 - [Emily Dickinson: Born December 10, 1830](https://culture.theotgnetwork.com/2026/12/emily-dickinson-born-december-10-1830.html) | 2026-12-11 | Labels: Birthday, Culture, History
-- [Bobby Flay: Born December 10, 1964](https://culture.theotgnetwork.com/2026/12/bobby-flay-born-december-10-1964.html) | 2026-12-11 | Labels: Birthday, Culture, History
-- [Avatar: Premiered December 10, 2009](https://culture.theotgnetwork.com/2026/12/avatar-premiered-december-10-2009.html) | 2026-12-11 | Labels: Culture, History, London, Media History
 
 ## O.T.G Games (Lane blog)
 
