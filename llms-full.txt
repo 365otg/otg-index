@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T15:07:42Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T16:01:35Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Madison Square Garden Turns 101 — The Third Garden Opened December 15, 1925](https://www.otgdailynews.com/2026/12/madison-square-garden-opened-december-15-1925.html) | 2026-12-15 | Labels: Madison Square Garden, New York Knicks, New York Rangers, Sports
+- [The Family Plan Turns 3 — Mark Wahlberg's Assassin-Dad Comedy, Released December 15, 2023](https://www.otgdailynews.com/2026/12/the-family-plan-mark-wahlberg-december-15-2023.html) | 2026-12-15 | Labels: Film, Mark Wahlberg, Michelle Monaghan, The Family Plan
 - [Fences Turns 10 — Denzel Washington's August Wilson Film, Premiered December 15, 2016](https://www.otgdailynews.com/2026/12/fences-denzel-washington-december-15-2016.html) | 2026-12-15 | Labels: Denzel Washington, Fences, Film, Viola Davis
 - [Reginald Hudlin Turns 65 — The House Party Director, Born December 15, 1961](https://www.otgdailynews.com/2026/12/reginald-hudlin-born-december-15-1961.html) | 2026-12-15 | Labels: Black History, Film, Reginald Hudlin
 - [Donna Brazile Turns 67 — The Strategist Who Ran Gore's Campaign, Born December 15, 1959](https://www.otgdailynews.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Donna Brazile, POLITICS
@@ -62,8 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Lillian Randolph Was Born December 14, 1898 — Birdie, Madame Queen and Annie](https://www.otgdailynews.com/2026/12/lillian-randolph-born-december-14-1898.html) | 2026-12-14 | Labels: Amos 'n' Andy, Lillian Randolph, The Great Gildersleeve
 - [Linda Hopkins Was Born December 14, 1924 — The Tony-Winning Blues Singer](https://www.otgdailynews.com/2026/12/linda-hopkins-born-december-14-1924.html) | 2026-12-14 | Labels: Blues, Broadway, Gospel, Linda Hopkins
 - [Clark Terry Was Born December 14, 1920 — The Trumpeter Who Taught Miles Davis](https://www.otgdailynews.com/2026/12/clark-terry-born-december-14-1920.html) | 2026-12-14 | Labels: Clark Terry, Jazz, Trumpet
-- [Ahmet Ertegun Died December 14, 2006 — The Atlantic Records Founder, Remembered at 83](https://www.otgdailynews.com/2026/12/ahmet-ertegun-died-december-14-2006.html) | 2026-12-14 | Labels: Ahmet Ertegun, Atlantic Records, Music Industry
-- [Ann Lowe Was Born December 14, 1898 — The Designer Behind Jackie Kennedy's Wedding Dress](https://www.otgdailynews.com/2026/12/ann-lowe-born-december-14-1898.html) | 2026-12-14 | Labels: Ann Lowe, Fashion, Jackie Kennedy, Wedding Dress
 
 ## Paris Eighty (House blog)
 
@@ -137,7 +137,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 28.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
 - [Donna Brazile: Born December 15, 1959](https://history.theotgnetwork.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Democratic National Committee, Donna Brazile, New Orleans, Politics
 - [bell hooks: Died December 15, 2021](https://history.theotgnetwork.com/2026/12/bell-hooks-died-december-15-2021.html) | 2026-12-15 | Labels: Authors, bell hooks, Black History, Feminism, Kentucky
@@ -166,12 +166,13 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Robert Morris: Died December 12, 1882](https://history.theotgnetwork.com/2026/12/robert-morris-died-december-12-1882.html) | 2026-12-12 | Labels: Abolition, Black History, Boston, History
 - [Daughters of Union Veterans of the Civil War: Incorporated December 12, 1885](https://history.theotgnetwork.com/2026/12/daughters-of-union-veterans-of-civil.html) | 2026-12-12 | Labels: History
 - [Benedict College: Opened December 12, 1870](https://history.theotgnetwork.com/2026/12/benedict-college-opened-december-12-1870.html) | 2026-12-12 | Labels: Black History, South Carolina
-- [Joseph Rainey: Seated in the U.S. House December 12, 1870](https://history.theotgnetwork.com/2026/12/joseph-rainey-seated-in-us-house.html) | 2026-12-12 | Labels: Black History, History, South Carolina
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 40.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 41.
 
+- [Calvin Clarke: Died December 15, 1995](https://sports.theotgnetwork.com/2026/12/calvin-clarke-died-december-15-1995.html) | 2026-12-15 | Labels: Calvin Clarke, Negro Leagues, Newark Eagles, Washington Black Senators
+- [Leroy Cromartie: Born December 15, 1922](https://sports.theotgnetwork.com/2026/12/leroy-cromartie-born-december-15-1922.html) | 2026-12-15 | Labels: Indianapolis Clowns, Leroy Cromartie, Miami, Negro Leagues
 - [Charley Wilson: Died December 15, 1965](https://sports.theotgnetwork.com/2026/12/charley-wilson-died-december-15-1965.html) | 2026-12-15 | Labels: Charley Wilson, Dayton Marcos, Detroit Stars, Negro Leagues
 - [Clyde McNeal: Born December 15, 1928](https://sports.theotgnetwork.com/2026/12/clyde-mcneal-born-december-15-1928.html) | 2026-12-15 | Labels: Chicago American Giants, Clyde McNeal, Negro Leagues
 - [Jim Abbott: Born December 15, 1884](https://sports.theotgnetwork.com/2026/12/jim-abbott-born-december-15-1884.html) | 2026-12-15 | Labels: Brooklyn, Brooklyn Royal Giants, Cuban Giants, Jim Abbott, Negro Leagues
@@ -211,7 +212,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Joe Gomes: Born December 12, 1908](https://sports.theotgnetwork.com/2026/12/joe-gomes-born-december-12-1908.html) | 2026-12-12 | Labels: Baseball, Joe Gomes, Negro Leagues, Sports History
 - [Henry Armstrong: Born December 12, 1912](https://sports.theotgnetwork.com/2026/12/henry-armstrong-born-december-12-1912.html) | 2026-12-12 | Labels: Boxing, Henry Armstrong, Sports History
 - [Joe Louis Arena: Opened December 12, 1979](https://sports.theotgnetwork.com/2026/12/joe-louis-arena-opened-december-12-1979.html) | 2026-12-12 | Labels: Detroit Red Wings, Joe Louis Arena, NHL, Sports History
-- [Sam Holmes: Born December 11, 1915](https://sports.theotgnetwork.com/2026/12/sam-holmes-born-december-11-1915.html) | 2026-12-12 | Labels: Baseball, Negro Leagues, Sam Holmes, Sports History
 
 ## O.T.G Travel (Lane blog)
 
@@ -235,7 +235,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 49.
 
 - [The Family Plan: Premiered December 15, 2023](https://movies.theotgnetwork.com/2026/12/the-family-plan-premiered-december-15-2023.html) | 2026-12-15 | Labels: Action Comedy, Apple TV+, Mark Wahlberg, Michelle Monaghan, The Family Plan
 - [Fences: Premiered December 15, 2016](https://movies.theotgnetwork.com/2026/12/fences-premiered-december-15-2016.html) | 2026-12-15 | Labels: August Wilson, Denzel Washington, Drama Films, Fences, Viola Davis
@@ -286,7 +286,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Turning Point: Premiered December 12, 2012](https://movies.theotgnetwork.com/2026/12/turning-point-premiered-december-12-2012.html) | 2026-12-12 | Labels: Comedy, Drama, Film, Nollywood
 - [We Bought a Zoo: Premiered December 12, 2011](https://movies.theotgnetwork.com/2026/12/we-bought-zoo-premiered-december-12-2011.html) | 2026-12-12 | Labels: Comedy, Drama, Film, Matt Damon
 - [Stir Crazy: Released December 12, 1980](https://movies.theotgnetwork.com/2026/12/stir-crazy-released-december-12-1980.html) | 2026-12-12 | Labels: Comedy, Film, Gene Wilder, Richard Pryor
-- [The Golden Child: Released December 12, 1986](https://movies.theotgnetwork.com/2026/12/the-golden-child-released-december-12.html) | 2026-12-12 | Labels: Comedy, Eddie Murphy, Fantasy, Film
 
 ## The Journeyman Guild (Lane blog)
 
@@ -300,8 +299,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 12.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 13.
 
+- [Rammellzee: Born December 15, 1960](https://culture.theotgnetwork.com/2026/12/rammellzee-born-december-15-1960.html) | 2026-12-15 | Labels: Gothic Futurism, Graffiti, Hip Hop, Queens, Rammellzee
 - [George O. Gore II: Born December 15, 1982](https://culture.theotgnetwork.com/2026/12/george-o-gore-ii-born-december-15-1982.html) | 2026-12-15 | Labels: Actor Birthday, George O. Gore II, My Wife and Kids, New York Undercover
 - [Vanessa Hudgens: Born December 14, 1988](https://culture.theotgnetwork.com/2026/12/vanessa-hudgens-born-december-14-1988.html) | 2026-12-14 | Labels: Actress, Birthday, High School Musical, Vanessa Hudgens
 - [Patty Duke: Born December 14, 1946](https://culture.theotgnetwork.com/2026/12/patty-duke-born-december-14-1946.html) | 2026-12-14 | Labels: Actress, Birthday, Patty Duke, The Miracle Worker
