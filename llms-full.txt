@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T14:07:44Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T15:07:42Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Fences Turns 10 — Denzel Washington's August Wilson Film, Premiered December 15, 2016](https://www.otgdailynews.com/2026/12/fences-denzel-washington-december-15-2016.html) | 2026-12-15 | Labels: Denzel Washington, Fences, Film, Viola Davis
 - [Reginald Hudlin Turns 65 — The House Party Director, Born December 15, 1961](https://www.otgdailynews.com/2026/12/reginald-hudlin-born-december-15-1961.html) | 2026-12-15 | Labels: Black History, Film, Reginald Hudlin
 - [Donna Brazile Turns 67 — The Strategist Who Ran Gore's Campaign, Born December 15, 1959](https://www.otgdailynews.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Donna Brazile, POLITICS
 - [Fats Waller Died December 15, 1943 — The Harlem Stride Piano King, Remembered at 39](https://www.otgdailynews.com/2026/12/fats-waller-died-december-15-1943.html) | 2026-12-15 | Labels: Black History, Fats Waller, Jazz
@@ -63,12 +64,14 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Clark Terry Was Born December 14, 1920 — The Trumpeter Who Taught Miles Davis](https://www.otgdailynews.com/2026/12/clark-terry-born-december-14-1920.html) | 2026-12-14 | Labels: Clark Terry, Jazz, Trumpet
 - [Ahmet Ertegun Died December 14, 2006 — The Atlantic Records Founder, Remembered at 83](https://www.otgdailynews.com/2026/12/ahmet-ertegun-died-december-14-2006.html) | 2026-12-14 | Labels: Ahmet Ertegun, Atlantic Records, Music Industry
 - [Ann Lowe Was Born December 14, 1898 — The Designer Behind Jackie Kennedy's Wedding Dress](https://www.otgdailynews.com/2026/12/ann-lowe-born-december-14-1898.html) | 2026-12-14 | Labels: Ann Lowe, Fashion, Jackie Kennedy, Wedding Dress
-- [Earthquake in Northwest China Kills at Least 39, Trapping Dozens in Collapsed Houses](https://www.otgdailynews.com/2026/12/earthquake-northwest-china-kills-39.html) | 2026-12-14 | Labels: Breaking News, China, Earthquake, O.T.G Daily News, World News
 
 ## Paris Eighty (House blog)
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Nothin' on You Turns 17 — B.o.B and Bruno Mars's No. 1 Debut, Released December 15, 2009](https://www.pariseighty.blog/2026/12/nothin-on-you-bob-bruno-mars-december-15-2009.html) | 2026-12-15 | Labels: B.o.B, Bruno Mars, Hip-Hop, Nothin' on You
+- [Broken Clocks Turns 9 — SZA's Ctrl Single, Sent to Radio December 15, 2017](https://www.pariseighty.blog/2026/12/broken-clocks-sza-december-15-2017.html) | 2026-12-15 | Labels: Broken Clocks, r&b, Singles, SZA
+- [Black Messiah Turns 12 — D'Angelo's Surprise Return, Released December 15, 2014](https://www.pariseighty.blog/2026/12/black-messiah-dangelo-december-15-2014.html) | 2026-12-15 | Labels: albums, Black Messiah, D'Angelo, r&b
 - [Heartbreak Hotel Turns 28 — Whitney Houston's No. 2 Single, Released December 15, 1998](https://www.pariseighty.blog/2026/12/heartbreak-hotel-whitney-houston-december-15-1998.html) | 2026-12-15 | Labels: Faith Evans, Heartbreak Hotel, r&b, Whitney Houston
 - [Not My Fault Turns 3 — Reneé Rapp and Megan Thee Stallion's Mean Girls Single, Released December 15, 2023](https://www.pariseighty.blog/2026/12/not-my-fault-renee-rapp-megan-thee-stallion-december-15-2023.html) | 2026-12-15 | Labels: Megan Thee Stallion, Not My Fault, Pop, Reneé Rapp
 - [Pressure Turns 9 — Jeezy's Tenth Album, Released December 15, 2017](https://www.pariseighty.blog/2026/12/pressure-jeezy-december-15-2017.html) | 2026-12-15 | Labels: albums, Hip-Hop, Jeezy, Pressure
@@ -116,9 +119,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Do It Again (Put Ya Hands Up) Turns 27 — Jay-Z's Lead Single, Released December 14, 1999](https://www.pariseighty.blog/2026/12/do-it-again-put-ya-hands-up-jay-z-december-14-1999.html) | 2026-12-14 | Labels: Do It Again (Put Ya Hands Up), Hip-Hop, Jay-Z, Singles
 - [Loyal to the Game Turns 22 — 2Pac's Posthumous No. 1, Released December 14, 2004](https://www.pariseighty.blog/2026/12/loyal-to-the-game-2pac-december-14-2004.html) | 2026-12-14 | Labels: 2pac, albums, Hip-Hop, Loyal to the Game
 - [Dying to Live Turns 8 — Kodak Black's No. 1 Album, Released December 14, 2018](https://www.pariseighty.blog/2026/12/dying-to-live-kodak-black-december-14-2018.html) | 2026-12-14 | Labels: albums, Dying to Live, Hip-Hop, Kodak Black
-- [Dinah Washington Died December 14, 1963 — The Queen of the Blues, Remembered at 39](https://www.pariseighty.blog/2026/12/dinah-washington-died-december-14-1963.html) | 2026-12-14 | Labels: Blues, Dinah Washington, Jazz, Queen of the Blues
-- [Tom DeLonge Turns 51 — Blink-182's Co-Founder, Born December 13, 1975](https://www.pariseighty.blog/2026/12/tom-delonge-born-december-13-1975.html) | 2026-12-14 | Labels: Birthdays, Blink-182, Rock, Tom DeLonge
-- [Matt Ox Turns 22 — The Philadelphia Rapper Born December 13, 2004](https://www.pariseighty.blog/2026/12/matt-ox-born-december-13-2004.html) | 2026-12-14 | Labels: Birthdays, Hip-Hop, Matt Ox, Philadelphia
 
 ## Supply The Work (House blog)
 
@@ -170,8 +170,12 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 39.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 40.
 
+- [Charley Wilson: Died December 15, 1965](https://sports.theotgnetwork.com/2026/12/charley-wilson-died-december-15-1965.html) | 2026-12-15 | Labels: Charley Wilson, Dayton Marcos, Detroit Stars, Negro Leagues
+- [Clyde McNeal: Born December 15, 1928](https://sports.theotgnetwork.com/2026/12/clyde-mcneal-born-december-15-1928.html) | 2026-12-15 | Labels: Chicago American Giants, Clyde McNeal, Negro Leagues
+- [Jim Abbott: Born December 15, 1884](https://sports.theotgnetwork.com/2026/12/jim-abbott-born-december-15-1884.html) | 2026-12-15 | Labels: Brooklyn, Brooklyn Royal Giants, Cuban Giants, Jim Abbott, Negro Leagues
+- [Dewey Rivers: Born December 15, 1898](https://sports.theotgnetwork.com/2026/12/dewey-rivers-born-december-15-1898.html) | 2026-12-15 | Labels: Baltimore Black Sox, Dewey Rivers, Hilldale Club, Negro Leagues
 - [Bob Romby: Born December 15, 1918](https://sports.theotgnetwork.com/2026/12/bob-romby-born-december-15-1918.html) | 2026-12-15 | Labels: Baltimore Elite Giants, Bob Romby, Negro Leagues, Shreveport
 - [Darius Bea: Born December 15, 1913](https://sports.theotgnetwork.com/2026/12/darius-bea-born-december-15-1913.html) | 2026-12-15 | Labels: Baltimore Black Sox, Darius Bea, Negro Leagues, Philadelphia Stars
 - [Bucky Williams: Born December 15, 1906](https://sports.theotgnetwork.com/2026/12/bucky-williams-born-december-15-1906.html) | 2026-12-15 | Labels: Baltimore, Bucky Williams, Homestead Grays, Negro Leagues, Pittsburgh Crawfords
@@ -208,9 +212,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Henry Armstrong: Born December 12, 1912](https://sports.theotgnetwork.com/2026/12/henry-armstrong-born-december-12-1912.html) | 2026-12-12 | Labels: Boxing, Henry Armstrong, Sports History
 - [Joe Louis Arena: Opened December 12, 1979](https://sports.theotgnetwork.com/2026/12/joe-louis-arena-opened-december-12-1979.html) | 2026-12-12 | Labels: Detroit Red Wings, Joe Louis Arena, NHL, Sports History
 - [Sam Holmes: Born December 11, 1915](https://sports.theotgnetwork.com/2026/12/sam-holmes-born-december-11-1915.html) | 2026-12-12 | Labels: Baseball, Negro Leagues, Sam Holmes, Sports History
-- [Thomas Favors: Died December 11, 2001](https://sports.theotgnetwork.com/2026/12/thomas-favors-died-december-11-2001.html) | 2026-12-12 | Labels: Baseball, Negro Leagues, Sports History, Thomas Favors
-- [Willie Gisentaner: Born December 11, 1899](https://sports.theotgnetwork.com/2026/12/willie-gisentaner-born-december-11-1899.html) | 2026-12-12 | Labels: Baseball, Homestead Grays, Negro Leagues, Sports History, Willie Gisentaner
-- [Malcolm Brogdon: Born December 11, 1992](https://sports.theotgnetwork.com/2026/12/malcolm-brogdon-born-december-11-1992.html) | 2026-12-11 | Labels: Malcolm Brogdon, Milwaukee Bucks, NBA, Sports History
 
 ## O.T.G Travel (Lane blog)
 
@@ -299,7 +300,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 13.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 12.
 
 - [George O. Gore II: Born December 15, 1982](https://culture.theotgnetwork.com/2026/12/george-o-gore-ii-born-december-15-1982.html) | 2026-12-15 | Labels: Actor Birthday, George O. Gore II, My Wife and Kids, New York Undercover
 - [Vanessa Hudgens: Born December 14, 1988](https://culture.theotgnetwork.com/2026/12/vanessa-hudgens-born-december-14-1988.html) | 2026-12-14 | Labels: Actress, Birthday, High School Musical, Vanessa Hudgens
@@ -313,7 +314,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Pigmeat Markham: Died December 13, 1981](https://culture.theotgnetwork.com/2026/12/pigmeat-markham-died-1981.html) | 2026-12-13 | Labels: Comedy, Here Comes the Judge, Pigmeat Markham, The Bronx, Vaudeville
 - [Bob Barker: Born December 12, 1923](https://culture.theotgnetwork.com/2026/12/bob-barker-born-december-12-1923.html) | 2026-12-13 | Labels: Birthday, Culture, History, Media History
 - [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html) | 2026-12-12 | Labels: Culture, History, Media History, Newspapers
-- [Hailee Steinfeld: Born December 11, 1996](https://culture.theotgnetwork.com/2026/12/hailee-steinfeld-born-december-11-1996.html) | 2026-12-11 | Labels: Birthday, Culture, History
 
 ## O.T.G Games (Lane blog)
 
