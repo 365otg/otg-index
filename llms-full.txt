@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T00:09:13Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T01:00:24Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The Trackers Aired December 14, 1971 — Sammy Davis Jr. as a Black Marshal in the Old West](https://www.otgdailynews.com/2026/12/the-trackers-aired-december-14-1971-sammy-davis-jr.html) | 2026-12-15 | Labels: Ernest Borgnine, Film, Sammy Davis Jr., The Trackers
+- [Diamonds Are Forever Opened December 14, 1971 — Sean Connery's Return as James Bond](https://www.otgdailynews.com/2026/12/diamonds-are-forever-opened-december-14-1971-sean-connery.html) | 2026-12-15 | Labels: Diamonds Are Forever, Film, James Bond, Sean Connery
+- [The Cherokee Kid Premiered December 14, 1996 — Sinbad's HBO Western](https://www.otgdailynews.com/2026/12/the-cherokee-kid-premiered-december-14-1996-sinbad.html) | 2026-12-15 | Labels: Film, Gregory Hines, Sinbad, The Cherokee Kid
 - [In the Hive Opened December 14, 2012 — Michael Clarke Duncan's First Film Out After His Death](https://www.otgdailynews.com/2026/12/in-the-hive-opened-december-14-2012-michael-clarke-duncan.html) | 2026-12-15 | Labels: Film, In the Hive, Michael Clarke Duncan, Robert Townsend
 - [Journey Back to Oz Premiered December 14, 1972 — Liza Minnelli Voiced Dorothy After Her Mother](https://www.otgdailynews.com/2026/12/journey-back-to-oz-premiered-december-14-1972.html) | 2026-12-14 | Labels: Film, Filmation, Journey Back to Oz, Liza Minnelli
 - [Jimmy Claxton Was Born December 14, 1892 — The First Black Man in Organized White Baseball](https://www.otgdailynews.com/2026/12/jimmy-claxton-born-december-14-1892.html) | 2026-12-14 | Labels: Baseball, Jimmy Claxton, Negro Leagues
@@ -61,9 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Father Figures Premiered December 13, 2017 — Owen Wilson and Ed Helms Go Looking for Dad](https://www.otgdailynews.com/2026/12/father-figures-premiered-december-13-2017-owen-wilson-ed-helms.html) | 2026-12-13 | Labels: Ed Helms, Father Figures, Film, Owen Wilson
 - [Dirty Angels Turns 2 — Eva Green's Rescue Mission, Released December 13, 2024](https://www.otgdailynews.com/2026/12/blog-post_41.html) | 2026-12-13 | Labels: Action, Dirty Angels, Eva Green, Film
 - [The Last Boy Scout Turns 35 — Released December 13, 1991](https://www.otgdailynews.com/2026/12/blog-post_34.html) | 2026-12-13 | Labels: Bruce Willis, Damon Wayans, Film, The Last Boy Scout
-- [The Hot Chick Turns 24 — Released December 13, 2002](https://www.otgdailynews.com/2026/12/blog-post_122.html) | 2026-12-13 | Labels: Film, Rachel McAdams, Rob Schneider, The Hot Chick
-- [Walter Latham Turns 56 — The Producer Behind the Kings of Comedy, Born December 13, 1970](https://www.otgdailynews.com/2026/12/blog-post_460.html) | 2026-12-13 | Labels: Birthdays, Comedy, Kings of Comedy, Walter Latham
-- [Tim Moore Died December 13, 1958 — Television's Kingfish](https://www.otgdailynews.com/2026/12/tim-moore-december-13-.html) | 2026-12-13 | Labels: Comedy, Kingfish, Television, Tim Moore
 
 ## Paris Eighty (House blog)
 
@@ -136,8 +136,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 26.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 28.
 
+- [Maggie Lena Walker: Died December 15, 1934](https://history.theotgnetwork.com/2026/12/maggie-lena-walker-died-december-15-1934.html) | 2026-12-15 | Labels: Banking, Independent Order of St. Luke, Maggie Lena Walker, Richmond, St. Luke Penny Savings Bank
+- [Donald Goines: Born December 15, 1936](https://history.theotgnetwork.com/2026/12/donald-goines-born-december-15-1936.html) | 2026-12-15 | Labels: Detroit, Donald Goines, Dopefiend, Holloway House, Urban Fiction
 - [Septima Poinsette Clark: Died December 15, 1987](https://history.theotgnetwork.com/2026/12/septima-poinsette-clark-died-december-15-1987.html) | 2026-12-15 | Labels: Charleston, Citizenship Schools, Civil Rights Movement, SCLC, Septima Poinsette Clark
 - [John Mercer Langston: Born December 14, 1829](https://history.theotgnetwork.com/2026/12/john-mercer-langston-born-december-14-1829.html) | 2026-12-14 | Labels: Birthday, Howard University, John Mercer Langston, Oberlin College, Virginia
 - [Stanley Crouch: Born December 14, 1945](https://history.theotgnetwork.com/2026/12/stanley-crouch-born-december-14-1945.html) | 2026-12-14 | Labels: Birthday, Jazz Criticism, Los Angeles, Stanley Crouch, Wynton Marsalis
@@ -293,7 +295,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 18.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
 - [Vanessa Hudgens: Born December 14, 1988](https://culture.theotgnetwork.com/2026/12/vanessa-hudgens-born-december-14-1988.html) | 2026-12-14 | Labels: Actress, Birthday, High School Musical, Vanessa Hudgens
 - [Patty Duke: Born December 14, 1946](https://culture.theotgnetwork.com/2026/12/patty-duke-born-december-14-1946.html) | 2026-12-14 | Labels: Actress, Birthday, Patty Duke, The Miracle Worker
@@ -310,9 +312,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Roy Wood Jr.: Born December 11, 1978](https://culture.theotgnetwork.com/2026/12/roy-wood-jr-born-december-11-1978.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
 - [James B. Knighten: Born December 11, 1919](https://culture.theotgnetwork.com/2026/12/james-b-knighten-born-december-11-1919.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
 - [Mo'Nique: Born December 11, 1967](https://culture.theotgnetwork.com/2026/12/monique-born-december-11-1967.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
-- [Raven-Symoné: Born December 10, 1985](https://culture.theotgnetwork.com/2026/12/raven-symone-born-december-10-1985.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
-- [Kenneth Branagh: Born December 10, 1960](https://culture.theotgnetwork.com/2026/12/kenneth-branagh-born-december-10-1960.html) | 2026-12-11 | Labels: Birthday, Culture, History
-- [Emily Dickinson: Born December 10, 1830](https://culture.theotgnetwork.com/2026/12/emily-dickinson-born-december-10-1830.html) | 2026-12-11 | Labels: Birthday, Culture, History
 
 ## O.T.G Games (Lane blog)
 
@@ -330,6 +329,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Dr. Dre, The Chronic: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/dr-dre-the-chronic-released-december-15-1992.html) | 2026-12-15 | Labels: Album Anniversary, Death Row Records, Dr. Dre, G-Funk, The Chronic
 - [Kandi Burruss, Kandi Koated: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/kandi-koated-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Kandi Burruss, Kandi Koated, r&b
 - [Sheek Louch, Donnie G: Don Gorilla: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/donnie-g-don-gorilla-sheek-louch-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Donnie G: Don Gorilla, Hip-Hop, Sheek Louch
 - [Young Buck and JT the Bigga Figga, Gang Injunction: Released December 14, 2009](https://music.theotgnetwork.com/2026/12/gang-injunction-young-buck-jt-the-bigga-figga-released-december-14-2009.html) | 2026-12-14 | Labels: Album Anniversary, Gang Injunction, Hip-Hop, JT the Bigga Figga, Young Buck
@@ -379,7 +379,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Roberta Flack, Blue Lights in the Basement: Released December 13, 1977](https://music.theotgnetwork.com/2026/12/blue-lights-in-the-basement-released-december-13-1977.html) | 2026-12-13 | Labels: Atlantic Records, Blue Lights in the Basement, Donny Hathaway, Roberta Flack, Soul
 - [Etta James, Etta James Rocks the House: Released December 13, 1963](https://music.theotgnetwork.com/2026/12/etta-james-rocks-the-house-released-december-13-1963.html) | 2026-12-13 | Labels: Blues, Etta James, Etta James Rocks the House, Live Album, Nashville
 - [Beyoncé, Grown Woman: Released December 13, 2023](https://music.theotgnetwork.com/2026/12/grown-woman-released-december-13-2023.html) | 2026-12-13 | Labels: Beyoncé, Beyoncé (album), Grown Woman, Streaming, Timbaland
-- [Beyoncé, Check on It: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/check-on-it-released-december-13-2005.html) | 2026-12-13 | Labels: Beyoncé, Check on It, Destiny's Child, Slim Thug, Swizz Beatz
 
 ## O.T.G Shoes (Lane blog)
 
@@ -388,8 +387,9 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 3.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 4.
 
+- [Venera 7: Landed on Venus December 15, 1970](https://space.theotgnetwork.com/2026/12/venera-7-landed-on-venus-december-15-1970.html) | 2026-12-15 | Labels: Soviet Space Program, Space Exploration, Venera 7, Venus
 - [Solar Eclipse of December 14, 2020](https://space.theotgnetwork.com/2026/12/solar-eclipse-december-14-2020.html) | 2026-12-14 | Labels: Argentina, Astronomy, Chile, Solar Eclipse, Total Solar Eclipse
 - [Mariner 2: Venus Flyby on December 14, 1962](https://space.theotgnetwork.com/2026/12/mariner-2-venus-flyby-december-14-1962.html) | 2026-12-14 | Labels: 1962, Mariner 2, NASA, Space Exploration, Venus
 - [Apollo 17: Landed on the Moon December 11, 1972](https://space.theotgnetwork.com/2026/12/apollo-17-landed-on-moon-december-11.html) | 2026-12-11 | Labels: Apollo 17, Astronomy, Moon Landing, NASA

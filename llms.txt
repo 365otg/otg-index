@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T00:09:13Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T01:00:24Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Dr. Dre, The Chronic: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/dr-dre-the-chronic-released-december-15-1992.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Death Row Records, Dr. Dre, G-Funk, The Chronic
+- [The Trackers Aired December 14, 1971 — Sammy Davis Jr. as a Black Marshal in the Old West](https://www.otgdailynews.com/2026/12/the-trackers-aired-december-14-1971-sammy-davis-jr.html): O.T.G Daily News, 2026-12-15. Labels: Ernest Borgnine, Film, Sammy Davis Jr., The Trackers
+- [Venera 7: Landed on Venus December 15, 1970](https://space.theotgnetwork.com/2026/12/venera-7-landed-on-venus-december-15-1970.html): O.T.G Space, 2026-12-15. Labels: Soviet Space Program, Space Exploration, Venera 7, Venus
+- [Diamonds Are Forever Opened December 14, 1971 — Sean Connery's Return as James Bond](https://www.otgdailynews.com/2026/12/diamonds-are-forever-opened-december-14-1971-sean-connery.html): O.T.G Daily News, 2026-12-15. Labels: Diamonds Are Forever, Film, James Bond, Sean Connery
+- [Maggie Lena Walker: Died December 15, 1934](https://history.theotgnetwork.com/2026/12/maggie-lena-walker-died-december-15-1934.html): O.T.G History, 2026-12-15. Labels: Banking, Independent Order of St. Luke, Maggie Lena Walker, Richmond, St. Luke Penny Savings Bank
+- [The Cherokee Kid Premiered December 14, 1996 — Sinbad's HBO Western](https://www.otgdailynews.com/2026/12/the-cherokee-kid-premiered-december-14-1996-sinbad.html): O.T.G Daily News, 2026-12-15. Labels: Film, Gregory Hines, Sinbad, The Cherokee Kid
+- [Donald Goines: Born December 15, 1936](https://history.theotgnetwork.com/2026/12/donald-goines-born-december-15-1936.html): O.T.G History, 2026-12-15. Labels: Detroit, Donald Goines, Dopefiend, Holloway House, Urban Fiction
 - [In the Hive Opened December 14, 2012 — Michael Clarke Duncan's First Film Out After His Death](https://www.otgdailynews.com/2026/12/in-the-hive-opened-december-14-2012-michael-clarke-duncan.html): O.T.G Daily News, 2026-12-15. Labels: Film, In the Hive, Michael Clarke Duncan, Robert Townsend
 - [Septima Poinsette Clark: Died December 15, 1987](https://history.theotgnetwork.com/2026/12/septima-poinsette-clark-died-december-15-1987.html): O.T.G History, 2026-12-15. Labels: Charleston, Citizenship Schools, Civil Rights Movement, SCLC, Septima Poinsette Clark
 - [Journey Back to Oz Premiered December 14, 1972 — Liza Minnelli Voiced Dorothy After Her Mother](https://www.otgdailynews.com/2026/12/journey-back-to-oz-premiered-december-14-1972.html): O.T.G Daily News, 2026-12-14. Labels: Film, Filmation, Journey Back to Oz, Liza Minnelli
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [Roger Maris: Died December 14, 1985](https://sports.theotgnetwork.com/2026/12/roger-maris-died-december-14-1985.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, Home Run Record, New York Yankees, Roger Maris
 - [The Pitchfork Review Launched December 14, 2013 — Pitchfork Goes Into Print](https://www.otgdailynews.com/2026/12/the-pitchfork-review-launched-december-14-2013.html): O.T.G Daily News, 2026-12-14. Labels: Culture, Music, The Pitchfork Review
 - [Patty Duke: Born December 14, 1946](https://culture.theotgnetwork.com/2026/12/patty-duke-born-december-14-1946.html): O.T.G Culture, 2026-12-14. Labels: Actress, Birthday, Patty Duke, The Miracle Worker
-- [The Total Solar Eclipse of December 14, 2020 — Two Minutes of Night Over Patagonia](https://www.supplythework.xyz/2026/12/solar-eclipse-december-14-2020-total-eclipse.html): Supply The Work, 2026-12-14. Labels: Astronomy, Solar Eclipse, Space
-- [Mariner 2 Flew Past Venus December 14, 1962 — The First Successful Planetary Flyby](https://www.supplythework.xyz/2026/12/mariner-2-venus-flyby-december-14-1962.html): Supply The Work, 2026-12-14. Labels: Mariner 2, Space, Venus
-- [Mil Mi-26: First Flight December 14, 1977](https://cars.theotgnetwork.com/2026/12/mil-mi-26-first-flight-december-14-1977.html): O.T.G Cars, 2026-12-14. Labels: First Flight, Helicopters, Mil Mi-26, Soviet Aviation
-- [Heart of Atlanta Motel Case Decided December 14, 1964 — The Court Upholds the Civil Rights Act](https://www.otgdailynews.com/2026/12/heart-of-atlanta-motel-decided-december-14-1964.html): O.T.G Daily News, 2026-12-14. Labels: Black History, Heart of Atlanta Motel, Supreme Court
-- [Diddy – Dirty Money, Last Train to Paris: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/last-train-to-paris-released-december-14-2010.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Diddy – Dirty Money, Hip-Hop, Last Train to Paris
-- [Wu-Tang Clan, Protect Ya Neck: Released December 14, 1992](https://music.theotgnetwork.com/2026/12/wu-tang-clan-protect-ya-neck-released-december-14-1992.html): O.T.G Music, 2026-12-14. Labels: Enter the Wu-Tang (36 Chambers), Hip Hop History, Protect Ya Neck, Wu-Tang Clan
-- [Fiesta Rancho Opened December 14, 1994 — North Las Vegas' First Hotel-Casino](https://www.otgdailynews.com/2026/12/fiesta-rancho-opened-december-14-1994.html): O.T.G Daily News, 2026-12-14. Labels: Black History, Fiesta Rancho, Las Vegas
 
 ## Optional
 
