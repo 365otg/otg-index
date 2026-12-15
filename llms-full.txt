@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T16:01:35Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T16:59:47Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Two Planes Collide on the Ground at JFK Airport](https://www.otgdailynews.com/2026/12/two-planes-collide-jfk-airport.html) | 2026-12-15 | Labels: Breaking News, JFK Airport, New York, O.T.G Daily News, U.S. News
 - [Madison Square Garden Turns 101 — The Third Garden Opened December 15, 1925](https://www.otgdailynews.com/2026/12/madison-square-garden-opened-december-15-1925.html) | 2026-12-15 | Labels: Madison Square Garden, New York Knicks, New York Rangers, Sports
 - [The Family Plan Turns 3 — Mark Wahlberg's Assassin-Dad Comedy, Released December 15, 2023](https://www.otgdailynews.com/2026/12/the-family-plan-mark-wahlberg-december-15-2023.html) | 2026-12-15 | Labels: Film, Mark Wahlberg, Michelle Monaghan, The Family Plan
 - [Fences Turns 10 — Denzel Washington's August Wilson Film, Premiered December 15, 2016](https://www.otgdailynews.com/2026/12/fences-denzel-washington-december-15-2016.html) | 2026-12-15 | Labels: Denzel Washington, Fences, Film, Viola Davis
@@ -63,12 +64,15 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Ernie Davis Was Born December 14, 1939 — The First Black Heisman Winner](https://www.otgdailynews.com/2026/12/ernie-davis-born-december-14-1939.html) | 2026-12-14 | Labels: Ernie Davis, Football, Heisman Trophy, Syracuse
 - [Lillian Randolph Was Born December 14, 1898 — Birdie, Madame Queen and Annie](https://www.otgdailynews.com/2026/12/lillian-randolph-born-december-14-1898.html) | 2026-12-14 | Labels: Amos 'n' Andy, Lillian Randolph, The Great Gildersleeve
 - [Linda Hopkins Was Born December 14, 1924 — The Tony-Winning Blues Singer](https://www.otgdailynews.com/2026/12/linda-hopkins-born-december-14-1924.html) | 2026-12-14 | Labels: Blues, Broadway, Gospel, Linda Hopkins
-- [Clark Terry Was Born December 14, 1920 — The Trumpeter Who Taught Miles Davis](https://www.otgdailynews.com/2026/12/clark-terry-born-december-14-1920.html) | 2026-12-14 | Labels: Clark Terry, Jazz, Trumpet
 
 ## Paris Eighty (House blog)
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Papa Celestin Died December 15, 1954 — The Tuxedo King of New Orleans Jazz, Gone at 70](https://www.pariseighty.blog/2026/12/papa-celestin-died-december-15-1954.html) | 2026-12-15 | Labels: Jazz, New Orleans Jazz, Papa Celestin, Tuxedo Orchestra
+- [Chillin' Turns 41 — Force MDs' Second Album, Released December 15, 1985](https://www.pariseighty.blog/2026/12/chillin-force-mds-december-15-1985.html) | 2026-12-15 | Labels: albums, Chillin', Force MDs, r&b
+- [Sex Therapy: The Session Turns 17 — Robin Thicke's Fourth Album, Released December 15, 2009](https://www.pariseighty.blog/2026/12/sex-therapy-the-session-robin-thicke-december-15-2009.html) | 2026-12-15 | Labels: albums, r&b, Robin Thicke, Sex Therapy: The Session
+- [Unleashed Turns 17 — Hurricane Chris's Second Album, Released December 15, 2009](https://www.pariseighty.blog/2026/12/unleashed-hurricane-chris-december-15-2009.html) | 2026-12-15 | Labels: albums, Hip-Hop, Hurricane Chris, Unleashed
 - [Nothin' on You Turns 17 — B.o.B and Bruno Mars's No. 1 Debut, Released December 15, 2009](https://www.pariseighty.blog/2026/12/nothin-on-you-bob-bruno-mars-december-15-2009.html) | 2026-12-15 | Labels: B.o.B, Bruno Mars, Hip-Hop, Nothin' on You
 - [Broken Clocks Turns 9 — SZA's Ctrl Single, Sent to Radio December 15, 2017](https://www.pariseighty.blog/2026/12/broken-clocks-sza-december-15-2017.html) | 2026-12-15 | Labels: Broken Clocks, r&b, Singles, SZA
 - [Black Messiah Turns 12 — D'Angelo's Surprise Return, Released December 15, 2014](https://www.pariseighty.blog/2026/12/black-messiah-dangelo-december-15-2014.html) | 2026-12-15 | Labels: albums, Black Messiah, D'Angelo, r&b
@@ -115,10 +119,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [I'll Still Kill Turns 19 — 50 Cent and Akon's Single, Released December 14, 2007](https://www.pariseighty.blog/2026/12/ill-still-kill-50-cent-akon-december-14-2007.html) | 2026-12-14 | Labels: 50 Cent, Akon, Hip-Hop, I'll Still Kill
 - [Paradise Turns 24 — LL Cool J and Amerie's Single, Released December 14, 2002](https://www.pariseighty.blog/2026/12/paradise-ll-cool-j-amerie-december-14-2002.html) | 2026-12-14 | Labels: Amerie, Hip-Hop, LL Cool J, Paradise
 - [All I Have Turns 24 — Jennifer Lopez and LL Cool J's No. 1, Released December 14, 2002](https://www.pariseighty.blog/2026/12/all-i-have-jennifer-lopez-ll-cool-j-december-14-2002.html) | 2026-12-14 | Labels: All I Have, Jennifer Lopez, LL Cool J, r&b
-- [Rich Girl Turns 22 — Gwen Stefani and Eve's Dr. Dre Single, Released December 14, 2004](https://www.pariseighty.blog/2026/12/rich-girl-gwen-stefani-eve-december-14-2004.html) | 2026-12-14 | Labels: Eve, Gwen Stefani, Pop, Rich Girl
-- [Do It Again (Put Ya Hands Up) Turns 27 — Jay-Z's Lead Single, Released December 14, 1999](https://www.pariseighty.blog/2026/12/do-it-again-put-ya-hands-up-jay-z-december-14-1999.html) | 2026-12-14 | Labels: Do It Again (Put Ya Hands Up), Hip-Hop, Jay-Z, Singles
-- [Loyal to the Game Turns 22 — 2Pac's Posthumous No. 1, Released December 14, 2004](https://www.pariseighty.blog/2026/12/loyal-to-the-game-2pac-december-14-2004.html) | 2026-12-14 | Labels: 2pac, albums, Hip-Hop, Loyal to the Game
-- [Dying to Live Turns 8 — Kodak Black's No. 1 Album, Released December 14, 2018](https://www.pariseighty.blog/2026/12/dying-to-live-kodak-black-december-14-2018.html) | 2026-12-14 | Labels: albums, Dying to Live, Hip-Hop, Kodak Black
 
 ## Supply The Work (House blog)
 

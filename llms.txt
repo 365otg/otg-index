@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T16:01:35Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T16:59:47Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Papa Celestin Died December 15, 1954 — The Tuxedo King of New Orleans Jazz, Gone at 70](https://www.pariseighty.blog/2026/12/papa-celestin-died-december-15-1954.html): PARIS EIGHTY, 2026-12-15. Labels: Jazz, New Orleans Jazz, Papa Celestin, Tuxedo Orchestra
+- [Two Planes Collide on the Ground at JFK Airport](https://www.otgdailynews.com/2026/12/two-planes-collide-jfk-airport.html): O.T.G Daily News, 2026-12-15. Labels: Breaking News, JFK Airport, New York, O.T.G Daily News, U.S. News
+- [Chillin' Turns 41 — Force MDs' Second Album, Released December 15, 1985](https://www.pariseighty.blog/2026/12/chillin-force-mds-december-15-1985.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Chillin', Force MDs, r&b
+- [Sex Therapy: The Session Turns 17 — Robin Thicke's Fourth Album, Released December 15, 2009](https://www.pariseighty.blog/2026/12/sex-therapy-the-session-robin-thicke-december-15-2009.html): PARIS EIGHTY, 2026-12-15. Labels: albums, r&b, Robin Thicke, Sex Therapy: The Session
+- [Unleashed Turns 17 — Hurricane Chris's Second Album, Released December 15, 2009](https://www.pariseighty.blog/2026/12/unleashed-hurricane-chris-december-15-2009.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Hip-Hop, Hurricane Chris, Unleashed
 - [Rammellzee: Born December 15, 1960](https://culture.theotgnetwork.com/2026/12/rammellzee-born-december-15-1960.html): O.T.G Culture, 2026-12-15. Labels: Gothic Futurism, Graffiti, Hip Hop, Queens, Rammellzee
 - [Madison Square Garden Turns 101 — The Third Garden Opened December 15, 1925](https://www.otgdailynews.com/2026/12/madison-square-garden-opened-december-15-1925.html): O.T.G Daily News, 2026-12-15. Labels: Madison Square Garden, New York Knicks, New York Rangers, Sports
 - [Calvin Clarke: Died December 15, 1995](https://sports.theotgnetwork.com/2026/12/calvin-clarke-died-december-15-1995.html): O.T.G Sports, 2026-12-15. Labels: Calvin Clarke, Negro Leagues, Newark Eagles, Washington Black Senators
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Alana Haim: Born December 15, 1991](https://music.theotgnetwork.com/2026/12/alana-haim-born-december-15-1991.html): O.T.G Music, 2026-12-15. Labels: Alana Haim, Haim, Licorice Pizza, Los Angeles, Pop Rock
 - [5150: Home 4 tha Sick Turns 34 — Eazy-E's Debut EP, Released December 15, 1992](https://www.pariseighty.blog/2026/12/5150-home-4-tha-sick-eazy-e-december-15-1992.html): PARIS EIGHTY, 2026-12-15. Labels: 5150: Home 4 tha Sick, Eazy-E, EPs, Hip-Hop
 - [Papa Celestin: Died December 15, 1954](https://music.theotgnetwork.com/2026/12/papa-celestin-died-december-15-1954.html): O.T.G Music, 2026-12-15. Labels: Dixieland, New Orleans, New Orleans Jazz, Papa Celestin, Tuxedo Brass Band
-- [Good Lovin Turns 12 — Ludacris and Miguel's Single, Released December 15, 2014](https://www.pariseighty.blog/2026/12/good-lovin-ludacris-miguel-december-15-2014.html): PARIS EIGHTY, 2026-12-15. Labels: Good Lovin, Hip-Hop, Ludacris, Miguel
-- [Jackie Brenston: Died December 15, 1979](https://music.theotgnetwork.com/2026/12/jackie-brenston-died-december-15-1979.html): O.T.G Music, 2026-12-15. Labels: Chess Records, Clarksdale, Jackie Brenston, Rhythm and Blues, Rocket 88
-- [Extinction Level Event Turns 28 — Busta Rhymes' Apocalyptic Classic, Released December 15, 1998](https://www.pariseighty.blog/2026/12/extinction-level-event-busta-rhymes-december-15-1998.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Busta Rhymes, Extinction Level Event: The Final World Front, Hip-Hop
-- [Force M.D.'s, Chillin': Released December 15, 1985](https://music.theotgnetwork.com/2026/12/chillin-force-mds-released-december-15-1985.html): O.T.G Music, 2026-12-15. Labels: Chillin', Force MDs, R&B Albums, Tender Love, Tommy Boy Records
-- [Women Lie, Men Lie Turns 17 — Yo Gotti and Lil Wayne's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/women-lie-men-lie-yo-gotti-lil-wayne-december-15-2009.html): PARIS EIGHTY, 2026-12-15. Labels: Hip-Hop, Lil Wayne, Men Lie, Women Lie, Yo Gotti
 
 ## Optional
 
