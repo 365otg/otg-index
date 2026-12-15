@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T03:59:04Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T05:00:08Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The Green-Eyed Blonde Turns 69 — Susan Oliver's First Film, Released December 14, 1957](https://www.otgdailynews.com/2026/12/the-green-eyed-blonde-december-14-1957-susan-oliver.html) | 2026-12-15 | Labels: Dalton Trumbo, Film, Susan Oliver, The Green-Eyed Blonde
 - [Passengers Premiered December 14, 2016 — Jennifer Lawrence and Chris Pratt Adrift in Space](https://www.otgdailynews.com/2026/12/passengers-premiered-december-14-2016-jennifer-lawrence.html) | 2026-12-15 | Labels: Chris Pratt, Film, Jennifer Lawrence, Passengers
 - [The Cotton Club Turns 42 — Coppola's Harlem Jazz Epic, Released December 14, 1984](https://www.otgdailynews.com/2026/12/the-cotton-club-december-14-1984-francis-ford-coppola.html) | 2026-12-15 | Labels: Film, Gregory Hines, Richard Gere, The Cotton Club
 - [Oblivion Turns 32 — Cowboys and Aliens in Sam Irvin's Space Western, Released December 14, 1994](https://www.otgdailynews.com/2026/12/oblivion-december-14-1994-sam-irvin.html) | 2026-12-15 | Labels: Film, George Takei, Julie Newmar, Oblivion
@@ -63,7 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Rahmi M. Koç Museum Turns 32 — Istanbul's Museum of Transport and Industry, Opened December 13, 1994](https://www.otgdailynews.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html) | 2026-12-13 | Labels: Black History, Istanbul, Museums, Rahmi M. Koç Museum
 - [Bright Premiered December 13, 2017 — Will Smith and Joel Edgerton's Orc Cop Fantasy](https://www.otgdailynews.com/2026/12/bright-premiered-december-13-2017-will-smith.html) | 2026-12-13 | Labels: Bright, Film, Joel Edgerton, Will Smith
 - [Collateral Beauty Premiered December 13, 2016 — Will Smith's Drama of Loss, Love, Time and Death](https://www.otgdailynews.com/2026/12/collateral-beauty-premiered-december-13-2016-will-smith.html) | 2026-12-13 | Labels: Collateral Beauty, drama, Film, Will Smith
-- [The War You Don't See Turns 16 — John Pilger's Documentary on War Reporting, Released December 13, 2010](https://www.otgdailynews.com/2026/12/the-war-you-dont-see-december-13-2010-john-pilger.html) | 2026-12-13 | Labels: Documentaries, Film, John Pilger, The War You Don't See
 
 ## Paris Eighty (House blog)
 
@@ -136,8 +136,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 29.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
+- [CARIFTA Agreement Signed December 15, 1965](https://history.theotgnetwork.com/2026/12/carifta-agreement-signed-december-15-1965.html) | 2026-12-15 | Labels: Antigua, Caribbean Free Trade Association, Caribbean History, CARIFTA
 - [Wallace Rice: Died December 15, 1939](https://history.theotgnetwork.com/2026/12/wallace-rice-died-december-15-1939.html) | 2026-12-15 | Labels: Chicago History, Flag of Chicago, Vexillology, Wallace Rice
 - [Maggie Lena Walker: Died December 15, 1934](https://history.theotgnetwork.com/2026/12/maggie-lena-walker-died-december-15-1934.html) | 2026-12-15 | Labels: Banking, Independent Order of St. Luke, Maggie Lena Walker, Richmond, St. Luke Penny Savings Bank
 - [Donald Goines: Born December 15, 1936](https://history.theotgnetwork.com/2026/12/donald-goines-born-december-15-1936.html) | 2026-12-15 | Labels: Detroit, Donald Goines, Dopefiend, Holloway House, Urban Fiction
@@ -210,8 +211,11 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 7.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 10.
 
+- [Cosmopolitan of Las Vegas: Opened December 15, 2010](https://travel.theotgnetwork.com/2026/12/cosmopolitan-las-vegas-opened-december-15-2010.html) | 2026-12-15 | Labels: Cosmopolitan of Las Vegas, Las Vegas Hotels, Las Vegas Strip, Resort Opening
+- [Sands Hotel and Casino: Opened December 15, 1952](https://travel.theotgnetwork.com/2026/12/sands-hotel-casino-opened-december-15-1952.html) | 2026-12-15 | Labels: Las Vegas History, Las Vegas Strip, Rat Pack, Sands Hotel and Casino
+- [Santa Clarita, California: Incorporated December 15, 1987](https://travel.theotgnetwork.com/2026/12/santa-clarita-incorporated-december-15-1987.html) | 2026-12-15 | Labels: California Cities, City Incorporation, Los Angeles County, Santa Clarita
 - [Alabama: Admitted to the Union December 14, 1819](https://travel.theotgnetwork.com/2026/12/alabama-admitted-december-14-1819.html) | 2026-12-14 | Labels: Alabama, American South, Montgomery, Statehood
 - [Fiesta Rancho: Opened December 14, 1994](https://travel.theotgnetwork.com/2026/12/fiesta-rancho-opened-december-14-1994.html) | 2026-12-14 | Labels: Fiesta Rancho, Las Vegas Casinos, Maloof Family, Nevada, North Las Vegas
 - [Rahmi M. Koç Museum: Opened December 13, 1994](https://travel.theotgnetwork.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html) | 2026-12-13 | Labels: Istanbul, Museum, Rahmi M. Koç Museum, Turkey
@@ -230,6 +234,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Pride of the Bowery: Released December 15, 1940](https://movies.theotgnetwork.com/2026/12/pride-of-the-bowery-released-1940.html) | 2026-12-15 | Labels: East Side Kids, Leo Gorcey, Monogram Pictures, Pride of the Bowery
 - [Glory: Limited Release December 15, 1989](https://movies.theotgnetwork.com/2026/12/glory-limited-release-december-15-1989.html) | 2026-12-15 | Labels: 54th Massachusetts, Civil War Film, Denzel Washington, Glory
 - [The Pursuit of Happyness: Released December 15, 2006](https://movies.theotgnetwork.com/2026/12/the-pursuit-of-happyness-released-2006.html) | 2026-12-15 | Labels: Biographical Drama, Chris Gardner, The Pursuit of Happyness, Will Smith
 - [The Green-Eyed Blonde: Released December 14, 1957](https://movies.theotgnetwork.com/2026/12/the-green-eyed-blonde-released-december-14-1957.html) | 2026-12-14 | Labels: Dalton Trumbo, Drama, Susan Oliver, The Green-Eyed Blonde
@@ -279,7 +284,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Day the Earth Stood Still: Released December 12, 2008](https://movies.theotgnetwork.com/2026/12/the-day-earth-stood-still-released.html) | 2026-12-12 | Labels: Film, Keanu Reeves, Science Fiction
 - [The Perfect Holiday: Released December 12, 2007](https://movies.theotgnetwork.com/2026/12/the-perfect-holiday-released-december.html) | 2026-12-12 | Labels: Christmas Movies, Comedy, Film, Gabrielle Union
 - [Lennon or McCartney: Released December 12, 2014](https://movies.theotgnetwork.com/2026/12/lennon-or-mccartney-released-december.html) | 2026-12-12 | Labels: Documentary, Film, Music
-- [Love Don't Cost a Thing: Released December 12, 2003](https://movies.theotgnetwork.com/2026/12/love-dont-cost-thing-released-december.html) | 2026-12-12 | Labels: Comedy, Film, Nick Cannon, Romance
 
 ## The Journeyman Guild (Lane blog)
 
@@ -294,7 +298,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 14.
 
 - [George O. Gore II: Born December 15, 1982](https://culture.theotgnetwork.com/2026/12/george-o-gore-ii-born-december-15-1982.html) | 2026-12-15 | Labels: Actor Birthday, George O. Gore II, My Wife and Kids, New York Undercover
 - [Vanessa Hudgens: Born December 14, 1988](https://culture.theotgnetwork.com/2026/12/vanessa-hudgens-born-december-14-1988.html) | 2026-12-14 | Labels: Actress, Birthday, High School Musical, Vanessa Hudgens
@@ -310,8 +314,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [St. Louis Post-Dispatch: Founded December 12, 1878](https://culture.theotgnetwork.com/2026/12/st-louis-post-dispatch-founded-december.html) | 2026-12-12 | Labels: Culture, History, Media History, Newspapers
 - [Hailee Steinfeld: Born December 11, 1996](https://culture.theotgnetwork.com/2026/12/hailee-steinfeld-born-december-11-1996.html) | 2026-12-11 | Labels: Birthday, Culture, History
 - [Roy Wood Jr.: Born December 11, 1978](https://culture.theotgnetwork.com/2026/12/roy-wood-jr-born-december-11-1978.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
-- [James B. Knighten: Born December 11, 1919](https://culture.theotgnetwork.com/2026/12/james-b-knighten-born-december-11-1919.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
-- [Mo'Nique: Born December 11, 1967](https://culture.theotgnetwork.com/2026/12/monique-born-december-11-1967.html) | 2026-12-11 | Labels: Birthday, Black History, Culture, History
 
 ## O.T.G Games (Lane blog)
 
@@ -321,9 +323,8 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
 
-- [LaserDisc: Launched December 11, 1978](https://gear.theotgnetwork.com/2026/12/laserdisc-launched-december-11-1978.html) | 2026-12-11 | Labels: Home Video, LaserDisc, Launch, Optical Discs
 
 ## O.T.G Music (Lane blog)
 
@@ -387,9 +388,8 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 4.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
 - [Venera 7: Landed on Venus December 15, 1970](https://space.theotgnetwork.com/2026/12/venera-7-landed-on-venus-december-15-1970.html) | 2026-12-15 | Labels: Soviet Space Program, Space Exploration, Venera 7, Venus
 - [Solar Eclipse of December 14, 2020](https://space.theotgnetwork.com/2026/12/solar-eclipse-december-14-2020.html) | 2026-12-14 | Labels: Argentina, Astronomy, Chile, Solar Eclipse, Total Solar Eclipse
 - [Mariner 2: Venus Flyby on December 14, 1962](https://space.theotgnetwork.com/2026/12/mariner-2-venus-flyby-december-14-1962.html) | 2026-12-14 | Labels: 1962, Mariner 2, NASA, Space Exploration, Venus
-- [Apollo 17: Landed on the Moon December 11, 1972](https://space.theotgnetwork.com/2026/12/apollo-17-landed-on-moon-december-11.html) | 2026-12-11 | Labels: Apollo 17, Astronomy, Moon Landing, NASA

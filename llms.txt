@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T03:59:04Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T05:00:08Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Cosmopolitan of Las Vegas: Opened December 15, 2010](https://travel.theotgnetwork.com/2026/12/cosmopolitan-las-vegas-opened-december-15-2010.html): O.T.G Travel, 2026-12-15. Labels: Cosmopolitan of Las Vegas, Las Vegas Hotels, Las Vegas Strip, Resort Opening
+- [Sands Hotel and Casino: Opened December 15, 1952](https://travel.theotgnetwork.com/2026/12/sands-hotel-casino-opened-december-15-1952.html): O.T.G Travel, 2026-12-15. Labels: Las Vegas History, Las Vegas Strip, Rat Pack, Sands Hotel and Casino
+- [CARIFTA Agreement Signed December 15, 1965](https://history.theotgnetwork.com/2026/12/carifta-agreement-signed-december-15-1965.html): O.T.G History, 2026-12-15. Labels: Antigua, Caribbean Free Trade Association, Caribbean History, CARIFTA
+- [Santa Clarita, California: Incorporated December 15, 1987](https://travel.theotgnetwork.com/2026/12/santa-clarita-incorporated-december-15-1987.html): O.T.G Travel, 2026-12-15. Labels: California Cities, City Incorporation, Los Angeles County, Santa Clarita
+- [The Green-Eyed Blonde Turns 69 — Susan Oliver's First Film, Released December 14, 1957](https://www.otgdailynews.com/2026/12/the-green-eyed-blonde-december-14-1957-susan-oliver.html): O.T.G Daily News, 2026-12-15. Labels: Dalton Trumbo, Film, Susan Oliver, The Green-Eyed Blonde
+- [Pride of the Bowery: Released December 15, 1940](https://movies.theotgnetwork.com/2026/12/pride-of-the-bowery-released-1940.html): O.T.G Movies, 2026-12-15. Labels: East Side Kids, Leo Gorcey, Monogram Pictures, Pride of the Bowery
 - [Passengers Premiered December 14, 2016 — Jennifer Lawrence and Chris Pratt Adrift in Space](https://www.otgdailynews.com/2026/12/passengers-premiered-december-14-2016-jennifer-lawrence.html): O.T.G Daily News, 2026-12-15. Labels: Chris Pratt, Film, Jennifer Lawrence, Passengers
 - [Glory: Limited Release December 15, 1989](https://movies.theotgnetwork.com/2026/12/glory-limited-release-december-15-1989.html): O.T.G Movies, 2026-12-15. Labels: 54th Massachusetts, Civil War Film, Denzel Washington, Glory
 - [The Cotton Club Turns 42 — Coppola's Harlem Jazz Epic, Released December 14, 1984](https://www.otgdailynews.com/2026/12/the-cotton-club-december-14-1984-francis-ford-coppola.html): O.T.G Daily News, 2026-12-15. Labels: Film, Gregory Hines, Richard Gere, The Cotton Club
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Diamonds Are Forever Opened December 14, 1971 — Sean Connery's Return as James Bond](https://www.otgdailynews.com/2026/12/diamonds-are-forever-opened-december-14-1971-sean-connery.html): O.T.G Daily News, 2026-12-15. Labels: Diamonds Are Forever, Film, James Bond, Sean Connery
 - [Maggie Lena Walker: Died December 15, 1934](https://history.theotgnetwork.com/2026/12/maggie-lena-walker-died-december-15-1934.html): O.T.G History, 2026-12-15. Labels: Banking, Independent Order of St. Luke, Maggie Lena Walker, Richmond, St. Luke Penny Savings Bank
 - [The Cherokee Kid Premiered December 14, 1996 — Sinbad's HBO Western](https://www.otgdailynews.com/2026/12/the-cherokee-kid-premiered-december-14-1996-sinbad.html): O.T.G Daily News, 2026-12-15. Labels: Film, Gregory Hines, Sinbad, The Cherokee Kid
-- [Donald Goines: Born December 15, 1936](https://history.theotgnetwork.com/2026/12/donald-goines-born-december-15-1936.html): O.T.G History, 2026-12-15. Labels: Detroit, Donald Goines, Dopefiend, Holloway House, Urban Fiction
-- [In the Hive Opened December 14, 2012 — Michael Clarke Duncan's First Film Out After His Death](https://www.otgdailynews.com/2026/12/in-the-hive-opened-december-14-2012-michael-clarke-duncan.html): O.T.G Daily News, 2026-12-15. Labels: Film, In the Hive, Michael Clarke Duncan, Robert Townsend
-- [Septima Poinsette Clark: Died December 15, 1987](https://history.theotgnetwork.com/2026/12/septima-poinsette-clark-died-december-15-1987.html): O.T.G History, 2026-12-15. Labels: Charleston, Citizenship Schools, Civil Rights Movement, SCLC, Septima Poinsette Clark
-- [Journey Back to Oz Premiered December 14, 1972 — Liza Minnelli Voiced Dorothy After Her Mother](https://www.otgdailynews.com/2026/12/journey-back-to-oz-premiered-december-14-1972.html): O.T.G Daily News, 2026-12-14. Labels: Film, Filmation, Journey Back to Oz, Liza Minnelli
-- [Mil Mi-26 Halo First Flew December 14, 1977 — The Biggest Helicopter in Serial Production](https://www.supplythework.xyz/2026/12/mil-mi-26-halo-first-flight-december-14-1977.html): Supply The Work, 2026-12-14. Labels: Aviation, Halo, Helicopters, Mil Mi-26
-- [Alabama: Admitted to the Union December 14, 1819](https://travel.theotgnetwork.com/2026/12/alabama-admitted-december-14-1819.html): O.T.G Travel, 2026-12-14. Labels: Alabama, American South, Montgomery, Statehood
 
 ## Optional
 
