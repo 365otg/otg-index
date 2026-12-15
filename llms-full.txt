@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T08:59:20Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T10:07:52Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,11 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [bell hooks Died December 15, 2021 — The Thinker Who Wrote About Love, Race and Class, Remembered at 69](https://www.otgdailynews.com/2026/12/bell-hooks-died-december-15-2021.html) | 2026-12-15 | Labels: Authors, bell hooks, Black History
+- [The Cosmopolitan of Las Vegas Turns 16 — The $3.9 Billion Resort That Opened December 15, 2010](https://www.otgdailynews.com/2026/12/cosmopolitan-of-las-vegas-opened-december-15-2010.html) | 2026-12-15 | Labels: Black History, Cosmopolitan of Las Vegas, Las Vegas
+- [The Sands Hotel and Casino Opened December 15, 1952 — The Rat Pack's Las Vegas Home](https://www.otgdailynews.com/2026/12/sands-hotel-and-casino-december-15-1952.html) | 2026-12-15 | Labels: Hotels, Las Vegas, Rat Pack, Sands Hotel and Casino
+- [The Caribbean Free Trade Association Turns 61 — The Dickenson Bay Agreement, Signed December 15, 1965](https://www.otgdailynews.com/2026/12/caribbean-free-trade-association-december-15-1965.html) | 2026-12-15 | Labels: Caribbean, Caribbean Free Trade Association, CARIFTA, Trade
+- [Santa Clarita Turns 39 — The City That Became One on December 15, 1987](https://www.otgdailynews.com/2026/12/santa-clarita-california-december-15-1987.html) | 2026-12-15 | Labels: California, Cities, Santa Clarita, Travel
 - [Pride of the Bowery Turns 86 — The East Side Kids, Released December 15, 1940](https://www.otgdailynews.com/2026/12/pride-of-the-bowery-december-15-1940.html) | 2026-12-15 | Labels: East Side Kids, Films, Leo Gorcey, Pride of the Bowery
 - [The Bucket List Turns 19 — Nicholson and Freeman's Last Trip, Premiered December 15, 2007](https://www.otgdailynews.com/2026/12/the-bucket-list-december-15-2007.html) | 2026-12-15 | Labels: Films, Jack Nicholson, Morgan Freeman, The Bucket List
 - [Glory Turns 37 — The 54th Massachusetts, Released December 15, 1989](https://www.otgdailynews.com/2026/12/glory-december-15-1989.html) | 2026-12-15 | Labels: Civil War, Denzel Washington, Films, Glory
@@ -59,11 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Santa Fe Trail Turns 86 — The Western That Premiered December 13, 1940](https://www.otgdailynews.com/2026/12/santa-fe-trail-december-13-1940-errol-flynn.html) | 2026-12-14 | Labels: Errol Flynn, Films, Santa Fe Trail, Western
 - [A Diva's Christmas Carol Turns 26 — The VH1 Holiday Film That Premiered December 13, 2000](https://www.otgdailynews.com/2026/12/a-divas-christmas-carol-december-13-2000.html) | 2026-12-14 | Labels: A Diva's Christmas Carol, Christmas, Vanessa Williams, VH1
 - [Earthsea Turns 22 — The Miniseries That Aired December 13, 2004](https://www.otgdailynews.com/2026/12/earthsea-miniseries-december-13-2004.html) | 2026-12-14 | Labels: Earthsea, Fantasy, Television, Ursula K. Le Guin
-- [Dexter: Original Sin Turns 2 — The Prequel That Premiered December 13, 2024](https://www.otgdailynews.com/2026/12/dexter-original-sin-premiered-december-13-2024.html) | 2026-12-14 | Labels: Dexter, Dexter: Original Sin, drama, Television
-- [Dick Van Dyke Turns 101 — Born December 13, 1925 in West Plains, Missouri](https://www.otgdailynews.com/2026/12/dick-van-dyke-born-december-13-1925.html) | 2026-12-14 | Labels: Actors, Dick Van Dyke, Mary Poppins, Television
-- [Archie Moore Was Born December 13, 1913 — The Longest-Reigning Light Heavyweight Champion](https://www.otgdailynews.com/2026/12/archie-moore-born-december-13-1913-boxer.html) | 2026-12-14 | Labels: Archie Moore, boxing, Champions, Light Heavyweight
-- [Beyoncé's Surprise Drop Turns 13 — The Midnight Album That Moved Release Day to Friday](https://www.otgdailynews.com/2026/12/beyonce-surprise-drop-december-13-2013-friday-release-day.html) | 2026-12-14 | Labels: Albums, Beyoncé, Music, Surprise Album
-- [Rufus Lewis Was Born December 13, 1919 — The Pitcher Who Won Game 7 of the 1946 Negro World Series](https://www.otgdailynews.com/2026/12/rufus-lewis-born-december-13-1919-newark-eagles.html) | 2026-12-14 | Labels: Baseball, Negro Leagues, Newark Eagles, Rufus Lewis
 
 ## Paris Eighty (House blog)
 
@@ -330,6 +330,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [D'Angelo, Black Messiah: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/dangelo-black-messiah-released-december-15-2014.html) | 2026-12-15 | Labels: Album Anniversary, Black Messiah, D'Angelo, r&b
+- [Whitney Houston, Heartbreak Hotel: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/whitney-houston-heartbreak-hotel-released-december-15-1998.html) | 2026-12-15 | Labels: Faith Evans, r&b, Single Anniversary, Whitney Houston
+- [Reneé Rapp, Not My Fault: Released December 15, 2023](https://music.theotgnetwork.com/2026/12/renee-rapp-not-my-fault-released-december-15-2023.html) | 2026-12-15 | Labels: Mean Girls, Megan Thee Stallion, Reneé Rapp, Single Anniversary
+- [Jeezy, Pressure: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/jeezy-pressure-released-december-15-2017.html) | 2026-12-15 | Labels: Album Anniversary, Def Jam, HIP HOP, Jeezy
 - [Talib Kweli, Gravitas: Released December 15, 2013](https://music.theotgnetwork.com/2026/12/talib-kweli-gravitas-released-december-15-2013.html) | 2026-12-15 | Labels: Album Anniversary, HIP HOP, Javotti Media, Talib Kweli
 - [Wiz Khalifa, Cabin Fever 3: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/wiz-khalifa-cabin-fever-3-released-december-15-2015.html) | 2026-12-15 | Labels: HIP HOP, Mixtape Anniversary, Taylor Gang, Wiz Khalifa
 - [Eazy-E, 5150: Home 4 tha Sick: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/eazy-e-5150-home-4-tha-sick-released-december-15-1992.html) | 2026-12-15 | Labels: Album Anniversary, Eazy-E, HIP HOP, Ruthless Records
@@ -376,10 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [LL Cool J, Paradise: Released December 14, 2002](https://music.theotgnetwork.com/2026/12/ll-cool-j-paradise-released-december-14-2002.html) | 2026-12-14 | Labels: Amerie, Def Jam, LL Cool J, Single Anniversary
 - [Jennifer Lopez, All I Have: Released December 14, 2002](https://music.theotgnetwork.com/2026/12/jennifer-lopez-all-i-have-released-december-14-2002.html) | 2026-12-14 | Labels: Jennifer Lopez, LL Cool J, R&B Duets, Single Anniversary
 - [Gwen Stefani, Rich Girl: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/gwen-stefani-rich-girl-released-december-14-2004.html) | 2026-12-14 | Labels: Dr. Dre, Eve, Gwen Stefani, Rich Girl
-- [2Pac, Loyal to the Game: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/2pac-loyal-to-the-game-released-december-14-2004.html) | 2026-12-14 | Labels: 2Pac, Album Anniversary, Amaru Entertainment, Hip-Hop Albums
-- [Kodak Black, Dying to Live: Released December 14, 2018](https://music.theotgnetwork.com/2026/12/kodak-black-dying-to-live-released-december-14-2018.html) | 2026-12-14 | Labels: Album Anniversary, Atlantic Records, Hip-Hop Albums, Kodak Black
-- [Clark Terry: Born December 14, 1920](https://music.theotgnetwork.com/2026/12/clark-terry-born-december-14-1920.html) | 2026-12-14 | Labels: Clark Terry, Jazz, NEA Jazz Master, St. Louis, Trumpet
-- [Ahmet Ertegun: Died December 14, 2006](https://music.theotgnetwork.com/2026/12/ahmet-ertegun-died-december-14-2006.html) | 2026-12-14 | Labels: Ahmet Ertegun, Atlantic Records, Record Executive, Rock and Roll Hall of Fame, Soul Music
 
 ## O.T.G Shoes (Lane blog)
 
