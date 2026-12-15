@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T01:00:24Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T02:06:03Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,10 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Star Premiered December 14, 2016 — Lee Daniels' Girl-Group Drama on Fox](https://www.otgdailynews.com/2026/12/star-premiered-december-14-2016-fox-lee-daniels.html) | 2026-12-15 | Labels: Lee Daniels, Queen Latifah, Star, Television
+- [Little Men Turns 92 — Louisa May Alcott's Plumfield School, Released December 14, 1934](https://www.otgdailynews.com/2026/12/little-men-december-14-1934-louisa-may-alcott.html) | 2026-12-15 | Labels: Film, Little Men, Louisa May Alcott, Ralph Morgan
+- [I'm Gonna Git You Sucka Turns 38 — Keenen Ivory Wayans' Blaxploitation Parody, Released December 14, 1988](https://www.otgdailynews.com/2026/12/im-gonna-git-you-sucka-december-14-1988-keenen-ivory-wayans.html) | 2026-12-15 | Labels: Film, I'm Gonna Git You Sucka, Jim Brown, Keenen Ivory Wayans
+- [The Gay Bride Turns 92 — Carole Lombard's Gold-Digging Comedy, Released December 14, 1934](https://www.otgdailynews.com/2026/12/the-gay-bride-december-14-1934-carole-lombard.html) | 2026-12-15 | Labels: Carole Lombard, Chester Morris, Film, The Gay Bride
 - [The Trackers Aired December 14, 1971 — Sammy Davis Jr. as a Black Marshal in the Old West](https://www.otgdailynews.com/2026/12/the-trackers-aired-december-14-1971-sammy-davis-jr.html) | 2026-12-15 | Labels: Ernest Borgnine, Film, Sammy Davis Jr., The Trackers
 - [Diamonds Are Forever Opened December 14, 1971 — Sean Connery's Return as James Bond](https://www.otgdailynews.com/2026/12/diamonds-are-forever-opened-december-14-1971-sean-connery.html) | 2026-12-15 | Labels: Diamonds Are Forever, Film, James Bond, Sean Connery
 - [The Cherokee Kid Premiered December 14, 1996 — Sinbad's HBO Western](https://www.otgdailynews.com/2026/12/the-cherokee-kid-premiered-december-14-1996-sinbad.html) | 2026-12-15 | Labels: Film, Gregory Hines, Sinbad, The Cherokee Kid
@@ -60,10 +64,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Los Angeles Police Department Turns 157 — Formed December 13, 1869](https://www.otgdailynews.com/2026/12/los-angeles-police-department-formed-december-13-1869.html) | 2026-12-13 | Labels: Black History, LAPD, Los Angeles, Los Angeles Police Department
 - [Dartmouth College Turns 257 — Chartered December 13, 1769, by King George III](https://www.otgdailynews.com/2026/12/dartmouth-college-chartered-december-13-1769.html) | 2026-12-13 | Labels: Black History, Dartmouth College, education, Ivy League
 - [Now You Know Turns 24 — Jeff Anderson's Directing Debut, Released December 13, 2002](https://www.otgdailynews.com/2026/12/now-you-know-december-13-2002-jeff-anderson.html) | 2026-12-13 | Labels: Film, Jeff Anderson, Now You Know, Rashida Jones
-- [A Madea Christmas Turns 13 — Tyler Perry's Holiday Comedy, Released December 13, 2013](https://www.otgdailynews.com/2026/12/a-madea-christmas-december-13-2013-tyler-perry.html) | 2026-12-13 | Labels: A Madea Christmas, Film, Madea, Tyler Perry
-- [Father Figures Premiered December 13, 2017 — Owen Wilson and Ed Helms Go Looking for Dad](https://www.otgdailynews.com/2026/12/father-figures-premiered-december-13-2017-owen-wilson-ed-helms.html) | 2026-12-13 | Labels: Ed Helms, Father Figures, Film, Owen Wilson
-- [Dirty Angels Turns 2 — Eva Green's Rescue Mission, Released December 13, 2024](https://www.otgdailynews.com/2026/12/blog-post_41.html) | 2026-12-13 | Labels: Action, Dirty Angels, Eva Green, Film
-- [The Last Boy Scout Turns 35 — Released December 13, 1991](https://www.otgdailynews.com/2026/12/blog-post_34.html) | 2026-12-13 | Labels: Bruce Willis, Damon Wayans, Film, The Last Boy Scout
 
 ## Paris Eighty (House blog)
 
@@ -329,6 +329,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Nicki Minaj, The Pinkprint: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/nicki-minaj-the-pinkprint-released-december-15-2014.html) | 2026-12-15 | Labels: Album Anniversary, HIP HOP, Nicki Minaj, The Pinkprint
+- [Rufus Thomas: Died December 15, 2001](https://music.theotgnetwork.com/2026/12/rufus-thomas-died-december-15-2001.html) | 2026-12-15 | Labels: Memphis, Rufus Thomas, Soul Music, Stax Records
+- [Parliament, Mothership Connection: Released December 15, 1975](https://music.theotgnetwork.com/2026/12/parliament-mothership-connection-released-december-15-1975.html) | 2026-12-15 | Labels: Album Anniversary, Funk, George Clinton, Mothership Connection, Parliament
 - [Dr. Dre, The Chronic: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/dr-dre-the-chronic-released-december-15-1992.html) | 2026-12-15 | Labels: Album Anniversary, Death Row Records, Dr. Dre, G-Funk, The Chronic
 - [Kandi Burruss, Kandi Koated: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/kandi-koated-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Kandi Burruss, Kandi Koated, r&b
 - [Sheek Louch, Donnie G: Don Gorilla: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/donnie-g-don-gorilla-sheek-louch-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Donnie G: Don Gorilla, Hip-Hop, Sheek Louch
@@ -376,9 +379,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [YoungBloodZ, Ev'rybody Know Me: Released December 13, 2005](https://music.theotgnetwork.com/2026/12/youngbloodz-evrybody-know-me-released-december-13-2005.html) | 2026-12-13 | Labels: Album Anniversary, Atlanta, Hip-Hop, YoungBloodZ
 - [Nancy Wilson: Died December 13, 2018](https://music.theotgnetwork.com/2026/12/nancy-wilson-died-december-13-2018.html) | 2026-12-13 | Labels: Cannonball Adderley, Capitol Records, Jazz, Nancy Wilson
 - [Alicia Keys, Wait Til You See My Smile: Released December 13, 2010](https://music.theotgnetwork.com/2026/12/wait-til-you-see-my-smile-released-december-13-2010.html) | 2026-12-13 | Labels: Alicia Keys, J Records, r&b, The Element of Freedom, Wait Til You See My Smile
-- [Roberta Flack, Blue Lights in the Basement: Released December 13, 1977](https://music.theotgnetwork.com/2026/12/blue-lights-in-the-basement-released-december-13-1977.html) | 2026-12-13 | Labels: Atlantic Records, Blue Lights in the Basement, Donny Hathaway, Roberta Flack, Soul
-- [Etta James, Etta James Rocks the House: Released December 13, 1963](https://music.theotgnetwork.com/2026/12/etta-james-rocks-the-house-released-december-13-1963.html) | 2026-12-13 | Labels: Blues, Etta James, Etta James Rocks the House, Live Album, Nashville
-- [Beyoncé, Grown Woman: Released December 13, 2023](https://music.theotgnetwork.com/2026/12/grown-woman-released-december-13-2023.html) | 2026-12-13 | Labels: Beyoncé, Beyoncé (album), Grown Woman, Streaming, Timbaland
 
 ## O.T.G Shoes (Lane blog)
 

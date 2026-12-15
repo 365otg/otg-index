@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T01:00:24Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-15T02:06:03Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Star Premiered December 14, 2016 — Lee Daniels' Girl-Group Drama on Fox](https://www.otgdailynews.com/2026/12/star-premiered-december-14-2016-fox-lee-daniels.html): O.T.G Daily News, 2026-12-15. Labels: Lee Daniels, Queen Latifah, Star, Television
+- [Nicki Minaj, The Pinkprint: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/nicki-minaj-the-pinkprint-released-december-15-2014.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, HIP HOP, Nicki Minaj, The Pinkprint
+- [Little Men Turns 92 — Louisa May Alcott's Plumfield School, Released December 14, 1934](https://www.otgdailynews.com/2026/12/little-men-december-14-1934-louisa-may-alcott.html): O.T.G Daily News, 2026-12-15. Labels: Film, Little Men, Louisa May Alcott, Ralph Morgan
+- [Rufus Thomas: Died December 15, 2001](https://music.theotgnetwork.com/2026/12/rufus-thomas-died-december-15-2001.html): O.T.G Music, 2026-12-15. Labels: Memphis, Rufus Thomas, Soul Music, Stax Records
+- [I'm Gonna Git You Sucka Turns 38 — Keenen Ivory Wayans' Blaxploitation Parody, Released December 14, 1988](https://www.otgdailynews.com/2026/12/im-gonna-git-you-sucka-december-14-1988-keenen-ivory-wayans.html): O.T.G Daily News, 2026-12-15. Labels: Film, I'm Gonna Git You Sucka, Jim Brown, Keenen Ivory Wayans
+- [Parliament, Mothership Connection: Released December 15, 1975](https://music.theotgnetwork.com/2026/12/parliament-mothership-connection-released-december-15-1975.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Funk, George Clinton, Mothership Connection, Parliament
+- [The Gay Bride Turns 92 — Carole Lombard's Gold-Digging Comedy, Released December 14, 1934](https://www.otgdailynews.com/2026/12/the-gay-bride-december-14-1934-carole-lombard.html): O.T.G Daily News, 2026-12-15. Labels: Carole Lombard, Chester Morris, Film, The Gay Bride
 - [Dr. Dre, The Chronic: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/dr-dre-the-chronic-released-december-15-1992.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Death Row Records, Dr. Dre, G-Funk, The Chronic
 - [The Trackers Aired December 14, 1971 — Sammy Davis Jr. as a Black Marshal in the Old West](https://www.otgdailynews.com/2026/12/the-trackers-aired-december-14-1971-sammy-davis-jr.html): O.T.G Daily News, 2026-12-15. Labels: Ernest Borgnine, Film, Sammy Davis Jr., The Trackers
 - [Venera 7: Landed on Venus December 15, 1970](https://space.theotgnetwork.com/2026/12/venera-7-landed-on-venus-december-15-1970.html): O.T.G Space, 2026-12-15. Labels: Soviet Space Program, Space Exploration, Venera 7, Venus
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [The Cotton Club: Released December 14, 1984](https://movies.theotgnetwork.com/2026/12/the-cotton-club-released-december-14-1984.html): O.T.G Movies, 2026-12-14. Labels: Francis Ford Coppola, Gregory Hines, Musical Drama, The Cotton Club
 - [Roger Maris Died December 14, 1985 — The 61-Home-Run Man Who Broke Ruth's Record](https://www.otgdailynews.com/2026/12/roger-maris-died-december-14-1985.html): O.T.G Daily News, 2026-12-14. Labels: Baseball, Roger Maris, Yankees
 - [Sheek Louch, Donnie G: Don Gorilla: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/donnie-g-don-gorilla-sheek-louch-released-december-14-2010.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Donnie G: Don Gorilla, Hip-Hop, Sheek Louch
-- [Patty Duke Was Born December 14, 1946 — The Oscar Winner Who Played Helen Keller](https://www.otgdailynews.com/2026/12/patty-duke-born-december-14-1946.html): O.T.G Daily News, 2026-12-14. Labels: Actress, Patty Duke, Television
-- [Young Buck and JT the Bigga Figga, Gang Injunction: Released December 14, 2009](https://music.theotgnetwork.com/2026/12/gang-injunction-young-buck-jt-the-bigga-figga-released-december-14-2009.html): O.T.G Music, 2026-12-14. Labels: Album Anniversary, Gang Injunction, Hip-Hop, JT the Bigga Figga, Young Buck
-- [Vanessa Hudgens: Born December 14, 1988](https://culture.theotgnetwork.com/2026/12/vanessa-hudgens-born-december-14-1988.html): O.T.G Culture, 2026-12-14. Labels: Actress, Birthday, High School Musical, Vanessa Hudgens
-- [KTUU-TV Went on the Air December 14, 1953 — Anchorage's Channel 2, Three Days Late](https://www.otgdailynews.com/2026/12/ktuu-tv-first-aired-december-14-1953.html): O.T.G Daily News, 2026-12-14. Labels: Anchorage, Culture, KTUU-TV
-- [Roger Maris: Died December 14, 1985](https://sports.theotgnetwork.com/2026/12/roger-maris-died-december-14-1985.html): O.T.G Sports, 2026-12-14. Labels: Baseball History, Home Run Record, New York Yankees, Roger Maris
-- [The Pitchfork Review Launched December 14, 2013 — Pitchfork Goes Into Print](https://www.otgdailynews.com/2026/12/the-pitchfork-review-launched-december-14-2013.html): O.T.G Daily News, 2026-12-14. Labels: Culture, Music, The Pitchfork Review
-- [Patty Duke: Born December 14, 1946](https://culture.theotgnetwork.com/2026/12/patty-duke-born-december-14-1946.html): O.T.G Culture, 2026-12-14. Labels: Actress, Birthday, Patty Duke, The Miracle Worker
 
 ## Optional
 
