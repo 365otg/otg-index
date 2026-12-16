@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T21:29:33Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T22:03:05Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Henry Wright: Born December 16, 1906](https://sports.theotgnetwork.com/2026/12/henry-wright-born-december-16-1906.html): O.T.G Sports, 2026-12-16. Labels: Baseball History, Henry Wright, Negro Leagues
+- [Walter Ball: Died December 16, 1946](https://sports.theotgnetwork.com/2026/12/walter-ball-died-december-16-1946.html): O.T.G Sports, 2026-12-16. Labels: Baseball History, Negro Leagues, Walter Ball
+- [Leonard Lindsay: Died December 16, 1988](https://sports.theotgnetwork.com/2026/12/leonard-lindsay-died-december-16-1988.html): O.T.G Sports, 2026-12-16. Labels: Baseball History, Leonard Lindsay, Negro Leagues
 - [$NOT: Born December 16, 1997](https://music.theotgnetwork.com/2026/12/not-born-december-16-1997.html): O.T.G Music, 2026-12-16. Labels: $NOT, 300 Entertainment, Birthday, HIP HOP
 - [40 Glocc: Born December 16, 1979](https://music.theotgnetwork.com/2026/12/40-glocc-born-december-16-1979.html): O.T.G Music, 2026-12-16. Labels: 40 Glocc, Birthday, Colton, West Coast Hip Hop
 - [Calvin Richardson: Born December 16, 1976](https://music.theotgnetwork.com/2026/12/calvin-richardson-born-december-16-1976.html): O.T.G Music, 2026-12-16. Labels: Birthday, Calvin Richardson, North Carolina, r&b
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Richard Hunt: Died December 16, 2023](https://history.theotgnetwork.com/2026/12/richard-hunt-died-december-16-2023.html): O.T.G History, 2026-12-16. Labels: Black History, Chicago, Public Art, Richard Hunt, Sculptor
 - [The Return of East Atlanta Santa Turns 10 — Gucci Mane's Christmas Album, Released December 16, 2016](https://www.pariseighty.blog/2026/12/the-return-of-east-atlanta-santa-gucci-mane-december-16-2016.html): PARIS EIGHTY, 2026-12-16. Labels: albums, Gucci Mane, Hip-Hop, The Return of East Atlanta Santa
 - [William Cooper Nell: Born December 16, 1816](https://history.theotgnetwork.com/2026/12/william-cooper-nell-born-december-16-1816.html): O.T.G History, 2026-12-16. Labels: Abolitionist, Birthday, Black History, Boston, William Cooper Nell
-- [The Lex Diamond Story Turns 23 — Raekwon's Third Album, Released December 16, 2003](https://www.pariseighty.blog/2026/12/the-lex-diamond-story-raekwon-december-16-2003.html): PARIS EIGHTY, 2026-12-16. Labels: albums, Hip-Hop, Raekwon, The Lex Diamond Story
-- [Thomas & Mack Center: Opened December 16, 1983](https://sports.theotgnetwork.com/2026/12/thomas-and-mack-center-opened-december-16-1983.html): O.T.G Sports, 2026-12-16. Labels: Arena, Las Vegas, Thomas & Mack Center, UNLV
-- [Us or Else: Letter to the System Turns 10 — T.I.'s Surprise Album, Released December 16, 2016](https://www.pariseighty.blog/2026/12/us-or-else-letter-to-the-system-ti-december-16-2016.html): PARIS EIGHTY, 2026-12-16. Labels: albums, Hip-Hop, T.I., Us or Else: Letter to the System
 
 ## Optional
 
