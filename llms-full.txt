@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T08:05:19Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T09:01:42Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Coca-Cola Coliseum Turns 105 — Toronto's Exhibition Place Arena, Opened December 16, 1921](https://www.otgdailynews.com/2026/12/coca-cola-coliseum-opened-december-16-1921.html) | 2026-12-16 | Labels: Arenas, Coca-Cola Coliseum, Sports, Toronto
+- [Boston Tea Party Turns 253 — The Night 342 Chests of Tea Went Into the Harbor, December 16, 1773](https://www.otgdailynews.com/2026/12/boston-tea-party-december-16-1773.html) | 2026-12-16 | Labels: American Revolution, Black History, Boston, Boston Tea Party
 - [Humboldt Forum Turns 6 — Berlin's Palace Museum, Opened December 16, 2020](https://www.otgdailynews.com/2026/12/humboldt-forum-opened-december-16-2020.html) | 2026-12-16 | Labels: Berlin, Black History, Humboldt Forum, Museums
 - [Aria Resort and Casino Turns 17 — Las Vegas's CityCenter Crown Jewel, Opened December 16, 2009](https://www.otgdailynews.com/2026/12/aria-resort-and-casino-opened-december-16-2009.html) | 2026-12-16 | Labels: Aria Resort and Casino, Black History, CityCenter, Las Vegas
 - [The House of Dior Opened December 16, 1946 — 30 Avenue Montaigne, Paris](https://www.otgdailynews.com/2026/12/house-of-dior-december-16-1946.html) | 2026-12-16 | Labels: Christian Dior, Dior, Fashion, Paris
@@ -61,13 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Diamonds Are Forever Opened December 14, 1971 — Sean Connery's Return as James Bond](https://www.otgdailynews.com/2026/12/diamonds-are-forever-opened-december-14-1971-sean-connery.html) | 2026-12-15 | Labels: Diamonds Are Forever, Film, James Bond, Sean Connery
 - [The Cherokee Kid Premiered December 14, 1996 — Sinbad's HBO Western](https://www.otgdailynews.com/2026/12/the-cherokee-kid-premiered-december-14-1996-sinbad.html) | 2026-12-15 | Labels: Film, Gregory Hines, Sinbad, The Cherokee Kid
 - [In the Hive Opened December 14, 2012 — Michael Clarke Duncan's First Film Out After His Death](https://www.otgdailynews.com/2026/12/in-the-hive-opened-december-14-2012-michael-clarke-duncan.html) | 2026-12-15 | Labels: Film, In the Hive, Michael Clarke Duncan, Robert Townsend
-- [Journey Back to Oz Premiered December 14, 1972 — Liza Minnelli Voiced Dorothy After Her Mother](https://www.otgdailynews.com/2026/12/journey-back-to-oz-premiered-december-14-1972.html) | 2026-12-14 | Labels: Film, Filmation, Journey Back to Oz, Liza Minnelli
-- [Jimmy Claxton Was Born December 14, 1892 — The First Black Man in Organized White Baseball](https://www.otgdailynews.com/2026/12/jimmy-claxton-born-december-14-1892.html) | 2026-12-14 | Labels: Baseball, Jimmy Claxton, Negro Leagues
 
 ## Paris Eighty (House blog)
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [6 Feet Underground Turns 26 — Ja Rule's Rule 3:36 Single, Released December 16, 2000](https://www.pariseighty.blog/2026/12/6-feet-underground-ja-rule-december-16-2000.html) | 2026-12-16 | Labels: 6 Feet Underground, Hip-Hop, Ja Rule, Singles
 - [It's the Time Turns 19 — Ron Carter's Japanese Session, Released December 15, 2007](https://www.pariseighty.blog/2026/12/its-the-time-ron-carter-december-15-2007.html) | 2026-12-16 | Labels: albums, It's the Time, Jazz, Ron Carter
 - [A Secret Place Turns 50 — Grover Washington Jr.'s Smooth Jazz No. 1, Released December 15, 1976](https://www.pariseighty.blog/2026/12/blog-post_661.html) | 2026-12-16 | Labels: A Secret Place, albums, Grover Washington Jr., Jazz
 - [Mood Muzik 3: For Better or for Worse Turns 19 — Joe Budden's Classic Tape, Released December 15, 2007](https://www.pariseighty.blog/2026/12/blog-post_856.html) | 2026-12-16 | Labels: Hip-Hop, Joe Budden, Mixtapes, Mood Muzik 3: For Better or for Worse
@@ -117,7 +118,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Citizen Steely Dan Turns 33 — The Four-Disc Box Set, Released December 14, 1993](https://www.pariseighty.blog/2026/12/citizen-steely-dan-december-14-1993.html) | 2026-12-14 | Labels: Box Sets, Citizen Steely Dan, Rock, Steely Dan
 - [London Calling Turns 47 — The Clash's Third Album, Released December 14, 1979](https://www.pariseighty.blog/2026/12/london-calling-clash-december-14-1979.html) | 2026-12-14 | Labels: albums, London Calling, Rock, The Clash
 - [Love Letter Turns 16 — R. Kelly's Tenth Album, Released December 14, 2010](https://www.pariseighty.blog/2026/12/love-letter-r-kelly-december-14-2010.html) | 2026-12-14 | Labels: albums, Love Letter, r&b, R. Kelly
-- [Chocolate Salty Balls Turns 28 — Chef's UK No. 1, Released December 14, 1998](https://www.pariseighty.blog/2026/12/chocolate-salty-balls-chef-december-14-1998.html) | 2026-12-14 | Labels: Chef, Chocolate Salty Balls, Isaac Hayes, South Park
 
 ## Supply The Work (House blog)
 
@@ -330,6 +330,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Nero, Reaching Out: Released December 16, 2011](https://music.theotgnetwork.com/2026/12/nero-reaching-out-released-december-16-2011.html) | 2026-12-16 | Labels: Electronic, Nero, Reaching Out, Single Anniversary, Welcome Reality
+- [Keyshia Cole, A Different Me: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/keyshia-cole-a-different-me-released-december-16-2008.html) | 2026-12-16 | Labels: A Different Me, Album Anniversary, Geffen Records, Keyshia Cole, r&b
+- [R. Kelly, I Believe: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/r.-kelly-i-believe-released-december-16-2008.html) | 2026-12-16 | Labels: I Believe, Jive Records, r&b, R. Kelly, Single Anniversary
+- [Ab-Soul, Herbert: Released December 16, 2022](https://music.theotgnetwork.com/2026/12/ab-soul-herbert-released-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, Album Anniversary, Herbert, HIP HOP, Top Dawg Entertainment
 - [Beyoncé, XO: Released December 16, 2013](https://music.theotgnetwork.com/2026/12/beyonce-xo-released-december-16-2013.html) | 2026-12-16 | Labels: Beyoncé, Parkwood Entertainment, r&b, Single Anniversary, XO
 - [Lil Durk & Only the Family, Loyal Bros 2: Released December 16, 2022](https://music.theotgnetwork.com/2026/12/lil-durk-and-only-the-family-loyal-bros-2-released-december-16-2022.html) | 2026-12-16 | Labels: Album Anniversary, Chicago Hip Hop, Lil Durk, Loyal Bros 2, Only the Family
 - [Chief Keef, Nobody: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/chief-keef-nobody-released-december-16-2014.html) | 2026-12-16 | Labels: Album Anniversary, Chief Keef, Drill Music, Glo Gang, Nobody
@@ -376,10 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Ludacris, Good Lovin: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/ludacris-good-lovin-released-december-15-2014.html) | 2026-12-15 | Labels: HIP HOP, Ludacris, Miguel, Single Anniversary
 - [Busta Rhymes, Extinction Level Event: The Final World Front: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/busta-rhymes-extinction-level-event-released-december-15-1998.html) | 2026-12-15 | Labels: Album Anniversary, Busta Rhymes, Extinction Level Event, HIP HOP
 - [Eminem, River: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/river-released-december-15-2017.html) | 2026-12-15 | Labels: Ed Sheeran, Eminem, HIP HOP, Revival, River
-- [Eminem, Revival: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/revival-released-december-15-2017.html) | 2026-12-15 | Labels: Album Anniversary, Eminem, HIP HOP, Revival, Shady Records
-- [Eminem, Elevator: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/elevator-released-december-15-2009.html) | 2026-12-15 | Labels: Elevator, Eminem, HIP HOP, Relapse, Shady Records
-- [Eminem, Hell Breaks Loose: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/hell-breaks-loose-released-december-15-2009.html) | 2026-12-15 | Labels: Dr. Dre, Eminem, Hell Breaks Loose, HIP HOP, Relapse
-- [Jay-Z, On to the Next One: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/on-to-the-next-one-released-december-15-2009.html) | 2026-12-15 | Labels: HIP HOP, Jay-Z, On to the Next One, Swizz Beatz, The Blueprint 3
 
 ## O.T.G Shoes (Lane blog)
 
