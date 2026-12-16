@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T10:02:02Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T11:07:35Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Featuring... Ice Cube Turns 29 — Ice Cube's Guest-Spot Compilation, Released December 16, 1997](https://www.pariseighty.blog/2026/12/featuring-ice-cube-december-16-1997.html): PARIS EIGHTY, 2026-12-16. Labels: albums, Featuring... Ice Cube, Hip-Hop, Ice Cube
+- [GhostDeini the Great Turns 18 — Ghostface Killah's Compilation, Released December 16, 2008](https://www.pariseighty.blog/2026/12/ghostdeini-the-great-ghostface-killah-december-16-2008.html): PARIS EIGHTY, 2026-12-16. Labels: albums, GhostDeini the Great, Ghostface Killah, Hip-Hop
+- [The Frick Collection: Opened December 16, 1935](https://history.theotgnetwork.com/2026/12/the-frick-collection-opened-december-16-1935.html): O.T.G History, 2026-12-16. Labels: Frick Collection, Henry Clay Frick, Museum, New York City
+- [Burning Bridges Turns 12 — Ludacris's First EP, Released December 16, 2014](https://www.pariseighty.blog/2026/12/burning-bridges-ludacris-december-16-2014.html): PARIS EIGHTY, 2026-12-16. Labels: Burning Bridges, EPs, Hip-Hop, Ludacris
+- [The Washington Star: Founded December 16, 1852](https://culture.theotgnetwork.com/2026/12/the-washington-star-founded-december-16-1852.html): O.T.G Culture, 2026-12-16. Labels: Evening Star, Newspaper History, The Washington Star, Washington D.C.
+- [6 Foot 7 Foot Turns 16 — Lil Wayne and Cory Gunz's Carter IV Lead Single, Released December 16, 2010](https://www.pariseighty.blog/2026/12/6-foot-7-foot-lil-wayne-cory-gunz-december-16-2010.html): PARIS EIGHTY, 2026-12-16. Labels: 6 Foot 7 Foot, Cory Gunz, Hip-Hop, Lil Wayne
+- [J. Cole, Road to Homecoming: Premiered December 16, 2015](https://movies.theotgnetwork.com/2026/12/j-cole-road-to-homecoming-premiered-december-16-2015.html): O.T.G Movies, 2026-12-16. Labels: Documentary, Dreamville, HBO, J. Cole, Road to Homecoming
+- [Snoop Dogg Presents Christmas in tha Dogg House Turns 18 — The Digital-Only Holiday Compilation, Released December 16, 2008](https://www.pariseighty.blog/2026/12/snoop-dogg-presents-christmas-in-tha-dogg-house-december-16-2008.html): PARIS EIGHTY, 2026-12-16. Labels: Christmas, Hip-Hop, Snoop Dogg, Snoop Dogg Presents Christmas in tha Dogg House
 - [Cats: Premiered December 16, 2019](https://movies.theotgnetwork.com/2026/12/cats-premiered-december-16-2019.html): O.T.G Movies, 2026-12-16. Labels: Andrew Lloyd Webber, Cats, Musical Film, Tom Hooper
 - [Lace It Turns 3 — Juice WRLD, Eminem and benny blanco's Tribute, Released December 16, 2023](https://www.pariseighty.blog/2026/12/lace-it-juice-wrld-eminem-benny-blanco-december-16-2023.html): PARIS EIGHTY, 2026-12-16. Labels: Eminem, Hip-Hop, Juice WRLD, Lace It
 - [Hello, Dolly!: Premiered December 16, 1969](https://movies.theotgnetwork.com/2026/12/hello-dolly-premiered-december-16-1969.html): O.T.G Movies, 2026-12-16. Labels: Barbra Streisand, Dolly!, Gene Kelly, Hello, Musical Film
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [The House of Dior Opened December 16, 1946 — 30 Avenue Montaigne, Paris](https://www.otgdailynews.com/2026/12/house-of-dior-december-16-1946.html): O.T.G Daily News, 2026-12-16. Labels: Christian Dior, Dior, Fashion, Paris
 - [Chief Keef, Nobody: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/chief-keef-nobody-released-december-16-2014.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Chief Keef, Drill Music, Glo Gang, Nobody
 - [JID, Never: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/jid-never-released-december-16-2016.html): O.T.G Music, 2026-12-16. Labels: Dreamville, JID, Never, Single Anniversary, The Never Story
-- [Kid Cudi, Passion, Pain & Demon Slayin': Released December 16, 2016](https://music.theotgnetwork.com/2026/12/kid-cudi-passion-pain-and-demon-slayin-released-december-16-2016.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, HIP HOP, Kid Cudi, Passion Pain & Demon Slayin', Republic Records
-- [Gucci Mane, The Return of East Atlanta Santa: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/gucci-mane-the-return-of-east-atlanta-santa-released-december-16-2016.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Atlantic Records, Gucci Mane, The Return of East Atlanta Santa, Trap Music
-- [Raekwon, The Lex Diamond Story: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/raekwon-the-lex-diamond-story-released-december-16-2003.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, HIP HOP, Raekwon, The Lex Diamond Story, Wu-Tang Clan
-- [T.I., Us or Else: Letter to the System: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/t.i.-us-or-else-letter-to-the-system-released-december-16-2016.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Grand Hustle Records, HIP HOP, T.I., Us or Else
-- [Ice Cube, Featuring... Ice Cube: Released December 16, 1997](https://music.theotgnetwork.com/2026/12/ice-cube-featuring-ice-cube-released-december-16-1997.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Featuring... Ice Cube, Ice Cube, Priority Records, West Coast Hip Hop
-- [Ghostface Killah, GhostDeini the Great: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/ghostface-killah-ghostdeini-december-16-2008.html): O.T.G Music, 2026-12-16. Labels: Compilation, Def Jam, GhostDeini the Great, Ghostface Killah, Wu-Tang Clan
-- [Ludacris, Burning Bridges: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/ludacris-burning-bridges-december-16-2014.html): O.T.G Music, 2026-12-16. Labels: Burning Bridges, Def Jam, EP, Ludacris, Ludaversal
-- [Lil Wayne, 6 Foot 7 Foot: Released December 16, 2010](https://music.theotgnetwork.com/2026/12/lil-wayne-6-foot-7-foot-december-16-2010.html): O.T.G Music, 2026-12-16. Labels: 6 Foot 7 Foot, Cory Gunz, Lil Wayne, Tha Carter IV, Young Money
 
 ## Optional
 
