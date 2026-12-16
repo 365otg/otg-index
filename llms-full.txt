@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-15T23:03:12Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T00:08:02Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -69,6 +69,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Special Reserve Turns 17 — Obie Trice and MoSS's Lost Tapes, Released December 15, 2009](https://www.pariseighty.blog/2026/12/special-reserve-obie-trice-december-.html) | 2026-12-15 | Labels: Hip-Hop, MoSS, Obie Trice, Special Reserve
+- [Early Hits of 1965 Turns 61 — Billy Preston's Organ Soul, Released December 15, 1965](https://www.pariseighty.blog/2026/12/blog-post_15.html) | 2026-12-15 | Labels: albums, Billy Preston, Early Hits of 1965, Soul
+- [Blame It On the Streets Turns 12 — YG's Short Film and Soundtrack, Released December 15, 2014](https://www.pariseighty.blog/2026/12/blame-it-on-the-streets-yg-december-15-2014.html) | 2026-12-15 | Labels: Blame It On the Streets, Hip-Hop, Soundtracks, YG
+- [Panda Turns 11 — Desiigner's No. 1 Debut, Released December 15, 2015](https://www.pariseighty.blog/2026/12/panda-desiigner-december-15-2015.html) | 2026-12-15 | Labels: Desiigner, Hip-Hop, Panda, Singles
 - [The Professional Turns 28 — DJ Clue's All-Star Debut, Released December 15, 1998](https://www.pariseighty.blog/2026/12/the-professional-dj-clue-december-15-1998.html) | 2026-12-15 | Labels: albums, DJ Clue, Hip-Hop, The Professional
 - [Starlito Turns 42 — Nashville's Grind Hard Rapper, Born December 15, 1984](https://www.pariseighty.blog/2026/12/starlito-born-december-15-1984.html) | 2026-12-15 | Labels: Hip-Hop, Nashville, Rappers, Starlito
 - [Alana Haim Turns 35 — The Youngest Haim Sister, Born December 15, 1991](https://www.pariseighty.blog/2026/12/alana-haim-born-december-15-1991.html) | 2026-12-15 | Labels: Alana Haim, Haim, Pop, Rock
@@ -115,10 +119,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Back to the Crib Turns 17 — Juelz Santana and Chris Brown, Released December 14, 2009](https://www.pariseighty.blog/2026/12/back-to-the-crib-juelz-santana-december-14-2009.html) | 2026-12-14 | Labels: Back to the Crib, Chris Brown, Hip-Hop, Juelz Santana
 - [Boom Turns 27 — Royce da 5'9"'s Debut Single, Released December 14, 1999](https://www.pariseighty.blog/2026/12/boom-royce-da-59-december-14-1999.html) | 2026-12-14 | Labels: Boom, Hip-Hop, Royce da 5'9", Singles
 - [Respect the Pimpin' Turns 16 — Too Short's First EP, Released December 14, 2010](https://www.pariseighty.blog/2026/12/respect-the-pimpin-too-short-december-14-2010.html) | 2026-12-14 | Labels: EPs, Hip-Hop, Respect the Pimpin', Too Short
-- [Meth Lab Season 2: The Lithium Turns 8 — Method Man's Sixth Album, Released December 14, 2018](https://www.pariseighty.blog/2026/12/meth-lab-season-2-the-lithium-method-man-december-14-2018.html) | 2026-12-14 | Labels: albums, Hip-Hop, Meth Lab Season 2: The Lithium, Method Man
-- [Ex-Factor Turns 28 — Lauryn Hill's Breakup Classic, Released December 14, 1998](https://www.pariseighty.blog/2026/12/ex-factor-lauryn-hill-december-14-1998.html) | 2026-12-14 | Labels: Ex-Factor, Lauryn Hill, r&b, Singles
-- [I'll Still Kill Turns 19 — 50 Cent and Akon's Single, Released December 14, 2007](https://www.pariseighty.blog/2026/12/ill-still-kill-50-cent-akon-december-14-2007.html) | 2026-12-14 | Labels: 50 Cent, Akon, Hip-Hop, I'll Still Kill
-- [Paradise Turns 24 — LL Cool J and Amerie's Single, Released December 14, 2002](https://www.pariseighty.blog/2026/12/paradise-ll-cool-j-amerie-december-14-2002.html) | 2026-12-14 | Labels: Amerie, Hip-Hop, LL Cool J, Paradise
 
 ## Supply The Work (House blog)
 
@@ -141,6 +141,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 23.
 
+- [Joe Louis vs. Al McCoy: December 16, 1940](https://history.theotgnetwork.com/2026/12/joe-louis-al-mccoy-december-16-1940.html) | 2026-12-16 | Labels: Al McCoy, Boston Garden, Boxing, Heavyweight Championship, Joe Louis
 - [Donna Brazile: Born December 15, 1959](https://history.theotgnetwork.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Democratic National Committee, Donna Brazile, New Orleans, Politics
 - [bell hooks: Died December 15, 2021](https://history.theotgnetwork.com/2026/12/bell-hooks-died-december-15-2021.html) | 2026-12-15 | Labels: Authors, bell hooks, Black History, Feminism, Kentucky
 - [CARIFTA Agreement Signed December 15, 1965](https://history.theotgnetwork.com/2026/12/carifta-agreement-signed-december-15-1965.html) | 2026-12-15 | Labels: Antigua, Caribbean Free Trade Association, Caribbean History, CARIFTA
@@ -163,7 +164,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Lanny Smoot: Born December 13, 1955](https://history.theotgnetwork.com/2026/12/lanny-smoot-born-december-13-1955.html) | 2026-12-13 | Labels: Birthday, Black History, History, Inventors
 - [Emmett Jay Scott: Died December 12, 1957](https://history.theotgnetwork.com/2026/12/emmett-jay-scott-died-december-12-1957.html) | 2026-12-12 | Labels: Black History, History
 - [Colleen J. McElroy: Died December 12, 2023](https://history.theotgnetwork.com/2026/12/colleen-j-mcelroy-died-december-12-2023.html) | 2026-12-12 | Labels: Black History, History, Poetry
-- [Brenda Marie Osbey: Born December 12, 1957](https://history.theotgnetwork.com/2026/12/brenda-marie-osbey-born-december-12-1957.html) | 2026-12-12 | Labels: Black History, History, Poetry
 
 ## O.T.G Sports (Lane blog)
 

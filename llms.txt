@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-15T23:03:12Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T00:08:02Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Joe Louis vs. Al McCoy: December 16, 1940](https://history.theotgnetwork.com/2026/12/joe-louis-al-mccoy-december-16-1940.html): O.T.G History, 2026-12-16. Labels: Al McCoy, Boston Garden, Boxing, Heavyweight Championship, Joe Louis
+- [Special Reserve Turns 17 — Obie Trice and MoSS's Lost Tapes, Released December 15, 2009](https://www.pariseighty.blog/2026/12/special-reserve-obie-trice-december-.html): PARIS EIGHTY, 2026-12-15. Labels: Hip-Hop, MoSS, Obie Trice, Special Reserve
+- [Early Hits of 1965 Turns 61 — Billy Preston's Organ Soul, Released December 15, 1965](https://www.pariseighty.blog/2026/12/blog-post_15.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Billy Preston, Early Hits of 1965, Soul
+- [Blame It On the Streets Turns 12 — YG's Short Film and Soundtrack, Released December 15, 2014](https://www.pariseighty.blog/2026/12/blame-it-on-the-streets-yg-december-15-2014.html): PARIS EIGHTY, 2026-12-15. Labels: Blame It On the Streets, Hip-Hop, Soundtracks, YG
+- [Panda Turns 11 — Desiigner's No. 1 Debut, Released December 15, 2015](https://www.pariseighty.blog/2026/12/panda-desiigner-december-15-2015.html): PARIS EIGHTY, 2026-12-15. Labels: Desiigner, Hip-Hop, Panda, Singles
 - [Snowglobe Turns 19 — Christina Milian's Christmas Classic, First Aired December 15, 2007](https://www.otgdailynews.com/2026/12/snowglobe-christina-milian-december-15-2007.html): O.T.G Daily News, 2026-12-15. Labels: Christina Milian, Christmas, Film, Snowglobe
 - [The Professional Turns 28 — DJ Clue's All-Star Debut, Released December 15, 1998](https://www.pariseighty.blog/2026/12/the-professional-dj-clue-december-15-1998.html): PARIS EIGHTY, 2026-12-15. Labels: albums, DJ Clue, Hip-Hop, The Professional
 - [Walt Disney Died December 15, 1966 — The Man Behind Mickey, Remembered at 65](https://www.otgdailynews.com/2026/12/walt-disney-died-december-15-1966.html): O.T.G Daily News, 2026-12-15. Labels: Animation, Disneyland, Mickey Mouse, Walt Disney
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Snowglobe: First Aired December 15, 2007](https://movies.theotgnetwork.com/2026/12/snowglobe-first-aired-december-15-2007.html): O.T.G Movies, 2026-12-15. Labels: ABC Family, Christina Milian, Christmas Film, Snowglobe, Television Film
 - [DJ Clue, The Professional: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/the-professional-released-december-15-1998.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Def Jam, DJ Clue, HIP HOP, The Professional
 - [Walt Disney: Died December 15, 1966](https://culture.theotgnetwork.com/2026/12/walt-disney-died-december-15-1966.html): O.T.G Culture, 2026-12-15. Labels: Animation, Burbank, Disneyland, Mickey Mouse, Walt Disney
-- [J. Paul Getty: Born December 15, 1892](https://culture.theotgnetwork.com/2026/12/j-paul-getty-born-december-15-1892.html): O.T.G Culture, 2026-12-15. Labels: Birthday, Business, Getty Oil, J. Paul Getty, Minneapolis
-- [Don Johnson: Born December 15, 1949](https://culture.theotgnetwork.com/2026/12/don-johnson-born-december-15-1949.html): O.T.G Culture, 2026-12-15. Labels: Birthday, Don Johnson, Miami Vice, Missouri, Nash Bridges
-- [Bob Romby Was Born December 15, 1918 — The Elite Giants' Strikeout King](https://www.otgdailynews.com/2026/12/bob-romby-born-december-15-1918.html): O.T.G Daily News, 2026-12-15. Labels: Baltimore Elite Giants, Baseball, Bob Romby, Negro Leagues
-- [Adam Brody: Born December 15, 1979](https://culture.theotgnetwork.com/2026/12/adam-brody-born-december-15-1979.html): O.T.G Culture, 2026-12-15. Labels: Adam Brody, Birthday, Nobody Wants This, San Diego, The O.C.
-- [Heat: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/heat-released-december-15-1995.html): O.T.G Movies, 2026-12-15. Labels: Al Pacino, Crime Film, Heat, Michael Mann, Robert De Niro
 
 ## Optional
 
