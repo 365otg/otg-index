@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T12:53:31Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T13:06:53Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -68,6 +68,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [XO Turns 13 — Beyoncé's Single, Released December 16, 2013](https://www.pariseighty.blog/2026/12/xo-beyonce-december-16-2013.html) | 2026-12-16 | Labels: Beyoncé, r&b, Singles, XO
 - [Loyal Bros 2 Turns 4 — Only the Family and Lil Durk's Compilation, Released December 16, 2022](https://www.pariseighty.blog/2026/12/loyal-bros-2-only-the-family-lil-durk-december-16-2022.html) | 2026-12-16 | Labels: Hip-Hop, Lil Durk, Loyal Bros 2, Only the Family
 - [Nobody Turns 12 — Chief Keef and 12Hunna's Album, Released December 16, 2014](https://www.pariseighty.blog/2026/12/nobody-chief-keef-12hunna-december-16-2014.html) | 2026-12-16 | Labels: 12Hunna, Chief Keef, Hip-Hop, Nobody
 - [Never Turns 10 — JID's Debut Single, Released December 16, 2016](https://www.pariseighty.blog/2026/12/never-jid-december-16-2016.html) | 2026-12-16 | Labels: Hip-Hop, JID, Never, Singles
@@ -117,7 +118,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [On to the Next One Turns 17 — Jay-Z and Swizz Beatz's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/on-to-the-next-one-jay-z-december-15-2009.html) | 2026-12-15 | Labels: Hip-Hop, Jay-Z, On to the Next One, Swizz Beatz
 - [Mothership Connection Turns 51 — Parliament's Funk Classic, Released December 15, 1975](https://www.pariseighty.blog/2026/12/mothership-connection-parliament-december-15-1975.html) | 2026-12-15 | Labels: albums, Funk, Mothership Connection, Parliament
 - [Here, My Dear Turns 48 — Marvin Gaye's Divorce Album, Released December 15, 1978](https://www.pariseighty.blog/2026/12/here-my-dear-marvin-gaye-december-15-1978.html) | 2026-12-15 | Labels: albums, Here, Marvin Gaye, My Dear, Soul
-- [The Pinkprint Turns 12 — Nicki Minaj's Third Album, Released December 15, 2014](https://www.pariseighty.blog/2026/12/the-pinkprint-nicki-minaj-december-15-2014.html) | 2026-12-15 | Labels: albums, Hip-Hop, Nicki Minaj, The Pinkprint
 
 ## Supply The Work (House blog)
 
