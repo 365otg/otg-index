@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T17:03:57Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T18:05:30Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -330,6 +330,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Goodie Mob, Dirty South Classics: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/goodie-mob-dirty-south-classics-released-december-16-2003.html) | 2026-12-16 | Labels: Album Anniversary, Arista Records, Dirty South Classics, Goodie Mob, Southern Hip Hop
+- [Memphis Bleek, M.A.D.E.: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/memphis-bleek-made-released-december-16-2003.html) | 2026-12-16 | Labels: Album Anniversary, HIP HOP, M.A.D.E., Memphis Bleek, Roc-A-Fella Records
+- [The Lox, Filthy America... It's Beautiful: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/the-lox-filthy-america-its-beautiful-released-december-16-2016.html) | 2026-12-16 | Labels: Album Anniversary, Filthy America... It's Beautiful, HIP HOP, Roc Nation, The LOX
+- [Adagio, Dominate: Released December 16, 2005](https://music.theotgnetwork.com/2026/12/adagio-dominate-released-december-16-2005.html) | 2026-12-16 | Labels: Adagio, Album Anniversary, Dominate, Progressive Metal
 - [Nero, Reaching Out: Released December 16, 2011](https://music.theotgnetwork.com/2026/12/nero-reaching-out-released-december-16-2011.html) | 2026-12-16 | Labels: Electronic, Nero, Reaching Out, Single Anniversary, Welcome Reality
 - [Keyshia Cole, A Different Me: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/keyshia-cole-a-different-me-released-december-16-2008.html) | 2026-12-16 | Labels: A Different Me, Album Anniversary, Geffen Records, Keyshia Cole, r&b
 - [R. Kelly, I Believe: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/r.-kelly-i-believe-released-december-16-2008.html) | 2026-12-16 | Labels: I Believe, Jive Records, r&b, R. Kelly, Single Anniversary
@@ -376,10 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Jeezy, Pressure: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/jeezy-pressure-released-december-15-2017.html) | 2026-12-15 | Labels: Album Anniversary, Def Jam, HIP HOP, Jeezy
 - [Talib Kweli, Gravitas: Released December 15, 2013](https://music.theotgnetwork.com/2026/12/talib-kweli-gravitas-released-december-15-2013.html) | 2026-12-15 | Labels: Album Anniversary, HIP HOP, Javotti Media, Talib Kweli
 - [Wiz Khalifa, Cabin Fever 3: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/wiz-khalifa-cabin-fever-3-released-december-15-2015.html) | 2026-12-15 | Labels: HIP HOP, Mixtape Anniversary, Taylor Gang, Wiz Khalifa
-- [Eazy-E, 5150: Home 4 tha Sick: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/eazy-e-5150-home-4-tha-sick-released-december-15-1992.html) | 2026-12-15 | Labels: Album Anniversary, Eazy-E, HIP HOP, Ruthless Records
-- [Ludacris, Good Lovin: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/ludacris-good-lovin-released-december-15-2014.html) | 2026-12-15 | Labels: HIP HOP, Ludacris, Miguel, Single Anniversary
-- [Busta Rhymes, Extinction Level Event: The Final World Front: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/busta-rhymes-extinction-level-event-released-december-15-1998.html) | 2026-12-15 | Labels: Album Anniversary, Busta Rhymes, Extinction Level Event, HIP HOP
-- [Eminem, River: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/river-released-december-15-2017.html) | 2026-12-15 | Labels: Ed Sheeran, Eminem, HIP HOP, Revival, River
 
 ## O.T.G Shoes (Lane blog)
 

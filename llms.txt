@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T17:03:57Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T18:05:30Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Goodie Mob, Dirty South Classics: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/goodie-mob-dirty-south-classics-released-december-16-2003.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Arista Records, Dirty South Classics, Goodie Mob, Southern Hip Hop
+- [Memphis Bleek, M.A.D.E.: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/memphis-bleek-made-released-december-16-2003.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, HIP HOP, M.A.D.E., Memphis Bleek, Roc-A-Fella Records
+- [The Lox, Filthy America... It's Beautiful: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/the-lox-filthy-america-its-beautiful-released-december-16-2016.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Filthy America... It's Beautiful, HIP HOP, Roc Nation, The LOX
+- [Adagio, Dominate: Released December 16, 2005](https://music.theotgnetwork.com/2026/12/adagio-dominate-released-december-16-2005.html): O.T.G Music, 2026-12-16. Labels: Adagio, Album Anniversary, Dominate, Progressive Metal
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html): PARIS EIGHTY, 2026-12-16. Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html): PARIS EIGHTY, 2026-12-16. Labels: Ab-Soul, albums, Herbert, Hip-Hop
 - [XO Turns 13 — Beyoncé's Single, Released December 16, 2013](https://www.pariseighty.blog/2026/12/xo-beyonce-december-16-2013.html): PARIS EIGHTY, 2026-12-16. Labels: Beyoncé, r&b, Singles, XO
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Lace It Turns 3 — Juice WRLD, Eminem and benny blanco's Tribute, Released December 16, 2023](https://www.pariseighty.blog/2026/12/lace-it-juice-wrld-eminem-benny-blanco-december-16-2023.html): PARIS EIGHTY, 2026-12-16. Labels: Eminem, Hip-Hop, Juice WRLD, Lace It
 - [Hello, Dolly!: Premiered December 16, 1969](https://movies.theotgnetwork.com/2026/12/hello-dolly-premiered-december-16-1969.html): O.T.G Movies, 2026-12-16. Labels: Barbra Streisand, Dolly!, Gene Kelly, Hello, Musical Film
 - [Drunk in Love Turns 13 — Beyoncé and Jay-Z's Grammy Winner, Released December 16, 2013](https://www.pariseighty.blog/2026/12/drunk-in-love-beyonce-jay-z-december-16-2013.html): PARIS EIGHTY, 2026-12-16. Labels: Beyoncé, Drunk in Love, Jay-Z, r&b
-- [Ip Man 3: Premiered December 16, 2015](https://movies.theotgnetwork.com/2026/12/ip-man-3-premiered-december-16-2015.html): O.T.G Movies, 2026-12-16. Labels: Donnie Yen, Hong Kong Cinema, Ip Man 3, Martial Arts Film
-- [Quiet Nights Turns 63 — Miles Davis and Gil Evans's Final Collaboration, Released December 16, 1963](https://www.pariseighty.blog/2026/12/quiet-nights-miles-davis-december-16-1963.html): PARIS EIGHTY, 2026-12-16. Labels: albums, Jazz, Miles Davis, Quiet Nights
-- [Purple People Eater: Released December 16, 1988](https://movies.theotgnetwork.com/2026/12/purple-people-eater-released-december-16-1988.html): O.T.G Movies, 2026-12-16. Labels: Family Film, Neil Patrick Harris, Purple People Eater, Sheb Wooley
-- [Mesmerize Turns 24 — Ja Rule and Ashanti's No. 2 Hit, Released December 16, 2002](https://www.pariseighty.blog/2026/12/mesmerize-ja-rule-ashanti-december-16-2002.html): PARIS EIGHTY, 2026-12-16. Labels: Ashanti, Hip-Hop, Ja Rule, Mesmerize
 
 ## Optional
 
