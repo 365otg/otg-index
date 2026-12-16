@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T04:08:01Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T05:00:30Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -330,6 +330,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Snoop Dogg, Christmas in tha Dogg House: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/snoop-dogg-christmas-dogg-house-december-16-2008.html) | 2026-12-16 | Labels: Christmas Album, Christmas in tha Dogg House, Doggystyle Records, Snoop Dogg
+- [Juice WRLD, Lace It: Released December 16, 2023](https://music.theotgnetwork.com/2026/12/juice-wrld-lace-it-released-december-16-2023.html) | 2026-12-16 | Labels: Benny Blanco, Eminem, Juice Wrld, Lace It, The Party Never Ends
+- [Beyoncé, Drunk in Love: Released December 16, 2013](https://music.theotgnetwork.com/2026/12/beyonce-drunk-in-love-december-16-2013.html) | 2026-12-16 | Labels: Beyoncé, Columbia Records, Drunk in Love, Jay-Z
+- [Miles Davis, Quiet Nights: Released December 16, 1963](https://music.theotgnetwork.com/2026/12/miles-davis-quiet-nights-december-16-1963.html) | 2026-12-16 | Labels: Columbia Records, Gil Evans, Jazz, Miles Davis, Quiet Nights
 - [Ja Rule, Mesmerize: Released December 16, 2002](https://music.theotgnetwork.com/2026/12/ja-rule-mesmerize-released-december-16-2002.html) | 2026-12-16 | Labels: Ashanti, Ja Rule, Mesmerize, Murder Inc., The Last Temptation
 - [Jamie Foxx, Intuition: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/jamie-foxx-intuition-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Intuition, J Records, Jamie Foxx, r&b
 - [Lalah Hathaway: Born December 16, 1968](https://music.theotgnetwork.com/2026/12/lalah-hathaway-born-december-16-1968.html) | 2026-12-16 | Labels: Berklee College of Music, Birthday, Donny Hathaway, Lalah Hathaway, r&b
@@ -376,10 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Diddy – Dirty Money, Last Train to Paris: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/last-train-to-paris-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Diddy – Dirty Money, Hip-Hop, Last Train to Paris
 - [Wu-Tang Clan, Protect Ya Neck: Released December 14, 1992](https://music.theotgnetwork.com/2026/12/wu-tang-clan-protect-ya-neck-released-december-14-1992.html) | 2026-12-14 | Labels: Enter the Wu-Tang (36 Chambers), Hip Hop History, Protect Ya Neck, Wu-Tang Clan
 - [Ashanti, Concrete Rose: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/concrete-rose-released-december-14-2004.html) | 2026-12-14 | Labels: Album Anniversary, Ashanti, Concrete Rose, r&b
-- [Steely Dan, Citizen Steely Dan: Released December 14, 1993](https://music.theotgnetwork.com/2026/12/citizen-steely-dan-released-december-14-1993.html) | 2026-12-14 | Labels: Album Anniversary, Box Set, Citizen Steely Dan, MCA Records, Steely Dan
-- [The Clash, London Calling: Released December 14, 1979](https://music.theotgnetwork.com/2026/12/london-calling-released-december-14-1979.html) | 2026-12-14 | Labels: Album Anniversary, CBS Records, London Calling, Punk Rock, The Clash
-- [Linda Hopkins: Born December 14, 1924](https://music.theotgnetwork.com/2026/12/linda-hopkins-born-december-14-1924.html) | 2026-12-14 | Labels: Birthday, Blues, Gospel, Linda Hopkins, New Orleans
-- [Symphony Center: Opened December 14, 1904](https://music.theotgnetwork.com/2026/12/symphony-center-opened-december-14-1904.html) | 2026-12-14 | Labels: Chicago, Chicago Symphony Orchestra, Orchestra Hall, Symphony Center
 
 ## O.T.G Shoes (Lane blog)
 
