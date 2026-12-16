@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T01:01:33Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T01:35:05Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [D.C. Cab: Released December 16, 1983](https://movies.theotgnetwork.com/2026/12/dc-cab-released-december-16-1983.html): O.T.G Movies, 2026-12-16. Labels: Comedy Films, D.C. Cab, Irene Cara, Joel Schumacher, Mr. T
+- [It's the Time Turns 19 — Ron Carter's Japanese Session, Released December 15, 2007](https://www.pariseighty.blog/2026/12/its-the-time-ron-carter-december-15-2007.html): PARIS EIGHTY, 2026-12-16. Labels: albums, It's the Time, Jazz, Ron Carter
+- [Mindcage: Released December 16, 2022](https://movies.theotgnetwork.com/2026/12/mindcage-released-december-16-2022.html): O.T.G Movies, 2026-12-16. Labels: John Malkovich, Martin Lawrence, Melissa Roxburgh, Mindcage, Thriller Films
+- [Othello Turns 31 — Laurence Fishburne and Kenneth Branagh's Shakespeare, Released December 15, 1995](https://www.otgdailynews.com/2026/12/othello-1995-laurence-fishburne-december-15-1995.html): O.T.G Daily News, 2026-12-16. Labels: Film, Kenneth Branagh, Laurence Fishburne, Othello
 - [25th Hour: Premiered December 16, 2002](https://movies.theotgnetwork.com/2026/12/25th-hour-premiered-december-16-2002.html): O.T.G Movies, 2026-12-16. Labels: 25th Hour, Crime Drama, David Benioff, Edward Norton, Spike Lee
 - [Honkytonk Man Turns 44 — Clint Eastwood's Depression-Era Ballad, Released December 15, 1982](https://www.otgdailynews.com/2026/12/honkytonk-man-clint-eastwood-december-15-1982.html): O.T.G Daily News, 2026-12-16. Labels: Clint Eastwood, drama, Film, Honkytonk Man
 - [NMAAHC: Established December 16, 2003](https://travel.theotgnetwork.com/2026/12/nmaahc-established-december-16-2003.html): O.T.G Travel, 2026-12-16. Labels: Museums, National Mall, NMAAHC, Smithsonian, Washington DC
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Gone with the Wind Turns 87 — The Atlanta Premiere That Made Film History, December 15, 1939](https://www.otgdailynews.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html): O.T.G Daily News, 2026-12-15. Labels: Atlanta, Classic Film, Film, Gone with the Wind
 - [Honkytonk Man: Released December 15, 1982](https://movies.theotgnetwork.com/2026/12/honkytonk-man-released-december-15-1982.html): O.T.G Movies, 2026-12-15. Labels: Clint Eastwood, Honkytonk Man, Kyle Eastwood, Musical Drama
 - [F-35 Lightning II First Flew December 15, 2006 — The Joint Strike Fighter Takes Off](https://www.supplythework.xyz/2026/12/f-35-lightning-ii-first-flight-december-15-2006.html): Supply The Work, 2026-12-15. Labels: Aviation, F-35 Lightning II, Fighter Jets, Lockheed Martin
-- [Grover Washington Jr., A Secret Place: Released December 15, 1976](https://music.theotgnetwork.com/2026/12/a-secret-place-released-december-15-1976.html): O.T.G Music, 2026-12-15. Labels: A Secret Place, Grover Washington Jr., Jazz, Kudu Records
-- [Boeing 787 Dreamliner First Flew December 15, 2009 — Three Hours That Changed Air Travel](https://www.supplythework.xyz/2026/12/boeing-787-dreamliner-first-flight-december-15-2009.html): Supply The Work, 2026-12-15. Labels: Aviation, Boeing, Boeing 787 Dreamliner, First Flight
-- [Joe Budden, Mood Muzik 3: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/mood-muzik-3-released-december-15-2007.html): O.T.G Music, 2026-12-15. Labels: HIP HOP, Joe Budden, Mixtape, Mood Muzik 3
-- [4Batz, Act II: Date @ 8: Released December 15, 2023](https://music.theotgnetwork.com/2026/12/act-ii-date-at-8-released-december-15-2023.html): O.T.G Music, 2026-12-15. Labels: 4Batz, Act II: Date @ 8, Dallas, r&b
 
 ## Optional
 
