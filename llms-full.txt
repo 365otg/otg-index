@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T20:04:12Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T20:58:48Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -330,6 +330,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Calvin Richardson: Born December 16, 1976](https://music.theotgnetwork.com/2026/12/calvin-richardson-born-december-16-1976.html) | 2026-12-16 | Labels: Birthday, Calvin Richardson, North Carolina, r&b
+- [Charizma: Died December 16, 1993](https://music.theotgnetwork.com/2026/12/charizma-died-december-16-1993.html) | 2026-12-16 | Labels: Bay Area Hip Hop, Charizma, Peanut Butter Wolf, Stones Throw Records
+- [Robben Ford: Born December 16, 1951](https://music.theotgnetwork.com/2026/12/robben-ford-born-december-16-1951.html) | 2026-12-16 | Labels: Birthday, Blues, Jazz Guitar, Robben Ford
 - [Carl Mann: Died December 16, 2020](https://music.theotgnetwork.com/2026/12/carl-mann-died-december-16-2020.html) | 2026-12-16 | Labels: Carl Mann, Rockabilly, Sun Records, Tennessee
 - [Charlie Gracie: Died December 16, 2022](https://music.theotgnetwork.com/2026/12/charlie-gracie-died-december-16-2022.html) | 2026-12-16 | Labels: Butterfly, Charlie Gracie, Obituary, Philadelphia, Rock And Roll
 - [Enzo Stuarti: Died December 16, 2005](https://music.theotgnetwork.com/2026/12/enzo-stuarti-died-december-16-2005.html) | 2026-12-16 | Labels: Broadway, Enzo Stuarti, Italian American, Obituary, Tenor
@@ -377,9 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Starlito: Born December 15, 1984](https://music.theotgnetwork.com/2026/12/starlito-born-december-15-1984.html) | 2026-12-15 | Labels: Cash Money Records, Don Trip, Nashville, Southern Hip Hop, Starlito
 - [Alana Haim: Born December 15, 1991](https://music.theotgnetwork.com/2026/12/alana-haim-born-december-15-1991.html) | 2026-12-15 | Labels: Alana Haim, Haim, Licorice Pizza, Los Angeles, Pop Rock
 - [Papa Celestin: Died December 15, 1954](https://music.theotgnetwork.com/2026/12/papa-celestin-died-december-15-1954.html) | 2026-12-15 | Labels: Dixieland, New Orleans, New Orleans Jazz, Papa Celestin, Tuxedo Brass Band
-- [Jackie Brenston: Died December 15, 1979](https://music.theotgnetwork.com/2026/12/jackie-brenston-died-december-15-1979.html) | 2026-12-15 | Labels: Chess Records, Clarksdale, Jackie Brenston, Rhythm and Blues, Rocket 88
-- [Force M.D.'s, Chillin': Released December 15, 1985](https://music.theotgnetwork.com/2026/12/chillin-force-mds-released-december-15-1985.html) | 2026-12-15 | Labels: Chillin', Force MDs, R&B Albums, Tender Love, Tommy Boy Records
-- [Robin Thicke, Sex Therapy: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/sex-therapy-the-session-released-december-15-2009.html) | 2026-12-15 | Labels: Jay-Z, R&B Albums, Robin Thicke, Sex Therapy The Session, Star Trak Entertainment
 
 ## O.T.G Shoes (Lane blog)
 

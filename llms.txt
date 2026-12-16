@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T20:04:12Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T20:58:48Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Calvin Richardson: Born December 16, 1976](https://music.theotgnetwork.com/2026/12/calvin-richardson-born-december-16-1976.html): O.T.G Music, 2026-12-16. Labels: Birthday, Calvin Richardson, North Carolina, r&b
+- [Charizma: Died December 16, 1993](https://music.theotgnetwork.com/2026/12/charizma-died-december-16-1993.html): O.T.G Music, 2026-12-16. Labels: Bay Area Hip Hop, Charizma, Peanut Butter Wolf, Stones Throw Records
+- [Robben Ford: Born December 16, 1951](https://music.theotgnetwork.com/2026/12/robben-ford-born-december-16-1951.html): O.T.G Music, 2026-12-16. Labels: Birthday, Blues, Jazz Guitar, Robben Ford
 - [Carl Mann: Died December 16, 2020](https://music.theotgnetwork.com/2026/12/carl-mann-died-december-16-2020.html): O.T.G Music, 2026-12-16. Labels: Carl Mann, Rockabilly, Sun Records, Tennessee
 - [Charlie Gracie: Died December 16, 2022](https://music.theotgnetwork.com/2026/12/charlie-gracie-died-december-16-2022.html): O.T.G Music, 2026-12-16. Labels: Butterfly, Charlie Gracie, Obituary, Philadelphia, Rock And Roll
 - [Enzo Stuarti: Died December 16, 2005](https://music.theotgnetwork.com/2026/12/enzo-stuarti-died-december-16-2005.html): O.T.G Music, 2026-12-16. Labels: Broadway, Enzo Stuarti, Italian American, Obituary, Tenor
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Us or Else: Letter to the System Turns 10 — T.I.'s Surprise Album, Released December 16, 2016](https://www.pariseighty.blog/2026/12/us-or-else-letter-to-the-system-ti-december-16-2016.html): PARIS EIGHTY, 2026-12-16. Labels: albums, Hip-Hop, T.I., Us or Else: Letter to the System
 - [Walt Disney Imagineering: Founded December 16, 1952](https://culture.theotgnetwork.com/2026/12/walt-disney-imagineering-founded-december-16-1952.html): O.T.G Culture, 2026-12-16. Labels: Disneyland, Walt Disney, Walt Disney Imagineering, WED Enterprises
 - [Featuring... Ice Cube Turns 29 — Ice Cube's Guest-Spot Compilation, Released December 16, 1997](https://www.pariseighty.blog/2026/12/featuring-ice-cube-december-16-1997.html): PARIS EIGHTY, 2026-12-16. Labels: albums, Featuring... Ice Cube, Hip-Hop, Ice Cube
-- [GhostDeini the Great Turns 18 — Ghostface Killah's Compilation, Released December 16, 2008](https://www.pariseighty.blog/2026/12/ghostdeini-the-great-ghostface-killah-december-16-2008.html): PARIS EIGHTY, 2026-12-16. Labels: albums, GhostDeini the Great, Ghostface Killah, Hip-Hop
-- [The Frick Collection: Opened December 16, 1935](https://history.theotgnetwork.com/2026/12/the-frick-collection-opened-december-16-1935.html): O.T.G History, 2026-12-16. Labels: Frick Collection, Henry Clay Frick, Museum, New York City
-- [Burning Bridges Turns 12 — Ludacris's First EP, Released December 16, 2014](https://www.pariseighty.blog/2026/12/burning-bridges-ludacris-december-16-2014.html): PARIS EIGHTY, 2026-12-16. Labels: Burning Bridges, EPs, Hip-Hop, Ludacris
 
 ## Optional
 
