@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T11:07:35Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T12:03:00Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -68,6 +68,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [The Return of East Atlanta Santa Turns 10 — Gucci Mane's Christmas Album, Released December 16, 2016](https://www.pariseighty.blog/2026/12/the-return-of-east-atlanta-santa-gucci-mane-december-16-2016.html) | 2026-12-16 | Labels: albums, Gucci Mane, Hip-Hop, The Return of East Atlanta Santa
+- [The Lex Diamond Story Turns 23 — Raekwon's Third Album, Released December 16, 2003](https://www.pariseighty.blog/2026/12/the-lex-diamond-story-raekwon-december-16-2003.html) | 2026-12-16 | Labels: albums, Hip-Hop, Raekwon, The Lex Diamond Story
+- [Us or Else: Letter to the System Turns 10 — T.I.'s Surprise Album, Released December 16, 2016](https://www.pariseighty.blog/2026/12/us-or-else-letter-to-the-system-ti-december-16-2016.html) | 2026-12-16 | Labels: albums, Hip-Hop, T.I., Us or Else: Letter to the System
 - [Featuring... Ice Cube Turns 29 — Ice Cube's Guest-Spot Compilation, Released December 16, 1997](https://www.pariseighty.blog/2026/12/featuring-ice-cube-december-16-1997.html) | 2026-12-16 | Labels: albums, Featuring... Ice Cube, Hip-Hop, Ice Cube
 - [GhostDeini the Great Turns 18 — Ghostface Killah's Compilation, Released December 16, 2008](https://www.pariseighty.blog/2026/12/ghostdeini-the-great-ghostface-killah-december-16-2008.html) | 2026-12-16 | Labels: albums, GhostDeini the Great, Ghostface Killah, Hip-Hop
 - [Burning Bridges Turns 12 — Ludacris's First EP, Released December 16, 2014](https://www.pariseighty.blog/2026/12/burning-bridges-ludacris-december-16-2014.html) | 2026-12-16 | Labels: Burning Bridges, EPs, Hip-Hop, Ludacris
@@ -115,9 +118,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Kandi Koated Turns 16 — Kandi Burruss's Second Album, Released December 14, 2010](https://www.pariseighty.blog/2026/12/kandi-koated-kandi-burruss-december-14-2010.html) | 2026-12-14 | Labels: albums, Kandi Burruss, Kandi Koated, r&b
 - [Donnie G: Don Gorilla Turns 16 — Sheek Louch's Def Jam Debut, Released December 14, 2010](https://www.pariseighty.blog/2026/12/donnie-g-don-gorilla-sheek-louch-december-14-2010.html) | 2026-12-14 | Labels: albums, Donnie G: Don Gorilla, Hip-Hop, Sheek Louch
 - [Symphony Center Turns 122 — Orchestra Hall Opened December 14, 1904](https://www.pariseighty.blog/2026/12/symphony-center-orchestra-hall-december-14-1904.html) | 2026-12-14 | Labels: Chicago Symphony Orchestra, Orchestra Hall, Symphony Center
-- [Gang Injunction Turns 17 — Young Buck and JT the Bigga Figga's EP, Released December 14, 2009](https://www.pariseighty.blog/2026/12/gang-injunction-young-buck-jt-the-bigga-figga-december-14-2009.html) | 2026-12-14 | Labels: Gang Injunction, Hip-Hop, JT the Bigga Figga, Young Buck
-- [Protect Ya Neck Turns 34 — Wu-Tang Clan's Debut Single, Released December 14, 1992](https://www.pariseighty.blog/2026/12/protect-ya-neck-wu-tang-clan-december-14-1992.html) | 2026-12-14 | Labels: Hip-Hop, Protect Ya Neck, Singles, Wu-Tang Clan
-- [Offset Turns 35 — The Migos Rapper, Born December 14, 1991](https://www.pariseighty.blog/2026/12/offset-born-december-14-1991.html) | 2026-12-14 | Labels: Birthdays, Hip-Hop, Migos, Offset
 
 ## Supply The Work (House blog)
 
@@ -138,8 +138,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 27.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
+- [Richard Hunt: Died December 16, 2023](https://history.theotgnetwork.com/2026/12/richard-hunt-died-december-16-2023.html) | 2026-12-16 | Labels: Black History, Chicago, Public Art, Richard Hunt, Sculptor
+- [William Cooper Nell: Born December 16, 1816](https://history.theotgnetwork.com/2026/12/william-cooper-nell-born-december-16-1816.html) | 2026-12-16 | Labels: Abolitionist, Birthday, Black History, Boston, William Cooper Nell
 - [The Frick Collection: Opened December 16, 1935](https://history.theotgnetwork.com/2026/12/the-frick-collection-opened-december-16-1935.html) | 2026-12-16 | Labels: Frick Collection, Henry Clay Frick, Museum, New York City
 - [Boston Tea Party: December 16, 1773](https://history.theotgnetwork.com/2026/12/boston-tea-party-december-16-1773.html) | 2026-12-16 | Labels: American Revolution, Boston, Boston Tea Party, Sons of Liberty, Tea Act
 - [Humboldt Forum: Opened December 16, 2020](https://history.theotgnetwork.com/2026/12/humboldt-forum-opened-december-16-2020.html) | 2026-12-16 | Labels: Berlin, Berlin Palace, Humboldt Forum, Museum
@@ -164,14 +166,12 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Kuwasi Balagoon: Died December 13, 1986](https://history.theotgnetwork.com/2026/12/kuwasi-balagoon-died-1986.html) | 2026-12-13 | Labels: Black History, Black Liberation Army, Black Panther Party, History, Kuwasi Balagoon
 - [Stanley Tookie Williams: Died December 13, 2005](https://history.theotgnetwork.com/2026/12/stanley-tookie-williams-died.html) | 2026-12-13 | Labels: Black History, History, Los Angeles, Stanley Tookie Williams
 - [Ella Baker: Died December 13, 1986](https://history.theotgnetwork.com/2026/12/ella-baker-died-december-13-1986.html) | 2026-12-13 | Labels: Black History, Civil Rights, History, SNCC
-- [Ella Baker: Born December 13, 1903](https://history.theotgnetwork.com/2026/12/ella-baker-born-december-13-1903.html) | 2026-12-13 | Labels: Birthday, Black History, Civil Rights, History
-- [Robert Robinson Taylor: Died December 13, 1942](https://history.theotgnetwork.com/2026/12/robert-robinson-taylor-died-december-13.html) | 2026-12-13 | Labels: Architecture, Black History, History, Tuskegee
-- [Lanny Smoot: Born December 13, 1955](https://history.theotgnetwork.com/2026/12/lanny-smoot-born-december-13-1955.html) | 2026-12-13 | Labels: Birthday, Black History, History, Inventors
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 33.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 34.
 
+- [Thomas & Mack Center: Opened December 16, 1983](https://sports.theotgnetwork.com/2026/12/thomas-and-mack-center-opened-december-16-1983.html) | 2026-12-16 | Labels: Arena, Las Vegas, Thomas & Mack Center, UNLV
 - [Coca-Cola Coliseum: Opened December 16, 1921](https://sports.theotgnetwork.com/2026/12/coca-cola-coliseum-opened-december-16-1921.html) | 2026-12-16 | Labels: Coca-Cola Coliseum, Exhibition Place, Toronto, Toronto Marlies
 - [Calvin Clarke: Died December 15, 1995](https://sports.theotgnetwork.com/2026/12/calvin-clarke-died-december-15-1995.html) | 2026-12-15 | Labels: Calvin Clarke, Negro Leagues, Newark Eagles, Washington Black Senators
 - [Leroy Cromartie: Born December 15, 1922](https://sports.theotgnetwork.com/2026/12/leroy-cromartie-born-december-15-1922.html) | 2026-12-15 | Labels: Indianapolis Clowns, Leroy Cromartie, Miami, Negro Leagues
@@ -208,7 +208,7 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 9.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 8.
 
 - [NMAAHC: Established December 16, 2003](https://travel.theotgnetwork.com/2026/12/nmaahc-established-december-16-2003.html) | 2026-12-16 | Labels: Museums, National Mall, NMAAHC, Smithsonian, Washington DC
 - [Cosmopolitan of Las Vegas: Opened December 15, 2010](https://travel.theotgnetwork.com/2026/12/cosmopolitan-las-vegas-opened-december-15-2010.html) | 2026-12-15 | Labels: Cosmopolitan of Las Vegas, Las Vegas Hotels, Las Vegas Strip, Resort Opening
@@ -218,7 +218,6 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [Fiesta Rancho: Opened December 14, 1994](https://travel.theotgnetwork.com/2026/12/fiesta-rancho-opened-december-14-1994.html) | 2026-12-14 | Labels: Fiesta Rancho, Las Vegas Casinos, Maloof Family, Nevada, North Las Vegas
 - [Rahmi M. Koç Museum: Opened December 13, 1994](https://travel.theotgnetwork.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html) | 2026-12-13 | Labels: Istanbul, Museum, Rahmi M. Koç Museum, Turkey
 - [Fontainebleau Las Vegas: Opened December 13, 2023](https://travel.theotgnetwork.com/2026/12/fontainebleau-las-vegas-opened-december-13-2023.html) | 2026-12-13 | Labels: Fontainebleau Las Vegas, Hotels, Las Vegas, Las Vegas Strip
-- [Pennsylvania: Admitted to the Union December 12, 1787](https://travel.theotgnetwork.com/2026/12/pennsylvania-admitted-to-union-december.html) | 2026-12-13 | Labels: Pennsylvania, Statehood, Travel
 
 ## O.T.G Cars (Lane blog)
 
@@ -295,8 +294,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 17.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 18.
 
+- [Walt Disney Imagineering: Founded December 16, 1952](https://culture.theotgnetwork.com/2026/12/walt-disney-imagineering-founded-december-16-1952.html) | 2026-12-16 | Labels: Disneyland, Walt Disney, Walt Disney Imagineering, WED Enterprises
 - [The Washington Star: Founded December 16, 1852](https://culture.theotgnetwork.com/2026/12/the-washington-star-founded-december-16-1852.html) | 2026-12-16 | Labels: Evening Star, Newspaper History, The Washington Star, Washington D.C.
 - [Dior: Founded December 16, 1946](https://culture.theotgnetwork.com/2026/12/dior-founded-december-16-1946.html) | 2026-12-16 | Labels: Christian Dior, Dior, Haute Couture, New Look, Paris
 - [Walt Disney: Died December 15, 1966](https://culture.theotgnetwork.com/2026/12/walt-disney-died-december-15-1966.html) | 2026-12-15 | Labels: Animation, Burbank, Disneyland, Mickey Mouse, Walt Disney

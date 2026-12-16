@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T11:07:35Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T12:03:00Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Richard Hunt: Died December 16, 2023](https://history.theotgnetwork.com/2026/12/richard-hunt-died-december-16-2023.html): O.T.G History, 2026-12-16. Labels: Black History, Chicago, Public Art, Richard Hunt, Sculptor
+- [The Return of East Atlanta Santa Turns 10 — Gucci Mane's Christmas Album, Released December 16, 2016](https://www.pariseighty.blog/2026/12/the-return-of-east-atlanta-santa-gucci-mane-december-16-2016.html): PARIS EIGHTY, 2026-12-16. Labels: albums, Gucci Mane, Hip-Hop, The Return of East Atlanta Santa
+- [William Cooper Nell: Born December 16, 1816](https://history.theotgnetwork.com/2026/12/william-cooper-nell-born-december-16-1816.html): O.T.G History, 2026-12-16. Labels: Abolitionist, Birthday, Black History, Boston, William Cooper Nell
+- [The Lex Diamond Story Turns 23 — Raekwon's Third Album, Released December 16, 2003](https://www.pariseighty.blog/2026/12/the-lex-diamond-story-raekwon-december-16-2003.html): PARIS EIGHTY, 2026-12-16. Labels: albums, Hip-Hop, Raekwon, The Lex Diamond Story
+- [Thomas & Mack Center: Opened December 16, 1983](https://sports.theotgnetwork.com/2026/12/thomas-and-mack-center-opened-december-16-1983.html): O.T.G Sports, 2026-12-16. Labels: Arena, Las Vegas, Thomas & Mack Center, UNLV
+- [Us or Else: Letter to the System Turns 10 — T.I.'s Surprise Album, Released December 16, 2016](https://www.pariseighty.blog/2026/12/us-or-else-letter-to-the-system-ti-december-16-2016.html): PARIS EIGHTY, 2026-12-16. Labels: albums, Hip-Hop, T.I., Us or Else: Letter to the System
+- [Walt Disney Imagineering: Founded December 16, 1952](https://culture.theotgnetwork.com/2026/12/walt-disney-imagineering-founded-december-16-1952.html): O.T.G Culture, 2026-12-16. Labels: Disneyland, Walt Disney, Walt Disney Imagineering, WED Enterprises
 - [Featuring... Ice Cube Turns 29 — Ice Cube's Guest-Spot Compilation, Released December 16, 1997](https://www.pariseighty.blog/2026/12/featuring-ice-cube-december-16-1997.html): PARIS EIGHTY, 2026-12-16. Labels: albums, Featuring... Ice Cube, Hip-Hop, Ice Cube
 - [GhostDeini the Great Turns 18 — Ghostface Killah's Compilation, Released December 16, 2008](https://www.pariseighty.blog/2026/12/ghostdeini-the-great-ghostface-killah-december-16-2008.html): PARIS EIGHTY, 2026-12-16. Labels: albums, GhostDeini the Great, Ghostface Killah, Hip-Hop
 - [The Frick Collection: Opened December 16, 1935](https://history.theotgnetwork.com/2026/12/the-frick-collection-opened-december-16-1935.html): O.T.G History, 2026-12-16. Labels: Frick Collection, Henry Clay Frick, Museum, New York City
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [R. Kelly, I Believe: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/r.-kelly-i-believe-released-december-16-2008.html): O.T.G Music, 2026-12-16. Labels: I Believe, Jive Records, r&b, R. Kelly, Single Anniversary
 - [Boston Tea Party Turns 253 — The Night 342 Chests of Tea Went Into the Harbor, December 16, 1773](https://www.otgdailynews.com/2026/12/boston-tea-party-december-16-1773.html): O.T.G Daily News, 2026-12-16. Labels: American Revolution, Black History, Boston, Boston Tea Party
 - [Ab-Soul, Herbert: Released December 16, 2022](https://music.theotgnetwork.com/2026/12/ab-soul-herbert-released-december-16-2022.html): O.T.G Music, 2026-12-16. Labels: Ab-Soul, Album Anniversary, Herbert, HIP HOP, Top Dawg Entertainment
-- [Humboldt Forum Turns 6 — Berlin's Palace Museum, Opened December 16, 2020](https://www.otgdailynews.com/2026/12/humboldt-forum-opened-december-16-2020.html): O.T.G Daily News, 2026-12-16. Labels: Berlin, Black History, Humboldt Forum, Museums
-- [Beyoncé, XO: Released December 16, 2013](https://music.theotgnetwork.com/2026/12/beyonce-xo-released-december-16-2013.html): O.T.G Music, 2026-12-16. Labels: Beyoncé, Parkwood Entertainment, r&b, Single Anniversary, XO
-- [Aria Resort and Casino Turns 17 — Las Vegas's CityCenter Crown Jewel, Opened December 16, 2009](https://www.otgdailynews.com/2026/12/aria-resort-and-casino-opened-december-16-2009.html): O.T.G Daily News, 2026-12-16. Labels: Aria Resort and Casino, Black History, CityCenter, Las Vegas
-- [Lil Durk & Only the Family, Loyal Bros 2: Released December 16, 2022](https://music.theotgnetwork.com/2026/12/lil-durk-and-only-the-family-loyal-bros-2-released-december-16-2022.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Chicago Hip Hop, Lil Durk, Loyal Bros 2, Only the Family
-- [The House of Dior Opened December 16, 1946 — 30 Avenue Montaigne, Paris](https://www.otgdailynews.com/2026/12/house-of-dior-december-16-1946.html): O.T.G Daily News, 2026-12-16. Labels: Christian Dior, Dior, Fashion, Paris
-- [Chief Keef, Nobody: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/chief-keef-nobody-released-december-16-2014.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Chief Keef, Drill Music, Glo Gang, Nobody
-- [JID, Never: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/jid-never-released-december-16-2016.html): O.T.G Music, 2026-12-16. Labels: Dreamville, JID, Never, Single Anniversary, The Never Story
 
 ## Optional
 
