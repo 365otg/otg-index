@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T20:58:48Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T21:29:33Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -330,6 +330,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [$NOT: Born December 16, 1997](https://music.theotgnetwork.com/2026/12/not-born-december-16-1997.html) | 2026-12-16 | Labels: $NOT, 300 Entertainment, Birthday, HIP HOP
+- [40 Glocc: Born December 16, 1979](https://music.theotgnetwork.com/2026/12/40-glocc-born-december-16-1979.html) | 2026-12-16 | Labels: 40 Glocc, Birthday, Colton, West Coast Hip Hop
 - [Calvin Richardson: Born December 16, 1976](https://music.theotgnetwork.com/2026/12/calvin-richardson-born-december-16-1976.html) | 2026-12-16 | Labels: Birthday, Calvin Richardson, North Carolina, r&b
 - [Charizma: Died December 16, 1993](https://music.theotgnetwork.com/2026/12/charizma-died-december-16-1993.html) | 2026-12-16 | Labels: Bay Area Hip Hop, Charizma, Peanut Butter Wolf, Stones Throw Records
 - [Robben Ford: Born December 16, 1951](https://music.theotgnetwork.com/2026/12/robben-ford-born-december-16-1951.html) | 2026-12-16 | Labels: Birthday, Blues, Jazz Guitar, Robben Ford
@@ -378,8 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Desiigner, Panda: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/panda-released-december-15-2015.html) | 2026-12-15 | Labels: Desiigner, GOOD Music, HIP HOP, Panda, Single Anniversary
 - [DJ Clue, The Professional: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/the-professional-released-december-15-1998.html) | 2026-12-15 | Labels: Album Anniversary, Def Jam, DJ Clue, HIP HOP, The Professional
 - [Starlito: Born December 15, 1984](https://music.theotgnetwork.com/2026/12/starlito-born-december-15-1984.html) | 2026-12-15 | Labels: Cash Money Records, Don Trip, Nashville, Southern Hip Hop, Starlito
-- [Alana Haim: Born December 15, 1991](https://music.theotgnetwork.com/2026/12/alana-haim-born-december-15-1991.html) | 2026-12-15 | Labels: Alana Haim, Haim, Licorice Pizza, Los Angeles, Pop Rock
-- [Papa Celestin: Died December 15, 1954](https://music.theotgnetwork.com/2026/12/papa-celestin-died-december-15-1954.html) | 2026-12-15 | Labels: Dixieland, New Orleans, New Orleans Jazz, Papa Celestin, Tuxedo Brass Band
 
 ## O.T.G Shoes (Lane blog)
 
