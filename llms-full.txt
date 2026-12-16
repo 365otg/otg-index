@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T03:03:29Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T04:08:01Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -138,8 +138,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 25.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
+- [Boston Tea Party: December 16, 1773](https://history.theotgnetwork.com/2026/12/boston-tea-party-december-16-1773.html) | 2026-12-16 | Labels: American Revolution, Boston, Boston Tea Party, Sons of Liberty, Tea Act
 - [Humboldt Forum: Opened December 16, 2020](https://history.theotgnetwork.com/2026/12/humboldt-forum-opened-december-16-2020.html) | 2026-12-16 | Labels: Berlin, Berlin Palace, Humboldt Forum, Museum
 - [Aria Resort and Casino: Opened December 16, 2009](https://history.theotgnetwork.com/2026/12/aria-resort-and-casino-opened-december-16-2009.html) | 2026-12-16 | Labels: Aria Resort and Casino, CityCenter, Hotels, Las Vegas Strip, MGM Resorts
 - [Knoxville College: Established December 16, 1875](https://history.theotgnetwork.com/2026/12/knoxville-college-established-december-16-1875.html) | 2026-12-16 | Labels: Black Education, HBCU, Knoxville, Knoxville College, McKee Hall
@@ -168,8 +169,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 35.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 34.
 
+- [Coca-Cola Coliseum: Opened December 16, 1921](https://sports.theotgnetwork.com/2026/12/coca-cola-coliseum-opened-december-16-1921.html) | 2026-12-16 | Labels: Coca-Cola Coliseum, Exhibition Place, Toronto, Toronto Marlies
 - [Calvin Clarke: Died December 15, 1995](https://sports.theotgnetwork.com/2026/12/calvin-clarke-died-december-15-1995.html) | 2026-12-15 | Labels: Calvin Clarke, Negro Leagues, Newark Eagles, Washington Black Senators
 - [Leroy Cromartie: Born December 15, 1922](https://sports.theotgnetwork.com/2026/12/leroy-cromartie-born-december-15-1922.html) | 2026-12-15 | Labels: Indianapolis Clowns, Leroy Cromartie, Miami, Negro Leagues
 - [Charley Wilson: Died December 15, 1965](https://sports.theotgnetwork.com/2026/12/charley-wilson-died-december-15-1965.html) | 2026-12-15 | Labels: Charley Wilson, Dayton Marcos, Detroit Stars, Negro Leagues
@@ -203,8 +205,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Jules Thomas: Born December 13, 1886](https://sports.theotgnetwork.com/2026/12/jules-thomas-born-december-13-1886.html) | 2026-12-14 | Labels: Birthday, Brooklyn Royal Giants, Jules Thomas, Negro Leagues
 - [Larry Doby: Born December 13, 1923](https://sports.theotgnetwork.com/2026/12/larry-doby-born-december-13-1923.html) | 2026-12-13 | Labels: Baseball, Camden, Cleveland, Larry Doby, Negro Leagues
 - [Alex Newkirk: Born December 12, 1916](https://sports.theotgnetwork.com/2026/12/alex-newkirk-born-december-12-1916.html) | 2026-12-13 | Labels: Alex Newkirk, Baseball, Negro Leagues, Sports History
-- [Booker McDaniel: Died December 12, 1974](https://sports.theotgnetwork.com/2026/12/booker-mcdaniel-died-december-12-1974.html) | 2026-12-13 | Labels: Kansas City Monarchs, Negro Leagues, Sports History
-- [Frog Holsey: Died December 12, 1972](https://sports.theotgnetwork.com/2026/12/frog-holsey-died-december-12-1972.html) | 2026-12-13 | Labels: Baseball, Frog Holsey, Negro Leagues, Sports History
 
 ## O.T.G Travel (Lane blog)
 
@@ -330,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Ja Rule, Mesmerize: Released December 16, 2002](https://music.theotgnetwork.com/2026/12/ja-rule-mesmerize-released-december-16-2002.html) | 2026-12-16 | Labels: Ashanti, Ja Rule, Mesmerize, Murder Inc., The Last Temptation
 - [Jamie Foxx, Intuition: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/jamie-foxx-intuition-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Intuition, J Records, Jamie Foxx, r&b
 - [Lalah Hathaway: Born December 16, 1968](https://music.theotgnetwork.com/2026/12/lalah-hathaway-born-december-16-1968.html) | 2026-12-16 | Labels: Berklee College of Music, Birthday, Donny Hathaway, Lalah Hathaway, r&b
 - [Ron Carter, It's the Time: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/its-the-time-released-december-15-2007.html) | 2026-12-15 | Labels: It's the Time, Jazz, Ron Carter, Somethin' Else
@@ -379,7 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [The Clash, London Calling: Released December 14, 1979](https://music.theotgnetwork.com/2026/12/london-calling-released-december-14-1979.html) | 2026-12-14 | Labels: Album Anniversary, CBS Records, London Calling, Punk Rock, The Clash
 - [Linda Hopkins: Born December 14, 1924](https://music.theotgnetwork.com/2026/12/linda-hopkins-born-december-14-1924.html) | 2026-12-14 | Labels: Birthday, Blues, Gospel, Linda Hopkins, New Orleans
 - [Symphony Center: Opened December 14, 1904](https://music.theotgnetwork.com/2026/12/symphony-center-opened-december-14-1904.html) | 2026-12-14 | Labels: Chicago, Chicago Symphony Orchestra, Orchestra Hall, Symphony Center
-- [Ovie Alston: Born December 14, 1905](https://music.theotgnetwork.com/2026/12/ovie-alston-born-december-14-1905.html) | 2026-12-14 | Labels: Big Band, Birthday, Claude Hopkins, Jazz, Ovie Alston
 
 ## O.T.G Shoes (Lane blog)
 
