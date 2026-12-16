@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T12:03:00Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T12:53:31Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -68,6 +68,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Loyal Bros 2 Turns 4 — Only the Family and Lil Durk's Compilation, Released December 16, 2022](https://www.pariseighty.blog/2026/12/loyal-bros-2-only-the-family-lil-durk-december-16-2022.html) | 2026-12-16 | Labels: Hip-Hop, Lil Durk, Loyal Bros 2, Only the Family
+- [Nobody Turns 12 — Chief Keef and 12Hunna's Album, Released December 16, 2014](https://www.pariseighty.blog/2026/12/nobody-chief-keef-12hunna-december-16-2014.html) | 2026-12-16 | Labels: 12Hunna, Chief Keef, Hip-Hop, Nobody
+- [Never Turns 10 — JID's Debut Single, Released December 16, 2016](https://www.pariseighty.blog/2026/12/never-jid-december-16-2016.html) | 2026-12-16 | Labels: Hip-Hop, JID, Never, Singles
+- [Passion, Pain & Demon Slayin' Turns 10 — Kid Cudi's Sixth Album, Released December 16, 2016](https://www.pariseighty.blog/2026/12/passion-pain-demon-slayin-kid-cudi-december-16-2016.html) | 2026-12-16 | Labels: albums, Hip-Hop, Kid Cudi, Pain & Demon Slayin', Passion
 - [The Return of East Atlanta Santa Turns 10 — Gucci Mane's Christmas Album, Released December 16, 2016](https://www.pariseighty.blog/2026/12/the-return-of-east-atlanta-santa-gucci-mane-december-16-2016.html) | 2026-12-16 | Labels: albums, Gucci Mane, Hip-Hop, The Return of East Atlanta Santa
 - [The Lex Diamond Story Turns 23 — Raekwon's Third Album, Released December 16, 2003](https://www.pariseighty.blog/2026/12/the-lex-diamond-story-raekwon-december-16-2003.html) | 2026-12-16 | Labels: albums, Hip-Hop, Raekwon, The Lex Diamond Story
 - [Us or Else: Letter to the System Turns 10 — T.I.'s Surprise Album, Released December 16, 2016](https://www.pariseighty.blog/2026/12/us-or-else-letter-to-the-system-ti-december-16-2016.html) | 2026-12-16 | Labels: albums, Hip-Hop, T.I., Us or Else: Letter to the System
@@ -114,10 +118,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Mothership Connection Turns 51 — Parliament's Funk Classic, Released December 15, 1975](https://www.pariseighty.blog/2026/12/mothership-connection-parliament-december-15-1975.html) | 2026-12-15 | Labels: albums, Funk, Mothership Connection, Parliament
 - [Here, My Dear Turns 48 — Marvin Gaye's Divorce Album, Released December 15, 1978](https://www.pariseighty.blog/2026/12/here-my-dear-marvin-gaye-december-15-1978.html) | 2026-12-15 | Labels: albums, Here, Marvin Gaye, My Dear, Soul
 - [The Pinkprint Turns 12 — Nicki Minaj's Third Album, Released December 15, 2014](https://www.pariseighty.blog/2026/12/the-pinkprint-nicki-minaj-december-15-2014.html) | 2026-12-15 | Labels: albums, Hip-Hop, Nicki Minaj, The Pinkprint
-- [The Chronic Turns 34 — Dr. Dre's Debut, Released December 15, 1992](https://www.pariseighty.blog/2026/12/the-chronic-dr-dre-december-15-1992.html) | 2026-12-15 | Labels: albums, Dr. Dre, Hip-Hop, The Chronic
-- [Kandi Koated Turns 16 — Kandi Burruss's Second Album, Released December 14, 2010](https://www.pariseighty.blog/2026/12/kandi-koated-kandi-burruss-december-14-2010.html) | 2026-12-14 | Labels: albums, Kandi Burruss, Kandi Koated, r&b
-- [Donnie G: Don Gorilla Turns 16 — Sheek Louch's Def Jam Debut, Released December 14, 2010](https://www.pariseighty.blog/2026/12/donnie-g-don-gorilla-sheek-louch-december-14-2010.html) | 2026-12-14 | Labels: albums, Donnie G: Don Gorilla, Hip-Hop, Sheek Louch
-- [Symphony Center Turns 122 — Orchestra Hall Opened December 14, 1904](https://www.pariseighty.blog/2026/12/symphony-center-orchestra-hall-december-14-1904.html) | 2026-12-14 | Labels: Chicago Symphony Orchestra, Orchestra Hall, Symphony Center
 
 ## Supply The Work (House blog)
 
