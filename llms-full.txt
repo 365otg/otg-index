@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T18:59:29Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T20:04:12Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -330,6 +330,11 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Carl Mann: Died December 16, 2020](https://music.theotgnetwork.com/2026/12/carl-mann-died-december-16-2020.html) | 2026-12-16 | Labels: Carl Mann, Rockabilly, Sun Records, Tennessee
+- [Charlie Gracie: Died December 16, 2022](https://music.theotgnetwork.com/2026/12/charlie-gracie-died-december-16-2022.html) | 2026-12-16 | Labels: Butterfly, Charlie Gracie, Obituary, Philadelphia, Rock And Roll
+- [Enzo Stuarti: Died December 16, 2005](https://music.theotgnetwork.com/2026/12/enzo-stuarti-died-december-16-2005.html) | 2026-12-16 | Labels: Broadway, Enzo Stuarti, Italian American, Obituary, Tenor
+- [Wendy Rene: Died December 16, 2014](https://music.theotgnetwork.com/2026/12/wendy-rene-died-december-16-2014.html) | 2026-12-16 | Labels: After Laughter (Comes Tears), Memphis, Soul Music, Stax Records, Wendy Rene
+- [Scott Storch: Born December 16, 1973](https://music.theotgnetwork.com/2026/12/scott-storch-born-december-16-1973.html) | 2026-12-16 | Labels: Birthday, HIP HOP, Producer, Scott Storch, The Roots
 - [The All-American Rejects, When the World Comes Down: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/all-american-rejects-when-the-world-comes-down-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Interscope Records, Rock, The All-American Rejects, When the World Comes Down
 - [Plies, Da REAList: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/plies-da-realist-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Da REAList, HIP HOP, Plies, Slip-n-Slide Records
 - [Drake Bell in Concert: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/drake-bell-in-concert-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Drake Bell, Drake Bell in Concert, Live Album, Universal Motown
@@ -375,11 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Jackie Brenston: Died December 15, 1979](https://music.theotgnetwork.com/2026/12/jackie-brenston-died-december-15-1979.html) | 2026-12-15 | Labels: Chess Records, Clarksdale, Jackie Brenston, Rhythm and Blues, Rocket 88
 - [Force M.D.'s, Chillin': Released December 15, 1985](https://music.theotgnetwork.com/2026/12/chillin-force-mds-released-december-15-1985.html) | 2026-12-15 | Labels: Chillin', Force MDs, R&B Albums, Tender Love, Tommy Boy Records
 - [Robin Thicke, Sex Therapy: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/sex-therapy-the-session-released-december-15-2009.html) | 2026-12-15 | Labels: Jay-Z, R&B Albums, Robin Thicke, Sex Therapy The Session, Star Trak Entertainment
-- [Nothin' on You: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/nothin-on-you-bob-bruno-mars.html) | 2026-12-15 | Labels: B.o.B, Bruno Mars, Grand Hustle Records, Hip Hop Singles, Nothin' on You
-- [SZA, Broken Clocks: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/sza-broken-clocks-radio-single.html) | 2026-12-15 | Labels: Broken Clocks, Ctrl, r&b, SZA, Top Dawg Entertainment
-- [D'Angelo, Black Messiah: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/dangelo-black-messiah-released-december-15-2014.html) | 2026-12-15 | Labels: Album Anniversary, Black Messiah, D'Angelo, r&b
-- [Whitney Houston, Heartbreak Hotel: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/whitney-houston-heartbreak-hotel-released-december-15-1998.html) | 2026-12-15 | Labels: Faith Evans, r&b, Single Anniversary, Whitney Houston
-- [Reneé Rapp, Not My Fault: Released December 15, 2023](https://music.theotgnetwork.com/2026/12/renee-rapp-not-my-fault-released-december-15-2023.html) | 2026-12-15 | Labels: Mean Girls, Megan Thee Stallion, Reneé Rapp, Single Anniversary
 
 ## O.T.G Shoes (Lane blog)
 
