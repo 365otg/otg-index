@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T18:05:30Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T18:59:29Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -330,6 +330,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [The All-American Rejects, When the World Comes Down: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/all-american-rejects-when-the-world-comes-down-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Interscope Records, Rock, The All-American Rejects, When the World Comes Down
+- [Plies, Da REAList: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/plies-da-realist-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Da REAList, HIP HOP, Plies, Slip-n-Slide Records
+- [Drake Bell in Concert: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/drake-bell-in-concert-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Drake Bell, Drake Bell in Concert, Live Album, Universal Motown
 - [Goodie Mob, Dirty South Classics: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/goodie-mob-dirty-south-classics-released-december-16-2003.html) | 2026-12-16 | Labels: Album Anniversary, Arista Records, Dirty South Classics, Goodie Mob, Southern Hip Hop
 - [Memphis Bleek, M.A.D.E.: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/memphis-bleek-made-released-december-16-2003.html) | 2026-12-16 | Labels: Album Anniversary, HIP HOP, M.A.D.E., Memphis Bleek, Roc-A-Fella Records
 - [The Lox, Filthy America... It's Beautiful: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/the-lox-filthy-america-its-beautiful-released-december-16-2016.html) | 2026-12-16 | Labels: Album Anniversary, Filthy America... It's Beautiful, HIP HOP, Roc Nation, The LOX
@@ -377,9 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [D'Angelo, Black Messiah: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/dangelo-black-messiah-released-december-15-2014.html) | 2026-12-15 | Labels: Album Anniversary, Black Messiah, D'Angelo, r&b
 - [Whitney Houston, Heartbreak Hotel: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/whitney-houston-heartbreak-hotel-released-december-15-1998.html) | 2026-12-15 | Labels: Faith Evans, r&b, Single Anniversary, Whitney Houston
 - [Reneé Rapp, Not My Fault: Released December 15, 2023](https://music.theotgnetwork.com/2026/12/renee-rapp-not-my-fault-released-december-15-2023.html) | 2026-12-15 | Labels: Mean Girls, Megan Thee Stallion, Reneé Rapp, Single Anniversary
-- [Jeezy, Pressure: Released December 15, 2017](https://music.theotgnetwork.com/2026/12/jeezy-pressure-released-december-15-2017.html) | 2026-12-15 | Labels: Album Anniversary, Def Jam, HIP HOP, Jeezy
-- [Talib Kweli, Gravitas: Released December 15, 2013](https://music.theotgnetwork.com/2026/12/talib-kweli-gravitas-released-december-15-2013.html) | 2026-12-15 | Labels: Album Anniversary, HIP HOP, Javotti Media, Talib Kweli
-- [Wiz Khalifa, Cabin Fever 3: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/wiz-khalifa-cabin-fever-3-released-december-15-2015.html) | 2026-12-15 | Labels: HIP HOP, Mixtape Anniversary, Taylor Gang, Wiz Khalifa
 
 ## O.T.G Shoes (Lane blog)
 

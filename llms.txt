@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T18:05:30Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T18:59:29Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [The All-American Rejects, When the World Comes Down: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/all-american-rejects-when-the-world-comes-down-released-december-16-2008.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Interscope Records, Rock, The All-American Rejects, When the World Comes Down
+- [Plies, Da REAList: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/plies-da-realist-released-december-16-2008.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Da REAList, HIP HOP, Plies, Slip-n-Slide Records
+- [Drake Bell in Concert: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/drake-bell-in-concert-released-december-16-2008.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Drake Bell, Drake Bell in Concert, Live Album, Universal Motown
 - [Goodie Mob, Dirty South Classics: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/goodie-mob-dirty-south-classics-released-december-16-2003.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Arista Records, Dirty South Classics, Goodie Mob, Southern Hip Hop
 - [Memphis Bleek, M.A.D.E.: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/memphis-bleek-made-released-december-16-2003.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, HIP HOP, M.A.D.E., Memphis Bleek, Roc-A-Fella Records
 - [The Lox, Filthy America... It's Beautiful: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/the-lox-filthy-america-its-beautiful-released-december-16-2016.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Filthy America... It's Beautiful, HIP HOP, Roc Nation, The LOX
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [J. Cole, Road to Homecoming: Premiered December 16, 2015](https://movies.theotgnetwork.com/2026/12/j-cole-road-to-homecoming-premiered-december-16-2015.html): O.T.G Movies, 2026-12-16. Labels: Documentary, Dreamville, HBO, J. Cole, Road to Homecoming
 - [Snoop Dogg Presents Christmas in tha Dogg House Turns 18 — The Digital-Only Holiday Compilation, Released December 16, 2008](https://www.pariseighty.blog/2026/12/snoop-dogg-presents-christmas-in-tha-dogg-house-december-16-2008.html): PARIS EIGHTY, 2026-12-16. Labels: Christmas, Hip-Hop, Snoop Dogg, Snoop Dogg Presents Christmas in tha Dogg House
 - [Cats: Premiered December 16, 2019](https://movies.theotgnetwork.com/2026/12/cats-premiered-december-16-2019.html): O.T.G Movies, 2026-12-16. Labels: Andrew Lloyd Webber, Cats, Musical Film, Tom Hooper
-- [Lace It Turns 3 — Juice WRLD, Eminem and benny blanco's Tribute, Released December 16, 2023](https://www.pariseighty.blog/2026/12/lace-it-juice-wrld-eminem-benny-blanco-december-16-2023.html): PARIS EIGHTY, 2026-12-16. Labels: Eminem, Hip-Hop, Juice WRLD, Lace It
-- [Hello, Dolly!: Premiered December 16, 1969](https://movies.theotgnetwork.com/2026/12/hello-dolly-premiered-december-16-1969.html): O.T.G Movies, 2026-12-16. Labels: Barbra Streisand, Dolly!, Gene Kelly, Hello, Musical Film
-- [Drunk in Love Turns 13 — Beyoncé and Jay-Z's Grammy Winner, Released December 16, 2013](https://www.pariseighty.blog/2026/12/drunk-in-love-beyonce-jay-z-december-16-2013.html): PARIS EIGHTY, 2026-12-16. Labels: Beyoncé, Drunk in Love, Jay-Z, r&b
 
 ## Optional
 
