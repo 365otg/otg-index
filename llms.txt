@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T07:08:01Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T08:05:19Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Humboldt Forum Turns 6 — Berlin's Palace Museum, Opened December 16, 2020](https://www.otgdailynews.com/2026/12/humboldt-forum-opened-december-16-2020.html): O.T.G Daily News, 2026-12-16. Labels: Berlin, Black History, Humboldt Forum, Museums
+- [Beyoncé, XO: Released December 16, 2013](https://music.theotgnetwork.com/2026/12/beyonce-xo-released-december-16-2013.html): O.T.G Music, 2026-12-16. Labels: Beyoncé, Parkwood Entertainment, r&b, Single Anniversary, XO
+- [Aria Resort and Casino Turns 17 — Las Vegas's CityCenter Crown Jewel, Opened December 16, 2009](https://www.otgdailynews.com/2026/12/aria-resort-and-casino-opened-december-16-2009.html): O.T.G Daily News, 2026-12-16. Labels: Aria Resort and Casino, Black History, CityCenter, Las Vegas
+- [Lil Durk & Only the Family, Loyal Bros 2: Released December 16, 2022](https://music.theotgnetwork.com/2026/12/lil-durk-and-only-the-family-loyal-bros-2-released-december-16-2022.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Chicago Hip Hop, Lil Durk, Loyal Bros 2, Only the Family
+- [The House of Dior Opened December 16, 1946 — 30 Avenue Montaigne, Paris](https://www.otgdailynews.com/2026/12/house-of-dior-december-16-1946.html): O.T.G Daily News, 2026-12-16. Labels: Christian Dior, Dior, Fashion, Paris
+- [Chief Keef, Nobody: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/chief-keef-nobody-released-december-16-2014.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Chief Keef, Drill Music, Glo Gang, Nobody
+- [JID, Never: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/jid-never-released-december-16-2016.html): O.T.G Music, 2026-12-16. Labels: Dreamville, JID, Never, Single Anniversary, The Never Story
 - [Kid Cudi, Passion, Pain & Demon Slayin': Released December 16, 2016](https://music.theotgnetwork.com/2026/12/kid-cudi-passion-pain-and-demon-slayin-released-december-16-2016.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, HIP HOP, Kid Cudi, Passion Pain & Demon Slayin', Republic Records
 - [Gucci Mane, The Return of East Atlanta Santa: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/gucci-mane-the-return-of-east-atlanta-santa-released-december-16-2016.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Atlantic Records, Gucci Mane, The Return of East Atlanta Santa, Trap Music
 - [Raekwon, The Lex Diamond Story: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/raekwon-the-lex-diamond-story-released-december-16-2003.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, HIP HOP, Raekwon, The Lex Diamond Story, Wu-Tang Clan
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [The Recruit: Premiered December 16, 2022](https://www.otgdailynews.com/2026/12/the-recruit-netflix-premiered-december-16-2022.html): O.T.G Daily News, 2026-12-16. Labels: Alexi Hawley, Netflix, Noah Centineo, Spy Series, The Recruit
 - [D.C. Cab: Released December 16, 1983](https://movies.theotgnetwork.com/2026/12/dc-cab-released-december-16-1983.html): O.T.G Movies, 2026-12-16. Labels: Comedy Films, D.C. Cab, Irene Cara, Joel Schumacher, Mr. T
 - [It's the Time Turns 19 — Ron Carter's Japanese Session, Released December 15, 2007](https://www.pariseighty.blog/2026/12/its-the-time-ron-carter-december-15-2007.html): PARIS EIGHTY, 2026-12-16. Labels: albums, It's the Time, Jazz, Ron Carter
-- [Mindcage: Released December 16, 2022](https://movies.theotgnetwork.com/2026/12/mindcage-released-december-16-2022.html): O.T.G Movies, 2026-12-16. Labels: John Malkovich, Martin Lawrence, Melissa Roxburgh, Mindcage, Thriller Films
-- [Othello Turns 31 — Laurence Fishburne and Kenneth Branagh's Shakespeare, Released December 15, 1995](https://www.otgdailynews.com/2026/12/othello-1995-laurence-fishburne-december-15-1995.html): O.T.G Daily News, 2026-12-16. Labels: Film, Kenneth Branagh, Laurence Fishburne, Othello
-- [25th Hour: Premiered December 16, 2002](https://movies.theotgnetwork.com/2026/12/25th-hour-premiered-december-16-2002.html): O.T.G Movies, 2026-12-16. Labels: 25th Hour, Crime Drama, David Benioff, Edward Norton, Spike Lee
-- [Honkytonk Man Turns 44 — Clint Eastwood's Depression-Era Ballad, Released December 15, 1982](https://www.otgdailynews.com/2026/12/honkytonk-man-clint-eastwood-december-15-1982.html): O.T.G Daily News, 2026-12-16. Labels: Clint Eastwood, drama, Film, Honkytonk Man
-- [NMAAHC: Established December 16, 2003](https://travel.theotgnetwork.com/2026/12/nmaahc-established-december-16-2003.html): O.T.G Travel, 2026-12-16. Labels: Museums, National Mall, NMAAHC, Smithsonian, Washington DC
-- [A Secret Place Turns 50 — Grover Washington Jr.'s Smooth Jazz No. 1, Released December 15, 1976](https://www.pariseighty.blog/2026/12/blog-post_661.html): PARIS EIGHTY, 2026-12-16. Labels: A Secret Place, albums, Grover Washington Jr., Jazz
-- [Lalah Hathaway: Born December 16, 1968](https://music.theotgnetwork.com/2026/12/lalah-hathaway-born-december-16-1968.html): O.T.G Music, 2026-12-16. Labels: Berklee College of Music, Birthday, Donny Hathaway, Lalah Hathaway, r&b
 
 ## Optional
 

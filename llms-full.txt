@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T07:08:01Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T08:05:19Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Humboldt Forum Turns 6 — Berlin's Palace Museum, Opened December 16, 2020](https://www.otgdailynews.com/2026/12/humboldt-forum-opened-december-16-2020.html) | 2026-12-16 | Labels: Berlin, Black History, Humboldt Forum, Museums
+- [Aria Resort and Casino Turns 17 — Las Vegas's CityCenter Crown Jewel, Opened December 16, 2009](https://www.otgdailynews.com/2026/12/aria-resort-and-casino-opened-december-16-2009.html) | 2026-12-16 | Labels: Aria Resort and Casino, Black History, CityCenter, Las Vegas
+- [The House of Dior Opened December 16, 1946 — 30 Avenue Montaigne, Paris](https://www.otgdailynews.com/2026/12/house-of-dior-december-16-1946.html) | 2026-12-16 | Labels: Christian Dior, Dior, Fashion, Paris
 - [The Recruit: Premiered December 16, 2022](https://www.otgdailynews.com/2026/12/the-recruit-netflix-premiered-december-16-2022.html) | 2026-12-16 | Labels: Alexi Hawley, Netflix, Noah Centineo, Spy Series, The Recruit
 - [Othello Turns 31 — Laurence Fishburne and Kenneth Branagh's Shakespeare, Released December 15, 1995](https://www.otgdailynews.com/2026/12/othello-1995-laurence-fishburne-december-15-1995.html) | 2026-12-16 | Labels: Film, Kenneth Branagh, Laurence Fishburne, Othello
 - [Honkytonk Man Turns 44 — Clint Eastwood's Depression-Era Ballad, Released December 15, 1982](https://www.otgdailynews.com/2026/12/honkytonk-man-clint-eastwood-december-15-1982.html) | 2026-12-16 | Labels: Clint Eastwood, drama, Film, Honkytonk Man
@@ -60,9 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [In the Hive Opened December 14, 2012 — Michael Clarke Duncan's First Film Out After His Death](https://www.otgdailynews.com/2026/12/in-the-hive-opened-december-14-2012-michael-clarke-duncan.html) | 2026-12-15 | Labels: Film, In the Hive, Michael Clarke Duncan, Robert Townsend
 - [Journey Back to Oz Premiered December 14, 1972 — Liza Minnelli Voiced Dorothy After Her Mother](https://www.otgdailynews.com/2026/12/journey-back-to-oz-premiered-december-14-1972.html) | 2026-12-14 | Labels: Film, Filmation, Journey Back to Oz, Liza Minnelli
 - [Jimmy Claxton Was Born December 14, 1892 — The First Black Man in Organized White Baseball](https://www.otgdailynews.com/2026/12/jimmy-claxton-born-december-14-1892.html) | 2026-12-14 | Labels: Baseball, Jimmy Claxton, Negro Leagues
-- [Elston Howard Died December 14, 1980 — The First Black Yankee and 1963 AL MVP](https://www.otgdailynews.com/2026/12/elston-howard-died-december-14-1980.html) | 2026-12-14 | Labels: Baseball, Elston Howard, Yankees
-- [Sam Jones Was Born December 14, 1925 — The Curveball Ace and First Black No-Hit Pitcher](https://www.otgdailynews.com/2026/12/sam-jones-born-december-14-1925.html) | 2026-12-14 | Labels: Baseball, Pitcher, Sam Jones
-- [Vanessa Hudgens Turns 38 — Born December 14, 1988, the High School Musical Star](https://www.otgdailynews.com/2026/12/vanessa-hudgens-born-december-14-1988.html) | 2026-12-14 | Labels: Actress, Singer, Vanessa Hudgens
 
 ## Paris Eighty (House blog)
 
@@ -330,6 +330,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Beyoncé, XO: Released December 16, 2013](https://music.theotgnetwork.com/2026/12/beyonce-xo-released-december-16-2013.html) | 2026-12-16 | Labels: Beyoncé, Parkwood Entertainment, r&b, Single Anniversary, XO
+- [Lil Durk & Only the Family, Loyal Bros 2: Released December 16, 2022](https://music.theotgnetwork.com/2026/12/lil-durk-and-only-the-family-loyal-bros-2-released-december-16-2022.html) | 2026-12-16 | Labels: Album Anniversary, Chicago Hip Hop, Lil Durk, Loyal Bros 2, Only the Family
+- [Chief Keef, Nobody: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/chief-keef-nobody-released-december-16-2014.html) | 2026-12-16 | Labels: Album Anniversary, Chief Keef, Drill Music, Glo Gang, Nobody
+- [JID, Never: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/jid-never-released-december-16-2016.html) | 2026-12-16 | Labels: Dreamville, JID, Never, Single Anniversary, The Never Story
 - [Kid Cudi, Passion, Pain & Demon Slayin': Released December 16, 2016](https://music.theotgnetwork.com/2026/12/kid-cudi-passion-pain-and-demon-slayin-released-december-16-2016.html) | 2026-12-16 | Labels: Album Anniversary, HIP HOP, Kid Cudi, Passion Pain & Demon Slayin', Republic Records
 - [Gucci Mane, The Return of East Atlanta Santa: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/gucci-mane-the-return-of-east-atlanta-santa-released-december-16-2016.html) | 2026-12-16 | Labels: Album Anniversary, Atlantic Records, Gucci Mane, The Return of East Atlanta Santa, Trap Music
 - [Raekwon, The Lex Diamond Story: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/raekwon-the-lex-diamond-story-released-december-16-2003.html) | 2026-12-16 | Labels: Album Anniversary, HIP HOP, Raekwon, The Lex Diamond Story, Wu-Tang Clan
@@ -376,10 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Eminem, Elevator: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/elevator-released-december-15-2009.html) | 2026-12-15 | Labels: Elevator, Eminem, HIP HOP, Relapse, Shady Records
 - [Eminem, Hell Breaks Loose: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/hell-breaks-loose-released-december-15-2009.html) | 2026-12-15 | Labels: Dr. Dre, Eminem, Hell Breaks Loose, HIP HOP, Relapse
 - [Jay-Z, On to the Next One: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/on-to-the-next-one-released-december-15-2009.html) | 2026-12-15 | Labels: HIP HOP, Jay-Z, On to the Next One, Swizz Beatz, The Blueprint 3
-- [Fats Waller: Died December 15, 1943](https://music.theotgnetwork.com/2026/12/fats-waller-died-december-15-1943.html) | 2026-12-15 | Labels: Fats Waller, Harlem, Jazz, Music History, Stride Piano
-- [Marvin Gaye, Here, My Dear: Released December 15, 1978](https://music.theotgnetwork.com/2026/12/marvin-gaye-here-my-dear-released-december-15-1978.html) | 2026-12-15 | Labels: Album Anniversary, Here, Marvin Gaye, Motown, My Dear
-- [Nicki Minaj, The Pinkprint: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/nicki-minaj-the-pinkprint-released-december-15-2014.html) | 2026-12-15 | Labels: Album Anniversary, HIP HOP, Nicki Minaj, The Pinkprint
-- [Rufus Thomas: Died December 15, 2001](https://music.theotgnetwork.com/2026/12/rufus-thomas-died-december-15-2001.html) | 2026-12-15 | Labels: Memphis, Rufus Thomas, Soul Music, Stax Records
 
 ## O.T.G Shoes (Lane blog)
 
