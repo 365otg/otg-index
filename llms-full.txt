@@ -1,14 +1,13 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T02:08:09Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T03:03:29Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
 ## The O.T.G Network (House blog)
 
-The network home: the front page, search and the latest stories from every O.T.G Network blog. Home: [https://www.theotgnetwork.com/](https://www.theotgnetwork.com/). [sitemap.xml](https://www.theotgnetwork.com/sitemap.xml) | [atom.xml](https://www.theotgnetwork.com/atom.xml). Stories listed here: 1.
+The network home: the front page, search and the latest stories from every O.T.G Network blog. Home: [https://www.theotgnetwork.com/](https://www.theotgnetwork.com/). [sitemap.xml](https://www.theotgnetwork.com/sitemap.xml) | [atom.xml](https://www.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
 
-- [The O.T.G Network — 24/7 News, Music, Culture, Sports & History](https://www.theotgnetwork.com/2026/12/the-otg-network-247-news-music-culture.html) | 2026-12-13 | Labels: Culture, Music, News, O.T.G Network, Sports
 
 ## O.T.G Daily News (House blog)
 
@@ -139,8 +138,11 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 22.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [Humboldt Forum: Opened December 16, 2020](https://history.theotgnetwork.com/2026/12/humboldt-forum-opened-december-16-2020.html) | 2026-12-16 | Labels: Berlin, Berlin Palace, Humboldt Forum, Museum
+- [Aria Resort and Casino: Opened December 16, 2009](https://history.theotgnetwork.com/2026/12/aria-resort-and-casino-opened-december-16-2009.html) | 2026-12-16 | Labels: Aria Resort and Casino, CityCenter, Hotels, Las Vegas Strip, MGM Resorts
+- [Knoxville College: Established December 16, 1875](https://history.theotgnetwork.com/2026/12/knoxville-college-established-december-16-1875.html) | 2026-12-16 | Labels: Black Education, HBCU, Knoxville, Knoxville College, McKee Hall
 - [Carlton Pearson, 'Heretics': Aired December 16, 2005](https://history.theotgnetwork.com/2026/12/carlton-pearson-heretics-december-16-2005.html) | 2026-12-16 | Labels: Carlton Pearson, Gospel of Inclusion, Pentecostal History, This American Life, Tulsa
 - [Joe Louis vs. Al McCoy: December 16, 1940](https://history.theotgnetwork.com/2026/12/joe-louis-al-mccoy-december-16-1940.html) | 2026-12-16 | Labels: Al McCoy, Boston Garden, Boxing, Heavyweight Championship, Joe Louis
 - [Donna Brazile: Born December 15, 1959](https://history.theotgnetwork.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Democratic National Committee, Donna Brazile, New Orleans, Politics
@@ -166,7 +168,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 38.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 35.
 
 - [Calvin Clarke: Died December 15, 1995](https://sports.theotgnetwork.com/2026/12/calvin-clarke-died-december-15-1995.html) | 2026-12-15 | Labels: Calvin Clarke, Negro Leagues, Newark Eagles, Washington Black Senators
 - [Leroy Cromartie: Born December 15, 1922](https://sports.theotgnetwork.com/2026/12/leroy-cromartie-born-december-15-1922.html) | 2026-12-15 | Labels: Indianapolis Clowns, Leroy Cromartie, Miami, Negro Leagues
@@ -203,9 +205,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Alex Newkirk: Born December 12, 1916](https://sports.theotgnetwork.com/2026/12/alex-newkirk-born-december-12-1916.html) | 2026-12-13 | Labels: Alex Newkirk, Baseball, Negro Leagues, Sports History
 - [Booker McDaniel: Died December 12, 1974](https://sports.theotgnetwork.com/2026/12/booker-mcdaniel-died-december-12-1974.html) | 2026-12-13 | Labels: Kansas City Monarchs, Negro Leagues, Sports History
 - [Frog Holsey: Died December 12, 1972](https://sports.theotgnetwork.com/2026/12/frog-holsey-died-december-12-1972.html) | 2026-12-13 | Labels: Baseball, Frog Holsey, Negro Leagues, Sports History
-- [James Bray: Born December 12, 1898](https://sports.theotgnetwork.com/2026/12/james-bray-born-december-12-1898.html) | 2026-12-13 | Labels: Baseball, James Bray, Negro Leagues, Sports History
-- [Charlie Blackwell: Born December 12, 1894](https://sports.theotgnetwork.com/2026/12/charlie-blackwell-born-december-12-1894.html) | 2026-12-13 | Labels: Baseball, Charlie Blackwell, Negro Leagues, Sports History
-- [Nip Winters: Died December 12, 1971](https://sports.theotgnetwork.com/2026/12/nip-winters-died-december-12-1971.html) | 2026-12-13 | Labels: Baseball, Negro Leagues, Nip Winters, Sports History
 
 ## O.T.G Travel (Lane blog)
 
@@ -296,8 +295,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 17.
 
+- [Dior: Founded December 16, 1946](https://culture.theotgnetwork.com/2026/12/dior-founded-december-16-1946.html) | 2026-12-16 | Labels: Christian Dior, Dior, Haute Couture, New Look, Paris
 - [Walt Disney: Died December 15, 1966](https://culture.theotgnetwork.com/2026/12/walt-disney-died-december-15-1966.html) | 2026-12-15 | Labels: Animation, Burbank, Disneyland, Mickey Mouse, Walt Disney
 - [J. Paul Getty: Born December 15, 1892](https://culture.theotgnetwork.com/2026/12/j-paul-getty-born-december-15-1892.html) | 2026-12-15 | Labels: Birthday, Business, Getty Oil, J. Paul Getty, Minneapolis
 - [Don Johnson: Born December 15, 1949](https://culture.theotgnetwork.com/2026/12/don-johnson-born-december-15-1949.html) | 2026-12-15 | Labels: Birthday, Don Johnson, Miami Vice, Missouri, Nash Bridges

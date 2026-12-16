@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T02:08:09Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T03:03:29Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Humboldt Forum: Opened December 16, 2020](https://history.theotgnetwork.com/2026/12/humboldt-forum-opened-december-16-2020.html): O.T.G History, 2026-12-16. Labels: Berlin, Berlin Palace, Humboldt Forum, Museum
+- [Aria Resort and Casino: Opened December 16, 2009](https://history.theotgnetwork.com/2026/12/aria-resort-and-casino-opened-december-16-2009.html): O.T.G History, 2026-12-16. Labels: Aria Resort and Casino, CityCenter, Hotels, Las Vegas Strip, MGM Resorts
+- [Dior: Founded December 16, 1946](https://culture.theotgnetwork.com/2026/12/dior-founded-december-16-1946.html): O.T.G Culture, 2026-12-16. Labels: Christian Dior, Dior, Haute Couture, New Look, Paris
+- [Knoxville College: Established December 16, 1875](https://history.theotgnetwork.com/2026/12/knoxville-college-established-december-16-1875.html): O.T.G History, 2026-12-16. Labels: Black Education, HBCU, Knoxville, Knoxville College, McKee Hall
 - [Jamie Foxx, Intuition: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/jamie-foxx-intuition-released-december-16-2008.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Intuition, J Records, Jamie Foxx, r&b
 - [The Recruit: Premiered December 16, 2022](https://www.otgdailynews.com/2026/12/the-recruit-netflix-premiered-december-16-2022.html): O.T.G Daily News, 2026-12-16. Labels: Alexi Hawley, Netflix, Noah Centineo, Spy Series, The Recruit
 - [D.C. Cab: Released December 16, 1983](https://movies.theotgnetwork.com/2026/12/dc-cab-released-december-16-1983.html): O.T.G Movies, 2026-12-16. Labels: Comedy Films, D.C. Cab, Irene Cara, Joel Schumacher, Mr. T
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Don Johnson Turns 77 — Miami Vice's Sonny Crockett, Born December 15, 1949](https://www.otgdailynews.com/2026/12/don-johnson-born-december-15-1949.html): O.T.G Daily News, 2026-12-15. Labels: Don Johnson, Miami Vice, Nash Bridges, Television
 - [Adam Brody Turns 47 — Seth Cohen and Nobody Wants This, Born December 15, 1979](https://www.otgdailynews.com/2026/12/adam-brody-born-december-15-1979.html): O.T.G Daily News, 2026-12-15. Labels: Adam Brody, Nobody Wants This, Television, The O.C.
 - [Rescuers Race to Reach Dozens Trapped Underground After India Coal Mine Explosion](https://www.otgdailynews.com/2026/12/india-coal-mine-explosion-rescue.html): O.T.G Daily News, 2026-12-15. Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
-- [Ron Carter, It's the Time: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/its-the-time-released-december-15-2007.html): O.T.G Music, 2026-12-15. Labels: It's the Time, Jazz, Ron Carter, Somethin' Else
-- [Heat Turns 31 — Pacino Meets De Niro, Released December 15, 1995](https://www.otgdailynews.com/2026/12/heat-released-december-15-1995.html): O.T.G Daily News, 2026-12-15. Labels: Al Pacino, Film, Heat, Michael Mann
-- [Othello: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/othello-released-december-15-1995.html): O.T.G Movies, 2026-12-15. Labels: Kenneth Branagh, Laurence Fishburne, Othello, Shakespeare
-- [Gone with the Wind Turns 87 — The Atlanta Premiere That Made Film History, December 15, 1939](https://www.otgdailynews.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html): O.T.G Daily News, 2026-12-15. Labels: Atlanta, Classic Film, Film, Gone with the Wind
 
 ## Optional
 
