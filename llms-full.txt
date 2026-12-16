@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T05:00:30Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T06:06:58Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -330,6 +330,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Ice Cube, Featuring... Ice Cube: Released December 16, 1997](https://music.theotgnetwork.com/2026/12/ice-cube-featuring-ice-cube-released-december-16-1997.html) | 2026-12-16 | Labels: Album Anniversary, Featuring... Ice Cube, Ice Cube, Priority Records, West Coast Hip Hop
+- [Ghostface Killah, GhostDeini the Great: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/ghostface-killah-ghostdeini-december-16-2008.html) | 2026-12-16 | Labels: Compilation, Def Jam, GhostDeini the Great, Ghostface Killah, Wu-Tang Clan
+- [Ludacris, Burning Bridges: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/ludacris-burning-bridges-december-16-2014.html) | 2026-12-16 | Labels: Burning Bridges, Def Jam, EP, Ludacris, Ludaversal
+- [Lil Wayne, 6 Foot 7 Foot: Released December 16, 2010](https://music.theotgnetwork.com/2026/12/lil-wayne-6-foot-7-foot-december-16-2010.html) | 2026-12-16 | Labels: 6 Foot 7 Foot, Cory Gunz, Lil Wayne, Tha Carter IV, Young Money
 - [Snoop Dogg, Christmas in tha Dogg House: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/snoop-dogg-christmas-dogg-house-december-16-2008.html) | 2026-12-16 | Labels: Christmas Album, Christmas in tha Dogg House, Doggystyle Records, Snoop Dogg
 - [Juice WRLD, Lace It: Released December 16, 2023](https://music.theotgnetwork.com/2026/12/juice-wrld-lace-it-released-december-16-2023.html) | 2026-12-16 | Labels: Benny Blanco, Eminem, Juice Wrld, Lace It, The Party Never Ends
 - [Beyoncé, Drunk in Love: Released December 16, 2013](https://music.theotgnetwork.com/2026/12/beyonce-drunk-in-love-december-16-2013.html) | 2026-12-16 | Labels: Beyoncé, Columbia Records, Drunk in Love, Jay-Z
@@ -376,10 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Dr. Dre, The Chronic: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/dr-dre-the-chronic-released-december-15-1992.html) | 2026-12-15 | Labels: Album Anniversary, Death Row Records, Dr. Dre, G-Funk, The Chronic
 - [Kandi Burruss, Kandi Koated: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/kandi-koated-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Kandi Burruss, Kandi Koated, r&b
 - [Sheek Louch, Donnie G: Don Gorilla: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/donnie-g-don-gorilla-sheek-louch-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Donnie G: Don Gorilla, Hip-Hop, Sheek Louch
-- [Young Buck and JT the Bigga Figga, Gang Injunction: Released December 14, 2009](https://music.theotgnetwork.com/2026/12/gang-injunction-young-buck-jt-the-bigga-figga-released-december-14-2009.html) | 2026-12-14 | Labels: Album Anniversary, Gang Injunction, Hip-Hop, JT the Bigga Figga, Young Buck
-- [Diddy – Dirty Money, Last Train to Paris: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/last-train-to-paris-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Diddy – Dirty Money, Hip-Hop, Last Train to Paris
-- [Wu-Tang Clan, Protect Ya Neck: Released December 14, 1992](https://music.theotgnetwork.com/2026/12/wu-tang-clan-protect-ya-neck-released-december-14-1992.html) | 2026-12-14 | Labels: Enter the Wu-Tang (36 Chambers), Hip Hop History, Protect Ya Neck, Wu-Tang Clan
-- [Ashanti, Concrete Rose: Released December 14, 2004](https://music.theotgnetwork.com/2026/12/concrete-rose-released-december-14-2004.html) | 2026-12-14 | Labels: Album Anniversary, Ashanti, Concrete Rose, r&b
 
 ## O.T.G Shoes (Lane blog)
 
