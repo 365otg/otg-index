@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T06:06:58Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T07:08:01Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Kid Cudi, Passion, Pain & Demon Slayin': Released December 16, 2016](https://music.theotgnetwork.com/2026/12/kid-cudi-passion-pain-and-demon-slayin-released-december-16-2016.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, HIP HOP, Kid Cudi, Passion Pain & Demon Slayin', Republic Records
+- [Gucci Mane, The Return of East Atlanta Santa: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/gucci-mane-the-return-of-east-atlanta-santa-released-december-16-2016.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Atlantic Records, Gucci Mane, The Return of East Atlanta Santa, Trap Music
+- [Raekwon, The Lex Diamond Story: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/raekwon-the-lex-diamond-story-released-december-16-2003.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, HIP HOP, Raekwon, The Lex Diamond Story, Wu-Tang Clan
+- [T.I., Us or Else: Letter to the System: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/t.i.-us-or-else-letter-to-the-system-released-december-16-2016.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Grand Hustle Records, HIP HOP, T.I., Us or Else
 - [Ice Cube, Featuring... Ice Cube: Released December 16, 1997](https://music.theotgnetwork.com/2026/12/ice-cube-featuring-ice-cube-released-december-16-1997.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Featuring... Ice Cube, Ice Cube, Priority Records, West Coast Hip Hop
 - [Ghostface Killah, GhostDeini the Great: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/ghostface-killah-ghostdeini-december-16-2008.html): O.T.G Music, 2026-12-16. Labels: Compilation, Def Jam, GhostDeini the Great, Ghostface Killah, Wu-Tang Clan
 - [Ludacris, Burning Bridges: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/ludacris-burning-bridges-december-16-2014.html): O.T.G Music, 2026-12-16. Labels: Burning Bridges, Def Jam, EP, Ludacris, Ludaversal
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [NMAAHC: Established December 16, 2003](https://travel.theotgnetwork.com/2026/12/nmaahc-established-december-16-2003.html): O.T.G Travel, 2026-12-16. Labels: Museums, National Mall, NMAAHC, Smithsonian, Washington DC
 - [A Secret Place Turns 50 — Grover Washington Jr.'s Smooth Jazz No. 1, Released December 15, 1976](https://www.pariseighty.blog/2026/12/blog-post_661.html): PARIS EIGHTY, 2026-12-16. Labels: A Secret Place, albums, Grover Washington Jr., Jazz
 - [Lalah Hathaway: Born December 16, 1968](https://music.theotgnetwork.com/2026/12/lalah-hathaway-born-december-16-1968.html): O.T.G Music, 2026-12-16. Labels: Berklee College of Music, Birthday, Donny Hathaway, Lalah Hathaway, r&b
-- [Mood Muzik 3: For Better or for Worse Turns 19 — Joe Budden's Classic Tape, Released December 15, 2007](https://www.pariseighty.blog/2026/12/blog-post_856.html): PARIS EIGHTY, 2026-12-16. Labels: Hip-Hop, Joe Budden, Mixtapes, Mood Muzik 3: For Better or for Worse
-- [Carlton Pearson, 'Heretics': Aired December 16, 2005](https://history.theotgnetwork.com/2026/12/carlton-pearson-heretics-december-16-2005.html): O.T.G History, 2026-12-16. Labels: Carlton Pearson, Gospel of Inclusion, Pentecostal History, This American Life, Tulsa
-- [Act II: Date @ 8 Turns 3 — 4Batz's Viral Breakthrough, Released December 15, 2023](https://www.pariseighty.blog/2026/12/act-ii-date-at-.html): PARIS EIGHTY, 2026-12-16. Labels: 4Batz, Act II: Date @ 8, r&b, Singles
-- [Joe Louis vs. Al McCoy: December 16, 1940](https://history.theotgnetwork.com/2026/12/joe-louis-al-mccoy-december-16-1940.html): O.T.G History, 2026-12-16. Labels: Al McCoy, Boston Garden, Boxing, Heavyweight Championship, Joe Louis
 
 ## Optional
 

@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T06:06:58Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T07:08:01Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -330,6 +330,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Kid Cudi, Passion, Pain & Demon Slayin': Released December 16, 2016](https://music.theotgnetwork.com/2026/12/kid-cudi-passion-pain-and-demon-slayin-released-december-16-2016.html) | 2026-12-16 | Labels: Album Anniversary, HIP HOP, Kid Cudi, Passion Pain & Demon Slayin', Republic Records
+- [Gucci Mane, The Return of East Atlanta Santa: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/gucci-mane-the-return-of-east-atlanta-santa-released-december-16-2016.html) | 2026-12-16 | Labels: Album Anniversary, Atlantic Records, Gucci Mane, The Return of East Atlanta Santa, Trap Music
+- [Raekwon, The Lex Diamond Story: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/raekwon-the-lex-diamond-story-released-december-16-2003.html) | 2026-12-16 | Labels: Album Anniversary, HIP HOP, Raekwon, The Lex Diamond Story, Wu-Tang Clan
+- [T.I., Us or Else: Letter to the System: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/t.i.-us-or-else-letter-to-the-system-released-december-16-2016.html) | 2026-12-16 | Labels: Album Anniversary, Grand Hustle Records, HIP HOP, T.I., Us or Else
 - [Ice Cube, Featuring... Ice Cube: Released December 16, 1997](https://music.theotgnetwork.com/2026/12/ice-cube-featuring-ice-cube-released-december-16-1997.html) | 2026-12-16 | Labels: Album Anniversary, Featuring... Ice Cube, Ice Cube, Priority Records, West Coast Hip Hop
 - [Ghostface Killah, GhostDeini the Great: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/ghostface-killah-ghostdeini-december-16-2008.html) | 2026-12-16 | Labels: Compilation, Def Jam, GhostDeini the Great, Ghostface Killah, Wu-Tang Clan
 - [Ludacris, Burning Bridges: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/ludacris-burning-bridges-december-16-2014.html) | 2026-12-16 | Labels: Burning Bridges, Def Jam, EP, Ludacris, Ludaversal
@@ -376,10 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Marvin Gaye, Here, My Dear: Released December 15, 1978](https://music.theotgnetwork.com/2026/12/marvin-gaye-here-my-dear-released-december-15-1978.html) | 2026-12-15 | Labels: Album Anniversary, Here, Marvin Gaye, Motown, My Dear
 - [Nicki Minaj, The Pinkprint: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/nicki-minaj-the-pinkprint-released-december-15-2014.html) | 2026-12-15 | Labels: Album Anniversary, HIP HOP, Nicki Minaj, The Pinkprint
 - [Rufus Thomas: Died December 15, 2001](https://music.theotgnetwork.com/2026/12/rufus-thomas-died-december-15-2001.html) | 2026-12-15 | Labels: Memphis, Rufus Thomas, Soul Music, Stax Records
-- [Parliament, Mothership Connection: Released December 15, 1975](https://music.theotgnetwork.com/2026/12/parliament-mothership-connection-released-december-15-1975.html) | 2026-12-15 | Labels: Album Anniversary, Funk, George Clinton, Mothership Connection, Parliament
-- [Dr. Dre, The Chronic: Released December 15, 1992](https://music.theotgnetwork.com/2026/12/dr-dre-the-chronic-released-december-15-1992.html) | 2026-12-15 | Labels: Album Anniversary, Death Row Records, Dr. Dre, G-Funk, The Chronic
-- [Kandi Burruss, Kandi Koated: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/kandi-koated-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Kandi Burruss, Kandi Koated, r&b
-- [Sheek Louch, Donnie G: Don Gorilla: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/donnie-g-don-gorilla-sheek-louch-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Donnie G: Don Gorilla, Hip-Hop, Sheek Louch
 
 ## O.T.G Shoes (Lane blog)
 
