@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T13:06:53Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T14:09:51Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html): PARIS EIGHTY, 2026-12-16. Labels: I Believe, r&b, R. Kelly, Singles
+- [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html): PARIS EIGHTY, 2026-12-16. Labels: Ab-Soul, albums, Herbert, Hip-Hop
 - [XO Turns 13 — Beyoncé's Single, Released December 16, 2013](https://www.pariseighty.blog/2026/12/xo-beyonce-december-16-2013.html): PARIS EIGHTY, 2026-12-16. Labels: Beyoncé, r&b, Singles, XO
 - [Loyal Bros 2 Turns 4 — Only the Family and Lil Durk's Compilation, Released December 16, 2022](https://www.pariseighty.blog/2026/12/loyal-bros-2-only-the-family-lil-durk-december-16-2022.html): PARIS EIGHTY, 2026-12-16. Labels: Hip-Hop, Lil Durk, Loyal Bros 2, Only the Family
 - [Nobody Turns 12 — Chief Keef and 12Hunna's Album, Released December 16, 2014](https://www.pariseighty.blog/2026/12/nobody-chief-keef-12hunna-december-16-2014.html): PARIS EIGHTY, 2026-12-16. Labels: 12Hunna, Chief Keef, Hip-Hop, Nobody
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Quiet Nights Turns 63 — Miles Davis and Gil Evans's Final Collaboration, Released December 16, 1963](https://www.pariseighty.blog/2026/12/quiet-nights-miles-davis-december-16-1963.html): PARIS EIGHTY, 2026-12-16. Labels: albums, Jazz, Miles Davis, Quiet Nights
 - [Purple People Eater: Released December 16, 1988](https://movies.theotgnetwork.com/2026/12/purple-people-eater-released-december-16-1988.html): O.T.G Movies, 2026-12-16. Labels: Family Film, Neil Patrick Harris, Purple People Eater, Sheb Wooley
 - [Mesmerize Turns 24 — Ja Rule and Ashanti's No. 2 Hit, Released December 16, 2002](https://www.pariseighty.blog/2026/12/mesmerize-ja-rule-ashanti-december-16-2002.html): PARIS EIGHTY, 2026-12-16. Labels: Ashanti, Hip-Hop, Ja Rule, Mesmerize
-- [Nero, Reaching Out: Released December 16, 2011](https://music.theotgnetwork.com/2026/12/nero-reaching-out-released-december-16-2011.html): O.T.G Music, 2026-12-16. Labels: Electronic, Nero, Reaching Out, Single Anniversary, Welcome Reality
-- [6 Feet Underground Turns 26 — Ja Rule's Rule 3:36 Single, Released December 16, 2000](https://www.pariseighty.blog/2026/12/6-feet-underground-ja-rule-december-16-2000.html): PARIS EIGHTY, 2026-12-16. Labels: 6 Feet Underground, Hip-Hop, Ja Rule, Singles
 
 ## Optional
 
