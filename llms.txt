@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T09:01:42Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T10:02:02Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Cats: Premiered December 16, 2019](https://movies.theotgnetwork.com/2026/12/cats-premiered-december-16-2019.html): O.T.G Movies, 2026-12-16. Labels: Andrew Lloyd Webber, Cats, Musical Film, Tom Hooper
+- [Lace It Turns 3 — Juice WRLD, Eminem and benny blanco's Tribute, Released December 16, 2023](https://www.pariseighty.blog/2026/12/lace-it-juice-wrld-eminem-benny-blanco-december-16-2023.html): PARIS EIGHTY, 2026-12-16. Labels: Eminem, Hip-Hop, Juice WRLD, Lace It
+- [Hello, Dolly!: Premiered December 16, 1969](https://movies.theotgnetwork.com/2026/12/hello-dolly-premiered-december-16-1969.html): O.T.G Movies, 2026-12-16. Labels: Barbra Streisand, Dolly!, Gene Kelly, Hello, Musical Film
+- [Drunk in Love Turns 13 — Beyoncé and Jay-Z's Grammy Winner, Released December 16, 2013](https://www.pariseighty.blog/2026/12/drunk-in-love-beyonce-jay-z-december-16-2013.html): PARIS EIGHTY, 2026-12-16. Labels: Beyoncé, Drunk in Love, Jay-Z, r&b
+- [Ip Man 3: Premiered December 16, 2015](https://movies.theotgnetwork.com/2026/12/ip-man-3-premiered-december-16-2015.html): O.T.G Movies, 2026-12-16. Labels: Donnie Yen, Hong Kong Cinema, Ip Man 3, Martial Arts Film
+- [Quiet Nights Turns 63 — Miles Davis and Gil Evans's Final Collaboration, Released December 16, 1963](https://www.pariseighty.blog/2026/12/quiet-nights-miles-davis-december-16-1963.html): PARIS EIGHTY, 2026-12-16. Labels: albums, Jazz, Miles Davis, Quiet Nights
+- [Purple People Eater: Released December 16, 1988](https://movies.theotgnetwork.com/2026/12/purple-people-eater-released-december-16-1988.html): O.T.G Movies, 2026-12-16. Labels: Family Film, Neil Patrick Harris, Purple People Eater, Sheb Wooley
+- [Mesmerize Turns 24 — Ja Rule and Ashanti's No. 2 Hit, Released December 16, 2002](https://www.pariseighty.blog/2026/12/mesmerize-ja-rule-ashanti-december-16-2002.html): PARIS EIGHTY, 2026-12-16. Labels: Ashanti, Hip-Hop, Ja Rule, Mesmerize
 - [Nero, Reaching Out: Released December 16, 2011](https://music.theotgnetwork.com/2026/12/nero-reaching-out-released-december-16-2011.html): O.T.G Music, 2026-12-16. Labels: Electronic, Nero, Reaching Out, Single Anniversary, Welcome Reality
 - [6 Feet Underground Turns 26 — Ja Rule's Rule 3:36 Single, Released December 16, 2000](https://www.pariseighty.blog/2026/12/6-feet-underground-ja-rule-december-16-2000.html): PARIS EIGHTY, 2026-12-16. Labels: 6 Feet Underground, Hip-Hop, Ja Rule, Singles
 - [Keyshia Cole, A Different Me: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/keyshia-cole-a-different-me-released-december-16-2008.html): O.T.G Music, 2026-12-16. Labels: A Different Me, Album Anniversary, Geffen Records, Keyshia Cole, r&b
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Ghostface Killah, GhostDeini the Great: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/ghostface-killah-ghostdeini-december-16-2008.html): O.T.G Music, 2026-12-16. Labels: Compilation, Def Jam, GhostDeini the Great, Ghostface Killah, Wu-Tang Clan
 - [Ludacris, Burning Bridges: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/ludacris-burning-bridges-december-16-2014.html): O.T.G Music, 2026-12-16. Labels: Burning Bridges, Def Jam, EP, Ludacris, Ludaversal
 - [Lil Wayne, 6 Foot 7 Foot: Released December 16, 2010](https://music.theotgnetwork.com/2026/12/lil-wayne-6-foot-7-foot-december-16-2010.html): O.T.G Music, 2026-12-16. Labels: 6 Foot 7 Foot, Cory Gunz, Lil Wayne, Tha Carter IV, Young Money
-- [Snoop Dogg, Christmas in tha Dogg House: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/snoop-dogg-christmas-dogg-house-december-16-2008.html): O.T.G Music, 2026-12-16. Labels: Christmas Album, Christmas in tha Dogg House, Doggystyle Records, Snoop Dogg
-- [Juice WRLD, Lace It: Released December 16, 2023](https://music.theotgnetwork.com/2026/12/juice-wrld-lace-it-released-december-16-2023.html): O.T.G Music, 2026-12-16. Labels: Benny Blanco, Eminem, Juice Wrld, Lace It, The Party Never Ends
-- [Beyoncé, Drunk in Love: Released December 16, 2013](https://music.theotgnetwork.com/2026/12/beyonce-drunk-in-love-december-16-2013.html): O.T.G Music, 2026-12-16. Labels: Beyoncé, Columbia Records, Drunk in Love, Jay-Z
-- [Miles Davis, Quiet Nights: Released December 16, 1963](https://music.theotgnetwork.com/2026/12/miles-davis-quiet-nights-december-16-1963.html): O.T.G Music, 2026-12-16. Labels: Columbia Records, Gil Evans, Jazz, Miles Davis, Quiet Nights
-- [Ja Rule, Mesmerize: Released December 16, 2002](https://music.theotgnetwork.com/2026/12/ja-rule-mesmerize-released-december-16-2002.html): O.T.G Music, 2026-12-16. Labels: Ashanti, Ja Rule, Mesmerize, Murder Inc., The Last Temptation
-- [Coca-Cola Coliseum: Opened December 16, 1921](https://sports.theotgnetwork.com/2026/12/coca-cola-coliseum-opened-december-16-1921.html): O.T.G Sports, 2026-12-16. Labels: Coca-Cola Coliseum, Exhibition Place, Toronto, Toronto Marlies
-- [Boston Tea Party: December 16, 1773](https://history.theotgnetwork.com/2026/12/boston-tea-party-december-16-1773.html): O.T.G History, 2026-12-16. Labels: American Revolution, Boston, Boston Tea Party, Sons of Liberty, Tea Act
-- [Humboldt Forum: Opened December 16, 2020](https://history.theotgnetwork.com/2026/12/humboldt-forum-opened-december-16-2020.html): O.T.G History, 2026-12-16. Labels: Berlin, Berlin Palace, Humboldt Forum, Museum
 
 ## Optional
 
