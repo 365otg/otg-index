@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T00:08:02Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T01:01:33Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -14,6 +14,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Honkytonk Man Turns 44 — Clint Eastwood's Depression-Era Ballad, Released December 15, 1982](https://www.otgdailynews.com/2026/12/honkytonk-man-clint-eastwood-december-15-1982.html) | 2026-12-16 | Labels: Clint Eastwood, drama, Film, Honkytonk Man
 - [Snowglobe Turns 19 — Christina Milian's Christmas Classic, First Aired December 15, 2007](https://www.otgdailynews.com/2026/12/snowglobe-christina-milian-december-15-2007.html) | 2026-12-15 | Labels: Christina Milian, Christmas, Film, Snowglobe
 - [Walt Disney Died December 15, 1966 — The Man Behind Mickey, Remembered at 65](https://www.otgdailynews.com/2026/12/walt-disney-died-december-15-1966.html) | 2026-12-15 | Labels: Animation, Disneyland, Mickey Mouse, Walt Disney
 - [J. Paul Getty Was Born December 15, 1892 — The Oil Man Who Built an Empire](https://www.otgdailynews.com/2026/12/j-paul-getty-born-december-15-1892.html) | 2026-12-15 | Labels: Art, Business, Getty Oil, J. Paul Getty
@@ -63,12 +64,14 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Vanessa Hudgens Turns 38 — Born December 14, 1988, the High School Musical Star](https://www.otgdailynews.com/2026/12/vanessa-hudgens-born-december-14-1988.html) | 2026-12-14 | Labels: Actress, Singer, Vanessa Hudgens
 - [Roger Maris Died December 14, 1985 — The 61-Home-Run Man Who Broke Ruth's Record](https://www.otgdailynews.com/2026/12/roger-maris-died-december-14-1985.html) | 2026-12-14 | Labels: Baseball, Roger Maris, Yankees
 - [Patty Duke Was Born December 14, 1946 — The Oscar Winner Who Played Helen Keller](https://www.otgdailynews.com/2026/12/patty-duke-born-december-14-1946.html) | 2026-12-14 | Labels: Actress, Patty Duke, Television
-- [KTUU-TV Went on the Air December 14, 1953 — Anchorage's Channel 2, Three Days Late](https://www.otgdailynews.com/2026/12/ktuu-tv-first-aired-december-14-1953.html) | 2026-12-14 | Labels: Anchorage, Culture, KTUU-TV
 
 ## Paris Eighty (House blog)
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [A Secret Place Turns 50 — Grover Washington Jr.'s Smooth Jazz No. 1, Released December 15, 1976](https://www.pariseighty.blog/2026/12/blog-post_661.html) | 2026-12-16 | Labels: A Secret Place, albums, Grover Washington Jr., Jazz
+- [Mood Muzik 3: For Better or for Worse Turns 19 — Joe Budden's Classic Tape, Released December 15, 2007](https://www.pariseighty.blog/2026/12/blog-post_856.html) | 2026-12-16 | Labels: Hip-Hop, Joe Budden, Mixtapes, Mood Muzik 3: For Better or for Worse
+- [Act II: Date @ 8 Turns 3 — 4Batz's Viral Breakthrough, Released December 15, 2023](https://www.pariseighty.blog/2026/12/act-ii-date-at-.html) | 2026-12-16 | Labels: 4Batz, Act II: Date @ 8, r&b, Singles
 - [Special Reserve Turns 17 — Obie Trice and MoSS's Lost Tapes, Released December 15, 2009](https://www.pariseighty.blog/2026/12/special-reserve-obie-trice-december-.html) | 2026-12-15 | Labels: Hip-Hop, MoSS, Obie Trice, Special Reserve
 - [Early Hits of 1965 Turns 61 — Billy Preston's Organ Soul, Released December 15, 1965](https://www.pariseighty.blog/2026/12/blog-post_15.html) | 2026-12-15 | Labels: albums, Billy Preston, Early Hits of 1965, Soul
 - [Blame It On the Streets Turns 12 — YG's Short Film and Soundtrack, Released December 15, 2014](https://www.pariseighty.blog/2026/12/blame-it-on-the-streets-yg-december-15-2014.html) | 2026-12-15 | Labels: Blame It On the Streets, Hip-Hop, Soundtracks, YG
@@ -116,9 +119,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Love Letter Turns 16 — R. Kelly's Tenth Album, Released December 14, 2010](https://www.pariseighty.blog/2026/12/love-letter-r-kelly-december-14-2010.html) | 2026-12-14 | Labels: albums, Love Letter, r&b, R. Kelly
 - [Chocolate Salty Balls Turns 28 — Chef's UK No. 1, Released December 14, 1998](https://www.pariseighty.blog/2026/12/chocolate-salty-balls-chef-december-14-1998.html) | 2026-12-14 | Labels: Chef, Chocolate Salty Balls, Isaac Hayes, South Park
 - [Auld Lang Syne Turns 16 — Mariah Carey's New Year's Anthem, Released December 14, 2010](https://www.pariseighty.blog/2026/12/auld-lang-syne-mariah-carey-december-14-2010.html) | 2026-12-14 | Labels: Auld Lang Syne, Christmas, Mariah Carey, Singles
-- [Back to the Crib Turns 17 — Juelz Santana and Chris Brown, Released December 14, 2009](https://www.pariseighty.blog/2026/12/back-to-the-crib-juelz-santana-december-14-2009.html) | 2026-12-14 | Labels: Back to the Crib, Chris Brown, Hip-Hop, Juelz Santana
-- [Boom Turns 27 — Royce da 5'9"'s Debut Single, Released December 14, 1999](https://www.pariseighty.blog/2026/12/boom-royce-da-59-december-14-1999.html) | 2026-12-14 | Labels: Boom, Hip-Hop, Royce da 5'9", Singles
-- [Respect the Pimpin' Turns 16 — Too Short's First EP, Released December 14, 2010](https://www.pariseighty.blog/2026/12/respect-the-pimpin-too-short-december-14-2010.html) | 2026-12-14 | Labels: EPs, Hip-Hop, Respect the Pimpin', Too Short
 
 ## Supply The Work (House blog)
 
@@ -139,8 +139,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 23.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 22.
 
+- [Carlton Pearson, 'Heretics': Aired December 16, 2005](https://history.theotgnetwork.com/2026/12/carlton-pearson-heretics-december-16-2005.html) | 2026-12-16 | Labels: Carlton Pearson, Gospel of Inclusion, Pentecostal History, This American Life, Tulsa
 - [Joe Louis vs. Al McCoy: December 16, 1940](https://history.theotgnetwork.com/2026/12/joe-louis-al-mccoy-december-16-1940.html) | 2026-12-16 | Labels: Al McCoy, Boston Garden, Boxing, Heavyweight Championship, Joe Louis
 - [Donna Brazile: Born December 15, 1959](https://history.theotgnetwork.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Democratic National Committee, Donna Brazile, New Orleans, Politics
 - [bell hooks: Died December 15, 2021](https://history.theotgnetwork.com/2026/12/bell-hooks-died-december-15-2021.html) | 2026-12-15 | Labels: Authors, bell hooks, Black History, Feminism, Kentucky
@@ -162,12 +163,10 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Ella Baker: Born December 13, 1903](https://history.theotgnetwork.com/2026/12/ella-baker-born-december-13-1903.html) | 2026-12-13 | Labels: Birthday, Black History, Civil Rights, History
 - [Robert Robinson Taylor: Died December 13, 1942](https://history.theotgnetwork.com/2026/12/robert-robinson-taylor-died-december-13.html) | 2026-12-13 | Labels: Architecture, Black History, History, Tuskegee
 - [Lanny Smoot: Born December 13, 1955](https://history.theotgnetwork.com/2026/12/lanny-smoot-born-december-13-1955.html) | 2026-12-13 | Labels: Birthday, Black History, History, Inventors
-- [Emmett Jay Scott: Died December 12, 1957](https://history.theotgnetwork.com/2026/12/emmett-jay-scott-died-december-12-1957.html) | 2026-12-12 | Labels: Black History, History
-- [Colleen J. McElroy: Died December 12, 2023](https://history.theotgnetwork.com/2026/12/colleen-j-mcelroy-died-december-12-2023.html) | 2026-12-12 | Labels: Black History, History, Poetry
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 40.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 39.
 
 - [Calvin Clarke: Died December 15, 1995](https://sports.theotgnetwork.com/2026/12/calvin-clarke-died-december-15-1995.html) | 2026-12-15 | Labels: Calvin Clarke, Negro Leagues, Newark Eagles, Washington Black Senators
 - [Leroy Cromartie: Born December 15, 1922](https://sports.theotgnetwork.com/2026/12/leroy-cromartie-born-december-15-1922.html) | 2026-12-15 | Labels: Indianapolis Clowns, Leroy Cromartie, Miami, Negro Leagues
@@ -208,12 +207,12 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Charlie Blackwell: Born December 12, 1894](https://sports.theotgnetwork.com/2026/12/charlie-blackwell-born-december-12-1894.html) | 2026-12-13 | Labels: Baseball, Charlie Blackwell, Negro Leagues, Sports History
 - [Nip Winters: Died December 12, 1971](https://sports.theotgnetwork.com/2026/12/nip-winters-died-december-12-1971.html) | 2026-12-13 | Labels: Baseball, Negro Leagues, Nip Winters, Sports History
 - [Joe Gomes: Born December 12, 1908](https://sports.theotgnetwork.com/2026/12/joe-gomes-born-december-12-1908.html) | 2026-12-12 | Labels: Baseball, Joe Gomes, Negro Leagues, Sports History
-- [Henry Armstrong: Born December 12, 1912](https://sports.theotgnetwork.com/2026/12/henry-armstrong-born-december-12-1912.html) | 2026-12-12 | Labels: Boxing, Henry Armstrong, Sports History
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 8.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 9.
 
+- [NMAAHC: Established December 16, 2003](https://travel.theotgnetwork.com/2026/12/nmaahc-established-december-16-2003.html) | 2026-12-16 | Labels: Museums, National Mall, NMAAHC, Smithsonian, Washington DC
 - [Cosmopolitan of Las Vegas: Opened December 15, 2010](https://travel.theotgnetwork.com/2026/12/cosmopolitan-las-vegas-opened-december-15-2010.html) | 2026-12-15 | Labels: Cosmopolitan of Las Vegas, Las Vegas Hotels, Las Vegas Strip, Resort Opening
 - [Sands Hotel and Casino: Opened December 15, 1952](https://travel.theotgnetwork.com/2026/12/sands-hotel-casino-opened-december-15-1952.html) | 2026-12-15 | Labels: Las Vegas History, Las Vegas Strip, Rat Pack, Sands Hotel and Casino
 - [Santa Clarita, California: Incorporated December 15, 1987](https://travel.theotgnetwork.com/2026/12/santa-clarita-incorporated-december-15-1987.html) | 2026-12-15 | Labels: California Cities, City Incorporation, Los Angeles County, Santa Clarita
@@ -233,8 +232,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 48.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 49.
 
+- [25th Hour: Premiered December 16, 2002](https://movies.theotgnetwork.com/2026/12/25th-hour-premiered-december-16-2002.html) | 2026-12-16 | Labels: 25th Hour, Crime Drama, David Benioff, Edward Norton, Spike Lee
 - [Othello: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/othello-released-december-15-1995.html) | 2026-12-15 | Labels: Kenneth Branagh, Laurence Fishburne, Othello, Shakespeare
 - [Honkytonk Man: Released December 15, 1982](https://movies.theotgnetwork.com/2026/12/honkytonk-man-released-december-15-1982.html) | 2026-12-15 | Labels: Clint Eastwood, Honkytonk Man, Kyle Eastwood, Musical Drama
 - [Snowglobe: First Aired December 15, 2007](https://movies.theotgnetwork.com/2026/12/snowglobe-first-aired-december-15-2007.html) | 2026-12-15 | Labels: ABC Family, Christina Milian, Christmas Film, Snowglobe, Television Film
@@ -330,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Lalah Hathaway: Born December 16, 1968](https://music.theotgnetwork.com/2026/12/lalah-hathaway-born-december-16-1968.html) | 2026-12-16 | Labels: Berklee College of Music, Birthday, Donny Hathaway, Lalah Hathaway, r&b
 - [Ron Carter, It's the Time: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/its-the-time-released-december-15-2007.html) | 2026-12-15 | Labels: It's the Time, Jazz, Ron Carter, Somethin' Else
 - [Grover Washington Jr., A Secret Place: Released December 15, 1976](https://music.theotgnetwork.com/2026/12/a-secret-place-released-december-15-1976.html) | 2026-12-15 | Labels: A Secret Place, Grover Washington Jr., Jazz, Kudu Records
 - [Joe Budden, Mood Muzik 3: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/mood-muzik-3-released-december-15-2007.html) | 2026-12-15 | Labels: HIP HOP, Joe Budden, Mixtape, Mood Muzik 3
@@ -379,7 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Symphony Center: Opened December 14, 1904](https://music.theotgnetwork.com/2026/12/symphony-center-opened-december-14-1904.html) | 2026-12-14 | Labels: Chicago, Chicago Symphony Orchestra, Orchestra Hall, Symphony Center
 - [Ovie Alston: Born December 14, 1905](https://music.theotgnetwork.com/2026/12/ovie-alston-born-december-14-1905.html) | 2026-12-14 | Labels: Big Band, Birthday, Claude Hopkins, Jazz, Ovie Alston
 - [Offset: Born December 14, 1991](https://music.theotgnetwork.com/2026/12/offset-born-december-14-1991.html) | 2026-12-14 | Labels: Birthday, HIP HOP, Lawrenceville, Migos, Offset
-- [R. Kelly, Love Letter: Released December 14, 2010](https://music.theotgnetwork.com/2026/12/r-kelly-love-letter-released-december-14-2010.html) | 2026-12-14 | Labels: Album Anniversary, Jive Records, Love Letter, r&b, R. Kelly
 
 ## O.T.G Shoes (Lane blog)
 

@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T00:08:02Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-16T01:01:33Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [25th Hour: Premiered December 16, 2002](https://movies.theotgnetwork.com/2026/12/25th-hour-premiered-december-16-2002.html): O.T.G Movies, 2026-12-16. Labels: 25th Hour, Crime Drama, David Benioff, Edward Norton, Spike Lee
+- [Honkytonk Man Turns 44 — Clint Eastwood's Depression-Era Ballad, Released December 15, 1982](https://www.otgdailynews.com/2026/12/honkytonk-man-clint-eastwood-december-15-1982.html): O.T.G Daily News, 2026-12-16. Labels: Clint Eastwood, drama, Film, Honkytonk Man
+- [NMAAHC: Established December 16, 2003](https://travel.theotgnetwork.com/2026/12/nmaahc-established-december-16-2003.html): O.T.G Travel, 2026-12-16. Labels: Museums, National Mall, NMAAHC, Smithsonian, Washington DC
+- [A Secret Place Turns 50 — Grover Washington Jr.'s Smooth Jazz No. 1, Released December 15, 1976](https://www.pariseighty.blog/2026/12/blog-post_661.html): PARIS EIGHTY, 2026-12-16. Labels: A Secret Place, albums, Grover Washington Jr., Jazz
+- [Lalah Hathaway: Born December 16, 1968](https://music.theotgnetwork.com/2026/12/lalah-hathaway-born-december-16-1968.html): O.T.G Music, 2026-12-16. Labels: Berklee College of Music, Birthday, Donny Hathaway, Lalah Hathaway, r&b
+- [Mood Muzik 3: For Better or for Worse Turns 19 — Joe Budden's Classic Tape, Released December 15, 2007](https://www.pariseighty.blog/2026/12/blog-post_856.html): PARIS EIGHTY, 2026-12-16. Labels: Hip-Hop, Joe Budden, Mixtapes, Mood Muzik 3: For Better or for Worse
+- [Carlton Pearson, 'Heretics': Aired December 16, 2005](https://history.theotgnetwork.com/2026/12/carlton-pearson-heretics-december-16-2005.html): O.T.G History, 2026-12-16. Labels: Carlton Pearson, Gospel of Inclusion, Pentecostal History, This American Life, Tulsa
+- [Act II: Date @ 8 Turns 3 — 4Batz's Viral Breakthrough, Released December 15, 2023](https://www.pariseighty.blog/2026/12/act-ii-date-at-.html): PARIS EIGHTY, 2026-12-16. Labels: 4Batz, Act II: Date @ 8, r&b, Singles
 - [Joe Louis vs. Al McCoy: December 16, 1940](https://history.theotgnetwork.com/2026/12/joe-louis-al-mccoy-december-16-1940.html): O.T.G History, 2026-12-16. Labels: Al McCoy, Boston Garden, Boxing, Heavyweight Championship, Joe Louis
 - [Special Reserve Turns 17 — Obie Trice and MoSS's Lost Tapes, Released December 15, 2009](https://www.pariseighty.blog/2026/12/special-reserve-obie-trice-december-.html): PARIS EIGHTY, 2026-12-15. Labels: Hip-Hop, MoSS, Obie Trice, Special Reserve
 - [Early Hits of 1965 Turns 61 — Billy Preston's Organ Soul, Released December 15, 1965](https://www.pariseighty.blog/2026/12/blog-post_15.html): PARIS EIGHTY, 2026-12-15. Labels: albums, Billy Preston, Early Hits of 1965, Soul
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Boeing 787 Dreamliner First Flew December 15, 2009 — Three Hours That Changed Air Travel](https://www.supplythework.xyz/2026/12/boeing-787-dreamliner-first-flight-december-15-2009.html): Supply The Work, 2026-12-15. Labels: Aviation, Boeing, Boeing 787 Dreamliner, First Flight
 - [Joe Budden, Mood Muzik 3: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/mood-muzik-3-released-december-15-2007.html): O.T.G Music, 2026-12-15. Labels: HIP HOP, Joe Budden, Mixtape, Mood Muzik 3
 - [4Batz, Act II: Date @ 8: Released December 15, 2023](https://music.theotgnetwork.com/2026/12/act-ii-date-at-8-released-december-15-2023.html): O.T.G Music, 2026-12-15. Labels: 4Batz, Act II: Date @ 8, Dallas, r&b
-- [Obie Trice, Special Reserve: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/special-reserve-released-december-15-2009.html): O.T.G Music, 2026-12-15. Labels: Detroit, HIP HOP, MoSS, Obie Trice, Special Reserve
-- [Billy Preston, Early Hits of 1965: Released December 15, 1965](https://music.theotgnetwork.com/2026/12/early-hits-of-1965-released-december-15-1965.html): O.T.G Music, 2026-12-15. Labels: Billy Preston, Early Hits of 1965, Soul, Vee-Jay Records
-- [Rammellzee Was Born December 15, 1960 — The Gothic Futurist of Far Rockaway](https://www.otgdailynews.com/2026/12/rammellzee-born-december-15-1960.html): O.T.G Daily News, 2026-12-15. Labels: Gothic Futurism, Graffiti, Hip-Hop, Rammellzee
-- [YG, Blame It On the Streets: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/blame-it-on-the-streets-released-december-15-2014.html): O.T.G Music, 2026-12-15. Labels: Blame It On the Streets, Compton, Def Jam, HIP HOP, YG
-- [Desiigner, Panda: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/panda-released-december-15-2015.html): O.T.G Music, 2026-12-15. Labels: Desiigner, GOOD Music, HIP HOP, Panda, Single Anniversary
-- [Snowglobe: First Aired December 15, 2007](https://movies.theotgnetwork.com/2026/12/snowglobe-first-aired-december-15-2007.html): O.T.G Movies, 2026-12-15. Labels: ABC Family, Christina Milian, Christmas Film, Snowglobe, Television Film
-- [DJ Clue, The Professional: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/the-professional-released-december-15-1998.html): O.T.G Music, 2026-12-15. Labels: Album Anniversary, Def Jam, DJ Clue, HIP HOP, The Professional
-- [Walt Disney: Died December 15, 1966](https://culture.theotgnetwork.com/2026/12/walt-disney-died-december-15-1966.html): O.T.G Culture, 2026-12-15. Labels: Animation, Burbank, Disneyland, Mickey Mouse, Walt Disney
 
 ## Optional
 
