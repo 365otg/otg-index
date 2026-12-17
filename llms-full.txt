@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T12:03:29Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T13:05:48Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -137,8 +137,11 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 19.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 22.
 
+- [Maria W. Stewart: Died December 17, 1879](https://history.theotgnetwork.com/2026/12/maria-w-stewart-died-1879.html) | 2026-12-17 | Labels: Abolition, Black History, Maria W. Stewart, Women's Rights
+- [Grover Washington Jr.: Died December 17, 1999](https://history.theotgnetwork.com/2026/12/grover-washington-jr-died-1999.html) | 2026-12-17 | Labels: Grover Washington Jr., Philadelphia, Saxophone, Smooth Jazz
+- [Arab Spring: Mohamed Bouazizi and December 17, 2010](https://history.theotgnetwork.com/2026/12/arab-spring-begins-2010.html) | 2026-12-17 | Labels: Arab Spring, Middle East History, Mohamed Bouazizi, Tunisia
 - [W Las Vegas Tower: Opened December 17, 2003](https://history.theotgnetwork.com/2026/12/w-las-vegas-opened-2003.html) | 2026-12-17 | Labels: Las Vegas History, Las Vegas Strip, Mandalay Bay, W Las Vegas
 - [Russell Maroon Shoatz: Died December 17, 2021](https://history.theotgnetwork.com/2026/12/russell-shoatz-died-december-17-2021.html) | 2026-12-17 | Labels: Black History, Black Liberation Army, Philadelphia, Russell Maroon Shoatz
 - [Rayful Edmond: Died December 17, 2024](https://history.theotgnetwork.com/2026/12/rayful-edmond-died-december-17-2024.html) | 2026-12-17 | Labels: Black History, Crack Era, Rayful Edmond, Washington D.C.
@@ -161,7 +164,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 23.
 
 - [Manny Pacquiao: Born December 17, 1978](https://sports.theotgnetwork.com/2026/12/manny-pacquiao-born-december-17-1978.html) | 2026-12-17 | Labels: Birthday, Boxing, Manny Pacquiao, Philippines
 - [Morrow Massey: Died December 16, 1966](https://sports.theotgnetwork.com/2026/12/morrow-massey-died-december-1966.html) | 2026-12-16 | Labels: Baseball, Kentucky, Louisville Black Caps, Morrow Massey, Negro Leagues
@@ -186,9 +189,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Madison Square Garden: Opened December 15, 1925](https://sports.theotgnetwork.com/2026/12/madison-square-garden-opened-december-15-1925.html) | 2026-12-15 | Labels: Madison Square Garden, Montreal Canadiens, New York Americans, NHL History, Tex Rickard
 - [Lewis Means: Born December 14, 1898](https://sports.theotgnetwork.com/2026/12/lewis-means-born-december-14-1898.html) | 2026-12-14 | Labels: Bacharach Giants, Birmingham Black Barons, Birthday, Lewis Means, Negro Leagues
 - [Roger Maris: Died December 14, 1985](https://sports.theotgnetwork.com/2026/12/roger-maris-died-december-14-1985.html) | 2026-12-14 | Labels: Baseball History, Home Run Record, New York Yankees, Roger Maris
-- [Gacho Torres: Died December 14, 1963](https://sports.theotgnetwork.com/2026/12/gacho-torres-died-december-14-1963.html) | 2026-12-14 | Labels: Baseball History, Gacho Torres, Negro Leagues, Newark Stars
-- [Jimmy Claxton: Born December 14, 1892](https://sports.theotgnetwork.com/2026/12/jimmy-claxton-born-december-14-1892.html) | 2026-12-14 | Labels: Baseball History, Canadian Baseball Hall of Fame, Jimmy Claxton, Negro Leagues
-- [Duke Markham: Born December 14, 1906](https://sports.theotgnetwork.com/2026/12/duke-markham-born-december-14-1906.html) | 2026-12-14 | Labels: Baseball History, Duke Markham, Negro Leagues, Newark Eagles
 
 ## O.T.G Travel (Lane blog)
 

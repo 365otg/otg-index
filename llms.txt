@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-17T12:03:29Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-17T13:05:48Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Maria W. Stewart: Died December 17, 1879](https://history.theotgnetwork.com/2026/12/maria-w-stewart-died-1879.html): O.T.G History, 2026-12-17. Labels: Abolition, Black History, Maria W. Stewart, Women's Rights
+- [Grover Washington Jr.: Died December 17, 1999](https://history.theotgnetwork.com/2026/12/grover-washington-jr-died-1999.html): O.T.G History, 2026-12-17. Labels: Grover Washington Jr., Philadelphia, Saxophone, Smooth Jazz
+- [Arab Spring: Mohamed Bouazizi and December 17, 2010](https://history.theotgnetwork.com/2026/12/arab-spring-begins-2010.html): O.T.G History, 2026-12-17. Labels: Arab Spring, Middle East History, Mohamed Bouazizi, Tunisia
 - [Dennis Quaid, Flight of the Phoenix: Released December 17, 2004](https://movies.theotgnetwork.com/2026/12/flight-of-the-phoenix-2004.html): O.T.G Movies, 2026-12-17. Labels: Dennis Quaid, Flight of the Phoenix, Survival Film, Tyrese Gibson
 - [Ms. Pac-Man: The 2600 Port That Got It Right](https://games.theotgnetwork.com/2026/12/ms-pac-man-atari-2600-port-1983.html): O.T.G Games, 2026-12-17. Labels: Atari 2600, General Computer Corporation, Maze Games, Midway, Ms. Pac-Man
 - [Bangkok: The City of Angels on the Chao Phraya](https://travel.theotgnetwork.com/2026/12/bangkok-city-of-angels-chao-phraya.html): O.T.G Travel, 2026-12-17. Labels: Bangkok, Chao Phraya River, Grand Palace, Thailand, Wat Phra Kaew
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Akai MPC Renaissance: The MPC That Moved Into the Computer](https://gear.theotgnetwork.com/2026/12/akai-mpc-renaissance-hybrid-controller.html): O.T.G Gear, 2026-12-17. Labels: Akai, Akai MPC Renaissance, Hip-Hop Production, MPC, Vintage Mode
 - [Corpus Hermeticum: The Book of Seventeen Treatises](https://space.theotgnetwork.com/2026/12/corpus-hermeticum-seventeen-treatises.html): O.T.G Space, 2026-12-17. Labels: Corpus Hermeticum, Hermes Trismegistus, Hermetica, Marsilio Ficino, Poimandres
 - [Katy Perry, Dark Horse: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/katy-perry-dark-horse-2013.html): O.T.G Music, 2026-12-17. Labels: Dark Horse, Juicy J, Katy Perry, Pop Music, Prism
-- [Robert Kirkman: The Year Battle Pope Started It All](https://comics.theotgnetwork.com/2026/12/robert-kirkman-battle-pope-2000.html): O.T.G Comics, 2026-12-17. Labels: Battle Pope, Image Comics, Invincible, Robert Kirkman, The Walking Dead
-- [Nike Dunk: From College Colors to the Skate Shop](https://shoes.theotgnetwork.com/2026/12/nike-dunk-college-colors-skate-shop.html): O.T.G Shoes, 2026-12-17. Labels: Basketball Shoes, Nike, Nike Dunk, Nike SB, Peter Moore
-- [Solange, Feelin' You: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/feelin-you-solange-released-2002.html): O.T.G Music, 2026-12-17. Labels: Feelin' You, N.O.R.E., Solange, Solo Star
 
 ## Optional
 
