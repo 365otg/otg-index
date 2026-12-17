@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T14:03:57Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T14:58:16Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -324,6 +324,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Sy Oliver: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/sy-oliver-born-1910.html) | 2026-12-17 | Labels: Big Band, Birthday, Jazz Arranger, Sy Oliver
+- [Spade Cooley: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/spade-cooley-born-1910.html) | 2026-12-17 | Labels: Birthday, Oklahoma, Spade Cooley, Western Swing
 - [Art Neville: Born December 17, 1937](https://music.theotgnetwork.com/2026/12/art-neville-born-1937.html) | 2026-12-17 | Labels: Art Neville, Birthday, New Orleans Funk, The Meters
 - [The Beatles Bootleg Recordings 1963: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/beatles-bootleg-recordings-1963-released.html) | 2026-12-17 | Labels: Album Anniversary, Apple Records, Bootleg Recordings, The Beatles
 - [Lil' Romeo, Game Time: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/lil-romeo-game-time-2002.html) | 2026-12-17 | Labels: Album Anniversary, Game Time, Lil' Romeo, No Limit Records
@@ -372,8 +374,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Chief Keef, Nobody: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/chief-keef-nobody-released-december-16-2014.html) | 2026-12-16 | Labels: Album Anniversary, Chief Keef, Drill Music, Glo Gang, Nobody
 - [JID, Never: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/jid-never-released-december-16-2016.html) | 2026-12-16 | Labels: Dreamville, JID, Never, Single Anniversary, The Never Story
 - [Kid Cudi, Passion, Pain & Demon Slayin': Released December 16, 2016](https://music.theotgnetwork.com/2026/12/kid-cudi-passion-pain-and-demon-slayin-released-december-16-2016.html) | 2026-12-16 | Labels: Album Anniversary, HIP HOP, Kid Cudi, Passion Pain & Demon Slayin', Republic Records
-- [Gucci Mane, The Return of East Atlanta Santa: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/gucci-mane-the-return-of-east-atlanta-santa-released-december-16-2016.html) | 2026-12-16 | Labels: Album Anniversary, Atlantic Records, Gucci Mane, The Return of East Atlanta Santa, Trap Music
-- [Raekwon, The Lex Diamond Story: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/raekwon-the-lex-diamond-story-released-december-16-2003.html) | 2026-12-16 | Labels: Album Anniversary, HIP HOP, Raekwon, The Lex Diamond Story, Wu-Tang Clan
 
 ## O.T.G Shoes (Lane blog)
 
