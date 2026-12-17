@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T01:59:45Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T03:02:28Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -165,7 +165,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 42.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 41.
 
 - [Morrow Massey: Died December 16, 1966](https://sports.theotgnetwork.com/2026/12/morrow-massey-died-december-1966.html) | 2026-12-16 | Labels: Baseball, Kentucky, Louisville Black Caps, Morrow Massey, Negro Leagues
 - [Woodrow Wilson: Born December 16, 1916](https://sports.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1916.html) | 2026-12-16 | Labels: Baseball, Birthday, Memphis Red Sox, Negro Leagues, Woodrow Wilson
@@ -208,11 +208,10 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Avelino Cañizares: Died December 13, 1993](https://sports.theotgnetwork.com/2026/12/avelino-canizares-died-december-13-1993.html) | 2026-12-14 | Labels: Avelino Cañizares, Cleveland Buckeyes, Cuba, Negro Leagues
 - [Archie Ware: Died December 13, 1990](https://sports.theotgnetwork.com/2026/12/archie-ware-died-december-13-1990.html) | 2026-12-14 | Labels: Archie Ware, Baseball, Cleveland Buckeyes, Negro Leagues
 - [Jules Thomas: Born December 13, 1886](https://sports.theotgnetwork.com/2026/12/jules-thomas-born-december-13-1886.html) | 2026-12-14 | Labels: Birthday, Brooklyn Royal Giants, Jules Thomas, Negro Leagues
-- [Larry Doby: Born December 13, 1923](https://sports.theotgnetwork.com/2026/12/larry-doby-born-december-13-1923.html) | 2026-12-13 | Labels: Baseball, Camden, Cleveland, Larry Doby, Negro Leagues
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 8.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 7.
 
 - [NMAAHC: Established December 16, 2003](https://travel.theotgnetwork.com/2026/12/nmaahc-established-december-16-2003.html) | 2026-12-16 | Labels: Museums, National Mall, NMAAHC, Smithsonian, Washington DC
 - [Cosmopolitan of Las Vegas: Opened December 15, 2010](https://travel.theotgnetwork.com/2026/12/cosmopolitan-las-vegas-opened-december-15-2010.html) | 2026-12-15 | Labels: Cosmopolitan of Las Vegas, Las Vegas Hotels, Las Vegas Strip, Resort Opening
@@ -221,7 +220,6 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [Alabama: Admitted to the Union December 14, 1819](https://travel.theotgnetwork.com/2026/12/alabama-admitted-december-14-1819.html) | 2026-12-14 | Labels: Alabama, American South, Montgomery, Statehood
 - [Fiesta Rancho: Opened December 14, 1994](https://travel.theotgnetwork.com/2026/12/fiesta-rancho-opened-december-14-1994.html) | 2026-12-14 | Labels: Fiesta Rancho, Las Vegas Casinos, Maloof Family, Nevada, North Las Vegas
 - [Rahmi M. Koç Museum: Opened December 13, 1994](https://travel.theotgnetwork.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html) | 2026-12-13 | Labels: Istanbul, Museum, Rahmi M. Koç Museum, Turkey
-- [Fontainebleau Las Vegas: Opened December 13, 2023](https://travel.theotgnetwork.com/2026/12/fontainebleau-las-vegas-opened-december-13-2023.html) | 2026-12-13 | Labels: Fontainebleau Las Vegas, Hotels, Las Vegas, Las Vegas Strip
 
 ## O.T.G Cars (Lane blog)
 
@@ -233,8 +231,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 46.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 48.
 
+- [Blind Horizon: Released December 16, 2003](https://movies.theotgnetwork.com/2026/12/blind-horizon-released-december-2003.html) | 2026-12-17 | Labels: Blind Horizon, Conspiracy Thriller, Michael Haussman, Val Kilmer
+- [The Legend of Frenchie King: Released December 16, 1971](https://movies.theotgnetwork.com/2026/12/the-legend-of-frenchie-king-released-december-16-1971.html) | 2026-12-17 | Labels: Brigitte Bardot, Christian-Jaque, Claudia Cardinale, The Legend of Frenchie King, Western
 - [PlayTime: Released December 16, 1967](https://movies.theotgnetwork.com/2026/12/playtime-released-december-1967.html) | 2026-12-17 | Labels: Comedy Film, French Cinema, Jacques Tati, Monsieur Hulot, PlayTime
 - [Andrei Rublev: Premiered December 16, 1966](https://movies.theotgnetwork.com/2026/12/andrei-rublev-premiered-december-1966.html) | 2026-12-17 | Labels: Andrei Rublev, Andrei Tarkovsky, Film Premiere, Mosfilm, Soviet Cinema
 - [Lawrence of Arabia: Released December 16, 1962](https://movies.theotgnetwork.com/2026/12/lawrence-of-arabia-released-december-1962.html) | 2026-12-17 | Labels: Columbia Pictures, David Lean, Epic Film, Lawrence of Arabia, Peter O'Toole
@@ -330,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Anthony Hamilton, The Point of It All: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/anthony-hamilton-the-point-of-it-all-released-december-16-2008.html) | 2026-12-17 | Labels: Album Anniversary, Anthony Hamilton, r&b, So So Def, The Point of It All
 - [Heavy D, Vibes: Reggae Album Released December 16, 2008](https://music.theotgnetwork.com/2026/12/heavy-d-vibes-december-2008.html) | 2026-12-17 | Labels: Heavy D, Reggae, Stride Entertainment, Vibes
 - [Bernie Grundman: Born December 16, 1943](https://music.theotgnetwork.com/2026/12/bernie-grundman-born-december-1943.html) | 2026-12-16 | Labels: A&M Records, Bernie Grundman, Birthday, Mastering Engineer, Music Production
 - [$NOT: Born December 16, 1997](https://music.theotgnetwork.com/2026/12/not-born-december-16-1997.html) | 2026-12-16 | Labels: $NOT, 300 Entertainment, Birthday, HIP HOP
@@ -379,7 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Obie Trice, Special Reserve: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/special-reserve-released-december-15-2009.html) | 2026-12-15 | Labels: Detroit, HIP HOP, MoSS, Obie Trice, Special Reserve
 - [Billy Preston, Early Hits of 1965: Released December 15, 1965](https://music.theotgnetwork.com/2026/12/early-hits-of-1965-released-december-15-1965.html) | 2026-12-15 | Labels: Billy Preston, Early Hits of 1965, Soul, Vee-Jay Records
 - [YG, Blame It On the Streets: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/blame-it-on-the-streets-released-december-15-2014.html) | 2026-12-15 | Labels: Blame It On the Streets, Compton, Def Jam, HIP HOP, YG
-- [Desiigner, Panda: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/panda-released-december-15-2015.html) | 2026-12-15 | Labels: Desiigner, GOOD Music, HIP HOP, Panda, Single Anniversary
 
 ## O.T.G Shoes (Lane blog)
 

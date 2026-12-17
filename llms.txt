@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-17T01:59:45Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-17T03:02:28Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Blind Horizon: Released December 16, 2003](https://movies.theotgnetwork.com/2026/12/blind-horizon-released-december-2003.html): O.T.G Movies, 2026-12-17. Labels: Blind Horizon, Conspiracy Thriller, Michael Haussman, Val Kilmer
+- [The Legend of Frenchie King: Released December 16, 1971](https://movies.theotgnetwork.com/2026/12/the-legend-of-frenchie-king-released-december-16-1971.html): O.T.G Movies, 2026-12-17. Labels: Brigitte Bardot, Christian-Jaque, Claudia Cardinale, The Legend of Frenchie King, Western
+- [Anthony Hamilton, The Point of It All: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/anthony-hamilton-the-point-of-it-all-released-december-16-2008.html): O.T.G Music, 2026-12-17. Labels: Album Anniversary, Anthony Hamilton, r&b, So So Def, The Point of It All
 - [Heavy D, Vibes: Reggae Album Released December 16, 2008](https://music.theotgnetwork.com/2026/12/heavy-d-vibes-december-2008.html): O.T.G Music, 2026-12-17. Labels: Heavy D, Reggae, Stride Entertainment, Vibes
 - [Krysten Ritter: Born December 16, 1981](https://culture.theotgnetwork.com/2026/12/krysten-ritter-born-december-1981.html): O.T.G Culture, 2026-12-17. Labels: Actresses, Birthday, Breaking Bad, Jessica Jones, Krysten Ritter
 - [Colonel Sanders: Died December 16, 1980](https://culture.theotgnetwork.com/2026/12/colonel-sanders-died-december-1980.html): O.T.G Culture, 2026-12-17. Labels: Business History, Colonel Sanders, Food History, Kentucky, KFC
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Enzo Stuarti: Died December 16, 2005](https://music.theotgnetwork.com/2026/12/enzo-stuarti-died-december-16-2005.html): O.T.G Music, 2026-12-16. Labels: Broadway, Enzo Stuarti, Italian American, Obituary, Tenor
 - [Wendy Rene: Died December 16, 2014](https://music.theotgnetwork.com/2026/12/wendy-rene-died-december-16-2014.html): O.T.G Music, 2026-12-16. Labels: After Laughter (Comes Tears), Memphis, Soul Music, Stax Records, Wendy Rene
 - [Scott Storch: Born December 16, 1973](https://music.theotgnetwork.com/2026/12/scott-storch-born-december-16-1973.html): O.T.G Music, 2026-12-16. Labels: Birthday, HIP HOP, Producer, Scott Storch, The Roots
-- [The All-American Rejects, When the World Comes Down: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/all-american-rejects-when-the-world-comes-down-released-december-16-2008.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Interscope Records, Rock, The All-American Rejects, When the World Comes Down
-- [Plies, Da REAList: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/plies-da-realist-released-december-16-2008.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Da REAList, HIP HOP, Plies, Slip-n-Slide Records
-- [Drake Bell in Concert: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/drake-bell-in-concert-released-december-16-2008.html): O.T.G Music, 2026-12-16. Labels: Album Anniversary, Drake Bell, Drake Bell in Concert, Live Album, Universal Motown
 
 ## Optional
 
