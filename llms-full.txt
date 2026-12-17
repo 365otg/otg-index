@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T14:58:16Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T15:01:13Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -164,8 +164,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 23.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
+- [Cliff Blackmon, Negro Leagues Pitcher: Died December 17, 1995](https://sports.theotgnetwork.com/2026/12/cliff-blackmon-died-december-1995.html) | 2026-12-17 | Labels: Baseball History, Birmingham Black Barons, Cliff Blackmon, Negro Leagues
 - [Manny Pacquiao: Born December 17, 1978](https://sports.theotgnetwork.com/2026/12/manny-pacquiao-born-december-17-1978.html) | 2026-12-17 | Labels: Birthday, Boxing, Manny Pacquiao, Philippines
 - [Morrow Massey: Died December 16, 1966](https://sports.theotgnetwork.com/2026/12/morrow-massey-died-december-1966.html) | 2026-12-16 | Labels: Baseball, Kentucky, Louisville Black Caps, Morrow Massey, Negro Leagues
 - [Woodrow Wilson: Born December 16, 1916](https://sports.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1916.html) | 2026-12-16 | Labels: Baseball, Birthday, Memphis Red Sox, Negro Leagues, Woodrow Wilson
@@ -207,7 +208,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 8.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 7.
 
 - [Aston Martin DBS: William Towns's Clean Break](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-towns-clean-break.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DBS, British Grand Tourers, Tadek Marek, William Towns
 - [Aston Martin DB6: The Kamm-Tail Four-Seater](https://cars.theotgnetwork.com/2026/12/aston-martin-db6-kamm-tail-four-seater.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB6, British Grand Tourers, Carrozzeria Touring, Tadek Marek
@@ -216,7 +217,6 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Aston Martin DB2: The First of the David Brown Era](https://cars.theotgnetwork.com/2026/12/aston-martin-db2-david-brown-first.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB2, British Grand Tourers, David Brown, Le Mans
 - [F-35 Lightning II: First Flight December 15, 2006](https://cars.theotgnetwork.com/2026/12/f-35-lightning-ii-first-flight-december-15-2006.html) | 2026-12-15 | Labels: F-35 Lightning II, First Flight, Fort Worth, Lockheed Martin
 - [Boeing 787 Dreamliner: First Flight December 15, 2009](https://cars.theotgnetwork.com/2026/12/boeing-787-dreamliner-first-flight-december-15-2009.html) | 2026-12-15 | Labels: Boeing, Boeing 787 Dreamliner, Everett, First Flight
-- [Mil Mi-26: First Flight December 14, 1977](https://cars.theotgnetwork.com/2026/12/mil-mi-26-first-flight-december-14-1977.html) | 2026-12-14 | Labels: First Flight, Helicopters, Mil Mi-26, Soviet Aviation
 
 ## O.T.G Movies (Lane blog)
 

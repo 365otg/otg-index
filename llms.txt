@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-17T14:58:16Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-17T15:01:13Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Cliff Blackmon, Negro Leagues Pitcher: Died December 17, 1995](https://sports.theotgnetwork.com/2026/12/cliff-blackmon-died-december-1995.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Birmingham Black Barons, Cliff Blackmon, Negro Leagues
 - [Sy Oliver: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/sy-oliver-born-1910.html): O.T.G Music, 2026-12-17. Labels: Big Band, Birthday, Jazz Arranger, Sy Oliver
 - [Spade Cooley: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/spade-cooley-born-1910.html): O.T.G Music, 2026-12-17. Labels: Birthday, Oklahoma, Spade Cooley, Western Swing
 - [Art Neville: Born December 17, 1937](https://music.theotgnetwork.com/2026/12/art-neville-born-1937.html): O.T.G Music, 2026-12-17. Labels: Art Neville, Birthday, New Orleans Funk, The Meters
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Bob Kane: The 1936 Start That Led to Batman](https://comics.theotgnetwork.com/2026/12/bob-kane-1936-start-batman.html): O.T.G Comics, 2026-12-17. Labels: Batman, Bill Finger, Bob Kane, DC Comics, Detective Comics
 - [Converse Weapon: One Shoe for Bird and Magic](https://shoes.theotgnetwork.com/2026/12/converse-weapon-bird-and-magic.html): O.T.G Shoes, 2026-12-17. Labels: Basketball Shoes, Converse, Converse Weapon, Larry Bird, Magic Johnson
 - [Frank Ocean, Lost: Released as a Single December 17, 2012](https://music.theotgnetwork.com/2026/12/frank-ocean-lost-2012.html): O.T.G Music, 2026-12-17. Labels: Channel Orange, Frank Ocean, Lost, r&b
-- [Aston Martin DB6: The Kamm-Tail Four-Seater](https://cars.theotgnetwork.com/2026/12/aston-martin-db6-kamm-tail-four-seater.html): O.T.G Cars, 2026-12-17. Labels: Aston Martin, Aston Martin DB6, British Grand Tourers, Carrozzeria Touring, Tadek Marek
 
 ## Optional
 
