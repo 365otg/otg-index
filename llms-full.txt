@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T08:06:07Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T09:04:11Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -139,6 +139,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
+- [W Las Vegas Tower: Opened December 17, 2003](https://history.theotgnetwork.com/2026/12/w-las-vegas-opened-2003.html) | 2026-12-17 | Labels: Las Vegas History, Las Vegas Strip, Mandalay Bay, W Las Vegas
 - [Russell Maroon Shoatz: Died December 17, 2021](https://history.theotgnetwork.com/2026/12/russell-shoatz-died-december-17-2021.html) | 2026-12-17 | Labels: Black History, Black Liberation Army, Philadelphia, Russell Maroon Shoatz
 - [Rayful Edmond: Died December 17, 2024](https://history.theotgnetwork.com/2026/12/rayful-edmond-died-december-17-2024.html) | 2026-12-17 | Labels: Black History, Crack Era, Rayful Edmond, Washington D.C.
 - [Richard Hunt: Died December 16, 2023](https://history.theotgnetwork.com/2026/12/richard-hunt-died-december-16-2023.html) | 2026-12-16 | Labels: Black History, Chicago, Public Art, Richard Hunt, Sculptor
@@ -162,11 +163,10 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Lillian Randolph: Born December 14, 1898](https://history.theotgnetwork.com/2026/12/lillian-randolph-born-december-14-1898.html) | 2026-12-14 | Labels: Birthday, It's a Wonderful Life, Knoxville, Lillian Randolph, Radio History
 - [Melvin Williams: Born December 14, 1941](https://history.theotgnetwork.com/2026/12/melvin-williams-born-december-14-1941.html) | 2026-12-14 | Labels: Baltimore, Black History, Maryland, Melvin Williams, The Wire
 - [Heart of Atlanta Motel, Inc. v. United States: Decided December 14, 1964](https://history.theotgnetwork.com/2026/12/heart-of-atlanta-motel-december-14-1964.html) | 2026-12-14 | Labels: Atlanta, Civil Rights, Civil Rights Act of 1964, Heart of Atlanta Motel, Supreme Court
-- [Ann Lowe: Born December 14, 1898](https://history.theotgnetwork.com/2026/12/ann-lowe-born-december-14-1898.html) | 2026-12-14 | Labels: Ann Lowe, Black History, Fashion Designer, Jacqueline Kennedy, Wedding Dress
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 36.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 35.
 
 - [Manny Pacquiao: Born December 17, 1978](https://sports.theotgnetwork.com/2026/12/manny-pacquiao-born-december-17-1978.html) | 2026-12-17 | Labels: Birthday, Boxing, Manny Pacquiao, Philippines
 - [Morrow Massey: Died December 16, 1966](https://sports.theotgnetwork.com/2026/12/morrow-massey-died-december-1966.html) | 2026-12-16 | Labels: Baseball, Kentucky, Louisville Black Caps, Morrow Massey, Negro Leagues
@@ -203,30 +203,31 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Tice James: Born December 14, 1914](https://sports.theotgnetwork.com/2026/12/tice-james-born-december-14-1914.html) | 2026-12-14 | Labels: Birthday, Chicago American Giants, Key West, Negro Leagues, Tice James
 - [Willie Nixon: Died December 14, 1979](https://sports.theotgnetwork.com/2026/12/willie-nixon-died-december-14-1979.html) | 2026-12-14 | Labels: Birmingham Black Barons, Jacksonville Red Caps, Negro Leagues, Newark Eagles, Willie Nixon
 - [Evander Holyfield: Fought Chris Byrd on December 14, 2002](https://sports.theotgnetwork.com/2026/12/evander-holyfield-chris-byrd-december-14-2002.html) | 2026-12-14 | Labels: Atlantic City, Boxing, Evander Holyfield, Heavyweight, IBF
-- [Archie Moore: Born December 13, 1913](https://sports.theotgnetwork.com/2026/12/archie-moore-born-december-13-1913.html) | 2026-12-14 | Labels: Archie Moore, Birthday, Boxing, Light Heavyweight, Mississippi
 
 ## O.T.G Travel (Lane blog)
 
 Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 6.
 
+- [Princess Anne County: The County That Became Virginia Beach](https://travel.theotgnetwork.com/2026/12/princess-anne-county-virginia-beach.html) | 2026-12-17 | Labels: Hampton Roads, Lynnhaven, Princess Anne County, Virginia Beach, Virginia History
 - [NMAAHC: Established December 16, 2003](https://travel.theotgnetwork.com/2026/12/nmaahc-established-december-16-2003.html) | 2026-12-16 | Labels: Museums, National Mall, NMAAHC, Smithsonian, Washington DC
 - [Cosmopolitan of Las Vegas: Opened December 15, 2010](https://travel.theotgnetwork.com/2026/12/cosmopolitan-las-vegas-opened-december-15-2010.html) | 2026-12-15 | Labels: Cosmopolitan of Las Vegas, Las Vegas Hotels, Las Vegas Strip, Resort Opening
 - [Sands Hotel and Casino: Opened December 15, 1952](https://travel.theotgnetwork.com/2026/12/sands-hotel-casino-opened-december-15-1952.html) | 2026-12-15 | Labels: Las Vegas History, Las Vegas Strip, Rat Pack, Sands Hotel and Casino
 - [Santa Clarita, California: Incorporated December 15, 1987](https://travel.theotgnetwork.com/2026/12/santa-clarita-incorporated-december-15-1987.html) | 2026-12-15 | Labels: California Cities, City Incorporation, Los Angeles County, Santa Clarita
 - [Alabama: Admitted to the Union December 14, 1819](https://travel.theotgnetwork.com/2026/12/alabama-admitted-december-14-1819.html) | 2026-12-14 | Labels: Alabama, American South, Montgomery, Statehood
-- [Fiesta Rancho: Opened December 14, 1994](https://travel.theotgnetwork.com/2026/12/fiesta-rancho-opened-december-14-1994.html) | 2026-12-14 | Labels: Fiesta Rancho, Las Vegas Casinos, Maloof Family, Nevada, North Las Vegas
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 3.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 5.
 
+- [Aston Martin DB4: The Clean-Sheet Car of 1958](https://cars.theotgnetwork.com/2026/12/aston-martin-db4-clean-sheet-1958.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB4, British Grand Tourers, Carrozzeria Touring, Tadek Marek
+- [Aston Martin DB2: The First of the David Brown Era](https://cars.theotgnetwork.com/2026/12/aston-martin-db2-david-brown-first.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB2, British Grand Tourers, David Brown, Le Mans
 - [F-35 Lightning II: First Flight December 15, 2006](https://cars.theotgnetwork.com/2026/12/f-35-lightning-ii-first-flight-december-15-2006.html) | 2026-12-15 | Labels: F-35 Lightning II, First Flight, Fort Worth, Lockheed Martin
 - [Boeing 787 Dreamliner: First Flight December 15, 2009](https://cars.theotgnetwork.com/2026/12/boeing-787-dreamliner-first-flight-december-15-2009.html) | 2026-12-15 | Labels: Boeing, Boeing 787 Dreamliner, Everett, First Flight
 - [Mil Mi-26: First Flight December 14, 1977](https://cars.theotgnetwork.com/2026/12/mil-mi-26-first-flight-december-14-1977.html) | 2026-12-14 | Labels: First Flight, Helicopters, Mil Mi-26, Soviet Aviation
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 47.
 
 - [Pete 'n' Tillie: Released December 17, 1972](https://movies.theotgnetwork.com/2026/12/pete-n-tillie-released-1972.html) | 2026-12-17 | Labels: Carol Burnett, Martin Ritt, Pete 'n' Tillie, Walter Matthau
 - [A Christmas Story Live!: Premiered December 17, 2017](https://movies.theotgnetwork.com/2026/12/a-christmas-story-live-2017.html) | 2026-12-17 | Labels: A Christmas Story Live!, Holiday Special, Matthew Broderick, Maya Rudolph
@@ -275,9 +276,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Cherokee Kid: Premiered December 14, 1996](https://movies.theotgnetwork.com/2026/12/the-cherokee-kid-premiered-december-14-1996.html) | 2026-12-14 | Labels: HBO Film, Paris Barclay, Sinbad, The Cherokee Kid, Western
 - [In the Hive: Released December 14, 2012](https://movies.theotgnetwork.com/2026/12/in-the-hive-released-december-14-2012.html) | 2026-12-14 | Labels: Drama Film, In the Hive, Loretta Devine, Michael Clarke Duncan, Robert Townsend
 - [Journey Back to Oz: Released December 14, 1972](https://movies.theotgnetwork.com/2026/12/journey-back-to-oz-released-december-14-1972.html) | 2026-12-14 | Labels: Animation, Filmation, Journey Back to Oz, Liza Minnelli, Wizard of Oz
-- [Santa Fe Trail: Premiered December 13, 1940](https://movies.theotgnetwork.com/2026/12/santa-fe-trail-premiered-december-13-1940.html) | 2026-12-14 | Labels: Errol Flynn, Michael Curtiz, Olivia de Havilland, Santa Fe Trail, Westerns
-- [A Diva's Christmas Carol: Premiered December 13, 2000](https://movies.theotgnetwork.com/2026/12/a-divas-christmas-carol-premiered-december-13-2000.html) | 2026-12-14 | Labels: A Diva's Christmas Carol, Christmas Movies, Vanessa Williams, VH1
-- [Earthsea: Premiered December 13, 2004](https://movies.theotgnetwork.com/2026/12/earthsea-premiered-december-13-2004.html) | 2026-12-14 | Labels: Earthsea, Fantasy, Miniseries, Shawn Ashmore, Ursula K. Le Guin
 
 ## The Journeyman Guild (Lane blog)
 
@@ -286,13 +284,16 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
+- [Will Eisner: The Year He Stepped Into Comics](https://comics.theotgnetwork.com/2026/12/will-eisner-entered-comics-1935.html) | 2026-12-17 | Labels: Eisner & Iger, Golden Age Comics, Graphic Novels, The Spirit, Will Eisner
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 20.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 21.
 
+- [Major League Soccer: Founded December 17, 1993](https://culture.theotgnetwork.com/2026/12/major-league-soccer-founded-1993.html) | 2026-12-17 | Labels: Major League Soccer, MLS, Soccer, World Cup
+- [Vogue Magazine: First Issue December 17, 1892](https://culture.theotgnetwork.com/2026/12/vogue-magazine-first-issue-1892.html) | 2026-12-17 | Labels: Fashion History, Magazine History, New York City, Vogue
 - [Timmie Rogers: Died December 17, 2006](https://culture.theotgnetwork.com/2026/12/timmie-rogers-died-december-17-2006.html) | 2026-12-17 | Labels: Comedy, Detroit, National Comedy Hall of Fame, Timmie Rogers
 - [Lil Rel Howery: Born December 17, 1979](https://culture.theotgnetwork.com/2026/12/lil-rel-howery-born-december-1979.html) | 2026-12-17 | Labels: Birthday, Chicago, Comedy, Get Out, Lil Rel Howery
 - [Krysten Ritter: Born December 16, 1981](https://culture.theotgnetwork.com/2026/12/krysten-ritter-born-december-1981.html) | 2026-12-17 | Labels: Actresses, Birthday, Breaking Bad, Jessica Jones, Krysten Ritter
@@ -312,7 +313,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Patty Duke: Born December 14, 1946](https://culture.theotgnetwork.com/2026/12/patty-duke-born-december-14-1946.html) | 2026-12-14 | Labels: Actress, Birthday, Patty Duke, The Miracle Worker
 - [KTUU-TV: Signed On December 14, 1953](https://culture.theotgnetwork.com/2026/12/ktuu-tv-signed-on-december-14-1953.html) | 2026-12-14 | Labels: Alaska, Anchorage, KTUU-TV, NBC, Television History
 - [The Pitchfork Review: First Issue Released December 14, 2013](https://culture.theotgnetwork.com/2026/12/the-pitchfork-review-first-issue-december-14-2013.html) | 2026-12-14 | Labels: Music Journalism, Music Magazine, Pitchfork, Print Magazine, The Pitchfork Review
-- [Dick Van Dyke: Born December 13, 1925](https://culture.theotgnetwork.com/2026/12/dick-van-dyke-born-december-13-1925.html) | 2026-12-14 | Labels: Birthday, Dick Van Dyke, Mary Poppins, Missouri, Television
 
 ## O.T.G Games (Lane blog)
 
@@ -330,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Kanye West, Christmas in Harlem: Released December 17, 2010](https://music.theotgnetwork.com/2026/12/christmas-in-harlem-released-2010.html) | 2026-12-17 | Labels: Christmas in Harlem, HIP HOP, Kanye West, Teyana Taylor
 - [Milestone: Chrisette Michele's Fifth Album](https://music.theotgnetwork.com/2026/12/milestone-chrisette-michele-fifth-album.html) | 2026-12-17 | Labels: Caroline Records, Chrisette Michele, Milestone, r&b, Rich Hipster
 - [Let Freedom Reign: Chrisette Michele's Third Album](https://music.theotgnetwork.com/2026/12/let-freedom-reign-chrisette-michele-album.html) | 2026-12-17 | Labels: Chrisette Michele, Chuck Harmony, Def Jam, Let Freedom Reign, r&b
 - [Roc-A-Fella Records: The Label Jay-Z, Dame and Biggs Built](https://music.theotgnetwork.com/2026/12/roc-a-fella-records-label-jay-z-dame-biggs.html) | 2026-12-17 | Labels: Damon Dash, Def Jam, Jay-Z, Kareem Biggs Burke, Roc-A-Fella Records
@@ -379,17 +380,16 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Miles Davis, Quiet Nights: Released December 16, 1963](https://music.theotgnetwork.com/2026/12/miles-davis-quiet-nights-december-16-1963.html) | 2026-12-16 | Labels: Columbia Records, Gil Evans, Jazz, Miles Davis, Quiet Nights
 - [Ja Rule, Mesmerize: Released December 16, 2002](https://music.theotgnetwork.com/2026/12/ja-rule-mesmerize-released-december-16-2002.html) | 2026-12-16 | Labels: Ashanti, Ja Rule, Mesmerize, Murder Inc., The Last Temptation
 - [Jamie Foxx, Intuition: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/jamie-foxx-intuition-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Intuition, J Records, Jamie Foxx, r&b
-- [Lalah Hathaway: Born December 16, 1968](https://music.theotgnetwork.com/2026/12/lalah-hathaway-born-december-16-1968.html) | 2026-12-16 | Labels: Berklee College of Music, Birthday, Donny Hathaway, Lalah Hathaway, r&b
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
+- [Nike Air Force 1: The Shoe Baltimore Brought Back](https://shoes.theotgnetwork.com/2026/12/nike-air-force-1-baltimore-return.html) | 2026-12-17 | Labels: Baltimore, Basketball Shoes, Bruce Kilgore, Nike, Nike Air Force 1
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 3.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
+- [Hermeticism: The Writings of Hermes Trismegistus](https://space.theotgnetwork.com/2026/12/hermeticism-hermes-trismegistus-writings.html) | 2026-12-17 | Labels: Alchemy, Corpus Hermeticum, Emerald Tablet, Hermes Trismegistus, Hermeticism
 - [Venera 7: Landed on Venus December 15, 1970](https://space.theotgnetwork.com/2026/12/venera-7-landed-on-venus-december-15-1970.html) | 2026-12-15 | Labels: Soviet Space Program, Space Exploration, Venera 7, Venus
-- [Solar Eclipse of December 14, 2020](https://space.theotgnetwork.com/2026/12/solar-eclipse-december-14-2020.html) | 2026-12-14 | Labels: Argentina, Astronomy, Chile, Solar Eclipse, Total Solar Eclipse
-- [Mariner 2: Venus Flyby on December 14, 1962](https://space.theotgnetwork.com/2026/12/mariner-2-venus-flyby-december-14-1962.html) | 2026-12-14 | Labels: 1962, Mariner 2, NASA, Space Exploration, Venus
