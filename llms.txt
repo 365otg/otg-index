@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-17T17:58:47Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-17T19:04:18Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Milla Jovovich: Born December 17, 1975](https://culture.theotgnetwork.com/2026/12/blog-post.html): O.T.G Culture, 2026-12-17. Labels: Birthday, Milla Jovovich, Resident Evil, The Fifth Element
+- [Wright Flyer: First Flight on December 17, 1903](https://cars.theotgnetwork.com/2026/12/wright-flyer-first-flight.html): O.T.G Cars, 2026-12-17. Labels: Aviation History, Kitty Hawk, Wright Brothers, Wright Flyer
+- [The Wolf of Wall Street: Premiered December 17, 2013](https://movies.theotgnetwork.com/2026/12/wolf-of-wall-street-premiere.html): O.T.G Movies, 2026-12-17. Labels: Jordan Belfort, Leonardo DiCaprio, Martin Scorsese, The Wolf of Wall Street
+- [The Simpsons Premiere and Bartmania: December 17, 1989](https://culture.theotgnetwork.com/2026/12/the-simpsons-premiere-and-bartmania.html): O.T.G Culture, 2026-12-17. Labels: Animation History, Bartmania, Fox, The Simpsons
 - [Fanny and Alexander: Premiered December 17, 1982](https://movies.theotgnetwork.com/2026/12/fanny-and-alexander-premiered-1982.html): O.T.G Movies, 2026-12-17. Labels: Academy Awards, Fanny and Alexander, Ingmar Bergman, Swedish Film
 - [Superman: The Original Superhero](https://comics.theotgnetwork.com/2026/12/superman-clark-kent-man-of-steel.html): O.T.G Comics, 2026-12-17. Labels: Clark Kent, DC Comics, Jerry Siegel, Joe Shuster, Superman
 - [Douglas DC-3: First Flight on December 17, 1935](https://cars.theotgnetwork.com/2026/12/douglas-dc-3-first-flight.html): O.T.G Cars, 2026-12-17. Labels: Airliner History, American Airlines, Aviation History, Douglas DC-3
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Spade Cooley: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/spade-cooley-born-1910.html): O.T.G Music, 2026-12-17. Labels: Birthday, Oklahoma, Spade Cooley, Western Swing
 - [Art Neville: Born December 17, 1937](https://music.theotgnetwork.com/2026/12/art-neville-born-1937.html): O.T.G Music, 2026-12-17. Labels: Art Neville, Birthday, New Orleans Funk, The Meters
 - [The Beatles Bootleg Recordings 1963: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/beatles-bootleg-recordings-1963-released.html): O.T.G Music, 2026-12-17. Labels: Album Anniversary, Apple Records, Bootleg Recordings, The Beatles
-- [Lil' Romeo, Game Time: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/lil-romeo-game-time-2002.html): O.T.G Music, 2026-12-17. Labels: Album Anniversary, Game Time, Lil' Romeo, No Limit Records
-- [B.o.B, Underground Luxury: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/underground-luxury-bob-released-2013.html): O.T.G Music, 2026-12-17. Labels: Album Anniversary, B.o.B, HIP HOP, Underground Luxury
-- [Maria W. Stewart: Died December 17, 1879](https://history.theotgnetwork.com/2026/12/maria-w-stewart-died-1879.html): O.T.G History, 2026-12-17. Labels: Abolition, Black History, Maria W. Stewart, Women's Rights
-- [Grover Washington Jr.: Died December 17, 1999](https://history.theotgnetwork.com/2026/12/grover-washington-jr-died-1999.html): O.T.G History, 2026-12-17. Labels: Grover Washington Jr., Philadelphia, Saxophone, Smooth Jazz
 
 ## Optional
 

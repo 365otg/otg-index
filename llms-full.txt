@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T17:58:47Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T19:04:18Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,7 +11,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 44.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 40.
 
 - [Coca-Cola Coliseum Turns 105 — Toronto's Exhibition Place Arena, Opened December 16, 1921](https://www.otgdailynews.com/2026/12/coca-cola-coliseum-opened-december-16-1921.html) | 2026-12-16 | Labels: Arenas, Coca-Cola Coliseum, Sports, Toronto
 - [Boston Tea Party Turns 253 — The Night 342 Chests of Tea Went Into the Harbor, December 16, 1773](https://www.otgdailynews.com/2026/12/boston-tea-party-december-16-1773.html) | 2026-12-16 | Labels: American Revolution, Black History, Boston, Boston Tea Party
@@ -53,10 +53,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Cotton Club Turns 42 — Coppola's Harlem Jazz Epic, Released December 14, 1984](https://www.otgdailynews.com/2026/12/the-cotton-club-december-14-1984-francis-ford-coppola.html) | 2026-12-15 | Labels: Film, Gregory Hines, Richard Gere, The Cotton Club
 - [Oblivion Turns 32 — Cowboys and Aliens in Sam Irvin's Space Western, Released December 14, 1994](https://www.otgdailynews.com/2026/12/oblivion-december-14-1994-sam-irvin.html) | 2026-12-15 | Labels: Film, George Takei, Julie Newmar, Oblivion
 - [I Am Legend Turns 19 — Will Smith Alone in New York, Released December 14, 2007](https://www.otgdailynews.com/2026/12/i-am-legend-december-14-2007-will-smith.html) | 2026-12-15 | Labels: Film, Francis Lawrence, I Am Legend, Will Smith
-- [A Hero Ain't Nothin' but a Sandwich Opened December 14, 1977 — Cicely Tyson and Paul Winfield in Alice Childress' Story](https://www.otgdailynews.com/2026/12/a-hero-aint-nothin-but-a-sandwich-december-14-1977-cicely-tyson.html) | 2026-12-15 | Labels: A Hero Ain't Nothin' but a Sandwich, Cicely Tyson, Film, Paul Winfield
-- [Philadelphia Premiered December 14, 1993 — Tom Hanks and Denzel Washington Took on AIDS and the Law](https://www.otgdailynews.com/2026/12/philadelphia-premiered-december-14-1993-tom-hanks.html) | 2026-12-15 | Labels: Denzel Washington, Film, Philadelphia, Tom Hanks
-- [Star Premiered December 14, 2016 — Lee Daniels' Girl-Group Drama on Fox](https://www.otgdailynews.com/2026/12/star-premiered-december-14-2016-fox-lee-daniels.html) | 2026-12-15 | Labels: Lee Daniels, Queen Latifah, Star, Television
-- [Little Men Turns 92 — Louisa May Alcott's Plumfield School, Released December 14, 1934](https://www.otgdailynews.com/2026/12/little-men-december-14-1934-louisa-may-alcott.html) | 2026-12-15 | Labels: Film, Little Men, Louisa May Alcott, Ralph Morgan
 
 ## Paris Eighty (House blog)
 
@@ -202,8 +198,9 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 11.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 12.
 
+- [Wright Flyer: First Flight on December 17, 1903](https://cars.theotgnetwork.com/2026/12/wright-flyer-first-flight.html) | 2026-12-17 | Labels: Aviation History, Kitty Hawk, Wright Brothers, Wright Flyer
 - [Douglas DC-3: First Flight on December 17, 1935](https://cars.theotgnetwork.com/2026/12/douglas-dc-3-first-flight.html) | 2026-12-17 | Labels: Airliner History, American Airlines, Aviation History, Douglas DC-3
 - [Boeing B-47 Stratojet: First Flight December 17, 1947](https://cars.theotgnetwork.com/2026/12/boeing-b47-first-flight-1947.html) | 2026-12-17 | Labels: Aviation History, Boeing, Boeing B-47 Stratojet, Cold War
 - [Aston Martin Virage: The First New Aston in 20 Years](https://cars.theotgnetwork.com/2026/12/aston-martin-virage-first-new-aston.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin Virage, British Grand Tourers, John Heffernan, Tadek Marek
@@ -218,8 +215,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 38.
 
+- [The Wolf of Wall Street: Premiered December 17, 2013](https://movies.theotgnetwork.com/2026/12/wolf-of-wall-street-premiere.html) | 2026-12-17 | Labels: Jordan Belfort, Leonardo DiCaprio, Martin Scorsese, The Wolf of Wall Street
 - [Fanny and Alexander: Premiered December 17, 1982](https://movies.theotgnetwork.com/2026/12/fanny-and-alexander-premiered-1982.html) | 2026-12-17 | Labels: Academy Awards, Fanny and Alexander, Ingmar Bergman, Swedish Film
 - [Dennis Quaid, Flight of the Phoenix: Released December 17, 2004](https://movies.theotgnetwork.com/2026/12/flight-of-the-phoenix-2004.html) | 2026-12-17 | Labels: Dennis Quaid, Flight of the Phoenix, Survival Film, Tyrese Gibson
 - [Clint Eastwood, Any Which Way You Can: Released December 17, 1980](https://movies.theotgnetwork.com/2026/12/any-which-way-you-can-1980.html) | 2026-12-17 | Labels: Action Comedy, Any Which Way You Can, Buddy Van Horn, Clint Eastwood
@@ -276,8 +274,10 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 17.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 19.
 
+- [Milla Jovovich: Born December 17, 1975](https://culture.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-17 | Labels: Birthday, Milla Jovovich, Resident Evil, The Fifth Element
+- [The Simpsons Premiere and Bartmania: December 17, 1989](https://culture.theotgnetwork.com/2026/12/the-simpsons-premiere-and-bartmania.html) | 2026-12-17 | Labels: Animation History, Bartmania, Fox, The Simpsons
 - [Major League Soccer: Founded December 17, 1993](https://culture.theotgnetwork.com/2026/12/major-league-soccer-founded-1993.html) | 2026-12-17 | Labels: Major League Soccer, MLS, Soccer, World Cup
 - [Vogue Magazine: First Issue December 17, 1892](https://culture.theotgnetwork.com/2026/12/vogue-magazine-first-issue-1892.html) | 2026-12-17 | Labels: Fashion History, Magazine History, New York City, Vogue
 - [Timmie Rogers: Died December 17, 2006](https://culture.theotgnetwork.com/2026/12/timmie-rogers-died-december-17-2006.html) | 2026-12-17 | Labels: Comedy, Detroit, National Comedy Hall of Fame, Timmie Rogers
