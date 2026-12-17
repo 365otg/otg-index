@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T03:02:28Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T04:03:34Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -233,6 +233,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 48.
 
+- [Hush...Hush, Sweet Charlotte: Released December 16, 1964](https://movies.theotgnetwork.com/2026/12/hush-hush-sweet-charlotte-released-december-16-1964.html) | 2026-12-17 | Labels: 20th Century Fox, Bette Davis, Horror, Hush...Hush Sweet Charlotte, Robert Aldrich
 - [Blind Horizon: Released December 16, 2003](https://movies.theotgnetwork.com/2026/12/blind-horizon-released-december-2003.html) | 2026-12-17 | Labels: Blind Horizon, Conspiracy Thriller, Michael Haussman, Val Kilmer
 - [The Legend of Frenchie King: Released December 16, 1971](https://movies.theotgnetwork.com/2026/12/the-legend-of-frenchie-king-released-december-16-1971.html) | 2026-12-17 | Labels: Brigitte Bardot, Christian-Jaque, Claudia Cardinale, The Legend of Frenchie King, Western
 - [PlayTime: Released December 16, 1967](https://movies.theotgnetwork.com/2026/12/playtime-released-december-1967.html) | 2026-12-17 | Labels: Comedy Film, French Cinema, Jacques Tati, Monsieur Hulot, PlayTime
@@ -280,7 +281,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Bright: Premiered December 13, 2017](https://movies.theotgnetwork.com/2026/12/bright-premiered-december-13-2017.html) | 2026-12-13 | Labels: Bright, David Ayer, Fantasy, Netflix, Will Smith
 - [Collateral Beauty: Premiered December 13, 2016](https://movies.theotgnetwork.com/2026/12/collateral-beauty-premiered-december-13-2016.html) | 2026-12-13 | Labels: Collateral Beauty, David Frankel, Drama, Will Smith
 - [The War You Don't See: Released December 13, 2010](https://movies.theotgnetwork.com/2026/12/the-war-you-dont-see-released-december-13-2010.html) | 2026-12-13 | Labels: Documentary, John Pilger, The War You Don't See, War Film
-- [Whitney Houston: I Wanna Dance with Somebody: Premiered December 13, 2022](https://movies.theotgnetwork.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html) | 2026-12-13 | Labels: Biographical Film, Kasi Lemmons, Naomi Ackie, Whitney Houston, Whitney Houston: I Wanna Dance with Somebody
 
 ## The Journeyman Guild (Lane blog)
 
