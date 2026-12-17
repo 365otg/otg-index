@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-17T13:05:48Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-17T14:03:57Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Art Neville: Born December 17, 1937](https://music.theotgnetwork.com/2026/12/art-neville-born-1937.html): O.T.G Music, 2026-12-17. Labels: Art Neville, Birthday, New Orleans Funk, The Meters
+- [The Beatles Bootleg Recordings 1963: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/beatles-bootleg-recordings-1963-released.html): O.T.G Music, 2026-12-17. Labels: Album Anniversary, Apple Records, Bootleg Recordings, The Beatles
+- [Lil' Romeo, Game Time: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/lil-romeo-game-time-2002.html): O.T.G Music, 2026-12-17. Labels: Album Anniversary, Game Time, Lil' Romeo, No Limit Records
+- [B.o.B, Underground Luxury: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/underground-luxury-bob-released-2013.html): O.T.G Music, 2026-12-17. Labels: Album Anniversary, B.o.B, HIP HOP, Underground Luxury
 - [Maria W. Stewart: Died December 17, 1879](https://history.theotgnetwork.com/2026/12/maria-w-stewart-died-1879.html): O.T.G History, 2026-12-17. Labels: Abolition, Black History, Maria W. Stewart, Women's Rights
 - [Grover Washington Jr.: Died December 17, 1999](https://history.theotgnetwork.com/2026/12/grover-washington-jr-died-1999.html): O.T.G History, 2026-12-17. Labels: Grover Washington Jr., Philadelphia, Saxophone, Smooth Jazz
 - [Arab Spring: Mohamed Bouazizi and December 17, 2010](https://history.theotgnetwork.com/2026/12/arab-spring-begins-2010.html): O.T.G History, 2026-12-17. Labels: Arab Spring, Middle East History, Mohamed Bouazizi, Tunisia
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Aston Martin DB6: The Kamm-Tail Four-Seater](https://cars.theotgnetwork.com/2026/12/aston-martin-db6-kamm-tail-four-seater.html): O.T.G Cars, 2026-12-17. Labels: Aston Martin, Aston Martin DB6, British Grand Tourers, Carrozzeria Touring, Tadek Marek
 - [Donkey Kong: The Arcade Climb That Launched Mario](https://games.theotgnetwork.com/2026/12/donkey-kong-arcade-climb-1981.html): O.T.G Games, 2026-12-17. Labels: Arcade Games, Donkey Kong, Nintendo, Platform Games, Shigeru Miyamoto
 - [London: The Capital on the Thames](https://travel.theotgnetwork.com/2026/12/london-capital-on-the-thames.html): O.T.G Travel, 2026-12-17. Labels: City of London, England, Greater London, London, River Thames
-- [Aaliyah and The Weeknd, Poison: Released December 17, 2021](https://music.theotgnetwork.com/2026/12/aaliyah-poison-the-weeknd-2021.html): O.T.G Music, 2026-12-17. Labels: Aaliyah, Poison, r&b, The Weeknd, Unstoppable
-- [Akai MPC Renaissance: The MPC That Moved Into the Computer](https://gear.theotgnetwork.com/2026/12/akai-mpc-renaissance-hybrid-controller.html): O.T.G Gear, 2026-12-17. Labels: Akai, Akai MPC Renaissance, Hip-Hop Production, MPC, Vintage Mode
-- [Corpus Hermeticum: The Book of Seventeen Treatises](https://space.theotgnetwork.com/2026/12/corpus-hermeticum-seventeen-treatises.html): O.T.G Space, 2026-12-17. Labels: Corpus Hermeticum, Hermes Trismegistus, Hermetica, Marsilio Ficino, Poimandres
-- [Katy Perry, Dark Horse: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/katy-perry-dark-horse-2013.html): O.T.G Music, 2026-12-17. Labels: Dark Horse, Juicy J, Katy Perry, Pop Music, Prism
 
 ## Optional
 
