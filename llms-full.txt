@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T19:36:34Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T20:05:00Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -322,6 +322,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Grace Jones, Love Bites: Released December 17, 1996](https://music.theotgnetwork.com/2026/12/grace-jones-love-bites.html) | 2026-12-17 | Labels: Dance Music, Grace Jones, Love Bites, Sci-Fi Channel
 - [Reef the Lost Cauze, High Life 2013: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/reef-high-life-2013.html) | 2026-12-17 | Labels: Album Anniversary, High Life 2013, Philadelphia Hip Hop, Reef the Lost Cauze
 - [Sy Oliver: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/sy-oliver-born-1910.html) | 2026-12-17 | Labels: Big Band, Birthday, Jazz Arranger, Sy Oliver
 - [Spade Cooley: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/spade-cooley-born-1910.html) | 2026-12-17 | Labels: Birthday, Oklahoma, Spade Cooley, Western Swing
@@ -371,7 +372,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Beyoncé, XO: Released December 16, 2013](https://music.theotgnetwork.com/2026/12/beyonce-xo-released-december-16-2013.html) | 2026-12-16 | Labels: Beyoncé, Parkwood Entertainment, r&b, Single Anniversary, XO
 - [Lil Durk & Only the Family, Loyal Bros 2: Released December 16, 2022](https://music.theotgnetwork.com/2026/12/lil-durk-and-only-the-family-loyal-bros-2-released-december-16-2022.html) | 2026-12-16 | Labels: Album Anniversary, Chicago Hip Hop, Lil Durk, Loyal Bros 2, Only the Family
 - [Chief Keef, Nobody: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/chief-keef-nobody-released-december-16-2014.html) | 2026-12-16 | Labels: Album Anniversary, Chief Keef, Drill Music, Glo Gang, Nobody
-- [JID, Never: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/jid-never-released-december-16-2016.html) | 2026-12-16 | Labels: Dreamville, JID, Never, Single Anniversary, The Never Story
 
 ## O.T.G Shoes (Lane blog)
 
