@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-17T06:58:15Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-17T07:59:02Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [A Christmas Story Live!: Premiered December 17, 2017](https://movies.theotgnetwork.com/2026/12/a-christmas-story-live-2017.html): O.T.G Movies, 2026-12-17. Labels: A Christmas Story Live!, Holiday Special, Matthew Broderick, Maya Rudolph
+- [Nolan Bushnell: The Man Who Co-Founded Atari](https://games.theotgnetwork.com/2026/12/nolan-bushnell-atari-co-founder.html): O.T.G Games, 2026-12-17. Labels: Atari, Chuck E. Cheese, Nolan Bushnell, Pong, Ted Dabney
+- [Rainbow on the River: Premiered December 17, 1936](https://movies.theotgnetwork.com/2026/12/rainbow-on-the-river-.html): O.T.G Movies, 2026-12-17. Labels: Bobby Breen, Classic Hollywood, Louise Beavers, Rainbow on the River
+- [Milestone: Chrisette Michele's Fifth Album](https://music.theotgnetwork.com/2026/12/milestone-chrisette-michele-fifth-album.html): O.T.G Music, 2026-12-17. Labels: Caroline Records, Chrisette Michele, Milestone, r&b, Rich Hipster
+- [Let Freedom Reign: Chrisette Michele's Third Album](https://music.theotgnetwork.com/2026/12/let-freedom-reign-chrisette-michele-album.html): O.T.G Music, 2026-12-17. Labels: Chrisette Michele, Chuck Harmony, Def Jam, Let Freedom Reign, r&b
+- [Tiptoes: Premiered December 17, 2002](https://movies.theotgnetwork.com/2026/12/tiptoes-premiered-december-17-2002.html): O.T.G Movies, 2026-12-17. Labels: Gary Oldman, Matthew McConaughey, Peter Dinklage, Tiptoes
 - [Roc-A-Fella Records: The Label Jay-Z, Dame and Biggs Built](https://music.theotgnetwork.com/2026/12/roc-a-fella-records-label-jay-z-dame-biggs.html): O.T.G Music, 2026-12-17. Labels: Damon Dash, Def Jam, Jay-Z, Kareem Biggs Burke, Roc-A-Fella Records
 - [Otis Williams: The Founder Who Built the Temptations](https://music.theotgnetwork.com/2026/12/otis-williams-temptations-founder-leader.html): O.T.G Music, 2026-12-17. Labels: Classic Five, Motown, Otis Williams, Soul Music, The Temptations
 - [Why Him?: Premiered December 17, 2016](https://movies.theotgnetwork.com/2026/12/why-him-premiered-december-17-2016.html): O.T.G Movies, 2026-12-17. Labels: Bryan Cranston, Comedy Film, James Franco, Why Him?
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [PlayTime: Released December 16, 1967](https://movies.theotgnetwork.com/2026/12/playtime-released-december-1967.html): O.T.G Movies, 2026-12-17. Labels: Comedy Film, French Cinema, Jacques Tati, Monsieur Hulot, PlayTime
 - [Andrei Rublev: Premiered December 16, 1966](https://movies.theotgnetwork.com/2026/12/andrei-rublev-premiered-december-1966.html): O.T.G Movies, 2026-12-17. Labels: Andrei Rublev, Andrei Tarkovsky, Film Premiere, Mosfilm, Soviet Cinema
 - [Lawrence of Arabia: Released December 16, 1962](https://movies.theotgnetwork.com/2026/12/lawrence-of-arabia-released-december-1962.html): O.T.G Movies, 2026-12-17. Labels: Columbia Pictures, David Lean, Epic Film, Lawrence of Arabia, Peter O'Toole
-- [Bernie Grundman: Born December 16, 1943](https://music.theotgnetwork.com/2026/12/bernie-grundman-born-december-1943.html): O.T.G Music, 2026-12-16. Labels: A&M Records, Bernie Grundman, Birthday, Mastering Engineer, Music Production
-- [Morrow Massey: Died December 16, 1966](https://sports.theotgnetwork.com/2026/12/morrow-massey-died-december-1966.html): O.T.G Sports, 2026-12-16. Labels: Baseball, Kentucky, Louisville Black Caps, Morrow Massey, Negro Leagues
-- [Woodrow Wilson: Born December 16, 1916](https://sports.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1916.html): O.T.G Sports, 2026-12-16. Labels: Baseball, Birthday, Memphis Red Sox, Negro Leagues, Woodrow Wilson
-- [Frog Lindsay: Died December 16, 1964](https://sports.theotgnetwork.com/2026/12/frog-lindsay-died-december-16-1964.html): O.T.G Sports, 2026-12-16. Labels: Baseball History, Frog Lindsay, Negro Leagues
-- [Jimmy Cockerham: Died December 16, 1963](https://sports.theotgnetwork.com/2026/12/jimmy-cockerham-died-december-16-1963.html): O.T.G Sports, 2026-12-16. Labels: Baseball History, Jimmy Cockerham, Negro Leagues
-- [Elmer Brown: Born December 16, 1888](https://sports.theotgnetwork.com/2026/12/blog-post.html): O.T.G Sports, 2026-12-16. Labels: Baseball History, Elmer Brown, Negro Leagues
 
 ## Optional
 
