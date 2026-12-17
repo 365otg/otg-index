@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T01:00:12Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T01:53:31Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -138,7 +138,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 23.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 22.
 
 - [Richard Hunt: Died December 16, 2023](https://history.theotgnetwork.com/2026/12/richard-hunt-died-december-16-2023.html) | 2026-12-16 | Labels: Black History, Chicago, Public Art, Richard Hunt, Sculptor
 - [William Cooper Nell: Born December 16, 1816](https://history.theotgnetwork.com/2026/12/william-cooper-nell-born-december-16-1816.html) | 2026-12-16 | Labels: Abolitionist, Birthday, Black History, Boston, William Cooper Nell
@@ -162,7 +162,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Melvin Williams: Born December 14, 1941](https://history.theotgnetwork.com/2026/12/melvin-williams-born-december-14-1941.html) | 2026-12-14 | Labels: Baltimore, Black History, Maryland, Melvin Williams, The Wire
 - [Heart of Atlanta Motel, Inc. v. United States: Decided December 14, 1964](https://history.theotgnetwork.com/2026/12/heart-of-atlanta-motel-december-14-1964.html) | 2026-12-14 | Labels: Atlanta, Civil Rights, Civil Rights Act of 1964, Heart of Atlanta Motel, Supreme Court
 - [Ann Lowe: Born December 14, 1898](https://history.theotgnetwork.com/2026/12/ann-lowe-born-december-14-1898.html) | 2026-12-14 | Labels: Ann Lowe, Black History, Fashion Designer, Jacqueline Kennedy, Wedding Dress
-- [Dartmouth College: Chartered December 13, 1769](https://history.theotgnetwork.com/2026/12/dartmouth-college-chartered-december-13-1769.html) | 2026-12-13 | Labels: Black History, Dartmouth College, Ernest Everett Just, New Hampshire
 
 ## O.T.G Sports (Lane blog)
 
@@ -234,7 +233,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 47.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 46.
 
 - [PlayTime: Released December 16, 1967](https://movies.theotgnetwork.com/2026/12/playtime-released-december-1967.html) | 2026-12-17 | Labels: Comedy Film, French Cinema, Jacques Tati, Monsieur Hulot, PlayTime
 - [Andrei Rublev: Premiered December 16, 1966](https://movies.theotgnetwork.com/2026/12/andrei-rublev-premiered-december-1966.html) | 2026-12-17 | Labels: Andrei Rublev, Andrei Tarkovsky, Film Premiere, Mosfilm, Soviet Cinema
@@ -282,7 +281,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Collateral Beauty: Premiered December 13, 2016](https://movies.theotgnetwork.com/2026/12/collateral-beauty-premiered-december-13-2016.html) | 2026-12-13 | Labels: Collateral Beauty, David Frankel, Drama, Will Smith
 - [The War You Don't See: Released December 13, 2010](https://movies.theotgnetwork.com/2026/12/the-war-you-dont-see-released-december-13-2010.html) | 2026-12-13 | Labels: Documentary, John Pilger, The War You Don't See, War Film
 - [Whitney Houston: I Wanna Dance with Somebody: Premiered December 13, 2022](https://movies.theotgnetwork.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html) | 2026-12-13 | Labels: Biographical Film, Kasi Lemmons, Naomi Ackie, Whitney Houston, Whitney Houston: I Wanna Dance with Somebody
-- [Now You Know: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/now-you-know-released-december-13-2002.html) | 2026-12-13 | Labels: Comedy, Jeff Anderson, Jeremy Sisto, Now You Know
 
 ## The Journeyman Guild (Lane blog)
 
@@ -296,8 +294,10 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 18.
 
+- [Krysten Ritter: Born December 16, 1981](https://culture.theotgnetwork.com/2026/12/krysten-ritter-born-december-1981.html) | 2026-12-17 | Labels: Actresses, Birthday, Breaking Bad, Jessica Jones, Krysten Ritter
+- [Colonel Sanders: Died December 16, 1980](https://culture.theotgnetwork.com/2026/12/colonel-sanders-died-december-1980.html) | 2026-12-17 | Labels: Business History, Colonel Sanders, Food History, Kentucky, KFC
 - [Benny Andersson: Born December 16, 1946](https://culture.theotgnetwork.com/2026/12/benny-andersson-born-december-1946.html) | 2026-12-17 | Labels: ABBA, Benny Andersson, Birthday, Composers, Sweden
 - [Arthur C. Clarke: Born December 16, 1917](https://culture.theotgnetwork.com/2026/12/arthur-c-clarke-born-december-1917.html) | 2026-12-17 | Labels: 2001 A Space Odyssey, Arthur C. Clarke, Authors, Birthday, Science Fiction
 - [Walt Disney Imagineering: Founded December 16, 1952](https://culture.theotgnetwork.com/2026/12/walt-disney-imagineering-founded-december-16-1952.html) | 2026-12-16 | Labels: Disneyland, Walt Disney, Walt Disney Imagineering, WED Enterprises
@@ -330,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Heavy D, Vibes: Reggae Album Released December 16, 2008](https://music.theotgnetwork.com/2026/12/heavy-d-vibes-december-2008.html) | 2026-12-17 | Labels: Heavy D, Reggae, Stride Entertainment, Vibes
 - [Bernie Grundman: Born December 16, 1943](https://music.theotgnetwork.com/2026/12/bernie-grundman-born-december-1943.html) | 2026-12-16 | Labels: A&M Records, Bernie Grundman, Birthday, Mastering Engineer, Music Production
 - [$NOT: Born December 16, 1997](https://music.theotgnetwork.com/2026/12/not-born-december-16-1997.html) | 2026-12-16 | Labels: $NOT, 300 Entertainment, Birthday, HIP HOP
 - [40 Glocc: Born December 16, 1979](https://music.theotgnetwork.com/2026/12/40-glocc-born-december-16-1979.html) | 2026-12-16 | Labels: 40 Glocc, Birthday, Colton, West Coast Hip Hop
@@ -379,7 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Billy Preston, Early Hits of 1965: Released December 15, 1965](https://music.theotgnetwork.com/2026/12/early-hits-of-1965-released-december-15-1965.html) | 2026-12-15 | Labels: Billy Preston, Early Hits of 1965, Soul, Vee-Jay Records
 - [YG, Blame It On the Streets: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/blame-it-on-the-streets-released-december-15-2014.html) | 2026-12-15 | Labels: Blame It On the Streets, Compton, Def Jam, HIP HOP, YG
 - [Desiigner, Panda: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/panda-released-december-15-2015.html) | 2026-12-15 | Labels: Desiigner, GOOD Music, HIP HOP, Panda, Single Anniversary
-- [DJ Clue, The Professional: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/the-professional-released-december-15-1998.html) | 2026-12-15 | Labels: Album Anniversary, Def Jam, DJ Clue, HIP HOP, The Professional
 
 ## O.T.G Shoes (Lane blog)
 
