@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T19:04:18Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T19:36:34Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 40.
 
+- [Flooding and Thunderstorms Trigger Ground Stops at Miami and Fort Lauderdale Airports](https://www.otgdailynews.com/2026/12/flooding-and-thunderstorms-trigger.html) | 2026-12-17 | Labels: Breaking News, FAA, Florida, Fort Lauderdale, Miami, O.T.G Daily News, Travel, Weather
 - [Coca-Cola Coliseum Turns 105 — Toronto's Exhibition Place Arena, Opened December 16, 1921](https://www.otgdailynews.com/2026/12/coca-cola-coliseum-opened-december-16-1921.html) | 2026-12-16 | Labels: Arenas, Coca-Cola Coliseum, Sports, Toronto
 - [Boston Tea Party Turns 253 — The Night 342 Chests of Tea Went Into the Harbor, December 16, 1773](https://www.otgdailynews.com/2026/12/boston-tea-party-december-16-1773.html) | 2026-12-16 | Labels: American Revolution, Black History, Boston, Boston Tea Party
 - [Humboldt Forum Turns 6 — Berlin's Palace Museum, Opened December 16, 2020](https://www.otgdailynews.com/2026/12/humboldt-forum-opened-december-16-2020.html) | 2026-12-16 | Labels: Berlin, Black History, Humboldt Forum, Museums
@@ -52,7 +53,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Passengers Premiered December 14, 2016 — Jennifer Lawrence and Chris Pratt Adrift in Space](https://www.otgdailynews.com/2026/12/passengers-premiered-december-14-2016-jennifer-lawrence.html) | 2026-12-15 | Labels: Chris Pratt, Film, Jennifer Lawrence, Passengers
 - [The Cotton Club Turns 42 — Coppola's Harlem Jazz Epic, Released December 14, 1984](https://www.otgdailynews.com/2026/12/the-cotton-club-december-14-1984-francis-ford-coppola.html) | 2026-12-15 | Labels: Film, Gregory Hines, Richard Gere, The Cotton Club
 - [Oblivion Turns 32 — Cowboys and Aliens in Sam Irvin's Space Western, Released December 14, 1994](https://www.otgdailynews.com/2026/12/oblivion-december-14-1994-sam-irvin.html) | 2026-12-15 | Labels: Film, George Takei, Julie Newmar, Oblivion
-- [I Am Legend Turns 19 — Will Smith Alone in New York, Released December 14, 2007](https://www.otgdailynews.com/2026/12/i-am-legend-december-14-2007-will-smith.html) | 2026-12-15 | Labels: Film, Francis Lawrence, I Am Legend, Will Smith
 
 ## Paris Eighty (House blog)
 
@@ -124,7 +124,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 19.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 18.
 
 - [Maria W. Stewart: Died December 17, 1879](https://history.theotgnetwork.com/2026/12/maria-w-stewart-died-1879.html) | 2026-12-17 | Labels: Abolition, Black History, Maria W. Stewart, Women's Rights
 - [Grover Washington Jr.: Died December 17, 1999](https://history.theotgnetwork.com/2026/12/grover-washington-jr-died-1999.html) | 2026-12-17 | Labels: Grover Washington Jr., Philadelphia, Saxophone, Smooth Jazz
@@ -144,7 +144,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Donna Brazile: Born December 15, 1959](https://history.theotgnetwork.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Democratic National Committee, Donna Brazile, New Orleans, Politics
 - [bell hooks: Died December 15, 2021](https://history.theotgnetwork.com/2026/12/bell-hooks-died-december-15-2021.html) | 2026-12-15 | Labels: Authors, bell hooks, Black History, Feminism, Kentucky
 - [CARIFTA Agreement Signed December 15, 1965](https://history.theotgnetwork.com/2026/12/carifta-agreement-signed-december-15-1965.html) | 2026-12-15 | Labels: Antigua, Caribbean Free Trade Association, Caribbean History, CARIFTA
-- [Wallace Rice: Died December 15, 1939](https://history.theotgnetwork.com/2026/12/wallace-rice-died-december-15-1939.html) | 2026-12-15 | Labels: Chicago History, Flag of Chicago, Vexillology, Wallace Rice
 
 ## O.T.G Sports (Lane blog)
 
@@ -274,8 +273,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 19.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 20.
 
+- [Pope Francis: Born December 17, 1936](https://culture.theotgnetwork.com/2026/12/pope-francis-born-1936.html) | 2026-12-17 | Labels: Birthday, Catholic Church, Pope Francis, Vatican
 - [Milla Jovovich: Born December 17, 1975](https://culture.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-17 | Labels: Birthday, Milla Jovovich, Resident Evil, The Fifth Element
 - [The Simpsons Premiere and Bartmania: December 17, 1989](https://culture.theotgnetwork.com/2026/12/the-simpsons-premiere-and-bartmania.html) | 2026-12-17 | Labels: Animation History, Bartmania, Fox, The Simpsons
 - [Major League Soccer: Founded December 17, 1993](https://culture.theotgnetwork.com/2026/12/major-league-soccer-founded-1993.html) | 2026-12-17 | Labels: Major League Soccer, MLS, Soccer, World Cup
@@ -322,6 +322,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Reef the Lost Cauze, High Life 2013: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/reef-high-life-2013.html) | 2026-12-17 | Labels: Album Anniversary, High Life 2013, Philadelphia Hip Hop, Reef the Lost Cauze
 - [Sy Oliver: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/sy-oliver-born-1910.html) | 2026-12-17 | Labels: Big Band, Birthday, Jazz Arranger, Sy Oliver
 - [Spade Cooley: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/spade-cooley-born-1910.html) | 2026-12-17 | Labels: Birthday, Oklahoma, Spade Cooley, Western Swing
 - [Art Neville: Born December 17, 1937](https://music.theotgnetwork.com/2026/12/art-neville-born-1937.html) | 2026-12-17 | Labels: Art Neville, Birthday, New Orleans Funk, The Meters
@@ -371,7 +372,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Lil Durk & Only the Family, Loyal Bros 2: Released December 16, 2022](https://music.theotgnetwork.com/2026/12/lil-durk-and-only-the-family-loyal-bros-2-released-december-16-2022.html) | 2026-12-16 | Labels: Album Anniversary, Chicago Hip Hop, Lil Durk, Loyal Bros 2, Only the Family
 - [Chief Keef, Nobody: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/chief-keef-nobody-released-december-16-2014.html) | 2026-12-16 | Labels: Album Anniversary, Chief Keef, Drill Music, Glo Gang, Nobody
 - [JID, Never: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/jid-never-released-december-16-2016.html) | 2026-12-16 | Labels: Dreamville, JID, Never, Single Anniversary, The Never Story
-- [Kid Cudi, Passion, Pain & Demon Slayin': Released December 16, 2016](https://music.theotgnetwork.com/2026/12/kid-cudi-passion-pain-and-demon-slayin-released-december-16-2016.html) | 2026-12-16 | Labels: Album Anniversary, HIP HOP, Kid Cudi, Passion Pain & Demon Slayin', Republic Records
 
 ## O.T.G Shoes (Lane blog)
 
