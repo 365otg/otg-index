@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-17T16:09:09Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-17T17:03:21Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Aston Martin Virage: The First New Aston in 20 Years](https://cars.theotgnetwork.com/2026/12/aston-martin-virage-first-new-aston.html): O.T.G Cars, 2026-12-17. Labels: Aston Martin, Aston Martin Virage, British Grand Tourers, John Heffernan, Tadek Marek
+- [Rufus Lewis, Newark Eagles Pitcher: Died December 17, 1999](https://sports.theotgnetwork.com/2026/12/rufus-lewis-died-december-1999.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Negro Leagues, Newark Eagles, Rufus Lewis
+- [Star Wars: The Color Vector Trench Run of 1983](https://games.theotgnetwork.com/2026/12/star-wars-arcade-vector-trench-run-1983.html): O.T.G Games, 2026-12-17. Labels: Arcade Games, Atari, Mike Hally, Star Wars, Vector Games
+- [Frank Miller, Cuban Giants Infielder: Born December 17, 1865](https://sports.theotgnetwork.com/2026/12/frank-miller-born-december-1865.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Cuban Giants, Frank Miller, Negro Leagues
+- [Barcelona: Gaudí's City on the Mediterranean](https://travel.theotgnetwork.com/2026/12/barcelona-gaudi-city-mediterranean.html): O.T.G Travel, 2026-12-17. Labels: Antoni Gaudí, Barcelona, Catalonia, Eixample, Sagrada Família
+- [Samuel Dewitt, Negro Leagues Infielder: Born December 17, 1893](https://sports.theotgnetwork.com/2026/12/samuel-dewitt-born-december-1893.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Dayton Marcos, Negro Leagues, Samuel Dewitt
+- [Lovell Harden, Buckeyes Pitcher: Born December 17, 1917](https://sports.theotgnetwork.com/2026/12/lovell-harden-born-december-1917.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Cleveland Buckeyes, Lovell Harden, Negro Leagues
 - [Roland SP-404MKII: The Lo-Fi King, Rebuilt](https://gear.theotgnetwork.com/2026/12/roland-sp-404mkii-lofi-rebuilt.html): O.T.G Gear, 2026-12-17. Labels: Hip-Hop Production, Lo-Fi Hip-Hop, Roland, Roland SP-404MKII, SP Samplers
 - [Alchemy: The Long Parent of Chemistry](https://space.theotgnetwork.com/2026/12/alchemy-parent-of-chemistry.html): O.T.G Space, 2026-12-17. Labels: Alchemy, Chrysopoeia, Hermes Trismegistus, Magnum Opus, Philosopher's Stone
 - [Ted Trent, St. Louis Stars Pitcher: Born December 17, 1903](https://sports.theotgnetwork.com/2026/12/ted-trent-born-december-1903.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Negro Leagues, St. Louis Stars, Ted Trent
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [Ms. Pac-Man: The 2600 Port That Got It Right](https://games.theotgnetwork.com/2026/12/ms-pac-man-atari-2600-port-1983.html): O.T.G Games, 2026-12-17. Labels: Atari 2600, General Computer Corporation, Maze Games, Midway, Ms. Pac-Man
 - [Bangkok: The City of Angels on the Chao Phraya](https://travel.theotgnetwork.com/2026/12/bangkok-city-of-angels-chao-phraya.html): O.T.G Travel, 2026-12-17. Labels: Bangkok, Chao Phraya River, Grand Palace, Thailand, Wat Phra Kaew
 - [Clint Eastwood, Any Which Way You Can: Released December 17, 1980](https://movies.theotgnetwork.com/2026/12/any-which-way-you-can-1980.html): O.T.G Movies, 2026-12-17. Labels: Action Comedy, Any Which Way You Can, Buddy Van Horn, Clint Eastwood
-- [Akai MPC One+: The One Gets Wireless and Goes Red](https://gear.theotgnetwork.com/2026/12/akai-mpc-one-plus-wireless-refresh.html): O.T.G Gear, 2026-12-17. Labels: Akai, Akai MPC One+, Hip-Hop Production, MPC, Standalone Production
-- [Eleusinian Mysteries: The Secret Rites of Eleusis](https://space.theotgnetwork.com/2026/12/eleusinian-mysteries-secret-rites-eleusis.html): O.T.G Space, 2026-12-17. Labels: Demeter, Eleusinian Mysteries, Eleusis, Mystery Religions, Persephone
-- [The Pelican Brief: Released December 17, 1993 with Julia Roberts](https://movies.theotgnetwork.com/2026/12/the-pelican-brief-1993.html): O.T.G Movies, 2026-12-17. Labels: Denzel Washington, John Grisham, Julia Roberts, Legal Thriller, The Pelican Brief
-- [Spider-Man: The Teenager Who Carried Marvel](https://comics.theotgnetwork.com/2026/12/spider-man-peter-parker-marvel-flagship.html): O.T.G Comics, 2026-12-17. Labels: Marvel Comics, Peter Parker, Spider-Man, Stan Lee, Steve Ditko
-- [Air Jordan 2: The Swooshless Luxury Shoe from Italy](https://shoes.theotgnetwork.com/2026/12/air-jordan-2-italy-luxury.html): O.T.G Shoes, 2026-12-17. Labels: Air Jordan, Air Jordan 2, Basketball Shoes, Bruce Kilgore, Peter Moore
-- [Aston Martin DBS: William Towns's Clean Break](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-towns-clean-break.html): O.T.G Cars, 2026-12-17. Labels: Aston Martin, Aston Martin DBS, British Grand Tourers, Tadek Marek, William Towns
-- [Candy (1968): Released in the United States December 17, 1968](https://movies.theotgnetwork.com/2026/12/candy-film-released-1968.html): O.T.G Movies, 2026-12-17. Labels: 1960s Film, Candy, Christian Marquand, Ewa Aulin
 
 ## Optional
 
