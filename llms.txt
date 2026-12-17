@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-17T07:59:02Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-17T08:06:07Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Ted Dabney: The Engineer Who Built Atari's Circuit](https://games.theotgnetwork.com/2026/12/ted-dabney-engineer-behind-pong.html): O.T.G Games, 2026-12-17. Labels: Atari, Computer Space, Nolan Bushnell, Pong, Ted Dabney
+- [Pete 'n' Tillie: Released December 17, 1972](https://movies.theotgnetwork.com/2026/12/pete-n-tillie-released-1972.html): O.T.G Movies, 2026-12-17. Labels: Carol Burnett, Martin Ritt, Pete 'n' Tillie, Walter Matthau
 - [A Christmas Story Live!: Premiered December 17, 2017](https://movies.theotgnetwork.com/2026/12/a-christmas-story-live-2017.html): O.T.G Movies, 2026-12-17. Labels: A Christmas Story Live!, Holiday Special, Matthew Broderick, Maya Rudolph
 - [Nolan Bushnell: The Man Who Co-Founded Atari](https://games.theotgnetwork.com/2026/12/nolan-bushnell-atari-co-founder.html): O.T.G Games, 2026-12-17. Labels: Atari, Chuck E. Cheese, Nolan Bushnell, Pong, Ted Dabney
 - [Rainbow on the River: Premiered December 17, 1936](https://movies.theotgnetwork.com/2026/12/rainbow-on-the-river-.html): O.T.G Movies, 2026-12-17. Labels: Bobby Breen, Classic Hollywood, Louise Beavers, Rainbow on the River
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Benny Andersson: Born December 16, 1946](https://culture.theotgnetwork.com/2026/12/benny-andersson-born-december-1946.html): O.T.G Culture, 2026-12-17. Labels: ABBA, Benny Andersson, Birthday, Composers, Sweden
 - [Arthur C. Clarke: Born December 16, 1917](https://culture.theotgnetwork.com/2026/12/arthur-c-clarke-born-december-1917.html): O.T.G Culture, 2026-12-17. Labels: 2001 A Space Odyssey, Arthur C. Clarke, Authors, Birthday, Science Fiction
 - [PlayTime: Released December 16, 1967](https://movies.theotgnetwork.com/2026/12/playtime-released-december-1967.html): O.T.G Movies, 2026-12-17. Labels: Comedy Film, French Cinema, Jacques Tati, Monsieur Hulot, PlayTime
-- [Andrei Rublev: Premiered December 16, 1966](https://movies.theotgnetwork.com/2026/12/andrei-rublev-premiered-december-1966.html): O.T.G Movies, 2026-12-17. Labels: Andrei Rublev, Andrei Tarkovsky, Film Premiere, Mosfilm, Soviet Cinema
-- [Lawrence of Arabia: Released December 16, 1962](https://movies.theotgnetwork.com/2026/12/lawrence-of-arabia-released-december-1962.html): O.T.G Movies, 2026-12-17. Labels: Columbia Pictures, David Lean, Epic Film, Lawrence of Arabia, Peter O'Toole
 
 ## Optional
 

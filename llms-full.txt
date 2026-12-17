@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T07:59:02Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T08:06:07Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -228,6 +228,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Pete 'n' Tillie: Released December 17, 1972](https://movies.theotgnetwork.com/2026/12/pete-n-tillie-released-1972.html) | 2026-12-17 | Labels: Carol Burnett, Martin Ritt, Pete 'n' Tillie, Walter Matthau
 - [A Christmas Story Live!: Premiered December 17, 2017](https://movies.theotgnetwork.com/2026/12/a-christmas-story-live-2017.html) | 2026-12-17 | Labels: A Christmas Story Live!, Holiday Special, Matthew Broderick, Maya Rudolph
 - [Rainbow on the River: Premiered December 17, 1936](https://movies.theotgnetwork.com/2026/12/rainbow-on-the-river-.html) | 2026-12-17 | Labels: Bobby Breen, Classic Hollywood, Louise Beavers, Rainbow on the River
 - [Tiptoes: Premiered December 17, 2002](https://movies.theotgnetwork.com/2026/12/tiptoes-premiered-december-17-2002.html) | 2026-12-17 | Labels: Gary Oldman, Matthew McConaughey, Peter Dinklage, Tiptoes
@@ -277,7 +278,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Santa Fe Trail: Premiered December 13, 1940](https://movies.theotgnetwork.com/2026/12/santa-fe-trail-premiered-december-13-1940.html) | 2026-12-14 | Labels: Errol Flynn, Michael Curtiz, Olivia de Havilland, Santa Fe Trail, Westerns
 - [A Diva's Christmas Carol: Premiered December 13, 2000](https://movies.theotgnetwork.com/2026/12/a-divas-christmas-carol-premiered-december-13-2000.html) | 2026-12-14 | Labels: A Diva's Christmas Carol, Christmas Movies, Vanessa Williams, VH1
 - [Earthsea: Premiered December 13, 2004](https://movies.theotgnetwork.com/2026/12/earthsea-premiered-december-13-2004.html) | 2026-12-14 | Labels: Earthsea, Fantasy, Miniseries, Shawn Ashmore, Ursula K. Le Guin
-- [Dexter: Original Sin: Premiered December 13, 2024](https://movies.theotgnetwork.com/2026/12/dexter-original-sin-premiered-december-13-2024.html) | 2026-12-14 | Labels: Crime Drama, Dexter: Original Sin, Patrick Gibson, Showtime
 
 ## The Journeyman Guild (Lane blog)
 
@@ -318,8 +318,8 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
+- [Ted Dabney: The Engineer Who Built Atari's Circuit](https://games.theotgnetwork.com/2026/12/ted-dabney-engineer-behind-pong.html) | 2026-12-17 | Labels: Atari, Computer Space, Nolan Bushnell, Pong, Ted Dabney
 - [Nolan Bushnell: The Man Who Co-Founded Atari](https://games.theotgnetwork.com/2026/12/nolan-bushnell-atari-co-founder.html) | 2026-12-17 | Labels: Atari, Chuck E. Cheese, Nolan Bushnell, Pong, Ted Dabney
-- [The Legend of Zelda: The Wind Waker: Released in Japan December 13, 2002](https://games.theotgnetwork.com/2026/12/the-legend-of-zelda-the-wind-waker-released-in-japan-december-13-2002.html) | 2026-12-14 | Labels: Nintendo GameCube, The Legend of Zelda: The Wind Waker, Video Game Anniversary, Zelda
 
 ## O.T.G Gear (Lane blog)
 
