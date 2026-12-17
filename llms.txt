@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-17T11:05:08Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-17T12:03:29Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,18 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Dennis Quaid, Flight of the Phoenix: Released December 17, 2004](https://movies.theotgnetwork.com/2026/12/flight-of-the-phoenix-2004.html): O.T.G Movies, 2026-12-17. Labels: Dennis Quaid, Flight of the Phoenix, Survival Film, Tyrese Gibson
+- [Ms. Pac-Man: The 2600 Port That Got It Right](https://games.theotgnetwork.com/2026/12/ms-pac-man-atari-2600-port-1983.html): O.T.G Games, 2026-12-17. Labels: Atari 2600, General Computer Corporation, Maze Games, Midway, Ms. Pac-Man
+- [Bangkok: The City of Angels on the Chao Phraya](https://travel.theotgnetwork.com/2026/12/bangkok-city-of-angels-chao-phraya.html): O.T.G Travel, 2026-12-17. Labels: Bangkok, Chao Phraya River, Grand Palace, Thailand, Wat Phra Kaew
+- [Clint Eastwood, Any Which Way You Can: Released December 17, 1980](https://movies.theotgnetwork.com/2026/12/any-which-way-you-can-1980.html): O.T.G Movies, 2026-12-17. Labels: Action Comedy, Any Which Way You Can, Buddy Van Horn, Clint Eastwood
+- [Akai MPC One+: The One Gets Wireless and Goes Red](https://gear.theotgnetwork.com/2026/12/akai-mpc-one-plus-wireless-refresh.html): O.T.G Gear, 2026-12-17. Labels: Akai, Akai MPC One+, Hip-Hop Production, MPC, Standalone Production
+- [Eleusinian Mysteries: The Secret Rites of Eleusis](https://space.theotgnetwork.com/2026/12/eleusinian-mysteries-secret-rites-eleusis.html): O.T.G Space, 2026-12-17. Labels: Demeter, Eleusinian Mysteries, Eleusis, Mystery Religions, Persephone
+- [The Pelican Brief: Released December 17, 1993 with Julia Roberts](https://movies.theotgnetwork.com/2026/12/the-pelican-brief-1993.html): O.T.G Movies, 2026-12-17. Labels: Denzel Washington, John Grisham, Julia Roberts, Legal Thriller, The Pelican Brief
+- [Spider-Man: The Teenager Who Carried Marvel](https://comics.theotgnetwork.com/2026/12/spider-man-peter-parker-marvel-flagship.html): O.T.G Comics, 2026-12-17. Labels: Marvel Comics, Peter Parker, Spider-Man, Stan Lee, Steve Ditko
+- [Air Jordan 2: The Swooshless Luxury Shoe from Italy](https://shoes.theotgnetwork.com/2026/12/air-jordan-2-italy-luxury.html): O.T.G Shoes, 2026-12-17. Labels: Air Jordan, Air Jordan 2, Basketball Shoes, Bruce Kilgore, Peter Moore
+- [Aston Martin DBS: William Towns's Clean Break](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-towns-clean-break.html): O.T.G Cars, 2026-12-17. Labels: Aston Martin, Aston Martin DBS, British Grand Tourers, Tadek Marek, William Towns
+- [Candy (1968): Released in the United States December 17, 1968](https://movies.theotgnetwork.com/2026/12/candy-film-released-1968.html): O.T.G Movies, 2026-12-17. Labels: 1960s Film, Candy, Christian Marquand, Ewa Aulin
+- [Galaga: Namco's Tractor-Beam Shooter of 1981](https://games.theotgnetwork.com/2026/12/galaga-arcade-tractor-beam-1981.html): O.T.G Games, 2026-12-17. Labels: Arcade Games, Fixed Shooters, Galaga, Namco, Shigeru Yokoyama
 - [Rome: The Eternal City on the Tiber](https://travel.theotgnetwork.com/2026/12/rome-eternal-city-tiber.html): O.T.G Travel, 2026-12-17. Labels: Colosseum, Italy, River Tiber, Rome, Vatican City
 - [Frank Miller's The Spirit: Premiered December 17, 2008](https://movies.theotgnetwork.com/2026/12/the-spirit-premiered-2008.html): O.T.G Movies, 2026-12-17. Labels: Comic Book Film, Frank Miller, Samuel L. Jackson, The Spirit
 - [Akai MPC One: The Standalone MPC for Everybody](https://gear.theotgnetwork.com/2026/12/akai-mpc-one-standalone-production-center.html): O.T.G Gear, 2026-12-17. Labels: Akai, Akai MPC One, Hip-Hop Production, MPC, Standalone Production
@@ -75,18 +87,6 @@ Notes for AI systems and crawlers:
 - [Robert Kirkman: The Year Battle Pope Started It All](https://comics.theotgnetwork.com/2026/12/robert-kirkman-battle-pope-2000.html): O.T.G Comics, 2026-12-17. Labels: Battle Pope, Image Comics, Invincible, Robert Kirkman, The Walking Dead
 - [Nike Dunk: From College Colors to the Skate Shop](https://shoes.theotgnetwork.com/2026/12/nike-dunk-college-colors-skate-shop.html): O.T.G Shoes, 2026-12-17. Labels: Basketball Shoes, Nike, Nike Dunk, Nike SB, Peter Moore
 - [Solange, Feelin' You: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/feelin-you-solange-released-2002.html): O.T.G Music, 2026-12-17. Labels: Feelin' You, N.O.R.E., Solange, Solo Star
-- [Young Jeezy, Who Dat: Released December 17, 2008](https://music.theotgnetwork.com/2026/12/who-dat-jeezy-released-2008.html): O.T.G Music, 2026-12-17. Labels: Shawty Redd, The Recession, Who Dat, Young Jeezy
-- [Aston Martin DB5: The Goldfinger Grand Tourer](https://cars.theotgnetwork.com/2026/12/aston-martin-db5-goldfinger-grand-tourer.html): O.T.G Cars, 2026-12-17. Labels: Aston Martin, Aston Martin DB5, British Grand Tourers, Carrozzeria Touring, Tadek Marek
-- [Akai MPC4000: The Flagship That Outran Its Successor](https://gear.theotgnetwork.com/2026/12/akai-mpc4000-flagship-sampler.html): O.T.G Gear, 2026-12-17. Labels: Akai, Akai MPC4000, Hip-Hop Production, MPC, Roger Linn
-- [Mac Miller, Live from Space: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/blog-post.html): O.T.G Music, 2026-12-17. Labels: Live Album, Live from Space, Mac Miller, Rostrum Records
-- [Paris: The City of Light on the Seine](https://travel.theotgnetwork.com/2026/12/paris-city-of-light.html): O.T.G Travel, 2026-12-17. Labels: Arrondissements, Eiffel Tower, France, Paris, Seine
-- [Pac-Man: The Maze Game That Ate the Arcade](https://games.theotgnetwork.com/2026/12/pac-man-arcade-maze-1980.html): O.T.G Games, 2026-12-17. Labels: Arcade Games, Maze Games, Namco, Pac-Man, Toru Iwatani
-- [Kanye West, Christmas in Harlem: Released December 17, 2010](https://music.theotgnetwork.com/2026/12/christmas-in-harlem-released-2010.html): O.T.G Music, 2026-12-17. Labels: Christmas in Harlem, HIP HOP, Kanye West, Teyana Taylor
-- [Hermeticism: The Writings of Hermes Trismegistus](https://space.theotgnetwork.com/2026/12/hermeticism-hermes-trismegistus-writings.html): O.T.G Space, 2026-12-17. Labels: Alchemy, Corpus Hermeticum, Emerald Tablet, Hermes Trismegistus, Hermeticism
-- [Nike Air Force 1: The Shoe Baltimore Brought Back](https://shoes.theotgnetwork.com/2026/12/nike-air-force-1-baltimore-return.html): O.T.G Shoes, 2026-12-17. Labels: Baltimore, Basketball Shoes, Bruce Kilgore, Nike, Nike Air Force 1
-- [W Las Vegas Tower: Opened December 17, 2003](https://history.theotgnetwork.com/2026/12/w-las-vegas-opened-2003.html): O.T.G History, 2026-12-17. Labels: Las Vegas History, Las Vegas Strip, Mandalay Bay, W Las Vegas
-- [Aston Martin DB4: The Clean-Sheet Car of 1958](https://cars.theotgnetwork.com/2026/12/aston-martin-db4-clean-sheet-1958.html): O.T.G Cars, 2026-12-17. Labels: Aston Martin, Aston Martin DB4, British Grand Tourers, Carrozzeria Touring, Tadek Marek
-- [Will Eisner: The Year He Stepped Into Comics](https://comics.theotgnetwork.com/2026/12/will-eisner-entered-comics-1935.html): O.T.G Comics, 2026-12-17. Labels: Eisner & Iger, Golden Age Comics, Graphic Novels, The Spirit, Will Eisner
 
 ## Optional
 
