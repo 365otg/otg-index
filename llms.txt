@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-17T09:04:11Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-17T10:05:10Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,17 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Corpus Hermeticum: The Book of Seventeen Treatises](https://space.theotgnetwork.com/2026/12/corpus-hermeticum-seventeen-treatises.html): O.T.G Space, 2026-12-17. Labels: Corpus Hermeticum, Hermes Trismegistus, Hermetica, Marsilio Ficino, Poimandres
+- [Katy Perry, Dark Horse: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/katy-perry-dark-horse-2013.html): O.T.G Music, 2026-12-17. Labels: Dark Horse, Juicy J, Katy Perry, Pop Music, Prism
+- [Robert Kirkman: The Year Battle Pope Started It All](https://comics.theotgnetwork.com/2026/12/robert-kirkman-battle-pope-2000.html): O.T.G Comics, 2026-12-17. Labels: Battle Pope, Image Comics, Invincible, Robert Kirkman, The Walking Dead
+- [Nike Dunk: From College Colors to the Skate Shop](https://shoes.theotgnetwork.com/2026/12/nike-dunk-college-colors-skate-shop.html): O.T.G Shoes, 2026-12-17. Labels: Basketball Shoes, Nike, Nike Dunk, Nike SB, Peter Moore
+- [Solange, Feelin' You: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/feelin-you-solange-released-2002.html): O.T.G Music, 2026-12-17. Labels: Feelin' You, N.O.R.E., Solange, Solo Star
+- [Young Jeezy, Who Dat: Released December 17, 2008](https://music.theotgnetwork.com/2026/12/who-dat-jeezy-released-2008.html): O.T.G Music, 2026-12-17. Labels: Shawty Redd, The Recession, Who Dat, Young Jeezy
+- [Aston Martin DB5: The Goldfinger Grand Tourer](https://cars.theotgnetwork.com/2026/12/aston-martin-db5-goldfinger-grand-tourer.html): O.T.G Cars, 2026-12-17. Labels: Aston Martin, Aston Martin DB5, British Grand Tourers, Carrozzeria Touring, Tadek Marek
+- [Akai MPC4000: The Flagship That Outran Its Successor](https://gear.theotgnetwork.com/2026/12/akai-mpc4000-flagship-sampler.html): O.T.G Gear, 2026-12-17. Labels: Akai, Akai MPC4000, Hip-Hop Production, MPC, Roger Linn
+- [Mac Miller, Live from Space: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/blog-post.html): O.T.G Music, 2026-12-17. Labels: Live Album, Live from Space, Mac Miller, Rostrum Records
+- [Paris: The City of Light on the Seine](https://travel.theotgnetwork.com/2026/12/paris-city-of-light.html): O.T.G Travel, 2026-12-17. Labels: Arrondissements, Eiffel Tower, France, Paris, Seine
+- [Pac-Man: The Maze Game That Ate the Arcade](https://games.theotgnetwork.com/2026/12/pac-man-arcade-maze-1980.html): O.T.G Games, 2026-12-17. Labels: Arcade Games, Maze Games, Namco, Pac-Man, Toru Iwatani
 - [Kanye West, Christmas in Harlem: Released December 17, 2010](https://music.theotgnetwork.com/2026/12/christmas-in-harlem-released-2010.html): O.T.G Music, 2026-12-17. Labels: Christmas in Harlem, HIP HOP, Kanye West, Teyana Taylor
 - [Hermeticism: The Writings of Hermes Trismegistus](https://space.theotgnetwork.com/2026/12/hermeticism-hermes-trismegistus-writings.html): O.T.G Space, 2026-12-17. Labels: Alchemy, Corpus Hermeticum, Emerald Tablet, Hermes Trismegistus, Hermeticism
 - [Nike Air Force 1: The Shoe Baltimore Brought Back](https://shoes.theotgnetwork.com/2026/12/nike-air-force-1-baltimore-return.html): O.T.G Shoes, 2026-12-17. Labels: Baltimore, Basketball Shoes, Bruce Kilgore, Nike, Nike Air Force 1
@@ -76,17 +87,6 @@ Notes for AI systems and crawlers:
 - [Let Freedom Reign: Chrisette Michele's Third Album](https://music.theotgnetwork.com/2026/12/let-freedom-reign-chrisette-michele-album.html): O.T.G Music, 2026-12-17. Labels: Chrisette Michele, Chuck Harmony, Def Jam, Let Freedom Reign, r&b
 - [Tiptoes: Premiered December 17, 2002](https://movies.theotgnetwork.com/2026/12/tiptoes-premiered-december-17-2002.html): O.T.G Movies, 2026-12-17. Labels: Gary Oldman, Matthew McConaughey, Peter Dinklage, Tiptoes
 - [Roc-A-Fella Records: The Label Jay-Z, Dame and Biggs Built](https://music.theotgnetwork.com/2026/12/roc-a-fella-records-label-jay-z-dame-biggs.html): O.T.G Music, 2026-12-17. Labels: Damon Dash, Def Jam, Jay-Z, Kareem Biggs Burke, Roc-A-Fella Records
-- [Otis Williams: The Founder Who Built the Temptations](https://music.theotgnetwork.com/2026/12/otis-williams-temptations-founder-leader.html): O.T.G Music, 2026-12-17. Labels: Classic Five, Motown, Otis Williams, Soul Music, The Temptations
-- [Why Him?: Premiered December 17, 2016](https://movies.theotgnetwork.com/2026/12/why-him-premiered-december-17-2016.html): O.T.G Movies, 2026-12-17. Labels: Bryan Cranston, Comedy Film, James Franco, Why Him?
-- [Melvin Franklin: The Bass Voice of the Temptations](https://music.theotgnetwork.com/2026/12/melvin-franklin-temptations-bass-voice.html): O.T.G Music, 2026-12-17. Labels: Classic Five, Melvin Franklin, Motown, Soul Music, The Temptations
-- [Lemony Snicket's Unfortunate Events: Released December 17, 2004](https://movies.theotgnetwork.com/2026/12/lemony-snicket-released-december-17-2004.html): O.T.G Movies, 2026-12-17. Labels: Daniel Handler, Family Film, Jim Carrey, Lemony Snicket's A Series of Unfortunate Events
-- [Timmie Rogers: Died December 17, 2006](https://culture.theotgnetwork.com/2026/12/timmie-rogers-died-december-17-2006.html): O.T.G Culture, 2026-12-17. Labels: Comedy, Detroit, National Comedy Hall of Fame, Timmie Rogers
-- [Lil Rel Howery: Born December 17, 1979](https://culture.theotgnetwork.com/2026/12/lil-rel-howery-born-december-1979.html): O.T.G Culture, 2026-12-17. Labels: Birthday, Chicago, Comedy, Get Out, Lil Rel Howery
-- [Eddie Kendricks: Born December 17, 1939](https://music.theotgnetwork.com/2026/12/eddie-kendricks-born-december-17-1939.html): O.T.G Music, 2026-12-17. Labels: Birthday, Eddie Kendricks, Motown, Soul Music, The Temptations
-- [Russell Maroon Shoatz: Died December 17, 2021](https://history.theotgnetwork.com/2026/12/russell-shoatz-died-december-17-2021.html): O.T.G History, 2026-12-17. Labels: Black History, Black Liberation Army, Philadelphia, Russell Maroon Shoatz
-- [Rayful Edmond: Died December 17, 2024](https://history.theotgnetwork.com/2026/12/rayful-edmond-died-december-17-2024.html): O.T.G History, 2026-12-17. Labels: Black History, Crack Era, Rayful Edmond, Washington D.C.
-- [Paul Williams: The Temptations' Original Lead and Choreographer](https://music.theotgnetwork.com/2026/12/paul-williams-temptations-original-lead.html): O.T.G Music, 2026-12-17. Labels: Classic Five, Motown, Paul Williams, Soul Music, The Temptations
-- [Manny Pacquiao: Born December 17, 1978](https://sports.theotgnetwork.com/2026/12/manny-pacquiao-born-december-17-1978.html): O.T.G Sports, 2026-12-17. Labels: Birthday, Boxing, Manny Pacquiao, Philippines
 
 ## Optional
 

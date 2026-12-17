@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T09:04:11Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T10:05:10Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -206,8 +206,9 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 6.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 7.
 
+- [Paris: The City of Light on the Seine](https://travel.theotgnetwork.com/2026/12/paris-city-of-light.html) | 2026-12-17 | Labels: Arrondissements, Eiffel Tower, France, Paris, Seine
 - [Princess Anne County: The County That Became Virginia Beach](https://travel.theotgnetwork.com/2026/12/princess-anne-county-virginia-beach.html) | 2026-12-17 | Labels: Hampton Roads, Lynnhaven, Princess Anne County, Virginia Beach, Virginia History
 - [NMAAHC: Established December 16, 2003](https://travel.theotgnetwork.com/2026/12/nmaahc-established-december-16-2003.html) | 2026-12-16 | Labels: Museums, National Mall, NMAAHC, Smithsonian, Washington DC
 - [Cosmopolitan of Las Vegas: Opened December 15, 2010](https://travel.theotgnetwork.com/2026/12/cosmopolitan-las-vegas-opened-december-15-2010.html) | 2026-12-15 | Labels: Cosmopolitan of Las Vegas, Las Vegas Hotels, Las Vegas Strip, Resort Opening
@@ -217,8 +218,9 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 5.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 6.
 
+- [Aston Martin DB5: The Goldfinger Grand Tourer](https://cars.theotgnetwork.com/2026/12/aston-martin-db5-goldfinger-grand-tourer.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB5, British Grand Tourers, Carrozzeria Touring, Tadek Marek
 - [Aston Martin DB4: The Clean-Sheet Car of 1958](https://cars.theotgnetwork.com/2026/12/aston-martin-db4-clean-sheet-1958.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB4, British Grand Tourers, Carrozzeria Touring, Tadek Marek
 - [Aston Martin DB2: The First of the David Brown Era](https://cars.theotgnetwork.com/2026/12/aston-martin-db2-david-brown-first.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB2, British Grand Tourers, David Brown, Le Mans
 - [F-35 Lightning II: First Flight December 15, 2006](https://cars.theotgnetwork.com/2026/12/f-35-lightning-ii-first-flight-december-15-2006.html) | 2026-12-15 | Labels: F-35 Lightning II, First Flight, Fort Worth, Lockheed Martin
@@ -227,7 +229,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 47.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 40.
 
 - [Pete 'n' Tillie: Released December 17, 1972](https://movies.theotgnetwork.com/2026/12/pete-n-tillie-released-1972.html) | 2026-12-17 | Labels: Carol Burnett, Martin Ritt, Pete 'n' Tillie, Walter Matthau
 - [A Christmas Story Live!: Premiered December 17, 2017](https://movies.theotgnetwork.com/2026/12/a-christmas-story-live-2017.html) | 2026-12-17 | Labels: A Christmas Story Live!, Holiday Special, Matthew Broderick, Maya Rudolph
@@ -269,13 +271,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Philadelphia: Premiered December 14, 1993](https://movies.theotgnetwork.com/2026/12/philadelphia-premiered-december-14-1993.html) | 2026-12-14 | Labels: Denzel Washington, Drama, Jonathan Demme, Philadelphia, Tom Hanks
 - [Star: Premiered December 14, 2016](https://movies.theotgnetwork.com/2026/12/star-premiered-december-14-2016.html) | 2026-12-14 | Labels: Fox, Lee Daniels, Musical Drama, Queen Latifah, Star
 - [Little Men: Released December 14, 1934](https://movies.theotgnetwork.com/2026/12/little-men-released-december-14-1934.html) | 2026-12-14 | Labels: Little Men, Louisa May Alcott, Mascot Pictures, Phil Rosen, Ralph Morgan
-- [I'm Gonna Git You Sucka: Released December 14, 1988](https://movies.theotgnetwork.com/2026/12/im-gonna-git-you-sucka-released-december-14-1988.html) | 2026-12-14 | Labels: Blaxploitation Parody, I'm Gonna Git You Sucka, Isaac Hayes, Jim Brown, Keenen Ivory Wayans
-- [The Gay Bride: Released December 14, 1934](https://movies.theotgnetwork.com/2026/12/the-gay-bride-released-december-14-1934.html) | 2026-12-14 | Labels: Carole Lombard, Chester Morris, MGM, Screwball Comedy, The Gay Bride
-- [The Trackers: Premiered December 14, 1971](https://movies.theotgnetwork.com/2026/12/the-trackers-premiered-december-14-1971.html) | 2026-12-14 | Labels: ABC Movie of the Week, Ernest Borgnine, Sammy Davis Jr., The Trackers, Western
-- [Diamonds Are Forever: Released December 14, 1971](https://movies.theotgnetwork.com/2026/12/diamonds-are-forever-released-december-14-1971.html) | 2026-12-14 | Labels: Diamonds Are Forever, Guy Hamilton, James Bond, Sean Connery, Spy Film
-- [The Cherokee Kid: Premiered December 14, 1996](https://movies.theotgnetwork.com/2026/12/the-cherokee-kid-premiered-december-14-1996.html) | 2026-12-14 | Labels: HBO Film, Paris Barclay, Sinbad, The Cherokee Kid, Western
-- [In the Hive: Released December 14, 2012](https://movies.theotgnetwork.com/2026/12/in-the-hive-released-december-14-2012.html) | 2026-12-14 | Labels: Drama Film, In the Hive, Loretta Devine, Michael Clarke Duncan, Robert Townsend
-- [Journey Back to Oz: Released December 14, 1972](https://movies.theotgnetwork.com/2026/12/journey-back-to-oz-released-december-14-1972.html) | 2026-12-14 | Labels: Animation, Filmation, Journey Back to Oz, Liza Minnelli, Wizard of Oz
 
 ## The Journeyman Guild (Lane blog)
 
@@ -284,8 +279,9 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
+- [Robert Kirkman: The Year Battle Pope Started It All](https://comics.theotgnetwork.com/2026/12/robert-kirkman-battle-pope-2000.html) | 2026-12-17 | Labels: Battle Pope, Image Comics, Invincible, Robert Kirkman, The Walking Dead
 - [Will Eisner: The Year He Stepped Into Comics](https://comics.theotgnetwork.com/2026/12/will-eisner-entered-comics-1935.html) | 2026-12-17 | Labels: Eisner & Iger, Golden Age Comics, Graphic Novels, The Spirit, Will Eisner
 
 ## O.T.G Culture (Lane blog)
@@ -316,20 +312,26 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 2.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
+- [Pac-Man: The Maze Game That Ate the Arcade](https://games.theotgnetwork.com/2026/12/pac-man-arcade-maze-1980.html) | 2026-12-17 | Labels: Arcade Games, Maze Games, Namco, Pac-Man, Toru Iwatani
 - [Ted Dabney: The Engineer Who Built Atari's Circuit](https://games.theotgnetwork.com/2026/12/ted-dabney-engineer-behind-pong.html) | 2026-12-17 | Labels: Atari, Computer Space, Nolan Bushnell, Pong, Ted Dabney
 - [Nolan Bushnell: The Man Who Co-Founded Atari](https://games.theotgnetwork.com/2026/12/nolan-bushnell-atari-co-founder.html) | 2026-12-17 | Labels: Atari, Chuck E. Cheese, Nolan Bushnell, Pong, Ted Dabney
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
+- [Akai MPC4000: The Flagship That Outran Its Successor](https://gear.theotgnetwork.com/2026/12/akai-mpc4000-flagship-sampler.html) | 2026-12-17 | Labels: Akai, Akai MPC4000, Hip-Hop Production, MPC, Roger Linn
 
 ## O.T.G Music (Lane blog)
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Katy Perry, Dark Horse: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/katy-perry-dark-horse-2013.html) | 2026-12-17 | Labels: Dark Horse, Juicy J, Katy Perry, Pop Music, Prism
+- [Solange, Feelin' You: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/feelin-you-solange-released-2002.html) | 2026-12-17 | Labels: Feelin' You, N.O.R.E., Solange, Solo Star
+- [Young Jeezy, Who Dat: Released December 17, 2008](https://music.theotgnetwork.com/2026/12/who-dat-jeezy-released-2008.html) | 2026-12-17 | Labels: Shawty Redd, The Recession, Who Dat, Young Jeezy
+- [Mac Miller, Live from Space: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-17 | Labels: Live Album, Live from Space, Mac Miller, Rostrum Records
 - [Kanye West, Christmas in Harlem: Released December 17, 2010](https://music.theotgnetwork.com/2026/12/christmas-in-harlem-released-2010.html) | 2026-12-17 | Labels: Christmas in Harlem, HIP HOP, Kanye West, Teyana Taylor
 - [Milestone: Chrisette Michele's Fifth Album](https://music.theotgnetwork.com/2026/12/milestone-chrisette-michele-fifth-album.html) | 2026-12-17 | Labels: Caroline Records, Chrisette Michele, Milestone, r&b, Rich Hipster
 - [Let Freedom Reign: Chrisette Michele's Third Album](https://music.theotgnetwork.com/2026/12/let-freedom-reign-chrisette-michele-album.html) | 2026-12-17 | Labels: Chrisette Michele, Chuck Harmony, Def Jam, Let Freedom Reign, r&b
@@ -376,20 +378,18 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Lil Wayne, 6 Foot 7 Foot: Released December 16, 2010](https://music.theotgnetwork.com/2026/12/lil-wayne-6-foot-7-foot-december-16-2010.html) | 2026-12-16 | Labels: 6 Foot 7 Foot, Cory Gunz, Lil Wayne, Tha Carter IV, Young Money
 - [Snoop Dogg, Christmas in tha Dogg House: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/snoop-dogg-christmas-dogg-house-december-16-2008.html) | 2026-12-16 | Labels: Christmas Album, Christmas in tha Dogg House, Doggystyle Records, Snoop Dogg
 - [Juice WRLD, Lace It: Released December 16, 2023](https://music.theotgnetwork.com/2026/12/juice-wrld-lace-it-released-december-16-2023.html) | 2026-12-16 | Labels: Benny Blanco, Eminem, Juice Wrld, Lace It, The Party Never Ends
-- [Beyoncé, Drunk in Love: Released December 16, 2013](https://music.theotgnetwork.com/2026/12/beyonce-drunk-in-love-december-16-2013.html) | 2026-12-16 | Labels: Beyoncé, Columbia Records, Drunk in Love, Jay-Z
-- [Miles Davis, Quiet Nights: Released December 16, 1963](https://music.theotgnetwork.com/2026/12/miles-davis-quiet-nights-december-16-1963.html) | 2026-12-16 | Labels: Columbia Records, Gil Evans, Jazz, Miles Davis, Quiet Nights
-- [Ja Rule, Mesmerize: Released December 16, 2002](https://music.theotgnetwork.com/2026/12/ja-rule-mesmerize-released-december-16-2002.html) | 2026-12-16 | Labels: Ashanti, Ja Rule, Mesmerize, Murder Inc., The Last Temptation
-- [Jamie Foxx, Intuition: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/jamie-foxx-intuition-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Intuition, J Records, Jamie Foxx, r&b
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
+- [Nike Dunk: From College Colors to the Skate Shop](https://shoes.theotgnetwork.com/2026/12/nike-dunk-college-colors-skate-shop.html) | 2026-12-17 | Labels: Basketball Shoes, Nike, Nike Dunk, Nike SB, Peter Moore
 - [Nike Air Force 1: The Shoe Baltimore Brought Back](https://shoes.theotgnetwork.com/2026/12/nike-air-force-1-baltimore-return.html) | 2026-12-17 | Labels: Baltimore, Basketball Shoes, Bruce Kilgore, Nike, Nike Air Force 1
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 2.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
+- [Corpus Hermeticum: The Book of Seventeen Treatises](https://space.theotgnetwork.com/2026/12/corpus-hermeticum-seventeen-treatises.html) | 2026-12-17 | Labels: Corpus Hermeticum, Hermes Trismegistus, Hermetica, Marsilio Ficino, Poimandres
 - [Hermeticism: The Writings of Hermes Trismegistus](https://space.theotgnetwork.com/2026/12/hermeticism-hermes-trismegistus-writings.html) | 2026-12-17 | Labels: Alchemy, Corpus Hermeticum, Emerald Tablet, Hermes Trismegistus, Hermeticism
 - [Venera 7: Landed on Venus December 15, 1970](https://space.theotgnetwork.com/2026/12/venera-7-landed-on-venus-december-15-1970.html) | 2026-12-15 | Labels: Soviet Space Program, Space Exploration, Venera 7, Venus
