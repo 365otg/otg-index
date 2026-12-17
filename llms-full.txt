@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T06:03:59Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T06:58:15Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -167,7 +167,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 42.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 39.
 
 - [Manny Pacquiao: Born December 17, 1978](https://sports.theotgnetwork.com/2026/12/manny-pacquiao-born-december-17-1978.html) | 2026-12-17 | Labels: Birthday, Boxing, Manny Pacquiao, Philippines
 - [Morrow Massey: Died December 16, 1966](https://sports.theotgnetwork.com/2026/12/morrow-massey-died-december-1966.html) | 2026-12-16 | Labels: Baseball, Kentucky, Louisville Black Caps, Morrow Massey, Negro Leagues
@@ -208,9 +208,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Eddie Daniels: Died December 13, 1992](https://sports.theotgnetwork.com/2026/12/eddie-daniels-died-december-13-1992.html) | 2026-12-14 | Labels: Baseball, Eddie Daniels, Negro Leagues, New York Cubans
 - [Alex Herman: Died December 13, 1975](https://sports.theotgnetwork.com/2026/12/alex-herman-died-december-13-1975.html) | 2026-12-14 | Labels: Alex Herman, Memphis Red Sox, Negro Leagues, Satchel Paige
 - [Rufus Lewis: Born December 13, 1919](https://sports.theotgnetwork.com/2026/12/rufus-lewis-born-december-13-1919.html) | 2026-12-14 | Labels: Birthday, Negro Leagues, Newark Eagles, Rufus Lewis
-- [Avelino Cañizares: Died December 13, 1993](https://sports.theotgnetwork.com/2026/12/avelino-canizares-died-december-13-1993.html) | 2026-12-14 | Labels: Avelino Cañizares, Cleveland Buckeyes, Cuba, Negro Leagues
-- [Archie Ware: Died December 13, 1990](https://sports.theotgnetwork.com/2026/12/archie-ware-died-december-13-1990.html) | 2026-12-14 | Labels: Archie Ware, Baseball, Cleveland Buckeyes, Negro Leagues
-- [Jules Thomas: Born December 13, 1886](https://sports.theotgnetwork.com/2026/12/jules-thomas-born-december-13-1886.html) | 2026-12-14 | Labels: Birthday, Brooklyn Royal Giants, Jules Thomas, Negro Leagues
 
 ## O.T.G Travel (Lane blog)
 
@@ -233,8 +230,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 45.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 47.
 
+- [Why Him?: Premiered December 17, 2016](https://movies.theotgnetwork.com/2026/12/why-him-premiered-december-17-2016.html) | 2026-12-17 | Labels: Bryan Cranston, Comedy Film, James Franco, Why Him?
+- [Lemony Snicket's Unfortunate Events: Released December 17, 2004](https://movies.theotgnetwork.com/2026/12/lemony-snicket-released-december-17-2004.html) | 2026-12-17 | Labels: Daniel Handler, Family Film, Jim Carrey, Lemony Snicket's A Series of Unfortunate Events
 - [Hush...Hush, Sweet Charlotte: Released December 16, 1964](https://movies.theotgnetwork.com/2026/12/hush-hush-sweet-charlotte-released-december-16-1964.html) | 2026-12-17 | Labels: 20th Century Fox, Bette Davis, Horror, Hush...Hush Sweet Charlotte, Robert Aldrich
 - [Blind Horizon: Released December 16, 2003](https://movies.theotgnetwork.com/2026/12/blind-horizon-released-december-2003.html) | 2026-12-17 | Labels: Blind Horizon, Conspiracy Thriller, Michael Haussman, Val Kilmer
 - [The Legend of Frenchie King: Released December 16, 1971](https://movies.theotgnetwork.com/2026/12/the-legend-of-frenchie-king-released-december-16-1971.html) | 2026-12-17 | Labels: Brigitte Bardot, Christian-Jaque, Claudia Cardinale, The Legend of Frenchie King, Western
@@ -293,8 +292,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 19.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 20.
 
+- [Timmie Rogers: Died December 17, 2006](https://culture.theotgnetwork.com/2026/12/timmie-rogers-died-december-17-2006.html) | 2026-12-17 | Labels: Comedy, Detroit, National Comedy Hall of Fame, Timmie Rogers
 - [Lil Rel Howery: Born December 17, 1979](https://culture.theotgnetwork.com/2026/12/lil-rel-howery-born-december-1979.html) | 2026-12-17 | Labels: Birthday, Chicago, Comedy, Get Out, Lil Rel Howery
 - [Krysten Ritter: Born December 16, 1981](https://culture.theotgnetwork.com/2026/12/krysten-ritter-born-december-1981.html) | 2026-12-17 | Labels: Actresses, Birthday, Breaking Bad, Jessica Jones, Krysten Ritter
 - [Colonel Sanders: Died December 16, 1980](https://culture.theotgnetwork.com/2026/12/colonel-sanders-died-december-1980.html) | 2026-12-17 | Labels: Business History, Colonel Sanders, Food History, Kentucky, KFC
@@ -330,6 +330,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Roc-A-Fella Records: The Label Jay-Z, Dame and Biggs Built](https://music.theotgnetwork.com/2026/12/roc-a-fella-records-label-jay-z-dame-biggs.html) | 2026-12-17 | Labels: Damon Dash, Def Jam, Jay-Z, Kareem Biggs Burke, Roc-A-Fella Records
+- [Otis Williams: The Founder Who Built the Temptations](https://music.theotgnetwork.com/2026/12/otis-williams-temptations-founder-leader.html) | 2026-12-17 | Labels: Classic Five, Motown, Otis Williams, Soul Music, The Temptations
+- [Melvin Franklin: The Bass Voice of the Temptations](https://music.theotgnetwork.com/2026/12/melvin-franklin-temptations-bass-voice.html) | 2026-12-17 | Labels: Classic Five, Melvin Franklin, Motown, Soul Music, The Temptations
 - [Eddie Kendricks: Born December 17, 1939](https://music.theotgnetwork.com/2026/12/eddie-kendricks-born-december-17-1939.html) | 2026-12-17 | Labels: Birthday, Eddie Kendricks, Motown, Soul Music, The Temptations
 - [Paul Williams: The Temptations' Original Lead and Choreographer](https://music.theotgnetwork.com/2026/12/paul-williams-temptations-original-lead.html) | 2026-12-17 | Labels: Classic Five, Motown, Paul Williams, Soul Music, The Temptations
 - [Anthony Hamilton, The Point of It All: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/anthony-hamilton-the-point-of-it-all-released-december-16-2008.html) | 2026-12-17 | Labels: Album Anniversary, Anthony Hamilton, r&b, So So Def, The Point of It All
@@ -377,9 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Lalah Hathaway: Born December 16, 1968](https://music.theotgnetwork.com/2026/12/lalah-hathaway-born-december-16-1968.html) | 2026-12-16 | Labels: Berklee College of Music, Birthday, Donny Hathaway, Lalah Hathaway, r&b
 - [Ron Carter, It's the Time: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/its-the-time-released-december-15-2007.html) | 2026-12-15 | Labels: It's the Time, Jazz, Ron Carter, Somethin' Else
 - [Grover Washington Jr., A Secret Place: Released December 15, 1976](https://music.theotgnetwork.com/2026/12/a-secret-place-released-december-15-1976.html) | 2026-12-15 | Labels: A Secret Place, Grover Washington Jr., Jazz, Kudu Records
-- [Joe Budden, Mood Muzik 3: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/mood-muzik-3-released-december-15-2007.html) | 2026-12-15 | Labels: HIP HOP, Joe Budden, Mixtape, Mood Muzik 3
-- [4Batz, Act II: Date @ 8: Released December 15, 2023](https://music.theotgnetwork.com/2026/12/act-ii-date-at-8-released-december-15-2023.html) | 2026-12-15 | Labels: 4Batz, Act II: Date @ 8, Dallas, r&b
-- [Obie Trice, Special Reserve: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/special-reserve-released-december-15-2009.html) | 2026-12-15 | Labels: Detroit, HIP HOP, MoSS, Obie Trice, Special Reserve
 
 ## O.T.G Shoes (Lane blog)
 
