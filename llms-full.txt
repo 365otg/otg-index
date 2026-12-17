@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-16T23:05:02Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T00:05:55Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -166,8 +166,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 41.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 42.
 
+- [Morrow Massey: Died December 16, 1966](https://sports.theotgnetwork.com/2026/12/morrow-massey-died-december-1966.html) | 2026-12-16 | Labels: Baseball, Kentucky, Louisville Black Caps, Morrow Massey, Negro Leagues
 - [Woodrow Wilson: Born December 16, 1916](https://sports.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1916.html) | 2026-12-16 | Labels: Baseball, Birthday, Memphis Red Sox, Negro Leagues, Woodrow Wilson
 - [Frog Lindsay: Died December 16, 1964](https://sports.theotgnetwork.com/2026/12/frog-lindsay-died-december-16-1964.html) | 2026-12-16 | Labels: Baseball History, Frog Lindsay, Negro Leagues
 - [Jimmy Cockerham: Died December 16, 1963](https://sports.theotgnetwork.com/2026/12/jimmy-cockerham-died-december-16-1963.html) | 2026-12-16 | Labels: Baseball History, Jimmy Cockerham, Negro Leagues
@@ -233,8 +234,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 49.
 
+- [Lawrence of Arabia: Released December 16, 1962](https://movies.theotgnetwork.com/2026/12/lawrence-of-arabia-released-december-1962.html) | 2026-12-17 | Labels: Columbia Pictures, David Lean, Epic Film, Lawrence of Arabia, Peter O'Toole
 - [J. Cole, Road to Homecoming: Premiered December 16, 2015](https://movies.theotgnetwork.com/2026/12/j-cole-road-to-homecoming-premiered-december-16-2015.html) | 2026-12-16 | Labels: Documentary, Dreamville, HBO, J. Cole, Road to Homecoming
 - [Cats: Premiered December 16, 2019](https://movies.theotgnetwork.com/2026/12/cats-premiered-december-16-2019.html) | 2026-12-16 | Labels: Andrew Lloyd Webber, Cats, Musical Film, Tom Hooper
 - [Hello, Dolly!: Premiered December 16, 1969](https://movies.theotgnetwork.com/2026/12/hello-dolly-premiered-december-16-1969.html) | 2026-12-16 | Labels: Barbra Streisand, Dolly!, Gene Kelly, Hello, Musical Film
@@ -283,8 +285,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Father Figures: Premiered December 13, 2017](https://movies.theotgnetwork.com/2026/12/father-figures-premiered-december-13-2017.html) | 2026-12-13 | Labels: Comedy, Father Figures, Lawrence Sher, Owen Wilson
 - [Dirty Angels: Released December 13, 2024](https://movies.theotgnetwork.com/2026/12/dirty-angels-released-december-13-2024.html) | 2026-12-13 | Labels: Action Thriller, Dirty Angels, Eva Green, Martin Campbell
 - [Drumline: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/drumline-released-december-13-2002.html) | 2026-12-13 | Labels: Atlanta, Charles Stone III, Drumline, Nick Cannon
-- [The Last Boy Scout: Released December 13, 1991](https://movies.theotgnetwork.com/2026/12/the-last-boy-scout-released-december-13-1991.html) | 2026-12-13 | Labels: Action, Bruce Willis, Damon Wayans, The Last Boy Scout
-- [The Hot Chick: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/the-hot-chick-released-december-13-2002.html) | 2026-12-13 | Labels: Comedy, Rachel McAdams, Rob Schneider, The Hot Chick
 
 ## The Journeyman Guild (Lane blog)
 
@@ -330,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Bernie Grundman: Born December 16, 1943](https://music.theotgnetwork.com/2026/12/bernie-grundman-born-december-1943.html) | 2026-12-16 | Labels: A&M Records, Bernie Grundman, Birthday, Mastering Engineer, Music Production
 - [$NOT: Born December 16, 1997](https://music.theotgnetwork.com/2026/12/not-born-december-16-1997.html) | 2026-12-16 | Labels: $NOT, 300 Entertainment, Birthday, HIP HOP
 - [40 Glocc: Born December 16, 1979](https://music.theotgnetwork.com/2026/12/40-glocc-born-december-16-1979.html) | 2026-12-16 | Labels: 40 Glocc, Birthday, Colton, West Coast Hip Hop
 - [Calvin Richardson: Born December 16, 1976](https://music.theotgnetwork.com/2026/12/calvin-richardson-born-december-16-1976.html) | 2026-12-16 | Labels: Birthday, Calvin Richardson, North Carolina, r&b
@@ -379,7 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [YG, Blame It On the Streets: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/blame-it-on-the-streets-released-december-15-2014.html) | 2026-12-15 | Labels: Blame It On the Streets, Compton, Def Jam, HIP HOP, YG
 - [Desiigner, Panda: Released December 15, 2015](https://music.theotgnetwork.com/2026/12/panda-released-december-15-2015.html) | 2026-12-15 | Labels: Desiigner, GOOD Music, HIP HOP, Panda, Single Anniversary
 - [DJ Clue, The Professional: Released December 15, 1998](https://music.theotgnetwork.com/2026/12/the-professional-released-december-15-1998.html) | 2026-12-15 | Labels: Album Anniversary, Def Jam, DJ Clue, HIP HOP, The Professional
-- [Starlito: Born December 15, 1984](https://music.theotgnetwork.com/2026/12/starlito-born-december-15-1984.html) | 2026-12-15 | Labels: Cash Money Records, Don Trip, Nashville, Southern Hip Hop, Starlito
 
 ## O.T.G Shoes (Lane blog)
 

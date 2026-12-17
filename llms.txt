@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-16T23:05:02Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-17T00:05:55Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Lawrence of Arabia: Released December 16, 1962](https://movies.theotgnetwork.com/2026/12/lawrence-of-arabia-released-december-1962.html): O.T.G Movies, 2026-12-17. Labels: Columbia Pictures, David Lean, Epic Film, Lawrence of Arabia, Peter O'Toole
+- [Bernie Grundman: Born December 16, 1943](https://music.theotgnetwork.com/2026/12/bernie-grundman-born-december-1943.html): O.T.G Music, 2026-12-16. Labels: A&M Records, Bernie Grundman, Birthday, Mastering Engineer, Music Production
+- [Morrow Massey: Died December 16, 1966](https://sports.theotgnetwork.com/2026/12/morrow-massey-died-december-1966.html): O.T.G Sports, 2026-12-16. Labels: Baseball, Kentucky, Louisville Black Caps, Morrow Massey, Negro Leagues
 - [Woodrow Wilson: Born December 16, 1916](https://sports.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1916.html): O.T.G Sports, 2026-12-16. Labels: Baseball, Birthday, Memphis Red Sox, Negro Leagues, Woodrow Wilson
 - [Frog Lindsay: Died December 16, 1964](https://sports.theotgnetwork.com/2026/12/frog-lindsay-died-december-16-1964.html): O.T.G Sports, 2026-12-16. Labels: Baseball History, Frog Lindsay, Negro Leagues
 - [Jimmy Cockerham: Died December 16, 1963](https://sports.theotgnetwork.com/2026/12/jimmy-cockerham-died-december-16-1963.html): O.T.G Sports, 2026-12-16. Labels: Baseball History, Jimmy Cockerham, Negro Leagues
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html): PARIS EIGHTY, 2026-12-16. Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html): PARIS EIGHTY, 2026-12-16. Labels: Ab-Soul, albums, Herbert, Hip-Hop
 - [XO Turns 13 — Beyoncé's Single, Released December 16, 2013](https://www.pariseighty.blog/2026/12/xo-beyonce-december-16-2013.html): PARIS EIGHTY, 2026-12-16. Labels: Beyoncé, r&b, Singles, XO
-- [Loyal Bros 2 Turns 4 — Only the Family and Lil Durk's Compilation, Released December 16, 2022](https://www.pariseighty.blog/2026/12/loyal-bros-2-only-the-family-lil-durk-december-16-2022.html): PARIS EIGHTY, 2026-12-16. Labels: Hip-Hop, Lil Durk, Loyal Bros 2, Only the Family
-- [Nobody Turns 12 — Chief Keef and 12Hunna's Album, Released December 16, 2014](https://www.pariseighty.blog/2026/12/nobody-chief-keef-12hunna-december-16-2014.html): PARIS EIGHTY, 2026-12-16. Labels: 12Hunna, Chief Keef, Hip-Hop, Nobody
-- [Never Turns 10 — JID's Debut Single, Released December 16, 2016](https://www.pariseighty.blog/2026/12/never-jid-december-16-2016.html): PARIS EIGHTY, 2026-12-16. Labels: Hip-Hop, JID, Never, Singles
 
 ## Optional
 
