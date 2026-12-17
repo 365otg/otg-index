@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T05:04:40Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T06:03:59Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -138,8 +138,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 22.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
+- [Russell Maroon Shoatz: Died December 17, 2021](https://history.theotgnetwork.com/2026/12/russell-shoatz-died-december-17-2021.html) | 2026-12-17 | Labels: Black History, Black Liberation Army, Philadelphia, Russell Maroon Shoatz
+- [Rayful Edmond: Died December 17, 2024](https://history.theotgnetwork.com/2026/12/rayful-edmond-died-december-17-2024.html) | 2026-12-17 | Labels: Black History, Crack Era, Rayful Edmond, Washington D.C.
 - [Richard Hunt: Died December 16, 2023](https://history.theotgnetwork.com/2026/12/richard-hunt-died-december-16-2023.html) | 2026-12-16 | Labels: Black History, Chicago, Public Art, Richard Hunt, Sculptor
 - [William Cooper Nell: Born December 16, 1816](https://history.theotgnetwork.com/2026/12/william-cooper-nell-born-december-16-1816.html) | 2026-12-16 | Labels: Abolitionist, Birthday, Black History, Boston, William Cooper Nell
 - [The Frick Collection: Opened December 16, 1935](https://history.theotgnetwork.com/2026/12/the-frick-collection-opened-december-16-1935.html) | 2026-12-16 | Labels: Frick Collection, Henry Clay Frick, Museum, New York City
@@ -212,7 +214,7 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 7.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 6.
 
 - [NMAAHC: Established December 16, 2003](https://travel.theotgnetwork.com/2026/12/nmaahc-established-december-16-2003.html) | 2026-12-16 | Labels: Museums, National Mall, NMAAHC, Smithsonian, Washington DC
 - [Cosmopolitan of Las Vegas: Opened December 15, 2010](https://travel.theotgnetwork.com/2026/12/cosmopolitan-las-vegas-opened-december-15-2010.html) | 2026-12-15 | Labels: Cosmopolitan of Las Vegas, Las Vegas Hotels, Las Vegas Strip, Resort Opening
@@ -220,7 +222,6 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [Santa Clarita, California: Incorporated December 15, 1987](https://travel.theotgnetwork.com/2026/12/santa-clarita-incorporated-december-15-1987.html) | 2026-12-15 | Labels: California Cities, City Incorporation, Los Angeles County, Santa Clarita
 - [Alabama: Admitted to the Union December 14, 1819](https://travel.theotgnetwork.com/2026/12/alabama-admitted-december-14-1819.html) | 2026-12-14 | Labels: Alabama, American South, Montgomery, Statehood
 - [Fiesta Rancho: Opened December 14, 1994](https://travel.theotgnetwork.com/2026/12/fiesta-rancho-opened-december-14-1994.html) | 2026-12-14 | Labels: Fiesta Rancho, Las Vegas Casinos, Maloof Family, Nevada, North Las Vegas
-- [Rahmi M. Koç Museum: Opened December 13, 1994](https://travel.theotgnetwork.com/2026/12/rahmi-m-koc-museum-opened-december-13-1994.html) | 2026-12-13 | Labels: Istanbul, Museum, Rahmi M. Koç Museum, Turkey
 
 ## O.T.G Cars (Lane blog)
 
@@ -232,7 +233,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 47.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 45.
 
 - [Hush...Hush, Sweet Charlotte: Released December 16, 1964](https://movies.theotgnetwork.com/2026/12/hush-hush-sweet-charlotte-released-december-16-1964.html) | 2026-12-17 | Labels: 20th Century Fox, Bette Davis, Horror, Hush...Hush Sweet Charlotte, Robert Aldrich
 - [Blind Horizon: Released December 16, 2003](https://movies.theotgnetwork.com/2026/12/blind-horizon-released-december-2003.html) | 2026-12-17 | Labels: Blind Horizon, Conspiracy Thriller, Michael Haussman, Val Kilmer
@@ -279,8 +280,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [A Diva's Christmas Carol: Premiered December 13, 2000](https://movies.theotgnetwork.com/2026/12/a-divas-christmas-carol-premiered-december-13-2000.html) | 2026-12-14 | Labels: A Diva's Christmas Carol, Christmas Movies, Vanessa Williams, VH1
 - [Earthsea: Premiered December 13, 2004](https://movies.theotgnetwork.com/2026/12/earthsea-premiered-december-13-2004.html) | 2026-12-14 | Labels: Earthsea, Fantasy, Miniseries, Shawn Ashmore, Ursula K. Le Guin
 - [Dexter: Original Sin: Premiered December 13, 2024](https://movies.theotgnetwork.com/2026/12/dexter-original-sin-premiered-december-13-2024.html) | 2026-12-14 | Labels: Crime Drama, Dexter: Original Sin, Patrick Gibson, Showtime
-- [Bright: Premiered December 13, 2017](https://movies.theotgnetwork.com/2026/12/bright-premiered-december-13-2017.html) | 2026-12-13 | Labels: Bright, David Ayer, Fantasy, Netflix, Will Smith
-- [Collateral Beauty: Premiered December 13, 2016](https://movies.theotgnetwork.com/2026/12/collateral-beauty-premiered-december-13-2016.html) | 2026-12-13 | Labels: Collateral Beauty, David Frankel, Drama, Will Smith
 
 ## The Journeyman Guild (Lane blog)
 
@@ -294,8 +293,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 18.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 19.
 
+- [Lil Rel Howery: Born December 17, 1979](https://culture.theotgnetwork.com/2026/12/lil-rel-howery-born-december-1979.html) | 2026-12-17 | Labels: Birthday, Chicago, Comedy, Get Out, Lil Rel Howery
 - [Krysten Ritter: Born December 16, 1981](https://culture.theotgnetwork.com/2026/12/krysten-ritter-born-december-1981.html) | 2026-12-17 | Labels: Actresses, Birthday, Breaking Bad, Jessica Jones, Krysten Ritter
 - [Colonel Sanders: Died December 16, 1980](https://culture.theotgnetwork.com/2026/12/colonel-sanders-died-december-1980.html) | 2026-12-17 | Labels: Business History, Colonel Sanders, Food History, Kentucky, KFC
 - [Benny Andersson: Born December 16, 1946](https://culture.theotgnetwork.com/2026/12/benny-andersson-born-december-1946.html) | 2026-12-17 | Labels: ABBA, Benny Andersson, Birthday, Composers, Sweden
@@ -330,6 +330,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Eddie Kendricks: Born December 17, 1939](https://music.theotgnetwork.com/2026/12/eddie-kendricks-born-december-17-1939.html) | 2026-12-17 | Labels: Birthday, Eddie Kendricks, Motown, Soul Music, The Temptations
+- [Paul Williams: The Temptations' Original Lead and Choreographer](https://music.theotgnetwork.com/2026/12/paul-williams-temptations-original-lead.html) | 2026-12-17 | Labels: Classic Five, Motown, Paul Williams, Soul Music, The Temptations
 - [Anthony Hamilton, The Point of It All: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/anthony-hamilton-the-point-of-it-all-released-december-16-2008.html) | 2026-12-17 | Labels: Album Anniversary, Anthony Hamilton, r&b, So So Def, The Point of It All
 - [Heavy D, Vibes: Reggae Album Released December 16, 2008](https://music.theotgnetwork.com/2026/12/heavy-d-vibes-december-2008.html) | 2026-12-17 | Labels: Heavy D, Reggae, Stride Entertainment, Vibes
 - [Bernie Grundman: Born December 16, 1943](https://music.theotgnetwork.com/2026/12/bernie-grundman-born-december-1943.html) | 2026-12-16 | Labels: A&M Records, Bernie Grundman, Birthday, Mastering Engineer, Music Production
@@ -378,8 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Joe Budden, Mood Muzik 3: Released December 15, 2007](https://music.theotgnetwork.com/2026/12/mood-muzik-3-released-december-15-2007.html) | 2026-12-15 | Labels: HIP HOP, Joe Budden, Mixtape, Mood Muzik 3
 - [4Batz, Act II: Date @ 8: Released December 15, 2023](https://music.theotgnetwork.com/2026/12/act-ii-date-at-8-released-december-15-2023.html) | 2026-12-15 | Labels: 4Batz, Act II: Date @ 8, Dallas, r&b
 - [Obie Trice, Special Reserve: Released December 15, 2009](https://music.theotgnetwork.com/2026/12/special-reserve-released-december-15-2009.html) | 2026-12-15 | Labels: Detroit, HIP HOP, MoSS, Obie Trice, Special Reserve
-- [Billy Preston, Early Hits of 1965: Released December 15, 1965](https://music.theotgnetwork.com/2026/12/early-hits-of-1965-released-december-15-1965.html) | 2026-12-15 | Labels: Billy Preston, Early Hits of 1965, Soul, Vee-Jay Records
-- [YG, Blame It On the Streets: Released December 15, 2014](https://music.theotgnetwork.com/2026/12/blame-it-on-the-streets-released-december-15-2014.html) | 2026-12-15 | Labels: Blame It On the Streets, Compton, Def Jam, HIP HOP, YG
 
 ## O.T.G Shoes (Lane blog)
 
