@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T00:05:55Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-17T01:00:12Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -234,8 +234,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 49.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 47.
 
+- [PlayTime: Released December 16, 1967](https://movies.theotgnetwork.com/2026/12/playtime-released-december-1967.html) | 2026-12-17 | Labels: Comedy Film, French Cinema, Jacques Tati, Monsieur Hulot, PlayTime
+- [Andrei Rublev: Premiered December 16, 1966](https://movies.theotgnetwork.com/2026/12/andrei-rublev-premiered-december-1966.html) | 2026-12-17 | Labels: Andrei Rublev, Andrei Tarkovsky, Film Premiere, Mosfilm, Soviet Cinema
 - [Lawrence of Arabia: Released December 16, 1962](https://movies.theotgnetwork.com/2026/12/lawrence-of-arabia-released-december-1962.html) | 2026-12-17 | Labels: Columbia Pictures, David Lean, Epic Film, Lawrence of Arabia, Peter O'Toole
 - [J. Cole, Road to Homecoming: Premiered December 16, 2015](https://movies.theotgnetwork.com/2026/12/j-cole-road-to-homecoming-premiered-december-16-2015.html) | 2026-12-16 | Labels: Documentary, Dreamville, HBO, J. Cole, Road to Homecoming
 - [Cats: Premiered December 16, 2019](https://movies.theotgnetwork.com/2026/12/cats-premiered-december-16-2019.html) | 2026-12-16 | Labels: Andrew Lloyd Webber, Cats, Musical Film, Tom Hooper
@@ -281,10 +283,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The War You Don't See: Released December 13, 2010](https://movies.theotgnetwork.com/2026/12/the-war-you-dont-see-released-december-13-2010.html) | 2026-12-13 | Labels: Documentary, John Pilger, The War You Don't See, War Film
 - [Whitney Houston: I Wanna Dance with Somebody: Premiered December 13, 2022](https://movies.theotgnetwork.com/2026/12/whitney-houston-i-wanna-dance-with-somebody-premiered-december-13-2022.html) | 2026-12-13 | Labels: Biographical Film, Kasi Lemmons, Naomi Ackie, Whitney Houston, Whitney Houston: I Wanna Dance with Somebody
 - [Now You Know: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/now-you-know-released-december-13-2002.html) | 2026-12-13 | Labels: Comedy, Jeff Anderson, Jeremy Sisto, Now You Know
-- [A Madea Christmas: Released December 13, 2013](https://movies.theotgnetwork.com/2026/12/a-madea-christmas-released-december-13-2013.html) | 2026-12-13 | Labels: A Madea Christmas, Comedy, Tika Sumpter, Tyler Perry
-- [Father Figures: Premiered December 13, 2017](https://movies.theotgnetwork.com/2026/12/father-figures-premiered-december-13-2017.html) | 2026-12-13 | Labels: Comedy, Father Figures, Lawrence Sher, Owen Wilson
-- [Dirty Angels: Released December 13, 2024](https://movies.theotgnetwork.com/2026/12/dirty-angels-released-december-13-2024.html) | 2026-12-13 | Labels: Action Thriller, Dirty Angels, Eva Green, Martin Campbell
-- [Drumline: Released December 13, 2002](https://movies.theotgnetwork.com/2026/12/drumline-released-december-13-2002.html) | 2026-12-13 | Labels: Atlanta, Charles Stone III, Drumline, Nick Cannon
 
 ## The Journeyman Guild (Lane blog)
 
@@ -298,8 +296,10 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 16.
 
+- [Benny Andersson: Born December 16, 1946](https://culture.theotgnetwork.com/2026/12/benny-andersson-born-december-1946.html) | 2026-12-17 | Labels: ABBA, Benny Andersson, Birthday, Composers, Sweden
+- [Arthur C. Clarke: Born December 16, 1917](https://culture.theotgnetwork.com/2026/12/arthur-c-clarke-born-december-1917.html) | 2026-12-17 | Labels: 2001 A Space Odyssey, Arthur C. Clarke, Authors, Birthday, Science Fiction
 - [Walt Disney Imagineering: Founded December 16, 1952](https://culture.theotgnetwork.com/2026/12/walt-disney-imagineering-founded-december-16-1952.html) | 2026-12-16 | Labels: Disneyland, Walt Disney, Walt Disney Imagineering, WED Enterprises
 - [The Washington Star: Founded December 16, 1852](https://culture.theotgnetwork.com/2026/12/the-washington-star-founded-december-16-1852.html) | 2026-12-16 | Labels: Evening Star, Newspaper History, The Washington Star, Washington D.C.
 - [Dior: Founded December 16, 1946](https://culture.theotgnetwork.com/2026/12/dior-founded-december-16-1946.html) | 2026-12-16 | Labels: Christian Dior, Dior, Haute Couture, New Look, Paris
