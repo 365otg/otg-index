@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T23:04:43Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T23:19:10Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -317,6 +317,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Monica, Code Red: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/monica-code-red-album-release.html) | 2026-12-18 | Labels: Album Anniversary, Code Red, Monica, r&b
 - [A$AP Ferg, New Level: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/asap-ferg-new-level-single.html) | 2026-12-18 | Labels: A$AP Ferg, Future, HIP HOP, New Level
 - [Chief Keef's Finally Rich Ignites Drill: December 18, 2012](https://music.theotgnetwork.com/2026/12/chief-keef-finally-rich-drill.html) | 2026-12-18 | Labels: Album Anniversary, Chicago Drill, Chief Keef, Finally Rich, Interscope Records
 - [DMX, Two Number One Albums in 1998: Born December 18, 1970](https://music.theotgnetwork.com/2026/12/dmx-born-december-18-1970.html) | 2026-12-18 | Labels: Birthday, DMX, Flesh of My Flesh Blood of My Blood, It's Dark and Hell Is Hot, Ruff Ryders
@@ -366,7 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Mac Miller, Live from Space: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-17 | Labels: Live Album, Live from Space, Mac Miller, Rostrum Records
 - [Kanye West, Christmas in Harlem: Released December 17, 2010](https://music.theotgnetwork.com/2026/12/christmas-in-harlem-released-2010.html) | 2026-12-17 | Labels: Christmas in Harlem, HIP HOP, Kanye West, Teyana Taylor
 - [Milestone: Chrisette Michele's Fifth Album](https://music.theotgnetwork.com/2026/12/milestone-chrisette-michele-fifth-album.html) | 2026-12-17 | Labels: Caroline Records, Chrisette Michele, Milestone, r&b, Rich Hipster
-- [Let Freedom Reign: Chrisette Michele's Third Album](https://music.theotgnetwork.com/2026/12/let-freedom-reign-chrisette-michele-album.html) | 2026-12-17 | Labels: Chrisette Michele, Chuck Harmony, Def Jam, Let Freedom Reign, r&b
 
 ## O.T.G Shoes (Lane blog)
 
