@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T06:05:45Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T07:01:50Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 31.
 
+- [DMX: Born December 18, 1970](https://www.otgdailynews.com/2026/12/dmx-birthday-december-18.html) | 2026-12-18 | Labels: Birthday, December 18, DMX, HIP HOP, Ruff Ryders
 - [Flooding and Thunderstorms Trigger Ground Stops at Miami and Fort Lauderdale Airports](https://www.otgdailynews.com/2026/12/flooding-and-thunderstorms-trigger.html) | 2026-12-17 | Labels: Breaking News, FAA, Florida, Fort Lauderdale, Miami, O.T.G Daily News, Travel, Weather
 - [Coca-Cola Coliseum Turns 105 — Toronto's Exhibition Place Arena, Opened December 16, 1921](https://www.otgdailynews.com/2026/12/coca-cola-coliseum-opened-december-16-1921.html) | 2026-12-16 | Labels: Arenas, Coca-Cola Coliseum, Sports, Toronto
 - [Boston Tea Party Turns 253 — The Night 342 Chests of Tea Went Into the Harbor, December 16, 1773](https://www.otgdailynews.com/2026/12/boston-tea-party-december-16-1773.html) | 2026-12-16 | Labels: American Revolution, Black History, Boston, Boston Tea Party
@@ -43,7 +44,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Cosmopolitan of Las Vegas Turns 16 — The $3.9 Billion Resort That Opened December 15, 2010](https://www.otgdailynews.com/2026/12/cosmopolitan-of-las-vegas-opened-december-15-2010.html) | 2026-12-15 | Labels: Black History, Cosmopolitan of Las Vegas, Las Vegas
 - [The Sands Hotel and Casino Opened December 15, 1952 — The Rat Pack's Las Vegas Home](https://www.otgdailynews.com/2026/12/sands-hotel-and-casino-december-15-1952.html) | 2026-12-15 | Labels: Hotels, Las Vegas, Rat Pack, Sands Hotel and Casino
 - [The Caribbean Free Trade Association Turns 61 — The Dickenson Bay Agreement, Signed December 15, 1965](https://www.otgdailynews.com/2026/12/caribbean-free-trade-association-december-15-1965.html) | 2026-12-15 | Labels: Caribbean, Caribbean Free Trade Association, CARIFTA, Trade
-- [Santa Clarita Turns 39 — The City That Became One on December 15, 1987](https://www.otgdailynews.com/2026/12/santa-clarita-california-december-15-1987.html) | 2026-12-15 | Labels: California, Cities, Santa Clarita, Travel
 
 ## Paris Eighty (House blog)
 
@@ -317,6 +317,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Chief Keef, Finally Rich: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/finally-rich-chief-keef-2012.html) | 2026-12-18 | Labels: Album Anniversary, Chief Keef, Drill, Finally Rich, Interscope
+- [Rah Digga: Born December 18, 1974](https://music.theotgnetwork.com/2026/12/rah-digga-born-1974.html) | 2026-12-18 | Labels: Birthday, Flipmode Squad, HIP HOP, Rah Digga
 - [Grace Jones, Love Bites: Released December 17, 1996](https://music.theotgnetwork.com/2026/12/grace-jones-love-bites.html) | 2026-12-17 | Labels: Dance Music, Grace Jones, Love Bites, Sci-Fi Channel
 - [Reef the Lost Cauze, High Life 2013: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/reef-high-life-2013.html) | 2026-12-17 | Labels: Album Anniversary, High Life 2013, Philadelphia Hip Hop, Reef the Lost Cauze
 - [Sy Oliver: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/sy-oliver-born-1910.html) | 2026-12-17 | Labels: Big Band, Birthday, Jazz Arranger, Sy Oliver
@@ -365,8 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [R. Kelly, I Believe: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/r.-kelly-i-believe-released-december-16-2008.html) | 2026-12-16 | Labels: I Believe, Jive Records, r&b, R. Kelly, Single Anniversary
 - [Ab-Soul, Herbert: Released December 16, 2022](https://music.theotgnetwork.com/2026/12/ab-soul-herbert-released-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, Album Anniversary, Herbert, HIP HOP, Top Dawg Entertainment
 - [Beyoncé, XO: Released December 16, 2013](https://music.theotgnetwork.com/2026/12/beyonce-xo-released-december-16-2013.html) | 2026-12-16 | Labels: Beyoncé, Parkwood Entertainment, r&b, Single Anniversary, XO
-- [Lil Durk & Only the Family, Loyal Bros 2: Released December 16, 2022](https://music.theotgnetwork.com/2026/12/lil-durk-and-only-the-family-loyal-bros-2-released-december-16-2022.html) | 2026-12-16 | Labels: Album Anniversary, Chicago Hip Hop, Lil Durk, Loyal Bros 2, Only the Family
-- [Chief Keef, Nobody: Released December 16, 2014](https://music.theotgnetwork.com/2026/12/chief-keef-nobody-released-december-16-2014.html) | 2026-12-16 | Labels: Album Anniversary, Chief Keef, Drill Music, Glo Gang, Nobody
 
 ## O.T.G Shoes (Lane blog)
 
