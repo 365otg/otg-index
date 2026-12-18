@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-18T21:59:51Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-18T23:04:43Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [A$AP Ferg, New Level: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/asap-ferg-new-level-single.html): O.T.G Music, 2026-12-18. Labels: A$AP Ferg, Future, HIP HOP, New Level
+- [Ray Liotta: Born December 18, 1954](https://culture.theotgnetwork.com/2026/12/ray-liotta-born-december-18.html): O.T.G Culture, 2026-12-18. Labels: Actor, Birthday, Goodfellas, Ray Liotta
+- [Christina Aguilera: Born December 18, 1980](https://culture.theotgnetwork.com/2026/12/christina-aguilera-born-december-18.html): O.T.G Culture, 2026-12-18. Labels: Birthday, Christina Aguilera, Pop Music, Staten Island
+- [Billie Eilish, Grammy and Oscar Winner: Born December 18, 2001](https://culture.theotgnetwork.com/2026/12/billie-eilish-born-december-18.html): O.T.G Culture, 2026-12-18. Labels: Billie Eilish, Birthday, Grammy Awards, Ocean Eyes, Pop Music
+- [NHIndustries NH90 Helicopter: First Flight December 18, 1995](https://cars.theotgnetwork.com/2026/12/nh90-first-flight-december-18.html): O.T.G Cars, 2026-12-18. Labels: Airbus Helicopters, Aviation History, Helicopter, NH90, NHIndustries
 - [Luigi Mangione Gets More Than 35 Years in Federal Prison in Brian Thompson Killing](https://www.otgdailynews.com/2026/12/luigi-mangione-sentenced-35-years-federal.html): O.T.G Daily News, 2026-12-18. Labels: Breaking News, Brian Thompson, Luigi Mangione, New York, O.T.G Daily News
 - [Brad Pitt, Academy Award Winner: Born December 18, 1963](https://culture.theotgnetwork.com/2026/12/brad-pitt-born-december-18.html): O.T.G Culture, 2026-12-18. Labels: Academy Awards, Actor, Birthday, Brad Pitt, Film History
 - [Chief Keef's Finally Rich Ignites Drill: December 18, 2012](https://music.theotgnetwork.com/2026/12/chief-keef-finally-rich-drill.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Chicago Drill, Chief Keef, Finally Rich, Interscope Records
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Fletcher Henderson: Born December 18, 1897](https://history.theotgnetwork.com/2026/12/fletcher-henderson-born-1897.html): O.T.G History, 2026-12-18. Labels: Big Band, Birthday, Fletcher Henderson, Swing
 - [Anne of the Thousand Days: Released December 18, 1969](https://movies.theotgnetwork.com/2026/12/anne-of-the-thousand-days.html): O.T.G Movies, 2026-12-18. Labels: Anne of the Thousand Days, Geneviève Bujold, Historical Drama, Richard Burton
 - [The Cassandra Crossing: Released December 18, 1976](https://movies.theotgnetwork.com/2026/12/the-cassandra-crossing-1976.html): O.T.G Movies, 2026-12-18. Labels: Disaster Film, George Pan Cosmatos, Sophia Loren, The Cassandra Crossing
-- [Magnitude 7.2 Earthquake Shakes Eastern Hokkaido — No Tsunami Warning, No Damage Reported Yet](https://www.otgdailynews.com/2026/12/magnitude-72-earthquake-shakes-eastern.html): O.T.G Daily News, 2026-12-18. Labels: Breaking News, Earthquake, Japan, O.T.G Daily News, World News
-- [Jaheim, The Makings of a Man: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/jaheim-makings-of-a-man.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Jaheim, r&b, The Makings of a Man
-- [Chris Brown, Royalty: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/chris-brown-royalty-album.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Chris Brown, r&b, RCA Records
-- [Belly and The Weeknd, Might Not: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/belly-might-not-weeknd.html): O.T.G Music, 2026-12-18. Labels: Belly, HIP HOP, Might Not, The Weeknd
-- [Mary J. Blige, Growing Pains: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/mary-j-blige-growing-pains.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Geffen Records, Mary J. Blige, r&b
 
 ## Optional
 

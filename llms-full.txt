@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T21:59:51Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T23:04:43Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -42,7 +42,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 37.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 36.
 
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html) | 2026-12-16 | Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, albums, Herbert, Hip-Hop
@@ -80,7 +80,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Sex Therapy: The Session Turns 17 — Robin Thicke's Fourth Album, Released December 15, 2009](https://www.pariseighty.blog/2026/12/sex-therapy-the-session-robin-thicke-december-15-2009.html) | 2026-12-15 | Labels: albums, r&b, Robin Thicke, Sex Therapy: The Session
 - [Nothin' on You Turns 17 — B.o.B and Bruno Mars's No. 1 Debut, Released December 15, 2009](https://www.pariseighty.blog/2026/12/nothin-on-you-bob-bruno-mars-december-15-2009.html) | 2026-12-15 | Labels: B.o.B, Bruno Mars, Hip-Hop, Nothin' on You
 - [Broken Clocks Turns 9 — SZA's Ctrl Single, Sent to Radio December 15, 2017](https://www.pariseighty.blog/2026/12/broken-clocks-sza-december-15-2017.html) | 2026-12-15 | Labels: Broken Clocks, r&b, Singles, SZA
-- [Black Messiah Turns 12 — D'Angelo's Surprise Return, Released December 15, 2014](https://www.pariseighty.blog/2026/12/black-messiah-dangelo-december-15-2014.html) | 2026-12-15 | Labels: albums, Black Messiah, D'Angelo, r&b
 
 ## Supply The Work (House blog)
 
@@ -122,7 +121,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 37.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 34.
 
 - [James Forrest, Lincoln Giants Catcher: Born December 18, 1897](https://sports.theotgnetwork.com/2026/12/james-forrest-born-december-18.html) | 2026-12-18 | Labels: Baseball History, Fletcher Henderson, James Forrest, Lincoln Giants, Negro Leagues
 - [Leniel Hooker, Negro League Pitcher: Died December 18, 1977](https://sports.theotgnetwork.com/2026/12/leniel-hooker-died-december-18.html) | 2026-12-18 | Labels: Baseball History, Leniel Hooker, Negro Leagues, Newark Eagles, Pitcher
@@ -158,9 +157,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Leroy Cromartie: Born December 15, 1922](https://sports.theotgnetwork.com/2026/12/leroy-cromartie-born-december-15-1922.html) | 2026-12-15 | Labels: Indianapolis Clowns, Leroy Cromartie, Miami, Negro Leagues
 - [Charley Wilson: Died December 15, 1965](https://sports.theotgnetwork.com/2026/12/charley-wilson-died-december-15-1965.html) | 2026-12-15 | Labels: Charley Wilson, Dayton Marcos, Detroit Stars, Negro Leagues
 - [Clyde McNeal: Born December 15, 1928](https://sports.theotgnetwork.com/2026/12/clyde-mcneal-born-december-15-1928.html) | 2026-12-15 | Labels: Chicago American Giants, Clyde McNeal, Negro Leagues
-- [Jim Abbott: Born December 15, 1884](https://sports.theotgnetwork.com/2026/12/jim-abbott-born-december-15-1884.html) | 2026-12-15 | Labels: Brooklyn, Brooklyn Royal Giants, Cuban Giants, Jim Abbott, Negro Leagues
-- [Dewey Rivers: Born December 15, 1898](https://sports.theotgnetwork.com/2026/12/dewey-rivers-born-december-15-1898.html) | 2026-12-15 | Labels: Baltimore Black Sox, Dewey Rivers, Hilldale Club, Negro Leagues
-- [Bob Romby: Born December 15, 1918](https://sports.theotgnetwork.com/2026/12/bob-romby-born-december-15-1918.html) | 2026-12-15 | Labels: Baltimore Elite Giants, Bob Romby, Negro Leagues, Shreveport
 
 ## O.T.G Travel (Lane blog)
 
@@ -179,8 +175,9 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [NHIndustries NH90 Helicopter: First Flight December 18, 1995](https://cars.theotgnetwork.com/2026/12/nh90-first-flight-december-18.html) | 2026-12-18 | Labels: Airbus Helicopters, Aviation History, Helicopter, NH90, NHIndustries
 - [Aston Martin Vanquish: Newport Pagnell's Last Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-vanquish-newport-pagnell-flagship.html) | 2026-12-18 | Labels: Aston Martin, Aston Martin V12, Aston Martin Vanquish, British Grand Tourers, Ian Callum
 - [Aston Martin DB7: The Car That Saved the Marque](https://cars.theotgnetwork.com/2026/12/aston-martin-db7-saved-the-marque.html) | 2026-12-18 | Labels: Aston Martin, Aston Martin DB7, British Grand Tourers, Ian Callum, TWR
 - [Wright Flyer: First Flight on December 17, 1903](https://cars.theotgnetwork.com/2026/12/wright-flyer-first-flight.html) | 2026-12-17 | Labels: Aviation History, Kitty Hawk, Wright Brothers, Wright Flyer
@@ -259,8 +256,11 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 22.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [Ray Liotta: Born December 18, 1954](https://culture.theotgnetwork.com/2026/12/ray-liotta-born-december-18.html) | 2026-12-18 | Labels: Actor, Birthday, Goodfellas, Ray Liotta
+- [Christina Aguilera: Born December 18, 1980](https://culture.theotgnetwork.com/2026/12/christina-aguilera-born-december-18.html) | 2026-12-18 | Labels: Birthday, Christina Aguilera, Pop Music, Staten Island
+- [Billie Eilish, Grammy and Oscar Winner: Born December 18, 2001](https://culture.theotgnetwork.com/2026/12/billie-eilish-born-december-18.html) | 2026-12-18 | Labels: Billie Eilish, Birthday, Grammy Awards, Ocean Eyes, Pop Music
 - [Brad Pitt, Academy Award Winner: Born December 18, 1963](https://culture.theotgnetwork.com/2026/12/brad-pitt-born-december-18.html) | 2026-12-18 | Labels: Academy Awards, Actor, Birthday, Brad Pitt, Film History
 - [Baron Vaughn Was Born December 18, 1980 in Portales](https://culture.theotgnetwork.com/2026/12/baron-vaughn-born-december-18-1980.html) | 2026-12-18 | Labels: Baron Vaughn, Birthday, Grace and Frankie, Mystery Science Theater 3000
 - [T. K. Carter Was Born December 18, 1956 in New Yor](https://culture.theotgnetwork.com/2026/12/t-k-carter-born-december-1956.html) | 2026-12-18 | Labels: Birthday, Punky Brewster, T. K. Carter, The Thing
@@ -317,6 +317,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [A$AP Ferg, New Level: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/asap-ferg-new-level-single.html) | 2026-12-18 | Labels: A$AP Ferg, Future, HIP HOP, New Level
 - [Chief Keef's Finally Rich Ignites Drill: December 18, 2012](https://music.theotgnetwork.com/2026/12/chief-keef-finally-rich-drill.html) | 2026-12-18 | Labels: Album Anniversary, Chicago Drill, Chief Keef, Finally Rich, Interscope Records
 - [DMX, Two Number One Albums in 1998: Born December 18, 1970](https://music.theotgnetwork.com/2026/12/dmx-born-december-18-1970.html) | 2026-12-18 | Labels: Birthday, DMX, Flesh of My Flesh Blood of My Blood, It's Dark and Hell Is Hot, Ruff Ryders
 - [Cuban Link of Terror Squad: Born December 18, 1974](https://music.theotgnetwork.com/2026/12/cuban-link-born-december-1974.html) | 2026-12-18 | Labels: Big Pun, Cuban Link, HIP HOP, Terror Squad
@@ -366,7 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Kanye West, Christmas in Harlem: Released December 17, 2010](https://music.theotgnetwork.com/2026/12/christmas-in-harlem-released-2010.html) | 2026-12-17 | Labels: Christmas in Harlem, HIP HOP, Kanye West, Teyana Taylor
 - [Milestone: Chrisette Michele's Fifth Album](https://music.theotgnetwork.com/2026/12/milestone-chrisette-michele-fifth-album.html) | 2026-12-17 | Labels: Caroline Records, Chrisette Michele, Milestone, r&b, Rich Hipster
 - [Let Freedom Reign: Chrisette Michele's Third Album](https://music.theotgnetwork.com/2026/12/let-freedom-reign-chrisette-michele-album.html) | 2026-12-17 | Labels: Chrisette Michele, Chuck Harmony, Def Jam, Let Freedom Reign, r&b
-- [Roc-A-Fella Records: The Label Jay-Z, Dame and Biggs Built](https://music.theotgnetwork.com/2026/12/roc-a-fella-records-label-jay-z-dame-biggs.html) | 2026-12-17 | Labels: Damon Dash, Def Jam, Jay-Z, Kareem Biggs Burke, Roc-A-Fella Records
 
 ## O.T.G Shoes (Lane blog)
 
