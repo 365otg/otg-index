@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T12:03:43Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T13:01:43Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -317,6 +317,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [A$AP Rocky, Long Live A$AP: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/long-live-asap-promotional-single.html) | 2026-12-18 | Labels: A$AP Rocky, HIP HOP, Long Live A$AP, Promotional Single
+- [Kid Cudi, King Wizard: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/kid-cudi-king-wizard-single.html) | 2026-12-18 | Labels: HIP HOP, Indicud, Kid Cudi, King Wizard
+- [King Push – Darkest Before Dawn: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/king-push-darkest-before-dawn.html) | 2026-12-18 | Labels: Album Anniversary, GOOD Music, HIP HOP, Pusha T
+- [Lupe Fiasco's The Cool: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/lupe-fiasco-the-cool.html) | 2026-12-18 | Labels: Album Anniversary, Atlantic Records, Concept Album, Lupe Fiasco, The Cool
 - [T.I., Trouble Man: Heavy Is the Head: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/ti-trouble-man-heavy-head.html) | 2026-12-18 | Labels: Album Anniversary, Grand Hustle, Southern Hip Hop, T.I., Trouble Man
 - [Lil Wayne, Gossip: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-gossip-single.html) | 2026-12-18 | Labels: Cash Money Records, Gossip, Lil Wayne, The Leak
 - [Eminem, Black Magic: Released December 18, 2020](https://music.theotgnetwork.com/2026/12/eminem-black-magic-2020.html) | 2026-12-18 | Labels: Black Magic, Eminem, Music to Be Murdered By, Skylar Grey
@@ -363,10 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Enzo Stuarti: Died December 16, 2005](https://music.theotgnetwork.com/2026/12/enzo-stuarti-died-december-16-2005.html) | 2026-12-16 | Labels: Broadway, Enzo Stuarti, Italian American, Obituary, Tenor
 - [Wendy Rene: Died December 16, 2014](https://music.theotgnetwork.com/2026/12/wendy-rene-died-december-16-2014.html) | 2026-12-16 | Labels: After Laughter (Comes Tears), Memphis, Soul Music, Stax Records, Wendy Rene
 - [Scott Storch: Born December 16, 1973](https://music.theotgnetwork.com/2026/12/scott-storch-born-december-16-1973.html) | 2026-12-16 | Labels: Birthday, HIP HOP, Producer, Scott Storch, The Roots
-- [The All-American Rejects, When the World Comes Down: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/all-american-rejects-when-the-world-comes-down-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Interscope Records, Rock, The All-American Rejects, When the World Comes Down
-- [Plies, Da REAList: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/plies-da-realist-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Da REAList, HIP HOP, Plies, Slip-n-Slide Records
-- [Drake Bell in Concert: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/drake-bell-in-concert-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Drake Bell, Drake Bell in Concert, Live Album, Universal Motown
-- [Goodie Mob, Dirty South Classics: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/goodie-mob-dirty-south-classics-released-december-16-2003.html) | 2026-12-16 | Labels: Album Anniversary, Arista Records, Dirty South Classics, Goodie Mob, Southern Hip Hop
 
 ## O.T.G Shoes (Lane blog)
 

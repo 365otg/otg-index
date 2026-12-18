@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-18T12:03:43Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-18T13:01:43Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [A$AP Rocky, Long Live A$AP: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/long-live-asap-promotional-single.html): O.T.G Music, 2026-12-18. Labels: A$AP Rocky, HIP HOP, Long Live A$AP, Promotional Single
+- [Kid Cudi, King Wizard: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/kid-cudi-king-wizard-single.html): O.T.G Music, 2026-12-18. Labels: HIP HOP, Indicud, Kid Cudi, King Wizard
+- [King Push – Darkest Before Dawn: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/king-push-darkest-before-dawn.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, GOOD Music, HIP HOP, Pusha T
+- [Lupe Fiasco's The Cool: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/lupe-fiasco-the-cool.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Atlantic Records, Concept Album, Lupe Fiasco, The Cool
 - [T.I., Trouble Man: Heavy Is the Head: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/ti-trouble-man-heavy-head.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Grand Hustle, Southern Hip Hop, T.I., Trouble Man
 - [Lil Wayne, Gossip: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-gossip-single.html): O.T.G Music, 2026-12-18. Labels: Cash Money Records, Gossip, Lil Wayne, The Leak
 - [Eminem, Black Magic: Released December 18, 2020](https://music.theotgnetwork.com/2026/12/eminem-black-magic-2020.html): O.T.G Music, 2026-12-18. Labels: Black Magic, Eminem, Music to Be Murdered By, Skylar Grey
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Thirteenth Amendment: Proclaimed December 18, 1865](https://history.theotgnetwork.com/2026/12/thirteenth-amendment-december-1865.html): O.T.G History, 2026-12-18. Labels: Abraham Lincoln, Civil War, Reconstruction, Thirteenth Amendment, U.S. Constitution
 - [The Color Purple: Premiered December 18, 1985](https://movies.theotgnetwork.com/2026/12/the-color-purple-release-1985.html): O.T.G Movies, 2026-12-18. Labels: Alice Walker, Steven Spielberg, The Color Purple, Whoopi Goldberg
 - [Synclavier: Dartmouth's Digital Instrument](https://gear.theotgnetwork.com/2026/12/synclavier-dartmouth-digital-instrument.html): O.T.G Gear, 2026-12-18. Labels: Digital Synthesizers, FM Synthesis, New England Digital, Sampling, Synclavier
-- [Nag Hammadi Library: The Buried Books of the Gnostics](https://space.theotgnetwork.com/2026/12/nag-hammadi-library-buried-codices.html): O.T.G Space, 2026-12-18. Labels: Apocryphon of John, Coptic Codices, Gnosticism, Gospel of Thomas, Nag Hammadi Library
-- [Iron Man: Tony Stark, the Armored Avenger](https://comics.theotgnetwork.com/2026/12/iron-man-tony-stark-armored-avenger.html): O.T.G Comics, 2026-12-18. Labels: Don Heck, Iron Man, Marvel Comics, Stan Lee, Tony Stark
-- [Nike Air Max 90: The Shoe That Looked Fast](https://shoes.theotgnetwork.com/2026/12/nike-air-max-90-looked-fast.html): O.T.G Shoes, 2026-12-18. Labels: Infrared, Nike Air Max, Nike Air Max 90, Running Shoes, Tinker Hatfield
-- [Aston Martin Vanquish: Newport Pagnell's Last Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-vanquish-newport-pagnell-flagship.html): O.T.G Cars, 2026-12-18. Labels: Aston Martin, Aston Martin V12, Aston Martin Vanquish, British Grand Tourers, Ian Callum
 
 ## Optional
 
