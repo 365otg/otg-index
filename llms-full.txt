@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T18:59:54Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T19:55:28Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -41,7 +41,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 46.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 42.
 
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html) | 2026-12-16 | Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, albums, Herbert, Hip-Hop
@@ -85,10 +85,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Pressure Turns 9 — Jeezy's Tenth Album, Released December 15, 2017](https://www.pariseighty.blog/2026/12/pressure-jeezy-december-15-2017.html) | 2026-12-15 | Labels: albums, Hip-Hop, Jeezy, Pressure
 - [Gravitas Turns 13 — Talib Kweli's Independent Album, Released December 15, 2013](https://www.pariseighty.blog/2026/12/gravitas-talib-kweli-december-15-2013.html) | 2026-12-15 | Labels: albums, Gravitas, Hip-Hop, Talib Kweli
 - [Cabin Fever 3 Turns 11 — Wiz Khalifa's Mixtape, Released December 15, 2015](https://www.pariseighty.blog/2026/12/cabin-fever-3-wiz-khalifa-december-15-2015.html) | 2026-12-15 | Labels: Cabin Fever 3, Hip-Hop, Mixtapes, Wiz Khalifa
-- [5150: Home 4 tha Sick Turns 34 — Eazy-E's Debut EP, Released December 15, 1992](https://www.pariseighty.blog/2026/12/5150-home-4-tha-sick-eazy-e-december-15-1992.html) | 2026-12-15 | Labels: 5150: Home 4 tha Sick, Eazy-E, EPs, Hip-Hop
-- [Good Lovin Turns 12 — Ludacris and Miguel's Single, Released December 15, 2014](https://www.pariseighty.blog/2026/12/good-lovin-ludacris-miguel-december-15-2014.html) | 2026-12-15 | Labels: Good Lovin, Hip-Hop, Ludacris, Miguel
-- [Extinction Level Event Turns 28 — Busta Rhymes' Apocalyptic Classic, Released December 15, 1998](https://www.pariseighty.blog/2026/12/extinction-level-event-busta-rhymes-december-15-1998.html) | 2026-12-15 | Labels: albums, Busta Rhymes, Extinction Level Event: The Final World Front, Hip-Hop
-- [River Turns 9 — Eminem and Ed Sheeran's Single, Released December 15, 2017](https://www.pariseighty.blog/2026/12/river-eminem-ed-sheeran-december-15-2017.html) | 2026-12-15 | Labels: Ed Sheeran, Eminem, Hip-Hop, River
 
 ## Supply The Work (House blog)
 
@@ -130,8 +126,12 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 30.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 34.
 
+- [Zell Miles, Chicago American Giants: Died December 18, 1970](https://sports.theotgnetwork.com/2026/12/zell-miles-died-december-1970.html) | 2026-12-18 | Labels: Baseball History, Chicago American Giants, Negro Leagues, Zell Miles
+- [Ted Bond, Crawfords Infielder: Died December 18, 1997](https://sports.theotgnetwork.com/2026/12/ted-bond-died-december-1997.html) | 2026-12-18 | Labels: Baseball History, Negro Leagues, Pittsburgh Crawfords, Ted Bond
+- [Randolph Bowe, Negro League Pitcher: Born December 18, 1918](https://sports.theotgnetwork.com/2026/12/randolph-bowe-born-december-1918.html) | 2026-12-18 | Labels: Baseball History, Kansas City Monarchs, Negro Leagues, Randolph Bowe
+- [Curtis Hollingsworth, Black Barons: Born December 18, 1916](https://sports.theotgnetwork.com/2026/12/curtis-hollingsworth-born-december-1916.html) | 2026-12-18 | Labels: Baseball History, Birmingham Black Barons, Curtis Hollingsworth, Negro Leagues
 - [Jimmy Fuller, Negro League Catcher: Born December 18, 1892](https://sports.theotgnetwork.com/2026/12/jimmy-fuller-born-december-1892.html) | 2026-12-18 | Labels: Baseball History, Cuban Giants, Jimmy Fuller, Negro Leagues
 - [Rufus Lewis, Newark Eagles Pitcher: Died December 17, 1999](https://sports.theotgnetwork.com/2026/12/rufus-lewis-died-december-1999.html) | 2026-12-17 | Labels: Baseball History, Negro Leagues, Newark Eagles, Rufus Lewis
 - [Frank Miller, Cuban Giants Infielder: Born December 17, 1865](https://sports.theotgnetwork.com/2026/12/frank-miller-born-december-1865.html) | 2026-12-17 | Labels: Baseball History, Cuban Giants, Frank Miller, Negro Leagues
