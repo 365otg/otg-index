@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-18T17:01:04Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-18T18:02:13Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Pee Wee Crayton, Blues Guitarist: Born December 18, 1914](https://music.theotgnetwork.com/2026/12/blog-post_15.html): O.T.G Music, 2026-12-18. Labels: Blues, Blues Guitar, Pee Wee Crayton, Texas
+- [Eddie 'Cleanhead' Vinson: Born December 18, 1917](https://music.theotgnetwork.com/2026/12/eddie-vinson-born-december-1917.html): O.T.G Music, 2026-12-18. Labels: Blues, Eddie Vinson, Houston, Jazz
+- [King Kolax, Chicago Bandleader: Died December 18, 1991](https://music.theotgnetwork.com/2026/12/king-kolax-died-december-1991.html): O.T.G Music, 2026-12-18. Labels: Big Band, Chicago, Jazz, King Kolax
+- [Lonnie Brooks: Born December 18, 1933](https://music.theotgnetwork.com/2026/12/lonnie-brooks-born-1933.html): O.T.G Music, 2026-12-18. Labels: Birthday, Blues, Chicago Blues, Lonnie Brooks
 - [Lil' Bow Wow, Doggy Bag: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/bow-wow-doggy-bag.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Bow Wow, Doggy Bag, HIP HOP
 - [Ruff Ryders, Ryde or Die Vol. 3: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/ryde-or-die-vol-3.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, HIP HOP, Ruff Ryders, Ryde or Die
 - [Wu-Tang Clan, Iron Flag: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/wu-tang-iron-flag.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, HIP HOP, Iron Flag, Wu-Tang Clan
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Kirk Franklin, The Fight of My Life: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/kirk-franklin-fight-of-my-life.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Gospel, Kirk Franklin, The Fight of My Life
 - [Chauvet Cave: Discovered December 18, 1994](https://travel.theotgnetwork.com/2026/12/chauvet-cave-discovered-1994.html): O.T.G Travel, 2026-12-18. Labels: Cave Paintings, Chauvet Cave, France, Prehistoric Art, UNESCO World Heritage
 - [Ossie Davis: Born December 18, 1917](https://history.theotgnetwork.com/2026/12/ossie-davis-born-1917.html): O.T.G History, 2026-12-18. Labels: Birthday, Black Theatre, Civil Rights, Ossie Davis, Ruby Dee
-- [Jayden Daniels Was Born December 18, 2000 in Fontana](https://history.theotgnetwork.com/2026/12/jayden-daniels-born-december-18-2000.html): O.T.G History, 2026-12-18. Labels: Birthday, Heisman Trophy, Jayden Daniels, Washington Commanders
-- [MGM Grand Las Vegas Opened December 18, 1993](https://history.theotgnetwork.com/2026/12/mgm-grand-las-vegas-opened-1993.html): O.T.G History, 2026-12-18. Labels: Kirk Kerkorian, Las Vegas History, Las Vegas Strip, MGM Grand
-- [Fatale Was Released December 18, 2020 by Lionsgate](https://movies.theotgnetwork.com/2026/12/fatale-released-december-18-2020.html): O.T.G Movies, 2026-12-18. Labels: Deon Taylor, Fatale, Film Anniversary, Hilary Swank, Michael Ealy
-- [Leonard Part 6: Released December 18, 1987](https://movies.theotgnetwork.com/2026/12/leonard-part-6-released-december-1987.html): O.T.G Movies, 2026-12-18. Labels: Bill Cosby, Columbia Pictures, Comedy, Leonard Part 6
 
 ## Optional
 

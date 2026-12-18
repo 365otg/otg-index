@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T17:01:04Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T18:02:13Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -317,6 +317,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Pee Wee Crayton, Blues Guitarist: Born December 18, 1914](https://music.theotgnetwork.com/2026/12/blog-post_15.html) | 2026-12-18 | Labels: Blues, Blues Guitar, Pee Wee Crayton, Texas
+- [Eddie 'Cleanhead' Vinson: Born December 18, 1917](https://music.theotgnetwork.com/2026/12/eddie-vinson-born-december-1917.html) | 2026-12-18 | Labels: Blues, Eddie Vinson, Houston, Jazz
+- [King Kolax, Chicago Bandleader: Died December 18, 1991](https://music.theotgnetwork.com/2026/12/king-kolax-died-december-1991.html) | 2026-12-18 | Labels: Big Band, Chicago, Jazz, King Kolax
+- [Lonnie Brooks: Born December 18, 1933](https://music.theotgnetwork.com/2026/12/lonnie-brooks-born-1933.html) | 2026-12-18 | Labels: Birthday, Blues, Chicago Blues, Lonnie Brooks
 - [Lil' Bow Wow, Doggy Bag: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/bow-wow-doggy-bag.html) | 2026-12-18 | Labels: Album Anniversary, Bow Wow, Doggy Bag, HIP HOP
 - [Ruff Ryders, Ryde or Die Vol. 3: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/ryde-or-die-vol-3.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Ruff Ryders, Ryde or Die
 - [Wu-Tang Clan, Iron Flag: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/wu-tang-iron-flag.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Iron Flag, Wu-Tang Clan
@@ -363,10 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Otis Williams: The Founder Who Built the Temptations](https://music.theotgnetwork.com/2026/12/otis-williams-temptations-founder-leader.html) | 2026-12-17 | Labels: Classic Five, Motown, Otis Williams, Soul Music, The Temptations
 - [Melvin Franklin: The Bass Voice of the Temptations](https://music.theotgnetwork.com/2026/12/melvin-franklin-temptations-bass-voice.html) | 2026-12-17 | Labels: Classic Five, Melvin Franklin, Motown, Soul Music, The Temptations
 - [Eddie Kendricks: Born December 17, 1939](https://music.theotgnetwork.com/2026/12/eddie-kendricks-born-december-17-1939.html) | 2026-12-17 | Labels: Birthday, Eddie Kendricks, Motown, Soul Music, The Temptations
-- [Paul Williams: The Temptations' Original Lead and Choreographer](https://music.theotgnetwork.com/2026/12/paul-williams-temptations-original-lead.html) | 2026-12-17 | Labels: Classic Five, Motown, Paul Williams, Soul Music, The Temptations
-- [Anthony Hamilton, The Point of It All: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/anthony-hamilton-the-point-of-it-all-released-december-16-2008.html) | 2026-12-17 | Labels: Album Anniversary, Anthony Hamilton, r&b, So So Def, The Point of It All
-- [Heavy D, Vibes: Reggae Album Released December 16, 2008](https://music.theotgnetwork.com/2026/12/heavy-d-vibes-december-2008.html) | 2026-12-17 | Labels: Heavy D, Reggae, Stride Entertainment, Vibes
-- [Bernie Grundman: Born December 16, 1943](https://music.theotgnetwork.com/2026/12/bernie-grundman-born-december-1943.html) | 2026-12-16 | Labels: A&M Records, Bernie Grundman, Birthday, Mastering Engineer, Music Production
 
 ## O.T.G Shoes (Lane blog)
 
