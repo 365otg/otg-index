@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T14:02:25Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T15:20:35Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,8 +11,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 24.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 25.
 
+- [Magnitude 7.2 Earthquake Shakes Eastern Hokkaido — No Tsunami Warning, No Damage Reported Yet](https://www.otgdailynews.com/2026/12/magnitude-72-earthquake-shakes-eastern.html) | 2026-12-18 | Labels: Breaking News, Earthquake, Japan, O.T.G Daily News, World News
 - [DMX: Born December 18, 1970](https://www.otgdailynews.com/2026/12/dmx-birthday-december-18.html) | 2026-12-18 | Labels: Birthday, December 18, DMX, HIP HOP, Ruff Ryders
 - [Flooding and Thunderstorms Trigger Ground Stops at Miami and Fort Lauderdale Airports](https://www.otgdailynews.com/2026/12/flooding-and-thunderstorms-trigger.html) | 2026-12-17 | Labels: Breaking News, FAA, Florida, Fort Lauderdale, Miami, O.T.G Daily News, Travel, Weather
 - [Coca-Cola Coliseum Turns 105 — Toronto's Exhibition Place Arena, Opened December 16, 1921](https://www.otgdailynews.com/2026/12/coca-cola-coliseum-opened-december-16-1921.html) | 2026-12-16 | Labels: Arenas, Coca-Cola Coliseum, Sports, Toronto
@@ -40,7 +41,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 49.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 48.
 
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html) | 2026-12-16 | Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, albums, Herbert, Hip-Hop
@@ -90,7 +91,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [River Turns 9 — Eminem and Ed Sheeran's Single, Released December 15, 2017](https://www.pariseighty.blog/2026/12/river-eminem-ed-sheeran-december-15-2017.html) | 2026-12-15 | Labels: Ed Sheeran, Eminem, Hip-Hop, River
 - [Revival Turns 9 — Eminem's Ninth Album, Released December 15, 2017](https://www.pariseighty.blog/2026/12/revival-eminem-december-15-2017.html) | 2026-12-15 | Labels: albums, Eminem, Hip-Hop, Revival
 - [Elevator Turns 17 — Eminem's Promo Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/elevator-eminem-december-15-2009.html) | 2026-12-15 | Labels: Elevator, Eminem, Hip-Hop
-- [Hell Breaks Loose Turns 17 — Eminem and Dr. Dre's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/hell-breaks-loose-eminem-december-15-2009.html) | 2026-12-15 | Labels: Dr. Dre, Eminem, Hell Breaks Loose, Hip-Hop
 
 ## Supply The Work (House blog)
 
@@ -202,6 +202,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
+- [The Cassandra Crossing: Released December 18, 1976](https://movies.theotgnetwork.com/2026/12/the-cassandra-crossing-1976.html) | 2026-12-18 | Labels: Disaster Film, George Pan Cosmatos, Sophia Loren, The Cassandra Crossing
 - [Fatale Was Released December 18, 2020 by Lionsgate](https://movies.theotgnetwork.com/2026/12/fatale-released-december-18-2020.html) | 2026-12-18 | Labels: Deon Taylor, Fatale, Film Anniversary, Hilary Swank, Michael Ealy
 - [Leonard Part 6: Released December 18, 1987](https://movies.theotgnetwork.com/2026/12/leonard-part-6-released-december-1987.html) | 2026-12-18 | Labels: Bill Cosby, Columbia Pictures, Comedy, Leonard Part 6
 - [You've Got Mail: Released December 18, 1998](https://movies.theotgnetwork.com/2026/12/youve-got-mail-released-december-1998.html) | 2026-12-18 | Labels: Meg Ryan, Nora Ephron, Romantic Comedy, Tom Hanks, You've Got Mail
@@ -238,7 +239,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Snowglobe: First Aired December 15, 2007](https://movies.theotgnetwork.com/2026/12/snowglobe-first-aired-december-15-2007.html) | 2026-12-15 | Labels: ABC Family, Christina Milian, Christmas Film, Snowglobe, Television Film
 - [Heat: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/heat-released-december-15-1995.html) | 2026-12-15 | Labels: Al Pacino, Crime Film, Heat, Michael Mann, Robert De Niro
 - [Gone with the Wind: Premiered December 15, 1939](https://movies.theotgnetwork.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html) | 2026-12-15 | Labels: Atlanta, Clark Gable, Gone with the Wind, Victor Fleming, Vivien Leigh
-- [The Family Plan: Premiered December 15, 2023](https://movies.theotgnetwork.com/2026/12/the-family-plan-premiered-december-15-2023.html) | 2026-12-15 | Labels: Action Comedy, Apple TV+, Mark Wahlberg, Michelle Monaghan, The Family Plan
 
 ## The Journeyman Guild (Lane blog)
 
@@ -317,6 +317,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Jaheim, The Makings of a Man: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/jaheim-makings-of-a-man.html) | 2026-12-18 | Labels: Album Anniversary, Jaheim, r&b, The Makings of a Man
+- [Chris Brown, Royalty: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/chris-brown-royalty-album.html) | 2026-12-18 | Labels: Album Anniversary, Chris Brown, r&b, RCA Records
+- [Belly and The Weeknd, Might Not: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/belly-might-not-weeknd.html) | 2026-12-18 | Labels: Belly, HIP HOP, Might Not, The Weeknd
+- [Mary J. Blige, Growing Pains: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/mary-j-blige-growing-pains.html) | 2026-12-18 | Labels: Album Anniversary, Geffen Records, Mary J. Blige, r&b
 - [Mary J. Blige, Work That: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/mary-j-blige-work-that.html) | 2026-12-18 | Labels: Growing Pains, Mary J. Blige, r&b, Work That
 - [Mystikal, Tarantula: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/mystikal-tarantula-album.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Jive Records, Mystikal
 - [Master P, Game Face: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/master-p-game-face-album.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Master P, No Limit Records
@@ -363,10 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [$NOT: Born December 16, 1997](https://music.theotgnetwork.com/2026/12/not-born-december-16-1997.html) | 2026-12-16 | Labels: $NOT, 300 Entertainment, Birthday, HIP HOP
 - [40 Glocc: Born December 16, 1979](https://music.theotgnetwork.com/2026/12/40-glocc-born-december-16-1979.html) | 2026-12-16 | Labels: 40 Glocc, Birthday, Colton, West Coast Hip Hop
 - [Calvin Richardson: Born December 16, 1976](https://music.theotgnetwork.com/2026/12/calvin-richardson-born-december-16-1976.html) | 2026-12-16 | Labels: Birthday, Calvin Richardson, North Carolina, r&b
-- [Charizma: Died December 16, 1993](https://music.theotgnetwork.com/2026/12/charizma-died-december-16-1993.html) | 2026-12-16 | Labels: Bay Area Hip Hop, Charizma, Peanut Butter Wolf, Stones Throw Records
-- [Robben Ford: Born December 16, 1951](https://music.theotgnetwork.com/2026/12/robben-ford-born-december-16-1951.html) | 2026-12-16 | Labels: Birthday, Blues, Jazz Guitar, Robben Ford
-- [Carl Mann: Died December 16, 2020](https://music.theotgnetwork.com/2026/12/carl-mann-died-december-16-2020.html) | 2026-12-16 | Labels: Carl Mann, Rockabilly, Sun Records, Tennessee
-- [Charlie Gracie: Died December 16, 2022](https://music.theotgnetwork.com/2026/12/charlie-gracie-died-december-16-2022.html) | 2026-12-16 | Labels: Butterfly, Charlie Gracie, Obituary, Philadelphia, Rock And Roll
 
 ## O.T.G Shoes (Lane blog)
 
