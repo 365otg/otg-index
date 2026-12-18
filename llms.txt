@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-18T07:01:50Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-18T08:04:56Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Baron Vaughn Was Born December 18, 1980 in Portales](https://culture.theotgnetwork.com/2026/12/baron-vaughn-born-december-18-1980.html): O.T.G Culture, 2026-12-18. Labels: Baron Vaughn, Birthday, Grace and Frankie, Mystery Science Theater 3000
+- [T. K. Carter Was Born December 18, 1956 in New Yor](https://culture.theotgnetwork.com/2026/12/t-k-carter-born-december-1956.html): O.T.G Culture, 2026-12-18. Labels: Birthday, Punky Brewster, T. K. Carter, The Thing
+- [Angie Stone Was Born December 18, 1961 in Columbia](https://music.theotgnetwork.com/2026/12/angie-stone-born-december-18-1961.html): O.T.G Music, 2026-12-18. Labels: Angie Stone, Birthday, Neo soul, The Sequence
+- [Nas, Stillmatic: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/stillmatic-nas-december-2001.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Columbia Records, HIP HOP, Nas, Stillmatic
 - [Chief Keef, Finally Rich: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/finally-rich-chief-keef-2012.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Chief Keef, Drill, Finally Rich, Interscope
 - [Rah Digga: Born December 18, 1974](https://music.theotgnetwork.com/2026/12/rah-digga-born-1974.html): O.T.G Music, 2026-12-18. Labels: Birthday, Flipmode Squad, HIP HOP, Rah Digga
 - [DMX: Born December 18, 1970](https://www.otgdailynews.com/2026/12/dmx-birthday-december-18.html): O.T.G Daily News, 2026-12-18. Labels: Birthday, December 18, DMX, HIP HOP, Ruff Ryders
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Kabbalah: The Received Wisdom of Jewish Mysticism](https://space.theotgnetwork.com/2026/12/kabbalah-tree-of-life-sefirot.html): O.T.G Space, 2026-12-18. Labels: Ein Sof, Jewish Mysticism, Kabbalah, Sefirot, Zohar
 - [Grace Jones, Love Bites: Released December 17, 1996](https://music.theotgnetwork.com/2026/12/grace-jones-love-bites.html): O.T.G Music, 2026-12-17. Labels: Dance Music, Grace Jones, Love Bites, Sci-Fi Channel
 - [Reef the Lost Cauze, High Life 2013: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/reef-high-life-2013.html): O.T.G Music, 2026-12-17. Labels: Album Anniversary, High Life 2013, Philadelphia Hip Hop, Reef the Lost Cauze
-- [Flooding and Thunderstorms Trigger Ground Stops at Miami and Fort Lauderdale Airports](https://www.otgdailynews.com/2026/12/flooding-and-thunderstorms-trigger.html): O.T.G Daily News, 2026-12-17. Labels: Breaking News, FAA, Florida, Fort Lauderdale, Miami
-- [Pope Francis: Born December 17, 1936](https://culture.theotgnetwork.com/2026/12/pope-francis-born-1936.html): O.T.G Culture, 2026-12-17. Labels: Birthday, Catholic Church, Pope Francis, Vatican
-- [Milla Jovovich: Born December 17, 1975](https://culture.theotgnetwork.com/2026/12/blog-post.html): O.T.G Culture, 2026-12-17. Labels: Birthday, Milla Jovovich, Resident Evil, The Fifth Element
-- [Wright Flyer: First Flight on December 17, 1903](https://cars.theotgnetwork.com/2026/12/wright-flyer-first-flight.html): O.T.G Cars, 2026-12-17. Labels: Aviation History, Kitty Hawk, Wright Brothers, Wright Flyer
 
 ## Optional
 
