@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T08:36:03Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T09:01:40Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,7 +11,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 27.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 26.
 
 - [DMX: Born December 18, 1970](https://www.otgdailynews.com/2026/12/dmx-birthday-december-18.html) | 2026-12-18 | Labels: Birthday, December 18, DMX, HIP HOP, Ruff Ryders
 - [Flooding and Thunderstorms Trigger Ground Stops at Miami and Fort Lauderdale Airports](https://www.otgdailynews.com/2026/12/flooding-and-thunderstorms-trigger.html) | 2026-12-17 | Labels: Breaking News, FAA, Florida, Fort Lauderdale, Miami, O.T.G Daily News, Travel, Weather
@@ -39,7 +39,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Fences Turns 10 — Denzel Washington's August Wilson Film, Premiered December 15, 2016](https://www.otgdailynews.com/2026/12/fences-denzel-washington-december-15-2016.html) | 2026-12-15 | Labels: Denzel Washington, Fences, Film, Viola Davis
 - [Reginald Hudlin Turns 65 — The House Party Director, Born December 15, 1961](https://www.otgdailynews.com/2026/12/reginald-hudlin-born-december-15-1961.html) | 2026-12-15 | Labels: Black History, Film, Reginald Hudlin
 - [Donna Brazile Turns 67 — The Strategist Who Ran Gore's Campaign, Born December 15, 1959](https://www.otgdailynews.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Donna Brazile, POLITICS
-- [Fats Waller Died December 15, 1943 — The Harlem Stride Piano King, Remembered at 39](https://www.otgdailynews.com/2026/12/fats-waller-died-december-15-1943.html) | 2026-12-15 | Labels: Black History, Fats Waller, Jazz
 
 ## Paris Eighty (House blog)
 
@@ -200,8 +199,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 38.
 
+- [Fatale Was Released December 18, 2020 by Lionsgate](https://movies.theotgnetwork.com/2026/12/fatale-released-december-18-2020.html) | 2026-12-18 | Labels: Deon Taylor, Fatale, Film Anniversary, Hilary Swank, Michael Ealy
 - [Leonard Part 6: Released December 18, 1987](https://movies.theotgnetwork.com/2026/12/leonard-part-6-released-december-1987.html) | 2026-12-18 | Labels: Bill Cosby, Columbia Pictures, Comedy, Leonard Part 6
 - [You've Got Mail: Released December 18, 1998](https://movies.theotgnetwork.com/2026/12/youve-got-mail-released-december-1998.html) | 2026-12-18 | Labels: Meg Ryan, Nora Ephron, Romantic Comedy, Tom Hanks, You've Got Mail
 - [The Color Purple: Premiered December 18, 1985](https://movies.theotgnetwork.com/2026/12/the-color-purple-release-1985.html) | 2026-12-18 | Labels: Alice Walker, Steven Spielberg, The Color Purple, Whoopi Goldberg
