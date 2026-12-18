@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T09:58:32Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T11:03:00Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -40,7 +40,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 49.
 
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html) | 2026-12-16 | Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, albums, Herbert, Hip-Hop
@@ -91,7 +91,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Revival Turns 9 — Eminem's Ninth Album, Released December 15, 2017](https://www.pariseighty.blog/2026/12/revival-eminem-december-15-2017.html) | 2026-12-15 | Labels: albums, Eminem, Hip-Hop, Revival
 - [Elevator Turns 17 — Eminem's Promo Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/elevator-eminem-december-15-2009.html) | 2026-12-15 | Labels: Elevator, Eminem, Hip-Hop
 - [Hell Breaks Loose Turns 17 — Eminem and Dr. Dre's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/hell-breaks-loose-eminem-december-15-2009.html) | 2026-12-15 | Labels: Dr. Dre, Eminem, Hell Breaks Loose, Hip-Hop
-- [On to the Next One Turns 17 — Jay-Z and Swizz Beatz's Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/on-to-the-next-one-jay-z-december-15-2009.html) | 2026-12-15 | Labels: Hip-Hop, Jay-Z, On to the Next One, Swizz Beatz
 
 ## Supply The Work (House blog)
 
@@ -107,8 +106,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 19.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 20.
 
+- [Ossie Davis: Born December 18, 1917](https://history.theotgnetwork.com/2026/12/ossie-davis-born-1917.html) | 2026-12-18 | Labels: Birthday, Black Theatre, Civil Rights, Ossie Davis, Ruby Dee
 - [Jayden Daniels Was Born December 18, 2000 in Fontana](https://history.theotgnetwork.com/2026/12/jayden-daniels-born-december-18-2000.html) | 2026-12-18 | Labels: Birthday, Heisman Trophy, Jayden Daniels, Washington Commanders
 - [MGM Grand Las Vegas Opened December 18, 1993](https://history.theotgnetwork.com/2026/12/mgm-grand-las-vegas-opened-1993.html) | 2026-12-18 | Labels: Kirk Kerkorian, Las Vegas History, Las Vegas Strip, MGM Grand
 - [Benjamin O. Davis Jr.: Born December 18, 1912](https://history.theotgnetwork.com/2026/12/benjamin-davis-jr-born-1912.html) | 2026-12-18 | Labels: Benjamin O. Davis Jr., Birthday, Black History, Tuskegee Airmen, U.S. Air Force
@@ -166,8 +166,9 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 9.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 10.
 
+- [Chauvet Cave: Discovered December 18, 1994](https://travel.theotgnetwork.com/2026/12/chauvet-cave-discovered-1994.html) | 2026-12-18 | Labels: Cave Paintings, Chauvet Cave, France, Prehistoric Art, UNESCO World Heritage
 - [Florence: The Cradle of the Renaissance on the Arno](https://travel.theotgnetwork.com/2026/12/florence-cradle-of-renaissance-arno.html) | 2026-12-18 | Labels: Arno, Florence, Florence Cathedral, Tuscany, Uffizi
 - [Prague: The City of a Hundred Spires on the Vltava](https://travel.theotgnetwork.com/2026/12/prague-city-of-hundred-spires.html) | 2026-12-18 | Labels: Charles Bridge, Czech Republic, Prague, Prague Castle, Vltava
 - [Barcelona: Gaudí's City on the Mediterranean](https://travel.theotgnetwork.com/2026/12/barcelona-gaudi-city-mediterranean.html) | 2026-12-17 | Labels: Antoni Gaudí, Barcelona, Catalonia, Eixample, Sagrada Família
@@ -199,7 +200,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 38.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
 - [Fatale Was Released December 18, 2020 by Lionsgate](https://movies.theotgnetwork.com/2026/12/fatale-released-december-18-2020.html) | 2026-12-18 | Labels: Deon Taylor, Fatale, Film Anniversary, Hilary Swank, Michael Ealy
 - [Leonard Part 6: Released December 18, 1987](https://movies.theotgnetwork.com/2026/12/leonard-part-6-released-december-1987.html) | 2026-12-18 | Labels: Bill Cosby, Columbia Pictures, Comedy, Leonard Part 6
@@ -238,7 +239,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Heat: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/heat-released-december-15-1995.html) | 2026-12-15 | Labels: Al Pacino, Crime Film, Heat, Michael Mann, Robert De Niro
 - [Gone with the Wind: Premiered December 15, 1939](https://movies.theotgnetwork.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html) | 2026-12-15 | Labels: Atlanta, Clark Gable, Gone with the Wind, Victor Fleming, Vivien Leigh
 - [The Family Plan: Premiered December 15, 2023](https://movies.theotgnetwork.com/2026/12/the-family-plan-premiered-december-15-2023.html) | 2026-12-15 | Labels: Action Comedy, Apple TV+, Mark Wahlberg, Michelle Monaghan, The Family Plan
-- [Fences: Premiered December 15, 2016](https://movies.theotgnetwork.com/2026/12/fences-premiered-december-15-2016.html) | 2026-12-15 | Labels: August Wilson, Denzel Washington, Drama Films, Fences, Viola Davis
 
 ## The Journeyman Guild (Lane blog)
 
@@ -317,6 +317,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Jay-Z, Money, Cash, Hoes: Released December 18, 1998](https://music.theotgnetwork.com/2026/12/jay-z-money-cash-hoes.html) | 2026-12-18 | Labels: 1990s Hip Hop, DMX, Jay-Z, Money Cash Hoes, Swizz Beatz
+- [Kirk Franklin, The Fight of My Life: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/kirk-franklin-fight-of-my-life.html) | 2026-12-18 | Labels: Album Anniversary, Gospel, Kirk Franklin, The Fight of My Life
 - [Angie Stone Was Born December 18, 1961 in Columbia](https://music.theotgnetwork.com/2026/12/angie-stone-born-december-18-1961.html) | 2026-12-18 | Labels: Angie Stone, Birthday, Neo soul, The Sequence
 - [Nas, Stillmatic: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/stillmatic-nas-december-2001.html) | 2026-12-18 | Labels: Album Anniversary, Columbia Records, HIP HOP, Nas, Stillmatic
 - [Chief Keef, Finally Rich: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/finally-rich-chief-keef-2012.html) | 2026-12-18 | Labels: Album Anniversary, Chief Keef, Drill, Finally Rich, Interscope
@@ -365,8 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [The Lox, Filthy America... It's Beautiful: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/the-lox-filthy-america-its-beautiful-released-december-16-2016.html) | 2026-12-16 | Labels: Album Anniversary, Filthy America... It's Beautiful, HIP HOP, Roc Nation, The LOX
 - [Adagio, Dominate: Released December 16, 2005](https://music.theotgnetwork.com/2026/12/adagio-dominate-released-december-16-2005.html) | 2026-12-16 | Labels: Adagio, Album Anniversary, Dominate, Progressive Metal
 - [Nero, Reaching Out: Released December 16, 2011](https://music.theotgnetwork.com/2026/12/nero-reaching-out-released-december-16-2011.html) | 2026-12-16 | Labels: Electronic, Nero, Reaching Out, Single Anniversary, Welcome Reality
-- [Keyshia Cole, A Different Me: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/keyshia-cole-a-different-me-released-december-16-2008.html) | 2026-12-16 | Labels: A Different Me, Album Anniversary, Geffen Records, Keyshia Cole, r&b
-- [R. Kelly, I Believe: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/r.-kelly-i-believe-released-december-16-2008.html) | 2026-12-16 | Labels: I Believe, Jive Records, r&b, R. Kelly, Single Anniversary
 
 ## O.T.G Shoes (Lane blog)
 
