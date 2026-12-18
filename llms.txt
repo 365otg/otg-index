@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-17T20:58:51Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-18T01:05:07Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Wonder Woman: Princess Diana of Themyscira](https://comics.theotgnetwork.com/2026/12/wonder-woman-diana-of-themyscira.html): O.T.G Comics, 2026-12-18. Labels: DC Comics, Diana Prince, H. G. Peter, William Moulton Marston, Wonder Woman
+- [Ewing 33 Hi: The Flagship of the First Player-Owned Brand](https://shoes.theotgnetwork.com/2026/12/ewing-33-hi-player-owned-flagship.html): O.T.G Shoes, 2026-12-18. Labels: Basketball Shoes, Ewing 33 Hi, Ewing Athletics, New York Knicks, Patrick Ewing
+- [Aston Martin DB7: The Car That Saved the Marque](https://cars.theotgnetwork.com/2026/12/aston-martin-db7-saved-the-marque.html): O.T.G Cars, 2026-12-18. Labels: Aston Martin, Aston Martin DB7, British Grand Tourers, Ian Callum, TWR
+- [Super Mario Bros.: The Scrolling Platformer of 1985](https://games.theotgnetwork.com/2026/12/super-mario-bros-scrolling-platformer-1985.html): O.T.G Games, 2026-12-18. Labels: Nintendo, Platform Games, Shigeru Miyamoto, Super Mario Bros., Takashi Tezuka
+- [Prague: The City of a Hundred Spires on the Vltava](https://travel.theotgnetwork.com/2026/12/prague-city-of-hundred-spires.html): O.T.G Travel, 2026-12-18. Labels: Charles Bridge, Czech Republic, Prague, Prague Castle, Vltava
+- [E-mu SP-12: The Drum Machine That Learned to Sample](https://gear.theotgnetwork.com/2026/12/emu-sp-12-sampling-percussion.html): O.T.G Gear, 2026-12-18. Labels: Drum Machines, E-mu SP-12, E-mu Systems, Hip-Hop Production, Sampling Percussion
+- [Kabbalah: The Received Wisdom of Jewish Mysticism](https://space.theotgnetwork.com/2026/12/kabbalah-tree-of-life-sefirot.html): O.T.G Space, 2026-12-18. Labels: Ein Sof, Jewish Mysticism, Kabbalah, Sefirot, Zohar
 - [Grace Jones, Love Bites: Released December 17, 1996](https://music.theotgnetwork.com/2026/12/grace-jones-love-bites.html): O.T.G Music, 2026-12-17. Labels: Dance Music, Grace Jones, Love Bites, Sci-Fi Channel
 - [Reef the Lost Cauze, High Life 2013: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/reef-high-life-2013.html): O.T.G Music, 2026-12-17. Labels: Album Anniversary, High Life 2013, Philadelphia Hip Hop, Reef the Lost Cauze
 - [Flooding and Thunderstorms Trigger Ground Stops at Miami and Fort Lauderdale Airports](https://www.otgdailynews.com/2026/12/flooding-and-thunderstorms-trigger.html): O.T.G Daily News, 2026-12-17. Labels: Breaking News, FAA, Florida, Fort Lauderdale, Miami
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [Roland SP-404MKII: The Lo-Fi King, Rebuilt](https://gear.theotgnetwork.com/2026/12/roland-sp-404mkii-lofi-rebuilt.html): O.T.G Gear, 2026-12-17. Labels: Hip-Hop Production, Lo-Fi Hip-Hop, Roland, Roland SP-404MKII, SP Samplers
 - [Alchemy: The Long Parent of Chemistry](https://space.theotgnetwork.com/2026/12/alchemy-parent-of-chemistry.html): O.T.G Space, 2026-12-17. Labels: Alchemy, Chrysopoeia, Hermes Trismegistus, Magnum Opus, Philosopher's Stone
 - [Ted Trent, St. Louis Stars Pitcher: Born December 17, 1903](https://sports.theotgnetwork.com/2026/12/ted-trent-born-december-1903.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Negro Leagues, St. Louis Stars, Ted Trent
-- [Batman: The Detective With No Superpowers](https://comics.theotgnetwork.com/2026/12/batman-bruce-wayne-dc-flagship.html): O.T.G Comics, 2026-12-17. Labels: Batman, Bill Finger, Bob Kane, Bruce Wayne, DC Comics
-- [Hank Baylis, Monarchs Infielder: Died December 17, 1980](https://sports.theotgnetwork.com/2026/12/hank-baylis-died-december-1980.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Hank Baylis, Kansas City Monarchs, Negro Leagues
-- [Air Jordan 3: The Shoe That Kept Jordan at Nike](https://shoes.theotgnetwork.com/2026/12/air-jordan-3-kept-jordan-at-nike.html): O.T.G Shoes, 2026-12-17. Labels: Air Jordan, Air Jordan 3, Basketball Shoes, Michael Jordan, Tinker Hatfield
-- [Aston Martin V8 Vantage: Britain's First Supercar](https://cars.theotgnetwork.com/2026/12/aston-martin-v8-vantage-britains-first-supercar.html): O.T.G Cars, 2026-12-17. Labels: Aston Martin, Aston Martin V8 Vantage, British Grand Tourers, Tadek Marek, William Towns
-- [Fred Bankhead, Memphis Red Sox Infielder: Died December 17, 1972](https://sports.theotgnetwork.com/2026/12/fred-bankhead-died-december-1972.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Fred Bankhead, Memphis Red Sox, Negro Leagues
-- [Paul Mack, Negro Leagues Third Baseman: Born December 17, 1891](https://sports.theotgnetwork.com/2026/12/paul-mack-born-december-1891.html): O.T.G Sports, 2026-12-17. Labels: Bacharach Giants, Baseball History, Negro Leagues, Paul Mack
-- [Cliff Blackmon, Negro Leagues Pitcher: Died December 17, 1995](https://sports.theotgnetwork.com/2026/12/cliff-blackmon-died-december-1995.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Birmingham Black Barons, Cliff Blackmon, Negro Leagues
 
 ## Optional
 
