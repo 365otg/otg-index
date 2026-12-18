@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T18:02:13Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T18:59:54Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -41,7 +41,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 47.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 46.
 
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html) | 2026-12-16 | Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, albums, Herbert, Hip-Hop
@@ -89,7 +89,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Good Lovin Turns 12 — Ludacris and Miguel's Single, Released December 15, 2014](https://www.pariseighty.blog/2026/12/good-lovin-ludacris-miguel-december-15-2014.html) | 2026-12-15 | Labels: Good Lovin, Hip-Hop, Ludacris, Miguel
 - [Extinction Level Event Turns 28 — Busta Rhymes' Apocalyptic Classic, Released December 15, 1998](https://www.pariseighty.blog/2026/12/extinction-level-event-busta-rhymes-december-15-1998.html) | 2026-12-15 | Labels: albums, Busta Rhymes, Extinction Level Event: The Final World Front, Hip-Hop
 - [River Turns 9 — Eminem and Ed Sheeran's Single, Released December 15, 2017](https://www.pariseighty.blog/2026/12/river-eminem-ed-sheeran-december-15-2017.html) | 2026-12-15 | Labels: Ed Sheeran, Eminem, Hip-Hop, River
-- [Revival Turns 9 — Eminem's Ninth Album, Released December 15, 2017](https://www.pariseighty.blog/2026/12/revival-eminem-december-15-2017.html) | 2026-12-15 | Labels: albums, Eminem, Hip-Hop, Revival
 
 ## Supply The Work (House blog)
 
@@ -131,8 +130,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 29.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
+- [Jimmy Fuller, Negro League Catcher: Born December 18, 1892](https://sports.theotgnetwork.com/2026/12/jimmy-fuller-born-december-1892.html) | 2026-12-18 | Labels: Baseball History, Cuban Giants, Jimmy Fuller, Negro Leagues
 - [Rufus Lewis, Newark Eagles Pitcher: Died December 17, 1999](https://sports.theotgnetwork.com/2026/12/rufus-lewis-died-december-1999.html) | 2026-12-17 | Labels: Baseball History, Negro Leagues, Newark Eagles, Rufus Lewis
 - [Frank Miller, Cuban Giants Infielder: Born December 17, 1865](https://sports.theotgnetwork.com/2026/12/frank-miller-born-december-1865.html) | 2026-12-17 | Labels: Baseball History, Cuban Giants, Frank Miller, Negro Leagues
 - [Samuel Dewitt, Negro Leagues Infielder: Born December 17, 1893](https://sports.theotgnetwork.com/2026/12/samuel-dewitt-born-december-1893.html) | 2026-12-17 | Labels: Baseball History, Dayton Marcos, Negro Leagues, Samuel Dewitt
@@ -317,6 +317,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Cuban Link of Terror Squad: Born December 18, 1974](https://music.theotgnetwork.com/2026/12/cuban-link-born-december-1974.html) | 2026-12-18 | Labels: Big Pun, Cuban Link, HIP HOP, Terror Squad
 - [Pee Wee Crayton, Blues Guitarist: Born December 18, 1914](https://music.theotgnetwork.com/2026/12/blog-post_15.html) | 2026-12-18 | Labels: Blues, Blues Guitar, Pee Wee Crayton, Texas
 - [Eddie 'Cleanhead' Vinson: Born December 18, 1917](https://music.theotgnetwork.com/2026/12/eddie-vinson-born-december-1917.html) | 2026-12-18 | Labels: Blues, Eddie Vinson, Houston, Jazz
 - [King Kolax, Chicago Bandleader: Died December 18, 1991](https://music.theotgnetwork.com/2026/12/king-kolax-died-december-1991.html) | 2026-12-18 | Labels: Big Band, Chicago, Jazz, King Kolax
@@ -366,7 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Roc-A-Fella Records: The Label Jay-Z, Dame and Biggs Built](https://music.theotgnetwork.com/2026/12/roc-a-fella-records-label-jay-z-dame-biggs.html) | 2026-12-17 | Labels: Damon Dash, Def Jam, Jay-Z, Kareem Biggs Burke, Roc-A-Fella Records
 - [Otis Williams: The Founder Who Built the Temptations](https://music.theotgnetwork.com/2026/12/otis-williams-temptations-founder-leader.html) | 2026-12-17 | Labels: Classic Five, Motown, Otis Williams, Soul Music, The Temptations
 - [Melvin Franklin: The Bass Voice of the Temptations](https://music.theotgnetwork.com/2026/12/melvin-franklin-temptations-bass-voice.html) | 2026-12-17 | Labels: Classic Five, Melvin Franklin, Motown, Soul Music, The Temptations
-- [Eddie Kendricks: Born December 17, 1939](https://music.theotgnetwork.com/2026/12/eddie-kendricks-born-december-17-1939.html) | 2026-12-17 | Labels: Birthday, Eddie Kendricks, Motown, Soul Music, The Temptations
 
 ## O.T.G Shoes (Lane blog)
 
