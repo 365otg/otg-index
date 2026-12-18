@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-18T02:17:23Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-18T03:00:33Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Synclavier: Dartmouth's Digital Instrument](https://gear.theotgnetwork.com/2026/12/synclavier-dartmouth-digital-instrument.html): O.T.G Gear, 2026-12-18. Labels: Digital Synthesizers, FM Synthesis, New England Digital, Sampling, Synclavier
 - [Nag Hammadi Library: The Buried Books of the Gnostics](https://space.theotgnetwork.com/2026/12/nag-hammadi-library-buried-codices.html): O.T.G Space, 2026-12-18. Labels: Apocryphon of John, Coptic Codices, Gnosticism, Gospel of Thomas, Nag Hammadi Library
 - [Iron Man: Tony Stark, the Armored Avenger](https://comics.theotgnetwork.com/2026/12/iron-man-tony-stark-armored-avenger.html): O.T.G Comics, 2026-12-18. Labels: Don Heck, Iron Man, Marvel Comics, Stan Lee, Tony Stark
 - [Nike Air Max 90: The Shoe That Looked Fast](https://shoes.theotgnetwork.com/2026/12/nike-air-max-90-looked-fast.html): O.T.G Shoes, 2026-12-18. Labels: Infrared, Nike Air Max, Nike Air Max 90, Running Shoes, Tinker Hatfield
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Air Jordan 4: The Shoe That Took Flight](https://shoes.theotgnetwork.com/2026/12/air-jordan-4-took-flight.html): O.T.G Shoes, 2026-12-17. Labels: Air Jordan, Air Jordan 4, Basketball Shoes, Michael Jordan, Tinker Hatfield
 - [Boeing B-47 Stratojet: First Flight December 17, 1947](https://cars.theotgnetwork.com/2026/12/boeing-b47-first-flight-1947.html): O.T.G Cars, 2026-12-17. Labels: Aviation History, Boeing, Boeing B-47 Stratojet, Cold War
 - [Aston Martin Virage: The First New Aston in 20 Years](https://cars.theotgnetwork.com/2026/12/aston-martin-virage-first-new-aston.html): O.T.G Cars, 2026-12-17. Labels: Aston Martin, Aston Martin Virage, British Grand Tourers, John Heffernan, Tadek Marek
-- [Rufus Lewis, Newark Eagles Pitcher: Died December 17, 1999](https://sports.theotgnetwork.com/2026/12/rufus-lewis-died-december-1999.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Negro Leagues, Newark Eagles, Rufus Lewis
 
 ## Optional
 
