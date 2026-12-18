@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T03:00:33Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T06:05:45Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,7 +11,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 35.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 31.
 
 - [Flooding and Thunderstorms Trigger Ground Stops at Miami and Fort Lauderdale Airports](https://www.otgdailynews.com/2026/12/flooding-and-thunderstorms-trigger.html) | 2026-12-17 | Labels: Breaking News, FAA, Florida, Fort Lauderdale, Miami, O.T.G Daily News, Travel, Weather
 - [Coca-Cola Coliseum Turns 105 — Toronto's Exhibition Place Arena, Opened December 16, 1921](https://www.otgdailynews.com/2026/12/coca-cola-coliseum-opened-december-16-1921.html) | 2026-12-16 | Labels: Arenas, Coca-Cola Coliseum, Sports, Toronto
@@ -44,10 +44,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Sands Hotel and Casino Opened December 15, 1952 — The Rat Pack's Las Vegas Home](https://www.otgdailynews.com/2026/12/sands-hotel-and-casino-december-15-1952.html) | 2026-12-15 | Labels: Hotels, Las Vegas, Rat Pack, Sands Hotel and Casino
 - [The Caribbean Free Trade Association Turns 61 — The Dickenson Bay Agreement, Signed December 15, 1965](https://www.otgdailynews.com/2026/12/caribbean-free-trade-association-december-15-1965.html) | 2026-12-15 | Labels: Caribbean, Caribbean Free Trade Association, CARIFTA, Trade
 - [Santa Clarita Turns 39 — The City That Became One on December 15, 1987](https://www.otgdailynews.com/2026/12/santa-clarita-california-december-15-1987.html) | 2026-12-15 | Labels: California, Cities, Santa Clarita, Travel
-- [Pride of the Bowery Turns 86 — The East Side Kids, Released December 15, 1940](https://www.otgdailynews.com/2026/12/pride-of-the-bowery-december-15-1940.html) | 2026-12-15 | Labels: East Side Kids, Films, Leo Gorcey, Pride of the Bowery
-- [Glory Turns 37 — The 54th Massachusetts, Released December 15, 1989](https://www.otgdailynews.com/2026/12/glory-december-15-1989.html) | 2026-12-15 | Labels: Civil War, Denzel Washington, Films, Glory
-- [The Pursuit of Happyness Turns 20 — Will Smith's True Story, Released December 15, 2006](https://www.otgdailynews.com/2026/12/the-pursuit-of-happyness-december-15-2006.html) | 2026-12-15 | Labels: Films, The Pursuit of Happyness, True Stories, Will Smith
-- [Wallace Rice Died December 15, 1939 — The Man Who Designed the Flag of Chicago](https://www.otgdailynews.com/2026/12/wallace-rice-died-december-15-1939.html) | 2026-12-15 | Labels: Chicago, Flag of Chicago, Wallace Rice, Writers
 
 ## Paris Eighty (House blog)
 
@@ -118,8 +114,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 15.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 17.
 
+- [Benjamin O. Davis Jr.: Born December 18, 1912](https://history.theotgnetwork.com/2026/12/benjamin-davis-jr-born-1912.html) | 2026-12-18 | Labels: Benjamin O. Davis Jr., Birthday, Black History, Tuskegee Airmen, U.S. Air Force
+- [Thirteenth Amendment: Proclaimed December 18, 1865](https://history.theotgnetwork.com/2026/12/thirteenth-amendment-december-1865.html) | 2026-12-18 | Labels: Abraham Lincoln, Civil War, Reconstruction, Thirteenth Amendment, U.S. Constitution
 - [Maria W. Stewart: Died December 17, 1879](https://history.theotgnetwork.com/2026/12/maria-w-stewart-died-1879.html) | 2026-12-17 | Labels: Abolition, Black History, Maria W. Stewart, Women's Rights
 - [Grover Washington Jr.: Died December 17, 1999](https://history.theotgnetwork.com/2026/12/grover-washington-jr-died-1999.html) | 2026-12-17 | Labels: Grover Washington Jr., Philadelphia, Saxophone, Smooth Jazz
 - [Arab Spring: Mohamed Bouazizi and December 17, 2010](https://history.theotgnetwork.com/2026/12/arab-spring-begins-2010.html) | 2026-12-17 | Labels: Arab Spring, Middle East History, Mohamed Bouazizi, Tunisia
@@ -208,6 +206,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 35.
 
+- [The Color Purple: Premiered December 18, 1985](https://movies.theotgnetwork.com/2026/12/the-color-purple-release-1985.html) | 2026-12-18 | Labels: Alice Walker, Steven Spielberg, The Color Purple, Whoopi Goldberg
 - [The Wolf of Wall Street: Premiered December 17, 2013](https://movies.theotgnetwork.com/2026/12/wolf-of-wall-street-premiere.html) | 2026-12-17 | Labels: Jordan Belfort, Leonardo DiCaprio, Martin Scorsese, The Wolf of Wall Street
 - [Fanny and Alexander: Premiered December 17, 1982](https://movies.theotgnetwork.com/2026/12/fanny-and-alexander-premiered-1982.html) | 2026-12-17 | Labels: Academy Awards, Fanny and Alexander, Ingmar Bergman, Swedish Film
 - [Dennis Quaid, Flight of the Phoenix: Released December 17, 2004](https://movies.theotgnetwork.com/2026/12/flight-of-the-phoenix-2004.html) | 2026-12-17 | Labels: Dennis Quaid, Flight of the Phoenix, Survival Film, Tyrese Gibson
@@ -242,7 +241,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Gone with the Wind: Premiered December 15, 1939](https://movies.theotgnetwork.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html) | 2026-12-15 | Labels: Atlanta, Clark Gable, Gone with the Wind, Victor Fleming, Vivien Leigh
 - [The Family Plan: Premiered December 15, 2023](https://movies.theotgnetwork.com/2026/12/the-family-plan-premiered-december-15-2023.html) | 2026-12-15 | Labels: Action Comedy, Apple TV+, Mark Wahlberg, Michelle Monaghan, The Family Plan
 - [Fences: Premiered December 15, 2016](https://movies.theotgnetwork.com/2026/12/fences-premiered-december-15-2016.html) | 2026-12-15 | Labels: August Wilson, Denzel Washington, Drama Films, Fences, Viola Davis
-- [Reginald Hudlin: Born December 15, 1961](https://movies.theotgnetwork.com/2026/12/reginald-hudlin-born-december-15-1961.html) | 2026-12-15 | Labels: Black Film, Boomerang, Directors, House Party, Reginald Hudlin
 
 ## The Journeyman Guild (Lane blog)
 
@@ -288,8 +286,9 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 9.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 10.
 
+- [Final Fantasy: Released December 18, 1987](https://games.theotgnetwork.com/2026/12/final-fantasy-released-1987.html) | 2026-12-18 | Labels: Final Fantasy, Hironobu Sakaguchi, Nintendo, RPG, Square
 - [Metroid: The Exploration Game of 1986](https://games.theotgnetwork.com/2026/12/metroid-exploration-zebes-1986.html) | 2026-12-18 | Labels: Action-Adventure Games, Gunpei Yokoi, Metroid, Nintendo, Yoshio Sakamoto
 - [Super Mario Bros.: The Scrolling Platformer of 1985](https://games.theotgnetwork.com/2026/12/super-mario-bros-scrolling-platformer-1985.html) | 2026-12-18 | Labels: Nintendo, Platform Games, Shigeru Miyamoto, Super Mario Bros., Takashi Tezuka
 - [Star Wars: The Color Vector Trench Run of 1983](https://games.theotgnetwork.com/2026/12/star-wars-arcade-vector-trench-run-1983.html) | 2026-12-17 | Labels: Arcade Games, Atari, Mike Hally, Star Wars, Vector Games
@@ -302,8 +301,9 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 8.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 9.
 
+- [FL Studio (FruityLoops): Released December 18, 1997](https://gear.theotgnetwork.com/2026/12/fl-studio-fruityloops-1997-release.html) | 2026-12-18 | Labels: DAW, FL Studio, FruityLoops, Image-Line, Music Production
 - [Synclavier: Dartmouth's Digital Instrument](https://gear.theotgnetwork.com/2026/12/synclavier-dartmouth-digital-instrument.html) | 2026-12-18 | Labels: Digital Synthesizers, FM Synthesis, New England Digital, Sampling, Synclavier
 - [E-mu SP-1200: The Sampler That Sculpted the Golden Age](https://gear.theotgnetwork.com/2026/12/emu-sp-1200-golden-age-sampler.html) | 2026-12-18 | Labels: Drum Machines, E-mu SP-1200, E-mu Systems, Hip-Hop Production, Sampling Percussion
 - [E-mu SP-12: The Drum Machine That Learned to Sample](https://gear.theotgnetwork.com/2026/12/emu-sp-12-sampling-percussion.html) | 2026-12-18 | Labels: Drum Machines, E-mu SP-12, E-mu Systems, Hip-Hop Production, Sampling Percussion

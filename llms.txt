@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-18T03:00:33Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-18T06:05:45Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [FL Studio (FruityLoops): Released December 18, 1997](https://gear.theotgnetwork.com/2026/12/fl-studio-fruityloops-1997-release.html): O.T.G Gear, 2026-12-18. Labels: DAW, FL Studio, FruityLoops, Image-Line, Music Production
+- [Final Fantasy: Released December 18, 1987](https://games.theotgnetwork.com/2026/12/final-fantasy-released-1987.html): O.T.G Games, 2026-12-18. Labels: Final Fantasy, Hironobu Sakaguchi, Nintendo, RPG, Square
+- [Benjamin O. Davis Jr.: Born December 18, 1912](https://history.theotgnetwork.com/2026/12/benjamin-davis-jr-born-1912.html): O.T.G History, 2026-12-18. Labels: Benjamin O. Davis Jr., Birthday, Black History, Tuskegee Airmen, U.S. Air Force
+- [Thirteenth Amendment: Proclaimed December 18, 1865](https://history.theotgnetwork.com/2026/12/thirteenth-amendment-december-1865.html): O.T.G History, 2026-12-18. Labels: Abraham Lincoln, Civil War, Reconstruction, Thirteenth Amendment, U.S. Constitution
+- [The Color Purple: Premiered December 18, 1985](https://movies.theotgnetwork.com/2026/12/the-color-purple-release-1985.html): O.T.G Movies, 2026-12-18. Labels: Alice Walker, Steven Spielberg, The Color Purple, Whoopi Goldberg
 - [Synclavier: Dartmouth's Digital Instrument](https://gear.theotgnetwork.com/2026/12/synclavier-dartmouth-digital-instrument.html): O.T.G Gear, 2026-12-18. Labels: Digital Synthesizers, FM Synthesis, New England Digital, Sampling, Synclavier
 - [Nag Hammadi Library: The Buried Books of the Gnostics](https://space.theotgnetwork.com/2026/12/nag-hammadi-library-buried-codices.html): O.T.G Space, 2026-12-18. Labels: Apocryphon of John, Coptic Codices, Gnosticism, Gospel of Thomas, Nag Hammadi Library
 - [Iron Man: Tony Stark, the Armored Avenger](https://comics.theotgnetwork.com/2026/12/iron-man-tony-stark-armored-avenger.html): O.T.G Comics, 2026-12-18. Labels: Don Heck, Iron Man, Marvel Comics, Stan Lee, Tony Stark
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [The Wolf of Wall Street: Premiered December 17, 2013](https://movies.theotgnetwork.com/2026/12/wolf-of-wall-street-premiere.html): O.T.G Movies, 2026-12-17. Labels: Jordan Belfort, Leonardo DiCaprio, Martin Scorsese, The Wolf of Wall Street
 - [The Simpsons Premiere and Bartmania: December 17, 1989](https://culture.theotgnetwork.com/2026/12/the-simpsons-premiere-and-bartmania.html): O.T.G Culture, 2026-12-17. Labels: Animation History, Bartmania, Fox, The Simpsons
 - [Fanny and Alexander: Premiered December 17, 1982](https://movies.theotgnetwork.com/2026/12/fanny-and-alexander-premiered-1982.html): O.T.G Movies, 2026-12-17. Labels: Academy Awards, Fanny and Alexander, Ingmar Bergman, Swedish Film
-- [Superman: The Original Superhero](https://comics.theotgnetwork.com/2026/12/superman-clark-kent-man-of-steel.html): O.T.G Comics, 2026-12-17. Labels: Clark Kent, DC Comics, Jerry Siegel, Joe Shuster, Superman
-- [Douglas DC-3: First Flight on December 17, 1935](https://cars.theotgnetwork.com/2026/12/douglas-dc-3-first-flight.html): O.T.G Cars, 2026-12-17. Labels: Airliner History, American Airlines, Aviation History, Douglas DC-3
-- [Air Jordan 4: The Shoe That Took Flight](https://shoes.theotgnetwork.com/2026/12/air-jordan-4-took-flight.html): O.T.G Shoes, 2026-12-17. Labels: Air Jordan, Air Jordan 4, Basketball Shoes, Michael Jordan, Tinker Hatfield
-- [Boeing B-47 Stratojet: First Flight December 17, 1947](https://cars.theotgnetwork.com/2026/12/boeing-b47-first-flight-1947.html): O.T.G Cars, 2026-12-17. Labels: Aviation History, Boeing, Boeing B-47 Stratojet, Cold War
-- [Aston Martin Virage: The First New Aston in 20 Years](https://cars.theotgnetwork.com/2026/12/aston-martin-virage-first-new-aston.html): O.T.G Cars, 2026-12-17. Labels: Aston Martin, Aston Martin Virage, British Grand Tourers, John Heffernan, Tadek Marek
 
 ## Optional
 
