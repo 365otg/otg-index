@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-18T13:01:43Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-18T14:02:25Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Mary J. Blige, Work That: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/mary-j-blige-work-that.html): O.T.G Music, 2026-12-18. Labels: Growing Pains, Mary J. Blige, r&b, Work That
+- [Mystikal, Tarantula: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/mystikal-tarantula-album.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, HIP HOP, Jive Records, Mystikal
+- [Master P, Game Face: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/master-p-game-face-album.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, HIP HOP, Master P, No Limit Records
 - [A$AP Rocky, Long Live A$AP: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/long-live-asap-promotional-single.html): O.T.G Music, 2026-12-18. Labels: A$AP Rocky, HIP HOP, Long Live A$AP, Promotional Single
 - [Kid Cudi, King Wizard: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/kid-cudi-king-wizard-single.html): O.T.G Music, 2026-12-18. Labels: HIP HOP, Indicud, Kid Cudi, King Wizard
 - [King Push – Darkest Before Dawn: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/king-push-darkest-before-dawn.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, GOOD Music, HIP HOP, Pusha T
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [FL Studio (FruityLoops): Released December 18, 1997](https://gear.theotgnetwork.com/2026/12/fl-studio-fruityloops-1997-release.html): O.T.G Gear, 2026-12-18. Labels: DAW, FL Studio, FruityLoops, Image-Line, Music Production
 - [Final Fantasy: Released December 18, 1987](https://games.theotgnetwork.com/2026/12/final-fantasy-released-1987.html): O.T.G Games, 2026-12-18. Labels: Final Fantasy, Hironobu Sakaguchi, Nintendo, RPG, Square
 - [Benjamin O. Davis Jr.: Born December 18, 1912](https://history.theotgnetwork.com/2026/12/benjamin-davis-jr-born-1912.html): O.T.G History, 2026-12-18. Labels: Benjamin O. Davis Jr., Birthday, Black History, Tuskegee Airmen, U.S. Air Force
-- [Thirteenth Amendment: Proclaimed December 18, 1865](https://history.theotgnetwork.com/2026/12/thirteenth-amendment-december-1865.html): O.T.G History, 2026-12-18. Labels: Abraham Lincoln, Civil War, Reconstruction, Thirteenth Amendment, U.S. Constitution
-- [The Color Purple: Premiered December 18, 1985](https://movies.theotgnetwork.com/2026/12/the-color-purple-release-1985.html): O.T.G Movies, 2026-12-18. Labels: Alice Walker, Steven Spielberg, The Color Purple, Whoopi Goldberg
-- [Synclavier: Dartmouth's Digital Instrument](https://gear.theotgnetwork.com/2026/12/synclavier-dartmouth-digital-instrument.html): O.T.G Gear, 2026-12-18. Labels: Digital Synthesizers, FM Synthesis, New England Digital, Sampling, Synclavier
 
 ## Optional
 

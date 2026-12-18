@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T13:01:43Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T14:02:25Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -317,6 +317,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Mary J. Blige, Work That: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/mary-j-blige-work-that.html) | 2026-12-18 | Labels: Growing Pains, Mary J. Blige, r&b, Work That
+- [Mystikal, Tarantula: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/mystikal-tarantula-album.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Jive Records, Mystikal
+- [Master P, Game Face: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/master-p-game-face-album.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Master P, No Limit Records
 - [A$AP Rocky, Long Live A$AP: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/long-live-asap-promotional-single.html) | 2026-12-18 | Labels: A$AP Rocky, HIP HOP, Long Live A$AP, Promotional Single
 - [Kid Cudi, King Wizard: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/kid-cudi-king-wizard-single.html) | 2026-12-18 | Labels: HIP HOP, Indicud, Kid Cudi, King Wizard
 - [King Push – Darkest Before Dawn: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/king-push-darkest-before-dawn.html) | 2026-12-18 | Labels: Album Anniversary, GOOD Music, HIP HOP, Pusha T
@@ -364,9 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Robben Ford: Born December 16, 1951](https://music.theotgnetwork.com/2026/12/robben-ford-born-december-16-1951.html) | 2026-12-16 | Labels: Birthday, Blues, Jazz Guitar, Robben Ford
 - [Carl Mann: Died December 16, 2020](https://music.theotgnetwork.com/2026/12/carl-mann-died-december-16-2020.html) | 2026-12-16 | Labels: Carl Mann, Rockabilly, Sun Records, Tennessee
 - [Charlie Gracie: Died December 16, 2022](https://music.theotgnetwork.com/2026/12/charlie-gracie-died-december-16-2022.html) | 2026-12-16 | Labels: Butterfly, Charlie Gracie, Obituary, Philadelphia, Rock And Roll
-- [Enzo Stuarti: Died December 16, 2005](https://music.theotgnetwork.com/2026/12/enzo-stuarti-died-december-16-2005.html) | 2026-12-16 | Labels: Broadway, Enzo Stuarti, Italian American, Obituary, Tenor
-- [Wendy Rene: Died December 16, 2014](https://music.theotgnetwork.com/2026/12/wendy-rene-died-december-16-2014.html) | 2026-12-16 | Labels: After Laughter (Comes Tears), Memphis, Soul Music, Stax Records, Wendy Rene
-- [Scott Storch: Born December 16, 1973](https://music.theotgnetwork.com/2026/12/scott-storch-born-december-16-1973.html) | 2026-12-16 | Labels: Birthday, HIP HOP, Producer, Scott Storch, The Roots
 
 ## O.T.G Shoes (Lane blog)
 
