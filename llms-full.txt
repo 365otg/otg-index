@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T15:20:35Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T15:58:48Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -41,7 +41,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 48.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 47.
 
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html) | 2026-12-16 | Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, albums, Herbert, Hip-Hop
@@ -90,7 +90,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Extinction Level Event Turns 28 — Busta Rhymes' Apocalyptic Classic, Released December 15, 1998](https://www.pariseighty.blog/2026/12/extinction-level-event-busta-rhymes-december-15-1998.html) | 2026-12-15 | Labels: albums, Busta Rhymes, Extinction Level Event: The Final World Front, Hip-Hop
 - [River Turns 9 — Eminem and Ed Sheeran's Single, Released December 15, 2017](https://www.pariseighty.blog/2026/12/river-eminem-ed-sheeran-december-15-2017.html) | 2026-12-15 | Labels: Ed Sheeran, Eminem, Hip-Hop, River
 - [Revival Turns 9 — Eminem's Ninth Album, Released December 15, 2017](https://www.pariseighty.blog/2026/12/revival-eminem-december-15-2017.html) | 2026-12-15 | Labels: albums, Eminem, Hip-Hop, Revival
-- [Elevator Turns 17 — Eminem's Promo Single, Released December 15, 2009](https://www.pariseighty.blog/2026/12/elevator-eminem-december-15-2009.html) | 2026-12-15 | Labels: Elevator, Eminem, Hip-Hop
 
 ## Supply The Work (House blog)
 
@@ -106,8 +105,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 20.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 21.
 
+- [Fletcher Henderson: Born December 18, 1897](https://history.theotgnetwork.com/2026/12/fletcher-henderson-born-1897.html) | 2026-12-18 | Labels: Big Band, Birthday, Fletcher Henderson, Swing
 - [Ossie Davis: Born December 18, 1917](https://history.theotgnetwork.com/2026/12/ossie-davis-born-1917.html) | 2026-12-18 | Labels: Birthday, Black Theatre, Civil Rights, Ossie Davis, Ruby Dee
 - [Jayden Daniels Was Born December 18, 2000 in Fontana](https://history.theotgnetwork.com/2026/12/jayden-daniels-born-december-18-2000.html) | 2026-12-18 | Labels: Birthday, Heisman Trophy, Jayden Daniels, Washington Commanders
 - [MGM Grand Las Vegas Opened December 18, 1993](https://history.theotgnetwork.com/2026/12/mgm-grand-las-vegas-opened-1993.html) | 2026-12-18 | Labels: Kirk Kerkorian, Las Vegas History, Las Vegas Strip, MGM Grand
@@ -131,7 +131,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 30.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 29.
 
 - [Rufus Lewis, Newark Eagles Pitcher: Died December 17, 1999](https://sports.theotgnetwork.com/2026/12/rufus-lewis-died-december-1999.html) | 2026-12-17 | Labels: Baseball History, Negro Leagues, Newark Eagles, Rufus Lewis
 - [Frank Miller, Cuban Giants Infielder: Born December 17, 1865](https://sports.theotgnetwork.com/2026/12/frank-miller-born-december-1865.html) | 2026-12-17 | Labels: Baseball History, Cuban Giants, Frank Miller, Negro Leagues
@@ -162,7 +162,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Bob Romby: Born December 15, 1918](https://sports.theotgnetwork.com/2026/12/bob-romby-born-december-15-1918.html) | 2026-12-15 | Labels: Baltimore Elite Giants, Bob Romby, Negro Leagues, Shreveport
 - [Darius Bea: Born December 15, 1913](https://sports.theotgnetwork.com/2026/12/darius-bea-born-december-15-1913.html) | 2026-12-15 | Labels: Baltimore Black Sox, Darius Bea, Negro Leagues, Philadelphia Stars
 - [Bucky Williams: Born December 15, 1906](https://sports.theotgnetwork.com/2026/12/bucky-williams-born-december-15-1906.html) | 2026-12-15 | Labels: Baltimore, Bucky Williams, Homestead Grays, Negro Leagues, Pittsburgh Crawfords
-- [Madison Square Garden: Opened December 15, 1925](https://sports.theotgnetwork.com/2026/12/madison-square-garden-opened-december-15-1925.html) | 2026-12-15 | Labels: Madison Square Garden, Montreal Canadiens, New York Americans, NHL History, Tex Rickard
 
 ## O.T.G Travel (Lane blog)
 
@@ -200,8 +199,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 38.
 
+- [Anne of the Thousand Days: Released December 18, 1969](https://movies.theotgnetwork.com/2026/12/anne-of-the-thousand-days.html) | 2026-12-18 | Labels: Anne of the Thousand Days, Geneviève Bujold, Historical Drama, Richard Burton
 - [The Cassandra Crossing: Released December 18, 1976](https://movies.theotgnetwork.com/2026/12/the-cassandra-crossing-1976.html) | 2026-12-18 | Labels: Disaster Film, George Pan Cosmatos, Sophia Loren, The Cassandra Crossing
 - [Fatale Was Released December 18, 2020 by Lionsgate](https://movies.theotgnetwork.com/2026/12/fatale-released-december-18-2020.html) | 2026-12-18 | Labels: Deon Taylor, Fatale, Film Anniversary, Hilary Swank, Michael Ealy
 - [Leonard Part 6: Released December 18, 1987](https://movies.theotgnetwork.com/2026/12/leonard-part-6-released-december-1987.html) | 2026-12-18 | Labels: Bill Cosby, Columbia Pictures, Comedy, Leonard Part 6

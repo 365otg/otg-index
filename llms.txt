@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-18T15:20:35Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-18T15:58:48Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Fletcher Henderson: Born December 18, 1897](https://history.theotgnetwork.com/2026/12/fletcher-henderson-born-1897.html): O.T.G History, 2026-12-18. Labels: Big Band, Birthday, Fletcher Henderson, Swing
+- [Anne of the Thousand Days: Released December 18, 1969](https://movies.theotgnetwork.com/2026/12/anne-of-the-thousand-days.html): O.T.G Movies, 2026-12-18. Labels: Anne of the Thousand Days, Geneviève Bujold, Historical Drama, Richard Burton
 - [The Cassandra Crossing: Released December 18, 1976](https://movies.theotgnetwork.com/2026/12/the-cassandra-crossing-1976.html): O.T.G Movies, 2026-12-18. Labels: Disaster Film, George Pan Cosmatos, Sophia Loren, The Cassandra Crossing
 - [Magnitude 7.2 Earthquake Shakes Eastern Hokkaido — No Tsunami Warning, No Damage Reported Yet](https://www.otgdailynews.com/2026/12/magnitude-72-earthquake-shakes-eastern.html): O.T.G Daily News, 2026-12-18. Labels: Breaking News, Earthquake, Japan, O.T.G Daily News, World News
 - [Jaheim, The Makings of a Man: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/jaheim-makings-of-a-man.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Jaheim, r&b, The Makings of a Man
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [You've Got Mail: Released December 18, 1998](https://movies.theotgnetwork.com/2026/12/youve-got-mail-released-december-1998.html): O.T.G Movies, 2026-12-18. Labels: Meg Ryan, Nora Ephron, Romantic Comedy, Tom Hanks, You've Got Mail
 - [Baron Vaughn Was Born December 18, 1980 in Portales](https://culture.theotgnetwork.com/2026/12/baron-vaughn-born-december-18-1980.html): O.T.G Culture, 2026-12-18. Labels: Baron Vaughn, Birthday, Grace and Frankie, Mystery Science Theater 3000
 - [T. K. Carter Was Born December 18, 1956 in New Yor](https://culture.theotgnetwork.com/2026/12/t-k-carter-born-december-1956.html): O.T.G Culture, 2026-12-18. Labels: Birthday, Punky Brewster, T. K. Carter, The Thing
-- [Angie Stone Was Born December 18, 1961 in Columbia](https://music.theotgnetwork.com/2026/12/angie-stone-born-december-18-1961.html): O.T.G Music, 2026-12-18. Labels: Angie Stone, Birthday, Neo soul, The Sequence
-- [Nas, Stillmatic: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/stillmatic-nas-december-2001.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Columbia Records, HIP HOP, Nas, Stillmatic
 
 ## Optional
 
