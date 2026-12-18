@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T15:58:48Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T17:01:04Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -317,6 +317,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Lil' Bow Wow, Doggy Bag: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/bow-wow-doggy-bag.html) | 2026-12-18 | Labels: Album Anniversary, Bow Wow, Doggy Bag, HIP HOP
+- [Ruff Ryders, Ryde or Die Vol. 3: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/ryde-or-die-vol-3.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Ruff Ryders, Ryde or Die
+- [Wu-Tang Clan, Iron Flag: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/wu-tang-iron-flag.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Iron Flag, Wu-Tang Clan
 - [Jaheim, The Makings of a Man: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/jaheim-makings-of-a-man.html) | 2026-12-18 | Labels: Album Anniversary, Jaheim, r&b, The Makings of a Man
 - [Chris Brown, Royalty: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/chris-brown-royalty-album.html) | 2026-12-18 | Labels: Album Anniversary, Chris Brown, r&b, RCA Records
 - [Belly and The Weeknd, Might Not: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/belly-might-not-weeknd.html) | 2026-12-18 | Labels: Belly, HIP HOP, Might Not, The Weeknd
@@ -364,9 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Anthony Hamilton, The Point of It All: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/anthony-hamilton-the-point-of-it-all-released-december-16-2008.html) | 2026-12-17 | Labels: Album Anniversary, Anthony Hamilton, r&b, So So Def, The Point of It All
 - [Heavy D, Vibes: Reggae Album Released December 16, 2008](https://music.theotgnetwork.com/2026/12/heavy-d-vibes-december-2008.html) | 2026-12-17 | Labels: Heavy D, Reggae, Stride Entertainment, Vibes
 - [Bernie Grundman: Born December 16, 1943](https://music.theotgnetwork.com/2026/12/bernie-grundman-born-december-1943.html) | 2026-12-16 | Labels: A&M Records, Bernie Grundman, Birthday, Mastering Engineer, Music Production
-- [$NOT: Born December 16, 1997](https://music.theotgnetwork.com/2026/12/not-born-december-16-1997.html) | 2026-12-16 | Labels: $NOT, 300 Entertainment, Birthday, HIP HOP
-- [40 Glocc: Born December 16, 1979](https://music.theotgnetwork.com/2026/12/40-glocc-born-december-16-1979.html) | 2026-12-16 | Labels: 40 Glocc, Birthday, Colton, West Coast Hip Hop
-- [Calvin Richardson: Born December 16, 1976](https://music.theotgnetwork.com/2026/12/calvin-richardson-born-december-16-1976.html) | 2026-12-16 | Labels: Birthday, Calvin Richardson, North Carolina, r&b
 
 ## O.T.G Shoes (Lane blog)
 
