@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T19:55:28Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T20:01:10Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -41,7 +41,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 42.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 41.
 
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html) | 2026-12-16 | Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, albums, Herbert, Hip-Hop
@@ -84,7 +84,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Not My Fault Turns 3 — Reneé Rapp and Megan Thee Stallion's Mean Girls Single, Released December 15, 2023](https://www.pariseighty.blog/2026/12/not-my-fault-renee-rapp-megan-thee-stallion-december-15-2023.html) | 2026-12-15 | Labels: Megan Thee Stallion, Not My Fault, Pop, Reneé Rapp
 - [Pressure Turns 9 — Jeezy's Tenth Album, Released December 15, 2017](https://www.pariseighty.blog/2026/12/pressure-jeezy-december-15-2017.html) | 2026-12-15 | Labels: albums, Hip-Hop, Jeezy, Pressure
 - [Gravitas Turns 13 — Talib Kweli's Independent Album, Released December 15, 2013](https://www.pariseighty.blog/2026/12/gravitas-talib-kweli-december-15-2013.html) | 2026-12-15 | Labels: albums, Gravitas, Hip-Hop, Talib Kweli
-- [Cabin Fever 3 Turns 11 — Wiz Khalifa's Mixtape, Released December 15, 2015](https://www.pariseighty.blog/2026/12/cabin-fever-3-wiz-khalifa-december-15-2015.html) | 2026-12-15 | Labels: Cabin Fever 3, Hip-Hop, Mixtapes, Wiz Khalifa
 
 ## Supply The Work (House blog)
 
@@ -126,8 +125,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 34.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 35.
 
+- [Ivy Kirksey, Negro Leagues Catcher: Born December 18, 1902](https://sports.theotgnetwork.com/2026/12/ivy-kirksey-born-december-18.html) | 2026-12-18 | Labels: Baseball History, Catcher, Dayton Marcos, Ivy Kirksey, Negro Leagues
 - [Zell Miles, Chicago American Giants: Died December 18, 1970](https://sports.theotgnetwork.com/2026/12/zell-miles-died-december-1970.html) | 2026-12-18 | Labels: Baseball History, Chicago American Giants, Negro Leagues, Zell Miles
 - [Ted Bond, Crawfords Infielder: Died December 18, 1997](https://sports.theotgnetwork.com/2026/12/ted-bond-died-december-1997.html) | 2026-12-18 | Labels: Baseball History, Negro Leagues, Pittsburgh Crawfords, Ted Bond
 - [Randolph Bowe, Negro League Pitcher: Born December 18, 1918](https://sports.theotgnetwork.com/2026/12/randolph-bowe-born-december-1918.html) | 2026-12-18 | Labels: Baseball History, Kansas City Monarchs, Negro Leagues, Randolph Bowe
