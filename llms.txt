@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-18T01:05:07Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-18T02:03:21Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Nike Air Max 90: The Shoe That Looked Fast](https://shoes.theotgnetwork.com/2026/12/nike-air-max-90-looked-fast.html): O.T.G Shoes, 2026-12-18. Labels: Infrared, Nike Air Max, Nike Air Max 90, Running Shoes, Tinker Hatfield
+- [Aston Martin Vanquish: Newport Pagnell's Last Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-vanquish-newport-pagnell-flagship.html): O.T.G Cars, 2026-12-18. Labels: Aston Martin, Aston Martin V12, Aston Martin Vanquish, British Grand Tourers, Ian Callum
+- [Metroid: The Exploration Game of 1986](https://games.theotgnetwork.com/2026/12/metroid-exploration-zebes-1986.html): O.T.G Games, 2026-12-18. Labels: Action-Adventure Games, Gunpei Yokoi, Metroid, Nintendo, Yoshio Sakamoto
+- [Florence: The Cradle of the Renaissance on the Arno](https://travel.theotgnetwork.com/2026/12/florence-cradle-of-renaissance-arno.html): O.T.G Travel, 2026-12-18. Labels: Arno, Florence, Florence Cathedral, Tuscany, Uffizi
+- [E-mu SP-1200: The Sampler That Sculpted the Golden Age](https://gear.theotgnetwork.com/2026/12/emu-sp-1200-golden-age-sampler.html): O.T.G Gear, 2026-12-18. Labels: Drum Machines, E-mu SP-1200, E-mu Systems, Hip-Hop Production, Sampling Percussion
+- [Gnosticism: Salvation by Knowledge in the Ancient World](https://space.theotgnetwork.com/2026/12/gnosticism-knowledge-salvation-demiurge.html): O.T.G Space, 2026-12-18. Labels: Abraxas, Demiurge, Gnosis, Gnosticism, Nag Hammadi Library
 - [Wonder Woman: Princess Diana of Themyscira](https://comics.theotgnetwork.com/2026/12/wonder-woman-diana-of-themyscira.html): O.T.G Comics, 2026-12-18. Labels: DC Comics, Diana Prince, H. G. Peter, William Moulton Marston, Wonder Woman
 - [Ewing 33 Hi: The Flagship of the First Player-Owned Brand](https://shoes.theotgnetwork.com/2026/12/ewing-33-hi-player-owned-flagship.html): O.T.G Shoes, 2026-12-18. Labels: Basketball Shoes, Ewing 33 Hi, Ewing Athletics, New York Knicks, Patrick Ewing
 - [Aston Martin DB7: The Car That Saved the Marque](https://cars.theotgnetwork.com/2026/12/aston-martin-db7-saved-the-marque.html): O.T.G Cars, 2026-12-18. Labels: Aston Martin, Aston Martin DB7, British Grand Tourers, Ian Callum, TWR
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Rufus Lewis, Newark Eagles Pitcher: Died December 17, 1999](https://sports.theotgnetwork.com/2026/12/rufus-lewis-died-december-1999.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Negro Leagues, Newark Eagles, Rufus Lewis
 - [Star Wars: The Color Vector Trench Run of 1983](https://games.theotgnetwork.com/2026/12/star-wars-arcade-vector-trench-run-1983.html): O.T.G Games, 2026-12-17. Labels: Arcade Games, Atari, Mike Hally, Star Wars, Vector Games
 - [Frank Miller, Cuban Giants Infielder: Born December 17, 1865](https://sports.theotgnetwork.com/2026/12/frank-miller-born-december-1865.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Cuban Giants, Frank Miller, Negro Leagues
-- [Barcelona: Gaudí's City on the Mediterranean](https://travel.theotgnetwork.com/2026/12/barcelona-gaudi-city-mediterranean.html): O.T.G Travel, 2026-12-17. Labels: Antoni Gaudí, Barcelona, Catalonia, Eixample, Sagrada Família
-- [Samuel Dewitt, Negro Leagues Infielder: Born December 17, 1893](https://sports.theotgnetwork.com/2026/12/samuel-dewitt-born-december-1893.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Dayton Marcos, Negro Leagues, Samuel Dewitt
-- [Lovell Harden, Buckeyes Pitcher: Born December 17, 1917](https://sports.theotgnetwork.com/2026/12/lovell-harden-born-december-1917.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Cleveland Buckeyes, Lovell Harden, Negro Leagues
-- [Roland SP-404MKII: The Lo-Fi King, Rebuilt](https://gear.theotgnetwork.com/2026/12/roland-sp-404mkii-lofi-rebuilt.html): O.T.G Gear, 2026-12-17. Labels: Hip-Hop Production, Lo-Fi Hip-Hop, Roland, Roland SP-404MKII, SP Samplers
-- [Alchemy: The Long Parent of Chemistry](https://space.theotgnetwork.com/2026/12/alchemy-parent-of-chemistry.html): O.T.G Space, 2026-12-17. Labels: Alchemy, Chrysopoeia, Hermes Trismegistus, Magnum Opus, Philosopher's Stone
-- [Ted Trent, St. Louis Stars Pitcher: Born December 17, 1903](https://sports.theotgnetwork.com/2026/12/ted-trent-born-december-1903.html): O.T.G Sports, 2026-12-17. Labels: Baseball History, Negro Leagues, St. Louis Stars, Ted Trent
 
 ## Optional
 
