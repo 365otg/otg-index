@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T11:03:00Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T12:03:43Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -317,6 +317,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [T.I., Trouble Man: Heavy Is the Head: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/ti-trouble-man-heavy-head.html) | 2026-12-18 | Labels: Album Anniversary, Grand Hustle, Southern Hip Hop, T.I., Trouble Man
+- [Lil Wayne, Gossip: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-gossip-single.html) | 2026-12-18 | Labels: Cash Money Records, Gossip, Lil Wayne, The Leak
+- [Eminem, Black Magic: Released December 18, 2020](https://music.theotgnetwork.com/2026/12/eminem-black-magic-2020.html) | 2026-12-18 | Labels: Black Magic, Eminem, Music to Be Murdered By, Skylar Grey
+- [Snoop Lion, Lighters Up: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/snoop-lion-lighters-up.html) | 2026-12-18 | Labels: Lighters Up, Mavado, Popcaan, Reggae, Snoop Lion
 - [Jay-Z, Money, Cash, Hoes: Released December 18, 1998](https://music.theotgnetwork.com/2026/12/jay-z-money-cash-hoes.html) | 2026-12-18 | Labels: 1990s Hip Hop, DMX, Jay-Z, Money Cash Hoes, Swizz Beatz
 - [Kirk Franklin, The Fight of My Life: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/kirk-franklin-fight-of-my-life.html) | 2026-12-18 | Labels: Album Anniversary, Gospel, Kirk Franklin, The Fight of My Life
 - [Angie Stone Was Born December 18, 1961 in Columbia](https://music.theotgnetwork.com/2026/12/angie-stone-born-december-18-1961.html) | 2026-12-18 | Labels: Angie Stone, Birthday, Neo soul, The Sequence
@@ -363,10 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Plies, Da REAList: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/plies-da-realist-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Da REAList, HIP HOP, Plies, Slip-n-Slide Records
 - [Drake Bell in Concert: Released December 16, 2008](https://music.theotgnetwork.com/2026/12/drake-bell-in-concert-released-december-16-2008.html) | 2026-12-16 | Labels: Album Anniversary, Drake Bell, Drake Bell in Concert, Live Album, Universal Motown
 - [Goodie Mob, Dirty South Classics: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/goodie-mob-dirty-south-classics-released-december-16-2003.html) | 2026-12-16 | Labels: Album Anniversary, Arista Records, Dirty South Classics, Goodie Mob, Southern Hip Hop
-- [Memphis Bleek, M.A.D.E.: Released December 16, 2003](https://music.theotgnetwork.com/2026/12/memphis-bleek-made-released-december-16-2003.html) | 2026-12-16 | Labels: Album Anniversary, HIP HOP, M.A.D.E., Memphis Bleek, Roc-A-Fella Records
-- [The Lox, Filthy America... It's Beautiful: Released December 16, 2016](https://music.theotgnetwork.com/2026/12/the-lox-filthy-america-its-beautiful-released-december-16-2016.html) | 2026-12-16 | Labels: Album Anniversary, Filthy America... It's Beautiful, HIP HOP, Roc Nation, The LOX
-- [Adagio, Dominate: Released December 16, 2005](https://music.theotgnetwork.com/2026/12/adagio-dominate-released-december-16-2005.html) | 2026-12-16 | Labels: Adagio, Album Anniversary, Dominate, Progressive Metal
-- [Nero, Reaching Out: Released December 16, 2011](https://music.theotgnetwork.com/2026/12/nero-reaching-out-released-december-16-2011.html) | 2026-12-16 | Labels: Electronic, Nero, Reaching Out, Single Anniversary, Welcome Reality
 
 ## O.T.G Shoes (Lane blog)
 

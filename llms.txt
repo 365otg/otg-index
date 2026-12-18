@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-18T11:03:00Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-18T12:03:43Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [T.I., Trouble Man: Heavy Is the Head: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/ti-trouble-man-heavy-head.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Grand Hustle, Southern Hip Hop, T.I., Trouble Man
+- [Lil Wayne, Gossip: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-gossip-single.html): O.T.G Music, 2026-12-18. Labels: Cash Money Records, Gossip, Lil Wayne, The Leak
+- [Eminem, Black Magic: Released December 18, 2020](https://music.theotgnetwork.com/2026/12/eminem-black-magic-2020.html): O.T.G Music, 2026-12-18. Labels: Black Magic, Eminem, Music to Be Murdered By, Skylar Grey
+- [Snoop Lion, Lighters Up: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/snoop-lion-lighters-up.html): O.T.G Music, 2026-12-18. Labels: Lighters Up, Mavado, Popcaan, Reggae, Snoop Lion
 - [Jay-Z, Money, Cash, Hoes: Released December 18, 1998](https://music.theotgnetwork.com/2026/12/jay-z-money-cash-hoes.html): O.T.G Music, 2026-12-18. Labels: 1990s Hip Hop, DMX, Jay-Z, Money Cash Hoes, Swizz Beatz
 - [Kirk Franklin, The Fight of My Life: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/kirk-franklin-fight-of-my-life.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Gospel, Kirk Franklin, The Fight of My Life
 - [Chauvet Cave: Discovered December 18, 1994](https://travel.theotgnetwork.com/2026/12/chauvet-cave-discovered-1994.html): O.T.G Travel, 2026-12-18. Labels: Cave Paintings, Chauvet Cave, France, Prehistoric Art, UNESCO World Heritage
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Iron Man: Tony Stark, the Armored Avenger](https://comics.theotgnetwork.com/2026/12/iron-man-tony-stark-armored-avenger.html): O.T.G Comics, 2026-12-18. Labels: Don Heck, Iron Man, Marvel Comics, Stan Lee, Tony Stark
 - [Nike Air Max 90: The Shoe That Looked Fast](https://shoes.theotgnetwork.com/2026/12/nike-air-max-90-looked-fast.html): O.T.G Shoes, 2026-12-18. Labels: Infrared, Nike Air Max, Nike Air Max 90, Running Shoes, Tinker Hatfield
 - [Aston Martin Vanquish: Newport Pagnell's Last Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-vanquish-newport-pagnell-flagship.html): O.T.G Cars, 2026-12-18. Labels: Aston Martin, Aston Martin V12, Aston Martin Vanquish, British Grand Tourers, Ian Callum
-- [Metroid: The Exploration Game of 1986](https://games.theotgnetwork.com/2026/12/metroid-exploration-zebes-1986.html): O.T.G Games, 2026-12-18. Labels: Action-Adventure Games, Gunpei Yokoi, Metroid, Nintendo, Yoshio Sakamoto
-- [Florence: The Cradle of the Renaissance on the Arno](https://travel.theotgnetwork.com/2026/12/florence-cradle-of-renaissance-arno.html): O.T.G Travel, 2026-12-18. Labels: Arno, Florence, Florence Cathedral, Tuscany, Uffizi
-- [E-mu SP-1200: The Sampler That Sculpted the Golden Age](https://gear.theotgnetwork.com/2026/12/emu-sp-1200-golden-age-sampler.html): O.T.G Gear, 2026-12-18. Labels: Drum Machines, E-mu SP-1200, E-mu Systems, Hip-Hop Production, Sampling Percussion
-- [Gnosticism: Salvation by Knowledge in the Ancient World](https://space.theotgnetwork.com/2026/12/gnosticism-knowledge-salvation-demiurge.html): O.T.G Space, 2026-12-18. Labels: Abraxas, Demiurge, Gnosis, Gnosticism, Nag Hammadi Library
 
 ## Optional
 
