@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T09:01:40Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-18T09:58:32Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,7 +11,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 26.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 24.
 
 - [DMX: Born December 18, 1970](https://www.otgdailynews.com/2026/12/dmx-birthday-december-18.html) | 2026-12-18 | Labels: Birthday, December 18, DMX, HIP HOP, Ruff Ryders
 - [Flooding and Thunderstorms Trigger Ground Stops at Miami and Fort Lauderdale Airports](https://www.otgdailynews.com/2026/12/flooding-and-thunderstorms-trigger.html) | 2026-12-17 | Labels: Breaking News, FAA, Florida, Fort Lauderdale, Miami, O.T.G Daily News, Travel, Weather
@@ -37,8 +37,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Madison Square Garden Turns 101 — The Third Garden Opened December 15, 1925](https://www.otgdailynews.com/2026/12/madison-square-garden-opened-december-15-1925.html) | 2026-12-15 | Labels: Madison Square Garden, New York Knicks, New York Rangers, Sports
 - [The Family Plan Turns 3 — Mark Wahlberg's Assassin-Dad Comedy, Released December 15, 2023](https://www.otgdailynews.com/2026/12/the-family-plan-mark-wahlberg-december-15-2023.html) | 2026-12-15 | Labels: Film, Mark Wahlberg, Michelle Monaghan, The Family Plan
 - [Fences Turns 10 — Denzel Washington's August Wilson Film, Premiered December 15, 2016](https://www.otgdailynews.com/2026/12/fences-denzel-washington-december-15-2016.html) | 2026-12-15 | Labels: Denzel Washington, Fences, Film, Viola Davis
-- [Reginald Hudlin Turns 65 — The House Party Director, Born December 15, 1961](https://www.otgdailynews.com/2026/12/reginald-hudlin-born-december-15-1961.html) | 2026-12-15 | Labels: Black History, Film, Reginald Hudlin
-- [Donna Brazile Turns 67 — The Strategist Who Ran Gore's Campaign, Born December 15, 1959](https://www.otgdailynews.com/2026/12/donna-brazile-born-december-15-1959.html) | 2026-12-15 | Labels: Black History, Donna Brazile, POLITICS
 
 ## Paris Eighty (House blog)
 
@@ -109,8 +107,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 17.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 19.
 
+- [Jayden Daniels Was Born December 18, 2000 in Fontana](https://history.theotgnetwork.com/2026/12/jayden-daniels-born-december-18-2000.html) | 2026-12-18 | Labels: Birthday, Heisman Trophy, Jayden Daniels, Washington Commanders
+- [MGM Grand Las Vegas Opened December 18, 1993](https://history.theotgnetwork.com/2026/12/mgm-grand-las-vegas-opened-1993.html) | 2026-12-18 | Labels: Kirk Kerkorian, Las Vegas History, Las Vegas Strip, MGM Grand
 - [Benjamin O. Davis Jr.: Born December 18, 1912](https://history.theotgnetwork.com/2026/12/benjamin-davis-jr-born-1912.html) | 2026-12-18 | Labels: Benjamin O. Davis Jr., Birthday, Black History, Tuskegee Airmen, U.S. Air Force
 - [Thirteenth Amendment: Proclaimed December 18, 1865](https://history.theotgnetwork.com/2026/12/thirteenth-amendment-december-1865.html) | 2026-12-18 | Labels: Abraham Lincoln, Civil War, Reconstruction, Thirteenth Amendment, U.S. Constitution
 - [Maria W. Stewart: Died December 17, 1879](https://history.theotgnetwork.com/2026/12/maria-w-stewart-died-1879.html) | 2026-12-17 | Labels: Abolition, Black History, Maria W. Stewart, Women's Rights

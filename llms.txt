@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-18T09:01:40Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-18T09:58:32Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Jayden Daniels Was Born December 18, 2000 in Fontana](https://history.theotgnetwork.com/2026/12/jayden-daniels-born-december-18-2000.html): O.T.G History, 2026-12-18. Labels: Birthday, Heisman Trophy, Jayden Daniels, Washington Commanders
+- [MGM Grand Las Vegas Opened December 18, 1993](https://history.theotgnetwork.com/2026/12/mgm-grand-las-vegas-opened-1993.html): O.T.G History, 2026-12-18. Labels: Kirk Kerkorian, Las Vegas History, Las Vegas Strip, MGM Grand
 - [Fatale Was Released December 18, 2020 by Lionsgate](https://movies.theotgnetwork.com/2026/12/fatale-released-december-18-2020.html): O.T.G Movies, 2026-12-18. Labels: Deon Taylor, Fatale, Film Anniversary, Hilary Swank, Michael Ealy
 - [Leonard Part 6: Released December 18, 1987](https://movies.theotgnetwork.com/2026/12/leonard-part-6-released-december-1987.html): O.T.G Movies, 2026-12-18. Labels: Bill Cosby, Columbia Pictures, Comedy, Leonard Part 6
 - [You've Got Mail: Released December 18, 1998](https://movies.theotgnetwork.com/2026/12/youve-got-mail-released-december-1998.html): O.T.G Movies, 2026-12-18. Labels: Meg Ryan, Nora Ephron, Romantic Comedy, Tom Hanks, You've Got Mail
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Ewing 33 Hi: The Flagship of the First Player-Owned Brand](https://shoes.theotgnetwork.com/2026/12/ewing-33-hi-player-owned-flagship.html): O.T.G Shoes, 2026-12-18. Labels: Basketball Shoes, Ewing 33 Hi, Ewing Athletics, New York Knicks, Patrick Ewing
 - [Aston Martin DB7: The Car That Saved the Marque](https://cars.theotgnetwork.com/2026/12/aston-martin-db7-saved-the-marque.html): O.T.G Cars, 2026-12-18. Labels: Aston Martin, Aston Martin DB7, British Grand Tourers, Ian Callum, TWR
 - [Super Mario Bros.: The Scrolling Platformer of 1985](https://games.theotgnetwork.com/2026/12/super-mario-bros-scrolling-platformer-1985.html): O.T.G Games, 2026-12-18. Labels: Nintendo, Platform Games, Shigeru Miyamoto, Super Mario Bros., Takashi Tezuka
-- [Prague: The City of a Hundred Spires on the Vltava](https://travel.theotgnetwork.com/2026/12/prague-city-of-hundred-spires.html): O.T.G Travel, 2026-12-18. Labels: Charles Bridge, Czech Republic, Prague, Prague Castle, Vltava
-- [E-mu SP-12: The Drum Machine That Learned to Sample](https://gear.theotgnetwork.com/2026/12/emu-sp-12-sampling-percussion.html): O.T.G Gear, 2026-12-18. Labels: Drum Machines, E-mu SP-12, E-mu Systems, Hip-Hop Production, Sampling Percussion
 
 ## Optional
 
