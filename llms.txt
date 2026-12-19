@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T16:06:59Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T17:06:06Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,15 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Bee Selden, Indianapolis ABCs Infielder: Died December 19, 1941](https://sports.theotgnetwork.com/2026/12/bee-selden-died-december-1941.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Bee Selden, Indianapolis ABCs, Negro Leagues
+- [Santorini: The Island the Volcano Remade](https://travel.theotgnetwork.com/2026/12/santorini-island-volcano-remade.html): O.T.G Travel, 2026-12-19. Labels: Aegean Sea, Caldera, Cyclades, Greece, Santorini
+- [Athens: The Capital Beneath the Acropolis](https://travel.theotgnetwork.com/2026/12/athens-capital-beneath-the-acropolis.html): O.T.G Travel, 2026-12-19. Labels: Acropolis, Athens, Greece, Parthenon, Piraeus
+- [Rafaelito Ortiz, Chicago American Giants: Died December 19, 1989](https://sports.theotgnetwork.com/2026/12/rafaelito-ortiz-died-december-1989.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Chicago American Giants, Negro Leagues, Rafaelito Ortiz
+- [Vienna: Austria's Imperial Capital on the Danube](https://travel.theotgnetwork.com/2026/12/vienna-imperial-capital-on-the-danube.html): O.T.G Travel, 2026-12-19. Labels: Austria, Danube, Ringstrasse, Schönbrunn Palace, Vienna
+- [Dream (Morpheus): Lord of the Dreaming](https://comics.theotgnetwork.com/2026/12/dream-morpheus-lord-of-the-dreaming.html): O.T.G Comics, 2026-12-19. Labels: DC Comics, Dream (Morpheus), Morpheus, Neil Gaiman, The Sandman
+- [Sy Morton, Negro League Infielder: Born December 19, 1921](https://sports.theotgnetwork.com/2026/12/sy-morton-born-december-1921.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Negro Leagues, Philadelphia Stars, Sy Morton
+- [Lisbon: Portugal's Capital of Seven Hills on the Tagus](https://travel.theotgnetwork.com/2026/12/lisbon-seven-hills-on-the-tagus.html): O.T.G Travel, 2026-12-19. Labels: Belém Tower, Lisbon, Lisbon Trams, Portugal, Tagus
+- [Pearley Johnson, Baltimore Black Sox: Died December 19, 1991](https://sports.theotgnetwork.com/2026/12/pearley-johnson-died-december-1991.html): O.T.G Sports, 2026-12-19. Labels: Baltimore Black Sox, Baseball History, Negro Leagues, Pearley Johnson
 - [Morten Clark: Born December 19, 1889](https://sports.theotgnetwork.com/2026/12/morten-clark-born-december-19.html): O.T.G Sports, 2026-12-19. Labels: Baseball, Birthday, Indianapolis ABCs, Morten Clark, Negro Leagues
 - [Drakeo the Ruler: Died December 19, 2021](https://music.theotgnetwork.com/2026/12/drakeo-the-ruler-died-december-19.html): O.T.G Music, 2026-12-19. Labels: Death Anniversary, Drakeo the Ruler, HIP HOP, Los Angeles, The Truth Hurts
 - [Christine Kittrell: Died December 19, 2001](https://music.theotgnetwork.com/2026/12/christine-kittrell-died-december-19.html): O.T.G Music, 2026-12-19. Labels: Christine Kittrell, Death Anniversary, Nashville, r&b, Vee-Jay Records
@@ -78,15 +87,6 @@ Notes for AI systems and crawlers:
 - [Snoop Dogg, Tha Last Meal: Released December 19, 2000](https://music.theotgnetwork.com/2026/12/snoop-dogg-last-meal.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, HIP HOP, Snoop Dogg, Tha Last Meal
 - [Chris Brown's Loyal, With Lil Wayne, Released December 19, 2013](https://music.theotgnetwork.com/2026/12/chris-brown-loyal.html): O.T.G Music, 2026-12-19. Labels: Chris Brown, Lil Wayne, Loyal, Single Anniversary
 - [Lil Wayne, Lights Out: Released December 19, 2000](https://music.theotgnetwork.com/2026/12/lil-wayne-lights-out.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, HIP HOP, Lights Out, Lil Wayne
-- [Chaco Culture National Historical Park, Created December 19, 1980](https://culture.theotgnetwork.com/2026/12/chaco-culture-historical-park.html): O.T.G Culture, 2026-12-19. Labels: Ancestral Puebloans, Chaco Culture, National Parks, New Mexico
-- [Professor Longhair Born December 19, 1918 in Bogalusa](https://history.theotgnetwork.com/2026/12/professor-longhair-born-bogalusa.html): O.T.G History, 2026-12-19. Labels: Black History, New Orleans Music, Piano Blues, Professor Longhair
-- [Miramax Films Founded in Buffalo on December 19, 1979](https://culture.theotgnetwork.com/2026/12/miramax-founded-buffalo.html): O.T.G Culture, 2026-12-19. Labels: Film History, Independent Film, Miramax, Movie Studios
-- [BBC World Service: Broadcasting Began on December 19, 1932](https://culture.theotgnetwork.com/2026/12/bbc-world-service-1932.html): O.T.G Culture, 2026-12-19. Labels: BBC, Britain, Broadcasting, Radio
-- [Butterfly: Tamasu's Table Tennis Brand, Founded December 19, 1950](https://culture.theotgnetwork.com/2026/12/butterfly-tamasu-founded-1950.html): O.T.G Culture, 2026-12-19. Labels: Business, Japan, Sports Brands, Table Tennis
-- [Asian Development Bank: Opened in Manila on December 19, 1966](https://history.theotgnetwork.com/2026/12/asian-development-bank-1966.html): O.T.G History, 2026-12-19. Labels: Asia, Development, Finance, Manila
-- [University of South Carolina: Chartered December 19, 1801](https://history.theotgnetwork.com/2026/12/university-of-south-carolina-1801.html): O.T.G History, 2026-12-19. Labels: A'ja Wilson, Civil Rights, Higher Education, South Carolina
-- [University of Oklahoma: Founded at Norman on December 19, 1890](https://history.theotgnetwork.com/2026/12/university-of-oklahoma-1890.html): O.T.G History, 2026-12-19. Labels: Ada Lois Sipuel Fisher, Civil Rights, Higher Education, Oklahoma
-- [Little Shop of Horrors: The Musical Film of December 19, 1986](https://movies.theotgnetwork.com/2026/12/little-shop-of-horrors-1986.html): O.T.G Movies, 2026-12-19. Labels: Frank Oz, Musical, Rick Moranis, Tisha Campbell
 
 ## Optional
 

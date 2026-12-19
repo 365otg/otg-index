@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T16:06:59Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T17:06:06Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,7 +11,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 17.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 13.
 
 - [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html) | 2026-12-19 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
 - [Luigi Mangione Gets More Than 35 Years in Federal Prison in Brian Thompson Killing](https://www.otgdailynews.com/2026/12/luigi-mangione-sentenced-35-years-federal.html) | 2026-12-18 | Labels: Breaking News, Brian Thompson, Luigi Mangione, New York, O.T.G Daily News
@@ -26,14 +26,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Recruit: Premiered December 16, 2022](https://www.otgdailynews.com/2026/12/the-recruit-netflix-premiered-december-16-2022.html) | 2026-12-16 | Labels: Alexi Hawley, Netflix, Noah Centineo, Spy Series, The Recruit
 - [Othello Turns 31 — Laurence Fishburne and Kenneth Branagh's Shakespeare, Released December 15, 1995](https://www.otgdailynews.com/2026/12/othello-1995-laurence-fishburne-december-15-1995.html) | 2026-12-16 | Labels: Film, Kenneth Branagh, Laurence Fishburne, Othello
 - [Honkytonk Man Turns 44 — Clint Eastwood's Depression-Era Ballad, Released December 15, 1982](https://www.otgdailynews.com/2026/12/honkytonk-man-clint-eastwood-december-15-1982.html) | 2026-12-16 | Labels: Clint Eastwood, drama, Film, Honkytonk Man
-- [Snowglobe Turns 19 — Christina Milian's Christmas Classic, First Aired December 15, 2007](https://www.otgdailynews.com/2026/12/snowglobe-christina-milian-december-15-2007.html) | 2026-12-15 | Labels: Christina Milian, Christmas, Film, Snowglobe
-- [Walt Disney Died December 15, 1966 — The Man Behind Mickey, Remembered at 65](https://www.otgdailynews.com/2026/12/walt-disney-died-december-15-1966.html) | 2026-12-15 | Labels: Animation, Disneyland, Mickey Mouse, Walt Disney
-- [J. Paul Getty Was Born December 15, 1892 — The Oil Man Who Built an Empire](https://www.otgdailynews.com/2026/12/j-paul-getty-born-december-15-1892.html) | 2026-12-15 | Labels: Art, Business, Getty Oil, J. Paul Getty
-- [Don Johnson Turns 77 — Miami Vice's Sonny Crockett, Born December 15, 1949](https://www.otgdailynews.com/2026/12/don-johnson-born-december-15-1949.html) | 2026-12-15 | Labels: Don Johnson, Miami Vice, Nash Bridges, Television
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 29.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 24.
 
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html) | 2026-12-16 | Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, albums, Herbert, Hip-Hop
@@ -59,11 +55,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [A Secret Place Turns 50 — Grover Washington Jr.'s Smooth Jazz No. 1, Released December 15, 1976](https://www.pariseighty.blog/2026/12/blog-post_661.html) | 2026-12-16 | Labels: A Secret Place, albums, Grover Washington Jr., Jazz
 - [Mood Muzik 3: For Better or for Worse Turns 19 — Joe Budden's Classic Tape, Released December 15, 2007](https://www.pariseighty.blog/2026/12/blog-post_856.html) | 2026-12-16 | Labels: Hip-Hop, Joe Budden, Mixtapes, Mood Muzik 3: For Better or for Worse
 - [Act II: Date @ 8 Turns 3 — 4Batz's Viral Breakthrough, Released December 15, 2023](https://www.pariseighty.blog/2026/12/act-ii-date-at-.html) | 2026-12-16 | Labels: 4Batz, Act II: Date @ 8, r&b, Singles
-- [Special Reserve Turns 17 — Obie Trice and MoSS's Lost Tapes, Released December 15, 2009](https://www.pariseighty.blog/2026/12/special-reserve-obie-trice-december-.html) | 2026-12-15 | Labels: Hip-Hop, MoSS, Obie Trice, Special Reserve
-- [Early Hits of 1965 Turns 61 — Billy Preston's Organ Soul, Released December 15, 1965](https://www.pariseighty.blog/2026/12/blog-post_15.html) | 2026-12-15 | Labels: albums, Billy Preston, Early Hits of 1965, Soul
-- [Blame It On the Streets Turns 12 — YG's Short Film and Soundtrack, Released December 15, 2014](https://www.pariseighty.blog/2026/12/blame-it-on-the-streets-yg-december-15-2014.html) | 2026-12-15 | Labels: Blame It On the Streets, Hip-Hop, Soundtracks, YG
-- [Panda Turns 11 — Desiigner's No. 1 Debut, Released December 15, 2015](https://www.pariseighty.blog/2026/12/panda-desiigner-december-15-2015.html) | 2026-12-15 | Labels: Desiigner, Hip-Hop, Panda, Singles
-- [The Professional Turns 28 — DJ Clue's All-Star Debut, Released December 15, 1998](https://www.pariseighty.blog/2026/12/the-professional-dj-clue-december-15-1998.html) | 2026-12-15 | Labels: albums, DJ Clue, Hip-Hop, The Professional
 
 ## Supply The Work (House blog)
 
@@ -114,8 +105,12 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 35.
 
+- [Bee Selden, Indianapolis ABCs Infielder: Died December 19, 1941](https://sports.theotgnetwork.com/2026/12/bee-selden-died-december-1941.html) | 2026-12-19 | Labels: Baseball History, Bee Selden, Indianapolis ABCs, Negro Leagues
+- [Rafaelito Ortiz, Chicago American Giants: Died December 19, 1989](https://sports.theotgnetwork.com/2026/12/rafaelito-ortiz-died-december-1989.html) | 2026-12-19 | Labels: Baseball History, Chicago American Giants, Negro Leagues, Rafaelito Ortiz
+- [Sy Morton, Negro League Infielder: Born December 19, 1921](https://sports.theotgnetwork.com/2026/12/sy-morton-born-december-1921.html) | 2026-12-19 | Labels: Baseball History, Negro Leagues, Philadelphia Stars, Sy Morton
+- [Pearley Johnson, Baltimore Black Sox: Died December 19, 1991](https://sports.theotgnetwork.com/2026/12/pearley-johnson-died-december-1991.html) | 2026-12-19 | Labels: Baltimore Black Sox, Baseball History, Negro Leagues, Pearley Johnson
 - [Morten Clark: Born December 19, 1889](https://sports.theotgnetwork.com/2026/12/morten-clark-born-december-19.html) | 2026-12-19 | Labels: Baseball, Birthday, Indianapolis ABCs, Morten Clark, Negro Leagues
 - [James Forrest, Lincoln Giants Catcher: Born December 18, 1897](https://sports.theotgnetwork.com/2026/12/james-forrest-born-december-18.html) | 2026-12-18 | Labels: Baseball History, Fletcher Henderson, James Forrest, Lincoln Giants, Negro Leagues
 - [Leniel Hooker, Negro League Pitcher: Died December 18, 1977](https://sports.theotgnetwork.com/2026/12/leniel-hooker-died-december-18.html) | 2026-12-18 | Labels: Baseball History, Leniel Hooker, Negro Leagues, Newark Eagles, Pitcher
@@ -150,8 +145,12 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 11.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [Santorini: The Island the Volcano Remade](https://travel.theotgnetwork.com/2026/12/santorini-island-volcano-remade.html) | 2026-12-19 | Labels: Aegean Sea, Caldera, Cyclades, Greece, Santorini
+- [Athens: The Capital Beneath the Acropolis](https://travel.theotgnetwork.com/2026/12/athens-capital-beneath-the-acropolis.html) | 2026-12-19 | Labels: Acropolis, Athens, Greece, Parthenon, Piraeus
+- [Vienna: Austria's Imperial Capital on the Danube](https://travel.theotgnetwork.com/2026/12/vienna-imperial-capital-on-the-danube.html) | 2026-12-19 | Labels: Austria, Danube, Ringstrasse, Schönbrunn Palace, Vienna
+- [Lisbon: Portugal's Capital of Seven Hills on the Tagus](https://travel.theotgnetwork.com/2026/12/lisbon-seven-hills-on-the-tagus.html) | 2026-12-19 | Labels: Belém Tower, Lisbon, Lisbon Trams, Portugal, Tagus
 - [New Jersey: Admitted to the Union December 18, 1787](https://travel.theotgnetwork.com/2026/12/new-jersey-statehood-december-1787.html) | 2026-12-19 | Labels: American History, New Jersey, Paterson, Statehood
 - [Chauvet Cave: Discovered December 18, 1994](https://travel.theotgnetwork.com/2026/12/chauvet-cave-discovered-1994.html) | 2026-12-18 | Labels: Cave Paintings, Chauvet Cave, France, Prehistoric Art, UNESCO World Heritage
 - [Florence: The Cradle of the Renaissance on the Arno](https://travel.theotgnetwork.com/2026/12/florence-cradle-of-renaissance-arno.html) | 2026-12-18 | Labels: Arno, Florence, Florence Cathedral, Tuscany, Uffizi
@@ -242,8 +241,9 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 8.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 9.
 
+- [Dream (Morpheus): Lord of the Dreaming](https://comics.theotgnetwork.com/2026/12/dream-morpheus-lord-of-the-dreaming.html) | 2026-12-19 | Labels: DC Comics, Dream (Morpheus), Morpheus, Neil Gaiman, The Sandman
 - [Iron Man: Tony Stark, the Armored Avenger](https://comics.theotgnetwork.com/2026/12/iron-man-tony-stark-armored-avenger.html) | 2026-12-18 | Labels: Don Heck, Iron Man, Marvel Comics, Stan Lee, Tony Stark
 - [Wonder Woman: Princess Diana of Themyscira](https://comics.theotgnetwork.com/2026/12/wonder-woman-diana-of-themyscira.html) | 2026-12-18 | Labels: DC Comics, Diana Prince, H. G. Peter, William Moulton Marston, Wonder Woman
 - [Superman: The Original Superhero](https://comics.theotgnetwork.com/2026/12/superman-clark-kent-man-of-steel.html) | 2026-12-17 | Labels: Clark Kent, DC Comics, Jerry Siegel, Joe Shuster, Superman
