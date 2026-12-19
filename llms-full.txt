@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T10:58:28Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T12:02:25Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -317,6 +317,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Styles P, Time Is Money: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/time-is-money.html) | 2026-12-19 | Labels: Albums, Ruff Ryders, Styles P, The LOX, Time Is Money
+- [Rick Ross, The Devil Is a Lie: Released December 19, 2013](https://music.theotgnetwork.com/2026/12/the-devil-is-a-lie.html) | 2026-12-19 | Labels: Jay-Z, Mastermind, Rick Ross, Singles, The Devil Is a Lie
+- [Nas, Hip Hop Is Dead: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/nas-hip-hop-dead.html) | 2026-12-19 | Labels: Album Anniversary, HIP HOP, Hip Hop Is Dead, Nas
+- [Snoop Dogg, Tha Last Meal: Released December 19, 2000](https://music.theotgnetwork.com/2026/12/snoop-dogg-last-meal.html) | 2026-12-19 | Labels: Album Anniversary, HIP HOP, Snoop Dogg, Tha Last Meal
 - [Chris Brown's Loyal, With Lil Wayne, Released December 19, 2013](https://music.theotgnetwork.com/2026/12/chris-brown-loyal.html) | 2026-12-19 | Labels: Chris Brown, Lil Wayne, Loyal, Single Anniversary
 - [Lil Wayne, Lights Out: Released December 19, 2000](https://music.theotgnetwork.com/2026/12/lil-wayne-lights-out.html) | 2026-12-19 | Labels: Album Anniversary, HIP HOP, Lights Out, Lil Wayne
 - [Maurice White: Born December 19, 1941](https://music.theotgnetwork.com/2026/12/maurice-white-born-1941.html) | 2026-12-19 | Labels: Birthday, Earth, Maurice White, Soul, Wind & Fire
@@ -363,10 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Lil' Romeo, Game Time: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/lil-romeo-game-time-2002.html) | 2026-12-17 | Labels: Album Anniversary, Game Time, Lil' Romeo, No Limit Records
 - [B.o.B, Underground Luxury: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/underground-luxury-bob-released-2013.html) | 2026-12-17 | Labels: Album Anniversary, B.o.B, HIP HOP, Underground Luxury
 - [Tyrese, I Wanna Go There: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/tyrese-i-wanna-go-there.html) | 2026-12-17 | Labels: Album Anniversary, I Wanna Go There, r&b, Tyrese
-- [Frank Ocean, Lost: Released as a Single December 17, 2012](https://music.theotgnetwork.com/2026/12/frank-ocean-lost-2012.html) | 2026-12-17 | Labels: Channel Orange, Frank Ocean, Lost, r&b
-- [Aaliyah and The Weeknd, Poison: Released December 17, 2021](https://music.theotgnetwork.com/2026/12/aaliyah-poison-the-weeknd-2021.html) | 2026-12-17 | Labels: Aaliyah, Poison, r&b, The Weeknd, Unstoppable
-- [Katy Perry, Dark Horse: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/katy-perry-dark-horse-2013.html) | 2026-12-17 | Labels: Dark Horse, Juicy J, Katy Perry, Pop Music, Prism
-- [Solange, Feelin' You: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/feelin-you-solange-released-2002.html) | 2026-12-17 | Labels: Feelin' You, N.O.R.E., Solange, Solo Star
 
 ## O.T.G Shoes (Lane blog)
 
