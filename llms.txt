@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T00:05:54Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T01:03:10Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [The Shaggy D.A.: Released December 18, 1976](https://movies.theotgnetwork.com/2026/12/the-shaggy-da.html): O.T.G Movies, 2026-12-19. Labels: Dean Jones, Disney Comedy, Robert Stevenson, The Shaggy D.A.
+- [New Jersey: Admitted to the Union December 18, 1787](https://travel.theotgnetwork.com/2026/12/new-jersey-statehood-december-1787.html): O.T.G Travel, 2026-12-19. Labels: American History, New Jersey, Paterson, Statehood
+- [Sharky's Machine: Released December 18, 1981](https://movies.theotgnetwork.com/2026/12/sharkys-machine-film-1981.html): O.T.G Movies, 2026-12-19. Labels: Burt Reynolds, Neo-Noir, Rachel Ward, Sharky's Machine
+- [Allan Quatermain, Lost City of Gold: Released December 18, 1986](https://movies.theotgnetwork.com/2026/12/allan-quatermain-lost-city-gold.html): O.T.G Movies, 2026-12-19. Labels: Adventure Film, Allan Quatermain and the Lost City of Gold, Richard Chamberlain, Sharon Stone
+- [Double Sure Shot Anniversary Clash: December 18, 1981](https://music.theotgnetwork.com/2026/12/double-sure-shot-anniversary-clash-1981.html): O.T.G Music, 2026-12-19. Labels: Debbie D, Kool Herc, T-Connection, Wanda Dee, Whiz Kid
 - [Outside Ozona: Released December 18, 1998](https://movies.theotgnetwork.com/2026/12/outside-ozona-film-release.html): O.T.G Movies, 2026-12-19. Labels: Comedy Drama, J. S. Cardone, Outside Ozona, Robert Forster
 - [Uptight: Released December 18, 1968](https://movies.theotgnetwork.com/2026/12/uptight-film-december-1968.html): O.T.G Movies, 2026-12-18. Labels: Jules Dassin, Ruby Dee, Stax Records, Uptight
 - [Taps: Released December 18, 1981](https://movies.theotgnetwork.com/2026/12/taps-film-december-1981.html): O.T.G Movies, 2026-12-18. Labels: Harold Becker, Military Drama, Taps, Timothy Hutton
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Jimmy Fuller, Negro League Catcher: Born December 18, 1892](https://sports.theotgnetwork.com/2026/12/jimmy-fuller-born-december-1892.html): O.T.G Sports, 2026-12-18. Labels: Baseball History, Cuban Giants, Jimmy Fuller, Negro Leagues
 - [Cuban Link of Terror Squad: Born December 18, 1974](https://music.theotgnetwork.com/2026/12/cuban-link-born-december-1974.html): O.T.G Music, 2026-12-18. Labels: Big Pun, Cuban Link, HIP HOP, Terror Squad
 - [Pee Wee Crayton, Blues Guitarist: Born December 18, 1914](https://music.theotgnetwork.com/2026/12/blog-post_15.html): O.T.G Music, 2026-12-18. Labels: Blues, Blues Guitar, Pee Wee Crayton, Texas
-- [Eddie 'Cleanhead' Vinson: Born December 18, 1917](https://music.theotgnetwork.com/2026/12/eddie-vinson-born-december-1917.html): O.T.G Music, 2026-12-18. Labels: Blues, Eddie Vinson, Houston, Jazz
-- [King Kolax, Chicago Bandleader: Died December 18, 1991](https://music.theotgnetwork.com/2026/12/king-kolax-died-december-1991.html): O.T.G Music, 2026-12-18. Labels: Big Band, Chicago, Jazz, King Kolax
-- [Lonnie Brooks: Born December 18, 1933](https://music.theotgnetwork.com/2026/12/lonnie-brooks-born-1933.html): O.T.G Music, 2026-12-18. Labels: Birthday, Blues, Chicago Blues, Lonnie Brooks
-- [Lil' Bow Wow, Doggy Bag: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/bow-wow-doggy-bag.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Bow Wow, Doggy Bag, HIP HOP
-- [Ruff Ryders, Ryde or Die Vol. 3: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/ryde-or-die-vol-3.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, HIP HOP, Ruff Ryders, Ryde or Die
 
 ## Optional
 
