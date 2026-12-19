@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T15:06:52Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T16:06:59Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Morten Clark: Born December 19, 1889](https://sports.theotgnetwork.com/2026/12/morten-clark-born-december-19.html): O.T.G Sports, 2026-12-19. Labels: Baseball, Birthday, Indianapolis ABCs, Morten Clark, Negro Leagues
+- [Drakeo the Ruler: Died December 19, 2021](https://music.theotgnetwork.com/2026/12/drakeo-the-ruler-died-december-19.html): O.T.G Music, 2026-12-19. Labels: Death Anniversary, Drakeo the Ruler, HIP HOP, Los Angeles, The Truth Hurts
+- [Christine Kittrell: Died December 19, 2001](https://music.theotgnetwork.com/2026/12/christine-kittrell-died-december-19.html): O.T.G Music, 2026-12-19. Labels: Christine Kittrell, Death Anniversary, Nashville, r&b, Vee-Jay Records
+- [Floyd Jones: Died December 19, 1989](https://music.theotgnetwork.com/2026/12/floyd-jones-died-december-19.html): O.T.G Music, 2026-12-19. Labels: Blues, Chess Records, Chicago Blues, Death Anniversary, Floyd Jones
 - [Grand Hustle, In da Streetz Volume 4: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/in-da-streetz-volume-4.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, Grand Hustle, HIP HOP, In da Streetz Volume 4, T.I.
 - [DJ Clue, The Professional 3: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/the-professional-3-released-december-19.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, Desert Storm Records, DJ Clue, HIP HOP, The Professional 3
 - [Jimmy Rogers: Died December 19, 1997](https://history.theotgnetwork.com/2026/12/jimmy-rogers-died-december-19.html): O.T.G History, 2026-12-19. Labels: Chess Records, Chicago Blues, Death Anniversary, Jimmy Rogers, Muddy Waters
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [University of South Carolina: Chartered December 19, 1801](https://history.theotgnetwork.com/2026/12/university-of-south-carolina-1801.html): O.T.G History, 2026-12-19. Labels: A'ja Wilson, Civil Rights, Higher Education, South Carolina
 - [University of Oklahoma: Founded at Norman on December 19, 1890](https://history.theotgnetwork.com/2026/12/university-of-oklahoma-1890.html): O.T.G History, 2026-12-19. Labels: Ada Lois Sipuel Fisher, Civil Rights, Higher Education, Oklahoma
 - [Little Shop of Horrors: The Musical Film of December 19, 1986](https://movies.theotgnetwork.com/2026/12/little-shop-of-horrors-1986.html): O.T.G Movies, 2026-12-19. Labels: Frank Oz, Musical, Rick Moranis, Tisha Campbell
-- [Skidoo: Preminger's Counterculture Comedy of December 19, 1968](https://movies.theotgnetwork.com/2026/12/skidoo-premiered-1968.html): O.T.G Movies, 2026-12-19. Labels: Comedy, Groucho Marx, Jackie Gleason, Otto Preminger
-- [The Jazz Singer: Neil Diamond's Debut, Released December 19, 1980](https://movies.theotgnetwork.com/2026/12/the-jazz-singer-1980.html): O.T.G Movies, 2026-12-19. Labels: Drama, Laurence Olivier, Neil Diamond, Soundtrack
-- [Seems Like Old Times: Neil Simon Comedy, December 19, 1980](https://movies.theotgnetwork.com/2026/12/seems-like-old-times-1980.html): O.T.G Movies, 2026-12-19. Labels: Chevy Chase, Comedy, Goldie Hawn, Neil Simon
-- [Almost an Angel: Released December 19, 1990](https://movies.theotgnetwork.com/2026/12/almost-an-angel-released-1990.html): O.T.G Movies, 2026-12-19. Labels: Almost an Angel, Comedy, John Cornell, Paramount Pictures, Paul Hogan
 
 ## Optional
 

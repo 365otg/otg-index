@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T15:06:52Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T16:06:59Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,7 +11,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 18.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 17.
 
 - [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html) | 2026-12-19 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
 - [Luigi Mangione Gets More Than 35 Years in Federal Prison in Brian Thompson Killing](https://www.otgdailynews.com/2026/12/luigi-mangione-sentenced-35-years-federal.html) | 2026-12-18 | Labels: Breaking News, Brian Thompson, Luigi Mangione, New York, O.T.G Daily News
@@ -30,7 +30,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Walt Disney Died December 15, 1966 — The Man Behind Mickey, Remembered at 65](https://www.otgdailynews.com/2026/12/walt-disney-died-december-15-1966.html) | 2026-12-15 | Labels: Animation, Disneyland, Mickey Mouse, Walt Disney
 - [J. Paul Getty Was Born December 15, 1892 — The Oil Man Who Built an Empire](https://www.otgdailynews.com/2026/12/j-paul-getty-born-december-15-1892.html) | 2026-12-15 | Labels: Art, Business, Getty Oil, J. Paul Getty
 - [Don Johnson Turns 77 — Miami Vice's Sonny Crockett, Born December 15, 1949](https://www.otgdailynews.com/2026/12/don-johnson-born-december-15-1949.html) | 2026-12-15 | Labels: Don Johnson, Miami Vice, Nash Bridges, Television
-- [Adam Brody Turns 47 — Seth Cohen and Nobody Wants This, Born December 15, 1979](https://www.otgdailynews.com/2026/12/adam-brody-born-december-15-1979.html) | 2026-12-15 | Labels: Adam Brody, Nobody Wants This, Television, The O.C.
 
 ## Paris Eighty (House blog)
 
@@ -115,8 +114,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 30.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
+- [Morten Clark: Born December 19, 1889](https://sports.theotgnetwork.com/2026/12/morten-clark-born-december-19.html) | 2026-12-19 | Labels: Baseball, Birthday, Indianapolis ABCs, Morten Clark, Negro Leagues
 - [James Forrest, Lincoln Giants Catcher: Born December 18, 1897](https://sports.theotgnetwork.com/2026/12/james-forrest-born-december-18.html) | 2026-12-18 | Labels: Baseball History, Fletcher Henderson, James Forrest, Lincoln Giants, Negro Leagues
 - [Leniel Hooker, Negro League Pitcher: Died December 18, 1977](https://sports.theotgnetwork.com/2026/12/leniel-hooker-died-december-18.html) | 2026-12-18 | Labels: Baseball History, Leniel Hooker, Negro Leagues, Newark Eagles, Pitcher
 - [Herman Watts, Negro Leagues Pitcher: Born December 18, 1919](https://sports.theotgnetwork.com/2026/12/herman-watts-born-december-18.html) | 2026-12-18 | Labels: Baseball History, Cincinnati Buckeyes, Herman Watts, Negro Leagues, New York Black Yankees
@@ -317,6 +317,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Drakeo the Ruler: Died December 19, 2021](https://music.theotgnetwork.com/2026/12/drakeo-the-ruler-died-december-19.html) | 2026-12-19 | Labels: Death Anniversary, Drakeo the Ruler, HIP HOP, Los Angeles, The Truth Hurts
+- [Christine Kittrell: Died December 19, 2001](https://music.theotgnetwork.com/2026/12/christine-kittrell-died-december-19.html) | 2026-12-19 | Labels: Christine Kittrell, Death Anniversary, Nashville, r&b, Vee-Jay Records
+- [Floyd Jones: Died December 19, 1989](https://music.theotgnetwork.com/2026/12/floyd-jones-died-december-19.html) | 2026-12-19 | Labels: Blues, Chess Records, Chicago Blues, Death Anniversary, Floyd Jones
 - [Grand Hustle, In da Streetz Volume 4: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/in-da-streetz-volume-4.html) | 2026-12-19 | Labels: Album Anniversary, Grand Hustle, HIP HOP, In da Streetz Volume 4, T.I.
 - [DJ Clue, The Professional 3: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/the-professional-3-released-december-19.html) | 2026-12-19 | Labels: Album Anniversary, Desert Storm Records, DJ Clue, HIP HOP, The Professional 3
 - [Mac Dre, 16 wit Dre, Vol. 2: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/16-wit-dre-vol-2.html) | 2026-12-19 | Labels: 16 wit Dre Vol. 2, DJ Backside, Hyphy, Mac Dre, Thizz
@@ -364,9 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Rah Digga: Born December 18, 1974](https://music.theotgnetwork.com/2026/12/rah-digga-born-1974.html) | 2026-12-18 | Labels: Birthday, Flipmode Squad, HIP HOP, Rah Digga
 - [Grace Jones, Love Bites: Released December 17, 1996](https://music.theotgnetwork.com/2026/12/grace-jones-love-bites.html) | 2026-12-17 | Labels: Dance Music, Grace Jones, Love Bites, Sci-Fi Channel
 - [Reef the Lost Cauze, High Life 2013: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/reef-high-life-2013.html) | 2026-12-17 | Labels: Album Anniversary, High Life 2013, Philadelphia Hip Hop, Reef the Lost Cauze
-- [Sy Oliver: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/sy-oliver-born-1910.html) | 2026-12-17 | Labels: Big Band, Birthday, Jazz Arranger, Sy Oliver
-- [Spade Cooley: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/spade-cooley-born-1910.html) | 2026-12-17 | Labels: Birthday, Oklahoma, Spade Cooley, Western Swing
-- [Art Neville: Born December 17, 1937](https://music.theotgnetwork.com/2026/12/art-neville-born-1937.html) | 2026-12-17 | Labels: Art Neville, Birthday, New Orleans Funk, The Meters
 
 ## O.T.G Shoes (Lane blog)
 
