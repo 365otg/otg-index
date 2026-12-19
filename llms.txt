@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T01:03:10Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T05:02:51Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Carter G. Woodson: Born December 19, 1875](https://history.theotgnetwork.com/2026/12/carter-woodson-born-1875.html): O.T.G History, 2026-12-19. Labels: ASALH, Birthday, Black History, Carter G. Woodson, Harvard University
+- [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html): O.T.G Daily News, 2026-12-19. Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
 - [The Shaggy D.A.: Released December 18, 1976](https://movies.theotgnetwork.com/2026/12/the-shaggy-da.html): O.T.G Movies, 2026-12-19. Labels: Dean Jones, Disney Comedy, Robert Stevenson, The Shaggy D.A.
 - [New Jersey: Admitted to the Union December 18, 1787](https://travel.theotgnetwork.com/2026/12/new-jersey-statehood-december-1787.html): O.T.G Travel, 2026-12-19. Labels: American History, New Jersey, Paterson, Statehood
 - [Sharky's Machine: Released December 18, 1981](https://movies.theotgnetwork.com/2026/12/sharkys-machine-film-1981.html): O.T.G Movies, 2026-12-19. Labels: Burt Reynolds, Neo-Noir, Rachel Ward, Sharky's Machine
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Randolph Bowe, Negro League Pitcher: Born December 18, 1918](https://sports.theotgnetwork.com/2026/12/randolph-bowe-born-december-1918.html): O.T.G Sports, 2026-12-18. Labels: Baseball History, Kansas City Monarchs, Negro Leagues, Randolph Bowe
 - [Curtis Hollingsworth, Black Barons: Born December 18, 1916](https://sports.theotgnetwork.com/2026/12/curtis-hollingsworth-born-december-1916.html): O.T.G Sports, 2026-12-18. Labels: Baseball History, Birmingham Black Barons, Curtis Hollingsworth, Negro Leagues
 - [Jimmy Fuller, Negro League Catcher: Born December 18, 1892](https://sports.theotgnetwork.com/2026/12/jimmy-fuller-born-december-1892.html): O.T.G Sports, 2026-12-18. Labels: Baseball History, Cuban Giants, Jimmy Fuller, Negro Leagues
-- [Cuban Link of Terror Squad: Born December 18, 1974](https://music.theotgnetwork.com/2026/12/cuban-link-born-december-1974.html): O.T.G Music, 2026-12-18. Labels: Big Pun, Cuban Link, HIP HOP, Terror Squad
-- [Pee Wee Crayton, Blues Guitarist: Born December 18, 1914](https://music.theotgnetwork.com/2026/12/blog-post_15.html): O.T.G Music, 2026-12-18. Labels: Blues, Blues Guitar, Pee Wee Crayton, Texas
 
 ## Optional
 

@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T01:03:10Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T05:02:51Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 24.
 
+- [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html) | 2026-12-19 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
 - [Luigi Mangione Gets More Than 35 Years in Federal Prison in Brian Thompson Killing](https://www.otgdailynews.com/2026/12/luigi-mangione-sentenced-35-years-federal.html) | 2026-12-18 | Labels: Breaking News, Brian Thompson, Luigi Mangione, New York, O.T.G Daily News
 - [Magnitude 7.2 Earthquake Shakes Eastern Hokkaido — No Tsunami Warning, No Damage Reported Yet](https://www.otgdailynews.com/2026/12/magnitude-72-earthquake-shakes-eastern.html) | 2026-12-18 | Labels: Breaking News, Earthquake, Japan, O.T.G Daily News, World News
 - [DMX: Born December 18, 1970](https://www.otgdailynews.com/2026/12/dmx-birthday-december-18.html) | 2026-12-18 | Labels: Birthday, December 18, DMX, HIP HOP, Ruff Ryders
@@ -36,7 +37,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Rammellzee Was Born December 15, 1960 — The Gothic Futurist of Far Rockaway](https://www.otgdailynews.com/2026/12/rammellzee-born-december-15-1960.html) | 2026-12-15 | Labels: Gothic Futurism, Graffiti, Hip-Hop, Rammellzee
 - [Bob Romby Was Born December 15, 1918 — The Elite Giants' Strikeout King](https://www.otgdailynews.com/2026/12/bob-romby-born-december-15-1918.html) | 2026-12-15 | Labels: Baltimore Elite Giants, Baseball, Bob Romby, Negro Leagues
 - [Two Planes Collide on the Ground at JFK Airport](https://www.otgdailynews.com/2026/12/two-planes-collide-jfk-airport.html) | 2026-12-15 | Labels: Breaking News, JFK Airport, New York, O.T.G Daily News, U.S. News
-- [Madison Square Garden Turns 101 — The Third Garden Opened December 15, 1925](https://www.otgdailynews.com/2026/12/madison-square-garden-opened-december-15-1925.html) | 2026-12-15 | Labels: Madison Square Garden, New York Knicks, New York Rangers, Sports
 
 ## Paris Eighty (House blog)
 
@@ -91,8 +91,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 21.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 22.
 
+- [Carter G. Woodson: Born December 19, 1875](https://history.theotgnetwork.com/2026/12/carter-woodson-born-1875.html) | 2026-12-19 | Labels: ASALH, Birthday, Black History, Carter G. Woodson, Harvard University
 - [Fletcher Henderson: Born December 18, 1897](https://history.theotgnetwork.com/2026/12/fletcher-henderson-born-1897.html) | 2026-12-18 | Labels: Big Band, Birthday, Fletcher Henderson, Swing
 - [Ossie Davis: Born December 18, 1917](https://history.theotgnetwork.com/2026/12/ossie-davis-born-1917.html) | 2026-12-18 | Labels: Birthday, Black Theatre, Civil Rights, Ossie Davis, Ruby Dee
 - [Jayden Daniels Was Born December 18, 2000 in Fontana](https://history.theotgnetwork.com/2026/12/jayden-daniels-born-december-18-2000.html) | 2026-12-18 | Labels: Birthday, Heisman Trophy, Jayden Daniels, Washington Commanders
@@ -117,7 +118,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
 - [James Forrest, Lincoln Giants Catcher: Born December 18, 1897](https://sports.theotgnetwork.com/2026/12/james-forrest-born-december-18.html) | 2026-12-18 | Labels: Baseball History, Fletcher Henderson, James Forrest, Lincoln Giants, Negro Leagues
 - [Leniel Hooker, Negro League Pitcher: Died December 18, 1977](https://sports.theotgnetwork.com/2026/12/leniel-hooker-died-december-18.html) | 2026-12-18 | Labels: Baseball History, Leniel Hooker, Negro Leagues, Newark Eagles, Pitcher
@@ -149,7 +150,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Leonard Lindsay: Died December 16, 1988](https://sports.theotgnetwork.com/2026/12/leonard-lindsay-died-december-16-1988.html) | 2026-12-16 | Labels: Baseball History, Leonard Lindsay, Negro Leagues
 - [Thomas & Mack Center: Opened December 16, 1983](https://sports.theotgnetwork.com/2026/12/thomas-and-mack-center-opened-december-16-1983.html) | 2026-12-16 | Labels: Arena, Las Vegas, Thomas & Mack Center, UNLV
 - [Coca-Cola Coliseum: Opened December 16, 1921](https://sports.theotgnetwork.com/2026/12/coca-cola-coliseum-opened-december-16-1921.html) | 2026-12-16 | Labels: Coca-Cola Coliseum, Exhibition Place, Toronto, Toronto Marlies
-- [Calvin Clarke: Died December 15, 1995](https://sports.theotgnetwork.com/2026/12/calvin-clarke-died-december-15-1995.html) | 2026-12-15 | Labels: Calvin Clarke, Negro Leagues, Newark Eagles, Washington Black Senators
 
 ## O.T.G Travel (Lane blog)
 
