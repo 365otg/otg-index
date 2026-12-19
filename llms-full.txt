@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T06:00:01Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T06:58:38Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -39,7 +39,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 32.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 31.
 
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html) | 2026-12-16 | Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, albums, Herbert, Hip-Hop
@@ -72,7 +72,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [The Professional Turns 28 — DJ Clue's All-Star Debut, Released December 15, 1998](https://www.pariseighty.blog/2026/12/the-professional-dj-clue-december-15-1998.html) | 2026-12-15 | Labels: albums, DJ Clue, Hip-Hop, The Professional
 - [Starlito Turns 42 — Nashville's Grind Hard Rapper, Born December 15, 1984](https://www.pariseighty.blog/2026/12/starlito-born-december-15-1984.html) | 2026-12-15 | Labels: Hip-Hop, Nashville, Rappers, Starlito
 - [Alana Haim Turns 35 — The Youngest Haim Sister, Born December 15, 1991](https://www.pariseighty.blog/2026/12/alana-haim-born-december-15-1991.html) | 2026-12-15 | Labels: Alana Haim, Haim, Pop, Rock
-- [Papa Celestin Died December 15, 1954 — The Tuxedo King of New Orleans Jazz, Gone at 70](https://www.pariseighty.blog/2026/12/papa-celestin-died-december-15-1954.html) | 2026-12-15 | Labels: Jazz, New Orleans Jazz, Papa Celestin, Tuxedo Orchestra
 
 ## Supply The Work (House blog)
 
@@ -257,8 +256,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 24.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [Tim Reid: Born December 19, 1944](https://culture.theotgnetwork.com/2026/12/tim-reid-born-1944.html) | 2026-12-19 | Labels: Frank's Place, Sister, Tim Reid, WKRP in Cincinnati
 - [Ray Liotta: Born December 18, 1954](https://culture.theotgnetwork.com/2026/12/ray-liotta-born-december-18.html) | 2026-12-18 | Labels: Actor, Birthday, Goodfellas, Ray Liotta
 - [Christina Aguilera: Born December 18, 1980](https://culture.theotgnetwork.com/2026/12/christina-aguilera-born-december-18.html) | 2026-12-18 | Labels: Birthday, Christina Aguilera, Pop Music, Staten Island
 - [Billie Eilish, Grammy and Oscar Winner: Born December 18, 2001](https://culture.theotgnetwork.com/2026/12/billie-eilish-born-december-18.html) | 2026-12-18 | Labels: Billie Eilish, Birthday, Grammy Awards, Ocean Eyes, Pop Music
@@ -317,6 +317,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Maurice White: Born December 19, 1941](https://music.theotgnetwork.com/2026/12/maurice-white-born-1941.html) | 2026-12-19 | Labels: Birthday, Earth, Maurice White, Soul, Wind & Fire
 - [Double Sure Shot Anniversary Clash: December 18, 1981](https://music.theotgnetwork.com/2026/12/double-sure-shot-anniversary-clash-1981.html) | 2026-12-19 | Labels: Debbie D, Kool Herc, T-Connection, Wanda Dee, Whiz Kid
 - [Monica, Code Red: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/monica-code-red-album-release.html) | 2026-12-18 | Labels: Album Anniversary, Code Red, Monica, r&b
 - [A$AP Ferg, New Level: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/asap-ferg-new-level-single.html) | 2026-12-18 | Labels: A$AP Ferg, Future, HIP HOP, New Level
@@ -366,7 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Solange, Feelin' You: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/feelin-you-solange-released-2002.html) | 2026-12-17 | Labels: Feelin' You, N.O.R.E., Solange, Solo Star
 - [Young Jeezy, Who Dat: Released December 17, 2008](https://music.theotgnetwork.com/2026/12/who-dat-jeezy-released-2008.html) | 2026-12-17 | Labels: Shawty Redd, The Recession, Who Dat, Young Jeezy
 - [Mac Miller, Live from Space: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-17 | Labels: Live Album, Live from Space, Mac Miller, Rostrum Records
-- [Kanye West, Christmas in Harlem: Released December 17, 2010](https://music.theotgnetwork.com/2026/12/christmas-in-harlem-released-2010.html) | 2026-12-17 | Labels: Christmas in Harlem, HIP HOP, Kanye West, Teyana Taylor
 
 ## O.T.G Shoes (Lane blog)
 
