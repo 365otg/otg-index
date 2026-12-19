@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T19:03:43Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T19:59:35Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Jake Gyllenhaal Was Born December 19, 1980 in Los Angeles](https://culture.theotgnetwork.com/2026/12/jake-gyllenhaal-born-december-19-1980.html): O.T.G Culture, 2026-12-19. Labels: Actor, Birthday, Brokeback Mountain, Donnie Darko, Jake Gyllenhaal
+- [The Continental Army Reached Valley Forge December 19, 1777](https://culture.theotgnetwork.com/2026/12/continental-army-valley-forge-december-1777.html): O.T.G Culture, 2026-12-19. Labels: American Revolution, Continental Army, George Washington, History, Valley Forge
+- [Arvydas Sabonis Was Born December 19, 1964 in Kaunas](https://culture.theotgnetwork.com/2026/12/arvydas-sabonis-born-december-19-1964.html): O.T.G Culture, 2026-12-19. Labels: Arvydas Sabonis, Basketball, Birthday, Hall of Fame, Portland Trail Blazers
 - [Alyssa Milano Was Born December 19, 1972 in Brooklyn](https://culture.theotgnetwork.com/2026/12/alyssa-milano-born-december-19-1972.html): O.T.G Culture, 2026-12-19. Labels: Actress, Alyssa Milano, Birthday, Charmed, Who's the Boss?
 - [Across 110th Street Was Released December 19, 1972](https://movies.theotgnetwork.com/2026/12/across-110th-street-released-december-1972.html): O.T.G Movies, 2026-12-19. Labels: Across 110th Street, Anthony Quinn, Bobby Womack, Film Anniversary, Yaphet Kotto
 - [A Clockwork Orange Premiered December 19, 1971 in New York](https://movies.theotgnetwork.com/2026/12/a-clockwork-orange-premiered-december-1971.html): O.T.G Movies, 2026-12-19. Labels: A Clockwork Orange, Film Anniversary, Malcolm McDowell, Stanley Kubrick
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Christine Kittrell: Died December 19, 2001](https://music.theotgnetwork.com/2026/12/christine-kittrell-died-december-19.html): O.T.G Music, 2026-12-19. Labels: Christine Kittrell, Death Anniversary, Nashville, r&b, Vee-Jay Records
 - [Floyd Jones: Died December 19, 1989](https://music.theotgnetwork.com/2026/12/floyd-jones-died-december-19.html): O.T.G Music, 2026-12-19. Labels: Blues, Chess Records, Chicago Blues, Death Anniversary, Floyd Jones
 - [Grand Hustle, In da Streetz Volume 4: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/in-da-streetz-volume-4.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, Grand Hustle, HIP HOP, In da Streetz Volume 4, T.I.
-- [DJ Clue, The Professional 3: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/the-professional-3-released-december-19.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, Desert Storm Records, DJ Clue, HIP HOP, The Professional 3
-- [Jimmy Rogers: Died December 19, 1997](https://history.theotgnetwork.com/2026/12/jimmy-rogers-died-december-19.html): O.T.G History, 2026-12-19. Labels: Chess Records, Chicago Blues, Death Anniversary, Jimmy Rogers, Muddy Waters
-- [Bruce M. Wright: Born December 19, 1917](https://history.theotgnetwork.com/2026/12/bruce-wright-born-december-19.html): O.T.G History, 2026-12-19. Labels: Birthday, Black Robes White Justice, Bruce M. Wright, Civil Rights, New York Courts
 
 ## Optional
 
