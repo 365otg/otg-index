@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T21:42:02Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T21:58:44Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,17 +11,13 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 9.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 5.
 
 - [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html) | 2026-12-19 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
 - [Luigi Mangione Gets More Than 35 Years in Federal Prison in Brian Thompson Killing](https://www.otgdailynews.com/2026/12/luigi-mangione-sentenced-35-years-federal.html) | 2026-12-18 | Labels: Breaking News, Brian Thompson, Luigi Mangione, New York, O.T.G Daily News
 - [Magnitude 7.2 Earthquake Shakes Eastern Hokkaido — No Tsunami Warning, No Damage Reported Yet](https://www.otgdailynews.com/2026/12/magnitude-72-earthquake-shakes-eastern.html) | 2026-12-18 | Labels: Breaking News, Earthquake, Japan, O.T.G Daily News, World News
 - [DMX: Born December 18, 1970](https://www.otgdailynews.com/2026/12/dmx-birthday-december-18.html) | 2026-12-18 | Labels: Birthday, December 18, DMX, HIP HOP, Ruff Ryders
 - [Flooding and Thunderstorms Trigger Ground Stops at Miami and Fort Lauderdale Airports](https://www.otgdailynews.com/2026/12/flooding-and-thunderstorms-trigger.html) | 2026-12-17 | Labels: Breaking News, FAA, Florida, Fort Lauderdale, Miami, O.T.G Daily News, Travel, Weather
-- [Coca-Cola Coliseum Turns 105 — Toronto's Exhibition Place Arena, Opened December 16, 1921](https://www.otgdailynews.com/2026/12/coca-cola-coliseum-opened-december-16-1921.html) | 2026-12-16 | Labels: Arenas, Coca-Cola Coliseum, Sports, Toronto
-- [Boston Tea Party Turns 253 — The Night 342 Chests of Tea Went Into the Harbor, December 16, 1773](https://www.otgdailynews.com/2026/12/boston-tea-party-december-16-1773.html) | 2026-12-16 | Labels: American Revolution, Black History, Boston, Boston Tea Party
-- [Humboldt Forum Turns 6 — Berlin's Palace Museum, Opened December 16, 2020](https://www.otgdailynews.com/2026/12/humboldt-forum-opened-december-16-2020.html) | 2026-12-16 | Labels: Berlin, Black History, Humboldt Forum, Museums
-- [Aria Resort and Casino Turns 17 — Las Vegas's CityCenter Crown Jewel, Opened December 16, 2009](https://www.otgdailynews.com/2026/12/aria-resort-and-casino-opened-december-16-2009.html) | 2026-12-16 | Labels: Aria Resort and Casino, Black History, CityCenter, Las Vegas
 
 ## Paris Eighty (House blog)
 
@@ -173,8 +169,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 49.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [The Geisha Boy: Released December 19, 1958](https://movies.theotgnetwork.com/2026/12/the-geisha-boy-1958.html) | 2026-12-19 | Labels: Classic Comedy, Frank Tashlin, Jerry Lewis, Paramount Pictures, The Geisha Boy
 - [Richard Pryor: The Funniest Man Dead or Alive, December 19, 2005](https://movies.theotgnetwork.com/2026/12/richard-pryor-funniest-man-bet.html) | 2026-12-19 | Labels: BET, Comedy Special, Documentary, Reginald Hudlin, Richard Pryor
 - [National Lampoon's Pledge This! Came to DVD December 19, 2006](https://movies.theotgnetwork.com/2026/12/pledge-this-dvd-december-19-2006.html) | 2026-12-19 | Labels: Comedy, Film Anniversary, National Lampoon, Paris Hilton, Pledge This!
 - [Across 110th Street Was Released December 19, 1972](https://movies.theotgnetwork.com/2026/12/across-110th-street-released-december-1972.html) | 2026-12-19 | Labels: Across 110th Street, Anthony Quinn, Bobby Womack, Film Anniversary, Yaphet Kotto
@@ -232,8 +229,9 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 9.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 10.
 
+- [The Punisher (Frank Castle): Marvel's One-Man War on Crime](https://comics.theotgnetwork.com/2026/12/the-punisher-frank-castle.html) | 2026-12-19 | Labels: Frank Castle, Gerry Conway, John Romita Sr., Marvel Comics, The Punisher
 - [Dream (Morpheus): Lord of the Dreaming](https://comics.theotgnetwork.com/2026/12/dream-morpheus-lord-of-the-dreaming.html) | 2026-12-19 | Labels: DC Comics, Dream (Morpheus), Morpheus, Neil Gaiman, The Sandman
 - [Iron Man: Tony Stark, the Armored Avenger](https://comics.theotgnetwork.com/2026/12/iron-man-tony-stark-armored-avenger.html) | 2026-12-18 | Labels: Don Heck, Iron Man, Marvel Comics, Stan Lee, Tony Stark
 - [Wonder Woman: Princess Diana of Themyscira](https://comics.theotgnetwork.com/2026/12/wonder-woman-diana-of-themyscira.html) | 2026-12-18 | Labels: DC Comics, Diana Prince, H. G. Peter, William Moulton Marston, Wonder Woman
@@ -367,8 +365,9 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 9.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 10.
 
+- [Nike Air Trainer Max 91: The Last Bo Jackson Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-trainer-max-91-last-bo-trainer.html) | 2026-12-19 | Labels: Bo Jackson, Cross Training Shoes, Nike Air Trainer, Nike Air Trainer Max 91, Nike Training
 - [Nike Air Trainer SC: Bo Jackson's Cross-Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-trainer-sc-bo-knows.html) | 2026-12-19 | Labels: Auburn Tigers, Bo Jackson, Cross Training Shoes, Nike Air Trainer, Nike Air Trainer SC
 - [Nike Air Max 90: The Shoe That Looked Fast](https://shoes.theotgnetwork.com/2026/12/nike-air-max-90-looked-fast.html) | 2026-12-18 | Labels: Infrared, Nike Air Max, Nike Air Max 90, Running Shoes, Tinker Hatfield
 - [Ewing 33 Hi: The Flagship of the First Player-Owned Brand](https://shoes.theotgnetwork.com/2026/12/ewing-33-hi-player-owned-flagship.html) | 2026-12-18 | Labels: Basketball Shoes, Ewing 33 Hi, Ewing Athletics, New York Knicks, Patrick Ewing
@@ -381,8 +380,9 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 10.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 11.
 
+- [Neoplatonism: The One, and the Soul's Way Back](https://space.theotgnetwork.com/2026/12/neoplatonism-one-emanation-return.html) | 2026-12-19 | Labels: Emanation, Enneads, Neoplatonism, Plotinus, The One
 - [Total Lunar Eclipse of December 19, 1964](https://space.theotgnetwork.com/2026/12/total-lunar-eclipse-december-1964.html) | 2026-12-19 | Labels: 1964, Astronomy, Lunar Eclipse, Moon
 - [Total Lunar Eclipse of December 19, 1945](https://space.theotgnetwork.com/2026/12/total-lunar-eclipse-december-1945.html) | 2026-12-19 | Labels: 1945, Astronomy, Lunar Eclipse, Moon
 - [Nag Hammadi Library: The Buried Books of the Gnostics](https://space.theotgnetwork.com/2026/12/nag-hammadi-library-buried-codices.html) | 2026-12-18 | Labels: Apocryphon of John, Coptic Codices, Gnosticism, Gospel of Thomas, Nag Hammadi Library

@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T21:42:02Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T21:58:44Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Neoplatonism: The One, and the Soul's Way Back](https://space.theotgnetwork.com/2026/12/neoplatonism-one-emanation-return.html): O.T.G Space, 2026-12-19. Labels: Emanation, Enneads, Neoplatonism, Plotinus, The One
+- [The Punisher (Frank Castle): Marvel's One-Man War on Crime](https://comics.theotgnetwork.com/2026/12/the-punisher-frank-castle.html): O.T.G Comics, 2026-12-19. Labels: Frank Castle, Gerry Conway, John Romita Sr., Marvel Comics, The Punisher
+- [The Geisha Boy: Released December 19, 1958](https://movies.theotgnetwork.com/2026/12/the-geisha-boy-1958.html): O.T.G Movies, 2026-12-19. Labels: Classic Comedy, Frank Tashlin, Jerry Lewis, Paramount Pictures, The Geisha Boy
+- [Nike Air Trainer Max 91: The Last Bo Jackson Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-trainer-max-91-last-bo-trainer.html): O.T.G Shoes, 2026-12-19. Labels: Bo Jackson, Cross Training Shoes, Nike Air Trainer, Nike Air Trainer Max 91, Nike Training
 - [Nike Air Trainer SC: Bo Jackson's Cross-Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-trainer-sc-bo-knows.html): O.T.G Shoes, 2026-12-19. Labels: Auburn Tigers, Bo Jackson, Cross Training Shoes, Nike Air Trainer, Nike Air Trainer SC
 - [Mike Herrera: Born December 19, 1892 in Havana, Cuba](https://sports.theotgnetwork.com/2026/12/mike-herrera-born-december-19.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Boston Red Sox, Cuban Baseball, Mike Herrera, Negro Leagues
 - [Richard Pryor: The Funniest Man Dead or Alive, December 19, 2005](https://movies.theotgnetwork.com/2026/12/richard-pryor-funniest-man-bet.html): O.T.G Movies, 2026-12-19. Labels: BET, Comedy Special, Documentary, Reginald Hudlin, Richard Pryor
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Bee Selden, Indianapolis ABCs Infielder: Died December 19, 1941](https://sports.theotgnetwork.com/2026/12/bee-selden-died-december-1941.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Bee Selden, Indianapolis ABCs, Negro Leagues
 - [Santorini: The Island the Volcano Remade](https://travel.theotgnetwork.com/2026/12/santorini-island-volcano-remade.html): O.T.G Travel, 2026-12-19. Labels: Aegean Sea, Caldera, Cyclades, Greece, Santorini
 - [Athens: The Capital Beneath the Acropolis](https://travel.theotgnetwork.com/2026/12/athens-capital-beneath-the-acropolis.html): O.T.G Travel, 2026-12-19. Labels: Acropolis, Athens, Greece, Parthenon, Piraeus
-- [Rafaelito Ortiz, Chicago American Giants: Died December 19, 1989](https://sports.theotgnetwork.com/2026/12/rafaelito-ortiz-died-december-1989.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Chicago American Giants, Negro Leagues, Rafaelito Ortiz
-- [Vienna: Austria's Imperial Capital on the Danube](https://travel.theotgnetwork.com/2026/12/vienna-imperial-capital-on-the-danube.html): O.T.G Travel, 2026-12-19. Labels: Austria, Danube, Ringstrasse, Schönbrunn Palace, Vienna
-- [Dream (Morpheus): Lord of the Dreaming](https://comics.theotgnetwork.com/2026/12/dream-morpheus-lord-of-the-dreaming.html): O.T.G Comics, 2026-12-19. Labels: DC Comics, Dream (Morpheus), Morpheus, Neil Gaiman, The Sandman
-- [Sy Morton, Negro League Infielder: Born December 19, 1921](https://sports.theotgnetwork.com/2026/12/sy-morton-born-december-1921.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Negro Leagues, Philadelphia Stars, Sy Morton
 
 ## Optional
 
