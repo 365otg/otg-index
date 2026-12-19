@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T14:07:56Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T14:26:45Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Jimmy Rogers: Died December 19, 1997](https://history.theotgnetwork.com/2026/12/jimmy-rogers-died-december-19.html): O.T.G History, 2026-12-19. Labels: Chess Records, Chicago Blues, Death Anniversary, Jimmy Rogers, Muddy Waters
 - [Bruce M. Wright: Born December 19, 1917](https://history.theotgnetwork.com/2026/12/bruce-wright-born-december-19.html): O.T.G History, 2026-12-19. Labels: Birthday, Black Robes White Justice, Bruce M. Wright, Civil Rights, New York Courts
 - [DSN Corporation: Founded December 19, 2012](https://culture.theotgnetwork.com/2026/12/dsn-corporation-2012.html): O.T.G Culture, 2026-12-19. Labels: Business, DSN Corporation, Japan, Satellites, SKY Perfect JSAT
 - [Magic Island: Released December 19, 1995](https://movies.theotgnetwork.com/2026/12/magic-island-1995.html): O.T.G Movies, 2026-12-19. Labels: Family Films, Full Moon, Magic Island, Moonbeam, Zachery Ty Bryan
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Almost an Angel: Released December 19, 1990](https://movies.theotgnetwork.com/2026/12/almost-an-angel-released-1990.html): O.T.G Movies, 2026-12-19. Labels: Almost an Angel, Comedy, John Cornell, Paramount Pictures, Paul Hogan
 - [Tim Reid: Born December 19, 1944](https://culture.theotgnetwork.com/2026/12/tim-reid-born-1944.html): O.T.G Culture, 2026-12-19. Labels: Frank's Place, Sister, Tim Reid, WKRP in Cincinnati
 - [Maurice White: Born December 19, 1941](https://music.theotgnetwork.com/2026/12/maurice-white-born-1941.html): O.T.G Music, 2026-12-19. Labels: Birthday, Earth, Maurice White, Soul, Wind & Fire
-- [Cicely Tyson: Born December 19, 1924](https://history.theotgnetwork.com/2026/12/cicely-tyson-born-1924.html): O.T.G History, 2026-12-19. Labels: Birthday, Black History, Cicely Tyson, Presidential Medal of Freedom, Tony Awards
 
 ## Optional
 
