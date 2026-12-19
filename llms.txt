@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T18:02:37Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T18:40:20Z.
 
 ## The O.T.G Network blogs
 
@@ -57,7 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [A Clockwork Orange Premiered December 19, 1971 in New York](https://movies.theotgnetwork.com/2026/12/a-clockwork-orange-premiered-december-1971.html): O.T.G Movies, 2026-12-19. Labels: A Clockwork Orange, Film Anniversary, Malcolm McDowell, Stanley Kubrick
+- [Aston Martin One-77: The 77-Car Carbon-Fibre Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-one-77-carbon-flagship.html): O.T.G Cars, 2026-12-19. Labels: Aston Martin, Aston Martin One-77, Aston Martin V12, British Grand Tourers, Marek Reichman
+- [Total Lunar Eclipse of December 19, 1964](https://space.theotgnetwork.com/2026/12/total-lunar-eclipse-december-1964.html): O.T.G Space, 2026-12-19. Labels: 1964, Astronomy, Lunar Eclipse, Moon
 - [Total Lunar Eclipse of December 19, 1945](https://space.theotgnetwork.com/2026/12/total-lunar-eclipse-december-1945.html): O.T.G Space, 2026-12-19. Labels: 1945, Astronomy, Lunar Eclipse, Moon
+- [Aston Martin DBS V12: The Casino Royale Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-v12-casino-royale-car.html): O.T.G Cars, 2026-12-19. Labels: Aston Martin, Aston Martin DBS V12, Aston Martin V12, British Grand Tourers, Marek Reichman
 - [Contra: Bill, Lance and the Red Falcon](https://games.theotgnetwork.com/2026/12/contra-run-and-gun-1988.html): O.T.G Games, 2026-12-19. Labels: Bob Wakelin, Contra, Konami, Run and Gun Games, Shigeharu Umezaki
 - [Cornelius Cook, Indianapolis Athletics: Died December 19, 1987](https://sports.theotgnetwork.com/2026/12/cornelius-cook-died-december-1987.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Cornelius Cook, Indianapolis Athletics, Negro Leagues
 - [Mega Man: Six Robot Masters, Six Stolen Weapons](https://games.theotgnetwork.com/2026/12/mega-man-robot-masters-1987.html): O.T.G Games, 2026-12-19. Labels: Akira Kitamura, Capcom, Keiji Inafune, Mega Man, Platform Games
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Bruce M. Wright: Born December 19, 1917](https://history.theotgnetwork.com/2026/12/bruce-wright-born-december-19.html): O.T.G History, 2026-12-19. Labels: Birthday, Black Robes White Justice, Bruce M. Wright, Civil Rights, New York Courts
 - [DSN Corporation: Founded December 19, 2012](https://culture.theotgnetwork.com/2026/12/dsn-corporation-2012.html): O.T.G Culture, 2026-12-19. Labels: Business, DSN Corporation, Japan, Satellites, SKY Perfect JSAT
 - [Magic Island: Released December 19, 1995](https://movies.theotgnetwork.com/2026/12/magic-island-1995.html): O.T.G Movies, 2026-12-19. Labels: Family Films, Full Moon, Magic Island, Moonbeam, Zachery Ty Bryan
-- [The Girl Can't Help It: Released December 19, 1956](https://movies.theotgnetwork.com/2026/12/the-girl-cant-help-it.html): O.T.G Movies, 2026-12-19. Labels: Frank Tashlin, Jayne Mansfield, Little Richard, Rock and Roll Films, The Girl Can't Help It
-- [A Christmas Melody: Premiered December 19, 2015](https://movies.theotgnetwork.com/2026/12/blog-post.html): O.T.G Movies, 2026-12-19. Labels: A Christmas Melody, Christmas Movies, Hallmark Channel, Lacey Chabert, Mariah Carey
-- [Breakin' 2: Electric Boogaloo: Released December 19, 1984](https://movies.theotgnetwork.com/2026/12/breakin-2-electric-boogaloo.html): O.T.G Movies, 2026-12-19. Labels: Breakin' 2, Cannon Films, Electric Boogaloo, Hip Hop Films, Shabba-Doo
-- [Mac Dre, 16 wit Dre, Vol. 2: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/16-wit-dre-vol-2.html): O.T.G Music, 2026-12-19. Labels: 16 wit Dre Vol. 2, DJ Backside, Hyphy, Mac Dre, Thizz
 
 ## Optional
 
