@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-18T23:19:10Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T00:05:54Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Outside Ozona: Released December 18, 1998](https://movies.theotgnetwork.com/2026/12/outside-ozona-film-release.html): O.T.G Movies, 2026-12-19. Labels: Comedy Drama, J. S. Cardone, Outside Ozona, Robert Forster
+- [Uptight: Released December 18, 1968](https://movies.theotgnetwork.com/2026/12/uptight-film-december-1968.html): O.T.G Movies, 2026-12-18. Labels: Jules Dassin, Ruby Dee, Stax Records, Uptight
+- [Taps: Released December 18, 1981](https://movies.theotgnetwork.com/2026/12/taps-film-december-1981.html): O.T.G Movies, 2026-12-18. Labels: Harold Becker, Military Drama, Taps, Timothy Hutton
 - [Monica, Code Red: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/monica-code-red-album-release.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Code Red, Monica, r&b
 - [A$AP Ferg, New Level: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/asap-ferg-new-level-single.html): O.T.G Music, 2026-12-18. Labels: A$AP Ferg, Future, HIP HOP, New Level
 - [Ray Liotta: Born December 18, 1954](https://culture.theotgnetwork.com/2026/12/ray-liotta-born-december-18.html): O.T.G Culture, 2026-12-18. Labels: Actor, Birthday, Goodfellas, Ray Liotta
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Lonnie Brooks: Born December 18, 1933](https://music.theotgnetwork.com/2026/12/lonnie-brooks-born-1933.html): O.T.G Music, 2026-12-18. Labels: Birthday, Blues, Chicago Blues, Lonnie Brooks
 - [Lil' Bow Wow, Doggy Bag: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/bow-wow-doggy-bag.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Bow Wow, Doggy Bag, HIP HOP
 - [Ruff Ryders, Ryde or Die Vol. 3: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/ryde-or-die-vol-3.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, HIP HOP, Ruff Ryders, Ryde or Die
-- [Wu-Tang Clan, Iron Flag: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/wu-tang-iron-flag.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, HIP HOP, Iron Flag, Wu-Tang Clan
-- [Fletcher Henderson: Born December 18, 1897](https://history.theotgnetwork.com/2026/12/fletcher-henderson-born-1897.html): O.T.G History, 2026-12-18. Labels: Big Band, Birthday, Fletcher Henderson, Swing
-- [Anne of the Thousand Days: Released December 18, 1969](https://movies.theotgnetwork.com/2026/12/anne-of-the-thousand-days.html): O.T.G Movies, 2026-12-18. Labels: Anne of the Thousand Days, Geneviève Bujold, Historical Drama, Richard Burton
 
 ## Optional
 
