@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T08:19:53Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T08:59:15Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Asian Development Bank: Opened in Manila on December 19, 1966](https://history.theotgnetwork.com/2026/12/asian-development-bank-1966.html): O.T.G History, 2026-12-19. Labels: Asia, Development, Finance, Manila
+- [University of South Carolina: Chartered December 19, 1801](https://history.theotgnetwork.com/2026/12/university-of-south-carolina-1801.html): O.T.G History, 2026-12-19. Labels: A'ja Wilson, Civil Rights, Higher Education, South Carolina
 - [University of Oklahoma: Founded at Norman on December 19, 1890](https://history.theotgnetwork.com/2026/12/university-of-oklahoma-1890.html): O.T.G History, 2026-12-19. Labels: Ada Lois Sipuel Fisher, Civil Rights, Higher Education, Oklahoma
 - [Little Shop of Horrors: The Musical Film of December 19, 1986](https://movies.theotgnetwork.com/2026/12/little-shop-of-horrors-1986.html): O.T.G Movies, 2026-12-19. Labels: Frank Oz, Musical, Rick Moranis, Tisha Campbell
 - [Skidoo: Preminger's Counterculture Comedy of December 19, 1968](https://movies.theotgnetwork.com/2026/12/skidoo-premiered-1968.html): O.T.G Movies, 2026-12-19. Labels: Comedy, Groucho Marx, Jackie Gleason, Otto Preminger
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Christina Aguilera: Born December 18, 1980](https://culture.theotgnetwork.com/2026/12/christina-aguilera-born-december-18.html): O.T.G Culture, 2026-12-18. Labels: Birthday, Christina Aguilera, Pop Music, Staten Island
 - [Billie Eilish, Grammy and Oscar Winner: Born December 18, 2001](https://culture.theotgnetwork.com/2026/12/billie-eilish-born-december-18.html): O.T.G Culture, 2026-12-18. Labels: Billie Eilish, Birthday, Grammy Awards, Ocean Eyes, Pop Music
 - [NHIndustries NH90 Helicopter: First Flight December 18, 1995](https://cars.theotgnetwork.com/2026/12/nh90-first-flight-december-18.html): O.T.G Cars, 2026-12-18. Labels: Airbus Helicopters, Aviation History, Helicopter, NH90, NHIndustries
-- [Luigi Mangione Gets More Than 35 Years in Federal Prison in Brian Thompson Killing](https://www.otgdailynews.com/2026/12/luigi-mangione-sentenced-35-years-federal.html): O.T.G Daily News, 2026-12-18. Labels: Breaking News, Brian Thompson, Luigi Mangione, New York, O.T.G Daily News
-- [Brad Pitt, Academy Award Winner: Born December 18, 1963](https://culture.theotgnetwork.com/2026/12/brad-pitt-born-december-18.html): O.T.G Culture, 2026-12-18. Labels: Academy Awards, Actor, Birthday, Brad Pitt, Film History
 
 ## Optional
 

@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T08:19:53Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T08:59:15Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,7 +11,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 23.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 22.
 
 - [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html) | 2026-12-19 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
 - [Luigi Mangione Gets More Than 35 Years in Federal Prison in Brian Thompson Killing](https://www.otgdailynews.com/2026/12/luigi-mangione-sentenced-35-years-federal.html) | 2026-12-18 | Labels: Breaking News, Brian Thompson, Luigi Mangione, New York, O.T.G Daily News
@@ -35,7 +35,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Heat Turns 31 — Pacino Meets De Niro, Released December 15, 1995](https://www.otgdailynews.com/2026/12/heat-released-december-15-1995.html) | 2026-12-15 | Labels: Al Pacino, Film, Heat, Michael Mann
 - [Gone with the Wind Turns 87 — The Atlanta Premiere That Made Film History, December 15, 1939](https://www.otgdailynews.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html) | 2026-12-15 | Labels: Atlanta, Classic Film, Film, Gone with the Wind
 - [Rammellzee Was Born December 15, 1960 — The Gothic Futurist of Far Rockaway](https://www.otgdailynews.com/2026/12/rammellzee-born-december-15-1960.html) | 2026-12-15 | Labels: Gothic Futurism, Graffiti, Hip-Hop, Rammellzee
-- [Bob Romby Was Born December 15, 1918 — The Elite Giants' Strikeout King](https://www.otgdailynews.com/2026/12/bob-romby-born-december-15-1918.html) | 2026-12-15 | Labels: Baltimore Elite Giants, Baseball, Bob Romby, Negro Leagues
 
 ## Paris Eighty (House blog)
 
@@ -85,8 +84,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 27.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 29.
 
+- [Asian Development Bank: Opened in Manila on December 19, 1966](https://history.theotgnetwork.com/2026/12/asian-development-bank-1966.html) | 2026-12-19 | Labels: Asia, Development, Finance, Manila
+- [University of South Carolina: Chartered December 19, 1801](https://history.theotgnetwork.com/2026/12/university-of-south-carolina-1801.html) | 2026-12-19 | Labels: A'ja Wilson, Civil Rights, Higher Education, South Carolina
 - [University of Oklahoma: Founded at Norman on December 19, 1890](https://history.theotgnetwork.com/2026/12/university-of-oklahoma-1890.html) | 2026-12-19 | Labels: Ada Lois Sipuel Fisher, Civil Rights, Higher Education, Oklahoma
 - [Cicely Tyson: Born December 19, 1924](https://history.theotgnetwork.com/2026/12/cicely-tyson-born-1924.html) | 2026-12-19 | Labels: Birthday, Black History, Cicely Tyson, Presidential Medal of Freedom, Tony Awards
 - [Martin Luther King Sr.: Born December 19, 1897](https://history.theotgnetwork.com/2026/12/martin-luther-king-sr-born-1897.html) | 2026-12-19 | Labels: Atlanta, Birthday, Black History, Ebenezer Baptist Church, Martin Luther King Sr.
@@ -256,7 +257,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 25.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
 - [Tim Reid: Born December 19, 1944](https://culture.theotgnetwork.com/2026/12/tim-reid-born-1944.html) | 2026-12-19 | Labels: Frank's Place, Sister, Tim Reid, WKRP in Cincinnati
 - [Ray Liotta: Born December 18, 1954](https://culture.theotgnetwork.com/2026/12/ray-liotta-born-december-18.html) | 2026-12-18 | Labels: Actor, Birthday, Goodfellas, Ray Liotta
@@ -282,7 +283,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Walt Disney: Died December 15, 1966](https://culture.theotgnetwork.com/2026/12/walt-disney-died-december-15-1966.html) | 2026-12-15 | Labels: Animation, Burbank, Disneyland, Mickey Mouse, Walt Disney
 - [J. Paul Getty: Born December 15, 1892](https://culture.theotgnetwork.com/2026/12/j-paul-getty-born-december-15-1892.html) | 2026-12-15 | Labels: Birthday, Business, Getty Oil, J. Paul Getty, Minneapolis
 - [Don Johnson: Born December 15, 1949](https://culture.theotgnetwork.com/2026/12/don-johnson-born-december-15-1949.html) | 2026-12-15 | Labels: Birthday, Don Johnson, Miami Vice, Missouri, Nash Bridges
-- [Adam Brody: Born December 15, 1979](https://culture.theotgnetwork.com/2026/12/adam-brody-born-december-15-1979.html) | 2026-12-15 | Labels: Adam Brody, Birthday, Nobody Wants This, San Diego, The O.C.
 
 ## O.T.G Games (Lane blog)
 
