@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T21:58:44Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T22:59:28Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -21,7 +21,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 20.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 14.
 
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html) | 2026-12-16 | Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, albums, Herbert, Hip-Hop
@@ -37,12 +37,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [GhostDeini the Great Turns 18 — Ghostface Killah's Compilation, Released December 16, 2008](https://www.pariseighty.blog/2026/12/ghostdeini-the-great-ghostface-killah-december-16-2008.html) | 2026-12-16 | Labels: albums, GhostDeini the Great, Ghostface Killah, Hip-Hop
 - [Burning Bridges Turns 12 — Ludacris's First EP, Released December 16, 2014](https://www.pariseighty.blog/2026/12/burning-bridges-ludacris-december-16-2014.html) | 2026-12-16 | Labels: Burning Bridges, EPs, Hip-Hop, Ludacris
 - [6 Foot 7 Foot Turns 16 — Lil Wayne and Cory Gunz's Carter IV Lead Single, Released December 16, 2010](https://www.pariseighty.blog/2026/12/6-foot-7-foot-lil-wayne-cory-gunz-december-16-2010.html) | 2026-12-16 | Labels: 6 Foot 7 Foot, Cory Gunz, Hip-Hop, Lil Wayne
-- [Snoop Dogg Presents Christmas in tha Dogg House Turns 18 — The Digital-Only Holiday Compilation, Released December 16, 2008](https://www.pariseighty.blog/2026/12/snoop-dogg-presents-christmas-in-tha-dogg-house-december-16-2008.html) | 2026-12-16 | Labels: Christmas, Hip-Hop, Snoop Dogg, Snoop Dogg Presents Christmas in tha Dogg House
-- [Lace It Turns 3 — Juice WRLD, Eminem and benny blanco's Tribute, Released December 16, 2023](https://www.pariseighty.blog/2026/12/lace-it-juice-wrld-eminem-benny-blanco-december-16-2023.html) | 2026-12-16 | Labels: Eminem, Hip-Hop, Juice WRLD, Lace It
-- [Drunk in Love Turns 13 — Beyoncé and Jay-Z's Grammy Winner, Released December 16, 2013](https://www.pariseighty.blog/2026/12/drunk-in-love-beyonce-jay-z-december-16-2013.html) | 2026-12-16 | Labels: Beyoncé, Drunk in Love, Jay-Z, r&b
-- [Quiet Nights Turns 63 — Miles Davis and Gil Evans's Final Collaboration, Released December 16, 1963](https://www.pariseighty.blog/2026/12/quiet-nights-miles-davis-december-16-1963.html) | 2026-12-16 | Labels: albums, Jazz, Miles Davis, Quiet Nights
-- [Mesmerize Turns 24 — Ja Rule and Ashanti's No. 2 Hit, Released December 16, 2002](https://www.pariseighty.blog/2026/12/mesmerize-ja-rule-ashanti-december-16-2002.html) | 2026-12-16 | Labels: Ashanti, Hip-Hop, Ja Rule, Mesmerize
-- [6 Feet Underground Turns 26 — Ja Rule's Rule 3:36 Single, Released December 16, 2000](https://www.pariseighty.blog/2026/12/6-feet-underground-ja-rule-december-16-2000.html) | 2026-12-16 | Labels: 6 Feet Underground, Hip-Hop, Ja Rule, Singles
 
 ## Supply The Work (House blog)
 
@@ -130,8 +124,10 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 16.
 
+- [Honolulu: Hawaii's Capital on the Shore of Oahu](https://travel.theotgnetwork.com/2026/12/honolulu-capital-on-oahu-shore.html) | 2026-12-19 | Labels: Diamond Head, Hawaii, Honolulu, Oahu, Waikiki
+- [Grand Canyon: The Colorado River's Mile-Deep Gorge](https://travel.theotgnetwork.com/2026/12/grand-canyon-colorado-river-gorge.html) | 2026-12-19 | Labels: Arizona, Colorado Plateau, Colorado River, Grand Canyon, Grand Canyon National Park
 - [Santorini: The Island the Volcano Remade](https://travel.theotgnetwork.com/2026/12/santorini-island-volcano-remade.html) | 2026-12-19 | Labels: Aegean Sea, Caldera, Cyclades, Greece, Santorini
 - [Athens: The Capital Beneath the Acropolis](https://travel.theotgnetwork.com/2026/12/athens-capital-beneath-the-acropolis.html) | 2026-12-19 | Labels: Acropolis, Athens, Greece, Parthenon, Piraeus
 - [Vienna: Austria's Imperial Capital on the Danube](https://travel.theotgnetwork.com/2026/12/vienna-imperial-capital-on-the-danube.html) | 2026-12-19 | Labels: Austria, Danube, Ringstrasse, Schönbrunn Palace, Vienna
@@ -149,8 +145,9 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 15.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 16.
 
+- [Aston Martin Rapide: The Four-Door V12 Sports Car](https://cars.theotgnetwork.com/2026/12/aston-martin-rapide-four-door-v12.html) | 2026-12-19 | Labels: Aston Martin, Aston Martin Rapide, Aston Martin V12, British Grand Tourers, Marek Reichman
 - [Aston Martin One-77: The 77-Car Carbon-Fibre Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-one-77-carbon-flagship.html) | 2026-12-19 | Labels: Aston Martin, Aston Martin One-77, Aston Martin V12, British Grand Tourers, Marek Reichman
 - [Aston Martin DBS V12: The Casino Royale Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-v12-casino-royale-car.html) | 2026-12-19 | Labels: Aston Martin, Aston Martin DBS V12, Aston Martin V12, British Grand Tourers, Marek Reichman
 - [NHIndustries NH90 Helicopter: First Flight December 18, 1995](https://cars.theotgnetwork.com/2026/12/nh90-first-flight-december-18.html) | 2026-12-18 | Labels: Airbus Helicopters, Aviation History, Helicopter, NH90, NHIndustries
@@ -169,8 +166,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 50.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 47.
 
+- [The Littlest Rebel: Premiered December 19, 1935](https://movies.theotgnetwork.com/2026/12/the-littlest-rebel-1935.html) | 2026-12-19 | Labels: 20th Century Fox, Bill Robinson, Classic Film, Shirley Temple, The Littlest Rebel
+- [Willie Dynamite: Premiered December 19, 1973 in Chicago](https://movies.theotgnetwork.com/2026/12/willie-dynamite-premiere-1973.html) | 2026-12-19 | Labels: Blaxploitation, Classic Film, Roscoe Orman, Universal Pictures, Willie Dynamite
 - [The Geisha Boy: Released December 19, 1958](https://movies.theotgnetwork.com/2026/12/the-geisha-boy-1958.html) | 2026-12-19 | Labels: Classic Comedy, Frank Tashlin, Jerry Lewis, Paramount Pictures, The Geisha Boy
 - [Richard Pryor: The Funniest Man Dead or Alive, December 19, 2005](https://movies.theotgnetwork.com/2026/12/richard-pryor-funniest-man-bet.html) | 2026-12-19 | Labels: BET, Comedy Special, Documentary, Reginald Hudlin, Richard Pryor
 - [National Lampoon's Pledge This! Came to DVD December 19, 2006](https://movies.theotgnetwork.com/2026/12/pledge-this-dvd-december-19-2006.html) | 2026-12-19 | Labels: Comedy, Film Anniversary, National Lampoon, Paris Hilton, Pledge This!
@@ -216,11 +215,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [PlayTime: Released December 16, 1967](https://movies.theotgnetwork.com/2026/12/playtime-released-december-1967.html) | 2026-12-17 | Labels: Comedy Film, French Cinema, Jacques Tati, Monsieur Hulot, PlayTime
 - [Andrei Rublev: Premiered December 16, 1966](https://movies.theotgnetwork.com/2026/12/andrei-rublev-premiered-december-1966.html) | 2026-12-17 | Labels: Andrei Rublev, Andrei Tarkovsky, Film Premiere, Mosfilm, Soviet Cinema
 - [Lawrence of Arabia: Released December 16, 1962](https://movies.theotgnetwork.com/2026/12/lawrence-of-arabia-released-december-1962.html) | 2026-12-17 | Labels: Columbia Pictures, David Lean, Epic Film, Lawrence of Arabia, Peter O'Toole
-- [J. Cole, Road to Homecoming: Premiered December 16, 2015](https://movies.theotgnetwork.com/2026/12/j-cole-road-to-homecoming-premiered-december-16-2015.html) | 2026-12-16 | Labels: Documentary, Dreamville, HBO, J. Cole, Road to Homecoming
-- [Cats: Premiered December 16, 2019](https://movies.theotgnetwork.com/2026/12/cats-premiered-december-16-2019.html) | 2026-12-16 | Labels: Andrew Lloyd Webber, Cats, Musical Film, Tom Hooper
-- [Hello, Dolly!: Premiered December 16, 1969](https://movies.theotgnetwork.com/2026/12/hello-dolly-premiered-december-16-1969.html) | 2026-12-16 | Labels: Barbra Streisand, Dolly!, Gene Kelly, Hello, Musical Film
-- [Ip Man 3: Premiered December 16, 2015](https://movies.theotgnetwork.com/2026/12/ip-man-3-premiered-december-16-2015.html) | 2026-12-16 | Labels: Donnie Yen, Hong Kong Cinema, Ip Man 3, Martial Arts Film
-- [Purple People Eater: Released December 16, 1988](https://movies.theotgnetwork.com/2026/12/purple-people-eater-released-december-16-1988.html) | 2026-12-16 | Labels: Family Film, Neil Patrick Harris, Purple People Eater, Sheb Wooley
 
 ## The Journeyman Guild (Lane blog)
 
@@ -229,8 +223,9 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 10.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 11.
 
+- [Harley Quinn: The Accomplice Who Became an Antihero](https://comics.theotgnetwork.com/2026/12/harley-quinn-harleen-quinzel.html) | 2026-12-19 | Labels: Bruce Timm, DC Comics, Harleen Quinzel, Harley Quinn, Paul Dini
 - [The Punisher (Frank Castle): Marvel's One-Man War on Crime](https://comics.theotgnetwork.com/2026/12/the-punisher-frank-castle.html) | 2026-12-19 | Labels: Frank Castle, Gerry Conway, John Romita Sr., Marvel Comics, The Punisher
 - [Dream (Morpheus): Lord of the Dreaming](https://comics.theotgnetwork.com/2026/12/dream-morpheus-lord-of-the-dreaming.html) | 2026-12-19 | Labels: DC Comics, Dream (Morpheus), Morpheus, Neil Gaiman, The Sandman
 - [Iron Man: Tony Stark, the Armored Avenger](https://comics.theotgnetwork.com/2026/12/iron-man-tony-stark-armored-avenger.html) | 2026-12-18 | Labels: Don Heck, Iron Man, Marvel Comics, Stan Lee, Tony Stark
@@ -278,8 +273,9 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 13.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 14.
 
+- [Keith Courage in Alpha Zones: The TurboGrafx-16 Pack-In](https://games.theotgnetwork.com/2026/12/keith-courage-alpha-zones-pack-in.html) | 2026-12-19 | Labels: Hudson Soft, Keith Courage in Alpha Zones, NEC, Platform Games, TurboGrafx-16
 - [Contra: Bill, Lance and the Red Falcon](https://games.theotgnetwork.com/2026/12/contra-run-and-gun-1988.html) | 2026-12-19 | Labels: Bob Wakelin, Contra, Konami, Run and Gun Games, Shigeharu Umezaki
 - [Mega Man: Six Robot Masters, Six Stolen Weapons](https://games.theotgnetwork.com/2026/12/mega-man-robot-masters-1987.html) | 2026-12-19 | Labels: Akira Kitamura, Capcom, Keiji Inafune, Mega Man, Platform Games
 - [Castlevania: The Gothic Platformer of 1987](https://games.theotgnetwork.com/2026/12/castlevania-gothic-platformer-1987.html) | 2026-12-19 | Labels: Castlevania, Hitoshi Akamatsu, Konami, Platform Games, Simon Belmont
@@ -296,8 +292,10 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 9.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 11.
 
+- [Roland Juno-60: Six Voices and the Signature Chorus](https://gear.theotgnetwork.com/2026/12/roland-juno-60-signature-chorus.html) | 2026-12-19 | Labels: Analog Synthesizers, Hip-Hop Production, Polyphonic Synthesizers, Roland, Roland Juno-60
+- [Prophet-5: The Synthesizer That Learned to Remember](https://gear.theotgnetwork.com/2026/12/prophet-5-synthesizer-that-remembers.html) | 2026-12-19 | Labels: Dave Smith, Hip-Hop Production, Polyphonic Synthesizers, Prophet-5, Sequential Circuits
 - [FL Studio (FruityLoops): Released December 18, 1997](https://gear.theotgnetwork.com/2026/12/fl-studio-fruityloops-1997-release.html) | 2026-12-18 | Labels: DAW, FL Studio, FruityLoops, Image-Line, Music Production
 - [Synclavier: Dartmouth's Digital Instrument](https://gear.theotgnetwork.com/2026/12/synclavier-dartmouth-digital-instrument.html) | 2026-12-18 | Labels: Digital Synthesizers, FM Synthesis, New England Digital, Sampling, Synclavier
 - [E-mu SP-1200: The Sampler That Sculpted the Golden Age](https://gear.theotgnetwork.com/2026/12/emu-sp-1200-golden-age-sampler.html) | 2026-12-18 | Labels: Drum Machines, E-mu SP-1200, E-mu Systems, Hip-Hop Production, Sampling Percussion
@@ -312,6 +310,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Eddie Holland's Leaving Here: Released December 19, 1963](https://music.theotgnetwork.com/2026/12/eddie-holland-leaving-here-1963.html) | 2026-12-19 | Labels: Eddie Holland, Holland-Dozier-Holland, Leaving Here, Motown, Single Anniversary
 - [Redman's Funkorama: Released December 19, 1995](https://music.theotgnetwork.com/2026/12/redman-funkorama-single-1995.html) | 2026-12-19 | Labels: Def Squad, Erick Sermon, Funkorama, Redman, Single Anniversary
 - [Bow Wow's The Price of Fame: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/bow-wow-price-of-fame-2006.html) | 2026-12-19 | Labels: Album Anniversary, Bow Wow, HIP HOP, Jermaine Dupri, The Price of Fame
 - [Common's The Dreamer/The Believer Was Released December 19, 2011](https://music.theotgnetwork.com/2026/12/common-dreamer-believer-december-19-2011.html) | 2026-12-19 | Labels: Album Anniversary, Common, HIP HOP, No I.D., The Dreamer The Believer
@@ -361,12 +360,12 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Kirk Franklin, The Fight of My Life: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/kirk-franklin-fight-of-my-life.html) | 2026-12-18 | Labels: Album Anniversary, Gospel, Kirk Franklin, The Fight of My Life
 - [Angie Stone Was Born December 18, 1961 in Columbia](https://music.theotgnetwork.com/2026/12/angie-stone-born-december-18-1961.html) | 2026-12-18 | Labels: Angie Stone, Birthday, Neo soul, The Sequence
 - [Nas, Stillmatic: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/stillmatic-nas-december-2001.html) | 2026-12-18 | Labels: Album Anniversary, Columbia Records, HIP HOP, Nas, Stillmatic
-- [Chief Keef, Finally Rich: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/finally-rich-chief-keef-2012.html) | 2026-12-18 | Labels: Album Anniversary, Chief Keef, Drill, Finally Rich, Interscope
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 10.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 11.
 
+- [Air Jordan 6: The First Championship Jordan](https://shoes.theotgnetwork.com/2026/12/air-jordan-6-first-championship.html) | 2026-12-19 | Labels: Air Jordan, Air Jordan 6, Basketball Shoes, Michael Jordan, Tinker Hatfield
 - [Nike Air Trainer Max 91: The Last Bo Jackson Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-trainer-max-91-last-bo-trainer.html) | 2026-12-19 | Labels: Bo Jackson, Cross Training Shoes, Nike Air Trainer, Nike Air Trainer Max 91, Nike Training
 - [Nike Air Trainer SC: Bo Jackson's Cross-Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-trainer-sc-bo-knows.html) | 2026-12-19 | Labels: Auburn Tigers, Bo Jackson, Cross Training Shoes, Nike Air Trainer, Nike Air Trainer SC
 - [Nike Air Max 90: The Shoe That Looked Fast](https://shoes.theotgnetwork.com/2026/12/nike-air-max-90-looked-fast.html) | 2026-12-18 | Labels: Infrared, Nike Air Max, Nike Air Max 90, Running Shoes, Tinker Hatfield
@@ -380,8 +379,9 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 11.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 12.
 
+- [Orphism: The Mystery Tradition of Orpheus](https://space.theotgnetwork.com/2026/12/orphism-mystery-tradition-orpheus.html) | 2026-12-19 | Labels: Dionysus, Gold Tablets, Greek Mystery Religion, Orpheus, Orphism
 - [Neoplatonism: The One, and the Soul's Way Back](https://space.theotgnetwork.com/2026/12/neoplatonism-one-emanation-return.html) | 2026-12-19 | Labels: Emanation, Enneads, Neoplatonism, Plotinus, The One
 - [Total Lunar Eclipse of December 19, 1964](https://space.theotgnetwork.com/2026/12/total-lunar-eclipse-december-1964.html) | 2026-12-19 | Labels: 1964, Astronomy, Lunar Eclipse, Moon
 - [Total Lunar Eclipse of December 19, 1945](https://space.theotgnetwork.com/2026/12/total-lunar-eclipse-december-1945.html) | 2026-12-19 | Labels: 1945, Astronomy, Lunar Eclipse, Moon

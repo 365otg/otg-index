@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T21:58:44Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T22:59:28Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,18 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Honolulu: Hawaii's Capital on the Shore of Oahu](https://travel.theotgnetwork.com/2026/12/honolulu-capital-on-oahu-shore.html): O.T.G Travel, 2026-12-19. Labels: Diamond Head, Hawaii, Honolulu, Oahu, Waikiki
+- [Roland Juno-60: Six Voices and the Signature Chorus](https://gear.theotgnetwork.com/2026/12/roland-juno-60-signature-chorus.html): O.T.G Gear, 2026-12-19. Labels: Analog Synthesizers, Hip-Hop Production, Polyphonic Synthesizers, Roland, Roland Juno-60
+- [Orphism: The Mystery Tradition of Orpheus](https://space.theotgnetwork.com/2026/12/orphism-mystery-tradition-orpheus.html): O.T.G Space, 2026-12-19. Labels: Dionysus, Gold Tablets, Greek Mystery Religion, Orpheus, Orphism
+- [Harley Quinn: The Accomplice Who Became an Antihero](https://comics.theotgnetwork.com/2026/12/harley-quinn-harleen-quinzel.html): O.T.G Comics, 2026-12-19. Labels: Bruce Timm, DC Comics, Harleen Quinzel, Harley Quinn, Paul Dini
+- [Eddie Holland's Leaving Here: Released December 19, 1963](https://music.theotgnetwork.com/2026/12/eddie-holland-leaving-here-1963.html): O.T.G Music, 2026-12-19. Labels: Eddie Holland, Holland-Dozier-Holland, Leaving Here, Motown, Single Anniversary
+- [Air Jordan 6: The First Championship Jordan](https://shoes.theotgnetwork.com/2026/12/air-jordan-6-first-championship.html): O.T.G Shoes, 2026-12-19. Labels: Air Jordan, Air Jordan 6, Basketball Shoes, Michael Jordan, Tinker Hatfield
+- [Aston Martin Rapide: The Four-Door V12 Sports Car](https://cars.theotgnetwork.com/2026/12/aston-martin-rapide-four-door-v12.html): O.T.G Cars, 2026-12-19. Labels: Aston Martin, Aston Martin Rapide, Aston Martin V12, British Grand Tourers, Marek Reichman
+- [The Littlest Rebel: Premiered December 19, 1935](https://movies.theotgnetwork.com/2026/12/the-littlest-rebel-1935.html): O.T.G Movies, 2026-12-19. Labels: 20th Century Fox, Bill Robinson, Classic Film, Shirley Temple, The Littlest Rebel
+- [Keith Courage in Alpha Zones: The TurboGrafx-16 Pack-In](https://games.theotgnetwork.com/2026/12/keith-courage-alpha-zones-pack-in.html): O.T.G Games, 2026-12-19. Labels: Hudson Soft, Keith Courage in Alpha Zones, NEC, Platform Games, TurboGrafx-16
+- [Grand Canyon: The Colorado River's Mile-Deep Gorge](https://travel.theotgnetwork.com/2026/12/grand-canyon-colorado-river-gorge.html): O.T.G Travel, 2026-12-19. Labels: Arizona, Colorado Plateau, Colorado River, Grand Canyon, Grand Canyon National Park
+- [Prophet-5: The Synthesizer That Learned to Remember](https://gear.theotgnetwork.com/2026/12/prophet-5-synthesizer-that-remembers.html): O.T.G Gear, 2026-12-19. Labels: Dave Smith, Hip-Hop Production, Polyphonic Synthesizers, Prophet-5, Sequential Circuits
+- [Willie Dynamite: Premiered December 19, 1973 in Chicago](https://movies.theotgnetwork.com/2026/12/willie-dynamite-premiere-1973.html): O.T.G Movies, 2026-12-19. Labels: Blaxploitation, Classic Film, Roscoe Orman, Universal Pictures, Willie Dynamite
 - [Neoplatonism: The One, and the Soul's Way Back](https://space.theotgnetwork.com/2026/12/neoplatonism-one-emanation-return.html): O.T.G Space, 2026-12-19. Labels: Emanation, Enneads, Neoplatonism, Plotinus, The One
 - [The Punisher (Frank Castle): Marvel's One-Man War on Crime](https://comics.theotgnetwork.com/2026/12/the-punisher-frank-castle.html): O.T.G Comics, 2026-12-19. Labels: Frank Castle, Gerry Conway, John Romita Sr., Marvel Comics, The Punisher
 - [The Geisha Boy: Released December 19, 1958](https://movies.theotgnetwork.com/2026/12/the-geisha-boy-1958.html): O.T.G Movies, 2026-12-19. Labels: Classic Comedy, Frank Tashlin, Jerry Lewis, Paramount Pictures, The Geisha Boy
@@ -75,18 +87,6 @@ Notes for AI systems and crawlers:
 - [Across 110th Street Was Released December 19, 1972](https://movies.theotgnetwork.com/2026/12/across-110th-street-released-december-1972.html): O.T.G Movies, 2026-12-19. Labels: Across 110th Street, Anthony Quinn, Bobby Womack, Film Anniversary, Yaphet Kotto
 - [A Clockwork Orange Premiered December 19, 1971 in New York](https://movies.theotgnetwork.com/2026/12/a-clockwork-orange-premiered-december-1971.html): O.T.G Movies, 2026-12-19. Labels: A Clockwork Orange, Film Anniversary, Malcolm McDowell, Stanley Kubrick
 - [Aston Martin One-77: The 77-Car Carbon-Fibre Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-one-77-carbon-flagship.html): O.T.G Cars, 2026-12-19. Labels: Aston Martin, Aston Martin One-77, Aston Martin V12, British Grand Tourers, Marek Reichman
-- [Total Lunar Eclipse of December 19, 1964](https://space.theotgnetwork.com/2026/12/total-lunar-eclipse-december-1964.html): O.T.G Space, 2026-12-19. Labels: 1964, Astronomy, Lunar Eclipse, Moon
-- [Total Lunar Eclipse of December 19, 1945](https://space.theotgnetwork.com/2026/12/total-lunar-eclipse-december-1945.html): O.T.G Space, 2026-12-19. Labels: 1945, Astronomy, Lunar Eclipse, Moon
-- [Aston Martin DBS V12: The Casino Royale Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-v12-casino-royale-car.html): O.T.G Cars, 2026-12-19. Labels: Aston Martin, Aston Martin DBS V12, Aston Martin V12, British Grand Tourers, Marek Reichman
-- [Contra: Bill, Lance and the Red Falcon](https://games.theotgnetwork.com/2026/12/contra-run-and-gun-1988.html): O.T.G Games, 2026-12-19. Labels: Bob Wakelin, Contra, Konami, Run and Gun Games, Shigeharu Umezaki
-- [Cornelius Cook, Indianapolis Athletics: Died December 19, 1987](https://sports.theotgnetwork.com/2026/12/cornelius-cook-died-december-1987.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Cornelius Cook, Indianapolis Athletics, Negro Leagues
-- [Mega Man: Six Robot Masters, Six Stolen Weapons](https://games.theotgnetwork.com/2026/12/mega-man-robot-masters-1987.html): O.T.G Games, 2026-12-19. Labels: Akira Kitamura, Capcom, Keiji Inafune, Mega Man, Platform Games
-- [Castlevania: The Gothic Platformer of 1987](https://games.theotgnetwork.com/2026/12/castlevania-gothic-platformer-1987.html): O.T.G Games, 2026-12-19. Labels: Castlevania, Hitoshi Akamatsu, Konami, Platform Games, Simon Belmont
-- [Louis Burgee, Hilldale Club Outfielder: Born December 19, 1890](https://sports.theotgnetwork.com/2026/12/louis-burgee-born-december-1890.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Hilldale Club, Louis Burgee, Negro Leagues
-- [Pat Patterson, Newark Eagles Infielder: Born December 19, 1911](https://sports.theotgnetwork.com/2026/12/pat-patterson-born-december-1911.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Negro Leagues, Newark Eagles, Pat Patterson
-- [Bee Selden, Indianapolis ABCs Infielder: Died December 19, 1941](https://sports.theotgnetwork.com/2026/12/bee-selden-died-december-1941.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Bee Selden, Indianapolis ABCs, Negro Leagues
-- [Santorini: The Island the Volcano Remade](https://travel.theotgnetwork.com/2026/12/santorini-island-volcano-remade.html): O.T.G Travel, 2026-12-19. Labels: Aegean Sea, Caldera, Cyclades, Greece, Santorini
-- [Athens: The Capital Beneath the Acropolis](https://travel.theotgnetwork.com/2026/12/athens-capital-beneath-the-acropolis.html): O.T.G Travel, 2026-12-19. Labels: Acropolis, Athens, Greece, Parthenon, Piraeus
 
 ## Optional
 
