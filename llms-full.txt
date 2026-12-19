@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T10:06:03Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T10:58:28Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -317,6 +317,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Chris Brown's Loyal, With Lil Wayne, Released December 19, 2013](https://music.theotgnetwork.com/2026/12/chris-brown-loyal.html) | 2026-12-19 | Labels: Chris Brown, Lil Wayne, Loyal, Single Anniversary
+- [Lil Wayne, Lights Out: Released December 19, 2000](https://music.theotgnetwork.com/2026/12/lil-wayne-lights-out.html) | 2026-12-19 | Labels: Album Anniversary, HIP HOP, Lights Out, Lil Wayne
 - [Maurice White: Born December 19, 1941](https://music.theotgnetwork.com/2026/12/maurice-white-born-1941.html) | 2026-12-19 | Labels: Birthday, Earth, Maurice White, Soul, Wind & Fire
 - [Double Sure Shot Anniversary Clash: December 18, 1981](https://music.theotgnetwork.com/2026/12/double-sure-shot-anniversary-clash-1981.html) | 2026-12-19 | Labels: Debbie D, Kool Herc, T-Connection, Wanda Dee, Whiz Kid
 - [Monica, Code Red: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/monica-code-red-album-release.html) | 2026-12-18 | Labels: Album Anniversary, Code Red, Monica, r&b
@@ -365,8 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Aaliyah and The Weeknd, Poison: Released December 17, 2021](https://music.theotgnetwork.com/2026/12/aaliyah-poison-the-weeknd-2021.html) | 2026-12-17 | Labels: Aaliyah, Poison, r&b, The Weeknd, Unstoppable
 - [Katy Perry, Dark Horse: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/katy-perry-dark-horse-2013.html) | 2026-12-17 | Labels: Dark Horse, Juicy J, Katy Perry, Pop Music, Prism
 - [Solange, Feelin' You: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/feelin-you-solange-released-2002.html) | 2026-12-17 | Labels: Feelin' You, N.O.R.E., Solange, Solo Star
-- [Young Jeezy, Who Dat: Released December 17, 2008](https://music.theotgnetwork.com/2026/12/who-dat-jeezy-released-2008.html) | 2026-12-17 | Labels: Shawty Redd, The Recession, Who Dat, Young Jeezy
-- [Mac Miller, Live from Space: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-17 | Labels: Live Album, Live from Space, Mac Miller, Rostrum Records
 
 ## O.T.G Shoes (Lane blog)
 

@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T10:06:03Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T10:58:28Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Chris Brown's Loyal, With Lil Wayne, Released December 19, 2013](https://music.theotgnetwork.com/2026/12/chris-brown-loyal.html): O.T.G Music, 2026-12-19. Labels: Chris Brown, Lil Wayne, Loyal, Single Anniversary
+- [Lil Wayne, Lights Out: Released December 19, 2000](https://music.theotgnetwork.com/2026/12/lil-wayne-lights-out.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, HIP HOP, Lights Out, Lil Wayne
 - [Chaco Culture National Historical Park, Created December 19, 1980](https://culture.theotgnetwork.com/2026/12/chaco-culture-historical-park.html): O.T.G Culture, 2026-12-19. Labels: Ancestral Puebloans, Chaco Culture, National Parks, New Mexico
 - [Professor Longhair Born December 19, 1918 in Bogalusa](https://history.theotgnetwork.com/2026/12/professor-longhair-born-bogalusa.html): O.T.G History, 2026-12-19. Labels: Black History, New Orleans Music, Piano Blues, Professor Longhair
 - [Miramax Films Founded in Buffalo on December 19, 1979](https://culture.theotgnetwork.com/2026/12/miramax-founded-buffalo.html): O.T.G Culture, 2026-12-19. Labels: Film History, Independent Film, Miramax, Movie Studios
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Double Sure Shot Anniversary Clash: December 18, 1981](https://music.theotgnetwork.com/2026/12/double-sure-shot-anniversary-clash-1981.html): O.T.G Music, 2026-12-19. Labels: Debbie D, Kool Herc, T-Connection, Wanda Dee, Whiz Kid
 - [Outside Ozona: Released December 18, 1998](https://movies.theotgnetwork.com/2026/12/outside-ozona-film-release.html): O.T.G Movies, 2026-12-19. Labels: Comedy Drama, J. S. Cardone, Outside Ozona, Robert Forster
 - [Uptight: Released December 18, 1968](https://movies.theotgnetwork.com/2026/12/uptight-film-december-1968.html): O.T.G Movies, 2026-12-18. Labels: Jules Dassin, Ruby Dee, Stax Records, Uptight
-- [Taps: Released December 18, 1981](https://movies.theotgnetwork.com/2026/12/taps-film-december-1981.html): O.T.G Movies, 2026-12-18. Labels: Harold Becker, Military Drama, Taps, Timothy Hutton
-- [Monica, Code Red: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/monica-code-red-album-release.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Code Red, Monica, r&b
 
 ## Optional
 
