@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T05:02:51Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T06:00:01Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,7 +11,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 24.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 23.
 
 - [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html) | 2026-12-19 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
 - [Luigi Mangione Gets More Than 35 Years in Federal Prison in Brian Thompson Killing](https://www.otgdailynews.com/2026/12/luigi-mangione-sentenced-35-years-federal.html) | 2026-12-18 | Labels: Breaking News, Brian Thompson, Luigi Mangione, New York, O.T.G Daily News
@@ -36,11 +36,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Gone with the Wind Turns 87 — The Atlanta Premiere That Made Film History, December 15, 1939](https://www.otgdailynews.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html) | 2026-12-15 | Labels: Atlanta, Classic Film, Film, Gone with the Wind
 - [Rammellzee Was Born December 15, 1960 — The Gothic Futurist of Far Rockaway](https://www.otgdailynews.com/2026/12/rammellzee-born-december-15-1960.html) | 2026-12-15 | Labels: Gothic Futurism, Graffiti, Hip-Hop, Rammellzee
 - [Bob Romby Was Born December 15, 1918 — The Elite Giants' Strikeout King](https://www.otgdailynews.com/2026/12/bob-romby-born-december-15-1918.html) | 2026-12-15 | Labels: Baltimore Elite Giants, Baseball, Bob Romby, Negro Leagues
-- [Two Planes Collide on the Ground at JFK Airport](https://www.otgdailynews.com/2026/12/two-planes-collide-jfk-airport.html) | 2026-12-15 | Labels: Breaking News, JFK Airport, New York, O.T.G Daily News, U.S. News
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 34.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 32.
 
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html) | 2026-12-16 | Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, albums, Herbert, Hip-Hop
@@ -74,8 +73,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Starlito Turns 42 — Nashville's Grind Hard Rapper, Born December 15, 1984](https://www.pariseighty.blog/2026/12/starlito-born-december-15-1984.html) | 2026-12-15 | Labels: Hip-Hop, Nashville, Rappers, Starlito
 - [Alana Haim Turns 35 — The Youngest Haim Sister, Born December 15, 1991](https://www.pariseighty.blog/2026/12/alana-haim-born-december-15-1991.html) | 2026-12-15 | Labels: Alana Haim, Haim, Pop, Rock
 - [Papa Celestin Died December 15, 1954 — The Tuxedo King of New Orleans Jazz, Gone at 70](https://www.pariseighty.blog/2026/12/papa-celestin-died-december-15-1954.html) | 2026-12-15 | Labels: Jazz, New Orleans Jazz, Papa Celestin, Tuxedo Orchestra
-- [Chillin' Turns 41 — Force MDs' Second Album, Released December 15, 1985](https://www.pariseighty.blog/2026/12/chillin-force-mds-december-15-1985.html) | 2026-12-15 | Labels: albums, Chillin', Force MDs, r&b
-- [Sex Therapy: The Session Turns 17 — Robin Thicke's Fourth Album, Released December 15, 2009](https://www.pariseighty.blog/2026/12/sex-therapy-the-session-robin-thicke-december-15-2009.html) | 2026-12-15 | Labels: albums, r&b, Robin Thicke, Sex Therapy: The Session
 
 ## Supply The Work (House blog)
 
@@ -91,8 +88,12 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 22.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
+- [Cicely Tyson: Born December 19, 1924](https://history.theotgnetwork.com/2026/12/cicely-tyson-born-1924.html) | 2026-12-19 | Labels: Birthday, Black History, Cicely Tyson, Presidential Medal of Freedom, Tony Awards
+- [Martin Luther King Sr.: Born December 19, 1897](https://history.theotgnetwork.com/2026/12/martin-luther-king-sr-born-1897.html) | 2026-12-19 | Labels: Atlanta, Birthday, Black History, Ebenezer Baptist Church, Martin Luther King Sr.
+- [Reggie White: Born December 19, 1961](https://history.theotgnetwork.com/2026/12/reggie-white-born-1961.html) | 2026-12-19 | Labels: Birthday, Green Bay Packers, NFL, Philadelphia Eagles, Reggie White
+- [Allen Iverson Traded to Denver: December 19, 2006](https://history.theotgnetwork.com/2026/12/allen-iverson-traded-denver-2006.html) | 2026-12-19 | Labels: Allen Iverson, Black History, Denver Nuggets, NBA, Philadelphia 76ers
 - [Carter G. Woodson: Born December 19, 1875](https://history.theotgnetwork.com/2026/12/carter-woodson-born-1875.html) | 2026-12-19 | Labels: ASALH, Birthday, Black History, Carter G. Woodson, Harvard University
 - [Fletcher Henderson: Born December 18, 1897](https://history.theotgnetwork.com/2026/12/fletcher-henderson-born-1897.html) | 2026-12-18 | Labels: Big Band, Birthday, Fletcher Henderson, Swing
 - [Ossie Davis: Born December 18, 1917](https://history.theotgnetwork.com/2026/12/ossie-davis-born-1917.html) | 2026-12-18 | Labels: Birthday, Black Theatre, Civil Rights, Ossie Davis, Ruby Dee
@@ -256,7 +257,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 25.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
 - [Ray Liotta: Born December 18, 1954](https://culture.theotgnetwork.com/2026/12/ray-liotta-born-december-18.html) | 2026-12-18 | Labels: Actor, Birthday, Goodfellas, Ray Liotta
 - [Christina Aguilera: Born December 18, 1980](https://culture.theotgnetwork.com/2026/12/christina-aguilera-born-december-18.html) | 2026-12-18 | Labels: Birthday, Christina Aguilera, Pop Music, Staten Island
@@ -282,7 +283,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [J. Paul Getty: Born December 15, 1892](https://culture.theotgnetwork.com/2026/12/j-paul-getty-born-december-15-1892.html) | 2026-12-15 | Labels: Birthday, Business, Getty Oil, J. Paul Getty, Minneapolis
 - [Don Johnson: Born December 15, 1949](https://culture.theotgnetwork.com/2026/12/don-johnson-born-december-15-1949.html) | 2026-12-15 | Labels: Birthday, Don Johnson, Miami Vice, Missouri, Nash Bridges
 - [Adam Brody: Born December 15, 1979](https://culture.theotgnetwork.com/2026/12/adam-brody-born-december-15-1979.html) | 2026-12-15 | Labels: Adam Brody, Birthday, Nobody Wants This, San Diego, The O.C.
-- [Rammellzee: Born December 15, 1960](https://culture.theotgnetwork.com/2026/12/rammellzee-born-december-15-1960.html) | 2026-12-15 | Labels: Gothic Futurism, Graffiti, Hip Hop, Queens, Rammellzee
 
 ## O.T.G Games (Lane blog)
 
