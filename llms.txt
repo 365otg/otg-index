@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T21:00:10Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T21:42:02Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Nike Air Trainer SC: Bo Jackson's Cross-Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-trainer-sc-bo-knows.html): O.T.G Shoes, 2026-12-19. Labels: Auburn Tigers, Bo Jackson, Cross Training Shoes, Nike Air Trainer, Nike Air Trainer SC
+- [Mike Herrera: Born December 19, 1892 in Havana, Cuba](https://sports.theotgnetwork.com/2026/12/mike-herrera-born-december-19.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Boston Red Sox, Cuban Baseball, Mike Herrera, Negro Leagues
+- [Richard Pryor: The Funniest Man Dead or Alive, December 19, 2005](https://movies.theotgnetwork.com/2026/12/richard-pryor-funniest-man-bet.html): O.T.G Movies, 2026-12-19. Labels: BET, Comedy Special, Documentary, Reginald Hudlin, Richard Pryor
 - [Redman's Funkorama: Released December 19, 1995](https://music.theotgnetwork.com/2026/12/redman-funkorama-single-1995.html): O.T.G Music, 2026-12-19. Labels: Def Squad, Erick Sermon, Funkorama, Redman, Single Anniversary
 - [Bow Wow's The Price of Fame: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/bow-wow-price-of-fame-2006.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, Bow Wow, HIP HOP, Jermaine Dupri, The Price of Fame
 - [Common's The Dreamer/The Believer Was Released December 19, 2011](https://music.theotgnetwork.com/2026/12/common-dreamer-believer-december-19-2011.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, Common, HIP HOP, No I.D., The Dreamer The Believer
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Vienna: Austria's Imperial Capital on the Danube](https://travel.theotgnetwork.com/2026/12/vienna-imperial-capital-on-the-danube.html): O.T.G Travel, 2026-12-19. Labels: Austria, Danube, Ringstrasse, Schönbrunn Palace, Vienna
 - [Dream (Morpheus): Lord of the Dreaming](https://comics.theotgnetwork.com/2026/12/dream-morpheus-lord-of-the-dreaming.html): O.T.G Comics, 2026-12-19. Labels: DC Comics, Dream (Morpheus), Morpheus, Neil Gaiman, The Sandman
 - [Sy Morton, Negro League Infielder: Born December 19, 1921](https://sports.theotgnetwork.com/2026/12/sy-morton-born-december-1921.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Negro Leagues, Philadelphia Stars, Sy Morton
-- [Lisbon: Portugal's Capital of Seven Hills on the Tagus](https://travel.theotgnetwork.com/2026/12/lisbon-seven-hills-on-the-tagus.html): O.T.G Travel, 2026-12-19. Labels: Belém Tower, Lisbon, Lisbon Trams, Portugal, Tagus
-- [Pearley Johnson, Baltimore Black Sox: Died December 19, 1991](https://sports.theotgnetwork.com/2026/12/pearley-johnson-died-december-1991.html): O.T.G Sports, 2026-12-19. Labels: Baltimore Black Sox, Baseball History, Negro Leagues, Pearley Johnson
-- [Morten Clark: Born December 19, 1889](https://sports.theotgnetwork.com/2026/12/morten-clark-born-december-19.html): O.T.G Sports, 2026-12-19. Labels: Baseball, Birthday, Indianapolis ABCs, Morten Clark, Negro Leagues
 
 ## Optional
 
