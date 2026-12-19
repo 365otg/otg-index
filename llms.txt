@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T12:02:25Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T12:59:19Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Breakin' 2: Electric Boogaloo: Released December 19, 1984](https://movies.theotgnetwork.com/2026/12/breakin-2-electric-boogaloo.html): O.T.G Movies, 2026-12-19. Labels: Breakin' 2, Cannon Films, Electric Boogaloo, Hip Hop Films, Shabba-Doo
+- [Mac Dre, 16 wit Dre, Vol. 2: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/16-wit-dre-vol-2.html): O.T.G Music, 2026-12-19. Labels: 16 wit Dre Vol. 2, DJ Backside, Hyphy, Mac Dre, Thizz
+- [Marvin Gaye, Hitch Hike: Released December 19, 1962](https://music.theotgnetwork.com/2026/12/hitch-hike-1962.html): O.T.G Music, 2026-12-19. Labels: Hitch Hike, Marvin Gaye, Motown, Singles, Tamla
 - [Styles P, Time Is Money: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/time-is-money.html): O.T.G Music, 2026-12-19. Labels: Albums, Ruff Ryders, Styles P, The LOX, Time Is Money
 - [Rick Ross, The Devil Is a Lie: Released December 19, 2013](https://music.theotgnetwork.com/2026/12/the-devil-is-a-lie.html): O.T.G Music, 2026-12-19. Labels: Jay-Z, Mastermind, Rick Ross, Singles, The Devil Is a Lie
 - [Nas, Hip Hop Is Dead: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/nas-hip-hop-dead.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, HIP HOP, Hip Hop Is Dead, Nas
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Allen Iverson Traded to Denver: December 19, 2006](https://history.theotgnetwork.com/2026/12/allen-iverson-traded-denver-2006.html): O.T.G History, 2026-12-19. Labels: Allen Iverson, Black History, Denver Nuggets, NBA, Philadelphia 76ers
 - [Carter G. Woodson: Born December 19, 1875](https://history.theotgnetwork.com/2026/12/carter-woodson-born-1875.html): O.T.G History, 2026-12-19. Labels: ASALH, Birthday, Black History, Carter G. Woodson, Harvard University
 - [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html): O.T.G Daily News, 2026-12-19. Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
-- [The Shaggy D.A.: Released December 18, 1976](https://movies.theotgnetwork.com/2026/12/the-shaggy-da.html): O.T.G Movies, 2026-12-19. Labels: Dean Jones, Disney Comedy, Robert Stevenson, The Shaggy D.A.
-- [New Jersey: Admitted to the Union December 18, 1787](https://travel.theotgnetwork.com/2026/12/new-jersey-statehood-december-1787.html): O.T.G Travel, 2026-12-19. Labels: American History, New Jersey, Paterson, Statehood
-- [Sharky's Machine: Released December 18, 1981](https://movies.theotgnetwork.com/2026/12/sharkys-machine-film-1981.html): O.T.G Movies, 2026-12-19. Labels: Burt Reynolds, Neo-Noir, Rachel Ward, Sharky's Machine
 
 ## Optional
 

@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T12:02:25Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T12:59:19Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -71,10 +71,9 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 2.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 1.
 
 - [F-35 Lightning II First Flew December 15, 2006 — The Joint Strike Fighter Takes Off](https://www.supplythework.xyz/2026/12/f-35-lightning-ii-first-flight-december-15-2006.html) | 2026-12-15 | Labels: Aviation, F-35 Lightning II, Fighter Jets, Lockheed Martin
-- [Boeing 787 Dreamliner First Flew December 15, 2009 — Three Hours That Changed Air Travel](https://www.supplythework.xyz/2026/12/boeing-787-dreamliner-first-flight-december-15-2009.html) | 2026-12-15 | Labels: Aviation, Boeing, Boeing 787 Dreamliner, First Flight
 
 ## O.T.G Deals (House blog)
 
@@ -187,8 +186,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 46.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 47.
 
+- [Breakin' 2: Electric Boogaloo: Released December 19, 1984](https://movies.theotgnetwork.com/2026/12/breakin-2-electric-boogaloo.html) | 2026-12-19 | Labels: Breakin' 2, Cannon Films, Electric Boogaloo, Hip Hop Films, Shabba-Doo
 - [Little Shop of Horrors: The Musical Film of December 19, 1986](https://movies.theotgnetwork.com/2026/12/little-shop-of-horrors-1986.html) | 2026-12-19 | Labels: Frank Oz, Musical, Rick Moranis, Tisha Campbell
 - [Skidoo: Preminger's Counterculture Comedy of December 19, 1968](https://movies.theotgnetwork.com/2026/12/skidoo-premiered-1968.html) | 2026-12-19 | Labels: Comedy, Groucho Marx, Jackie Gleason, Otto Preminger
 - [The Jazz Singer: Neil Diamond's Debut, Released December 19, 1980](https://movies.theotgnetwork.com/2026/12/the-jazz-singer-1980.html) | 2026-12-19 | Labels: Drama, Laurence Olivier, Neil Diamond, Soundtrack
@@ -317,6 +317,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Mac Dre, 16 wit Dre, Vol. 2: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/16-wit-dre-vol-2.html) | 2026-12-19 | Labels: 16 wit Dre Vol. 2, DJ Backside, Hyphy, Mac Dre, Thizz
+- [Marvin Gaye, Hitch Hike: Released December 19, 1962](https://music.theotgnetwork.com/2026/12/hitch-hike-1962.html) | 2026-12-19 | Labels: Hitch Hike, Marvin Gaye, Motown, Singles, Tamla
 - [Styles P, Time Is Money: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/time-is-money.html) | 2026-12-19 | Labels: Albums, Ruff Ryders, Styles P, The LOX, Time Is Money
 - [Rick Ross, The Devil Is a Lie: Released December 19, 2013](https://music.theotgnetwork.com/2026/12/the-devil-is-a-lie.html) | 2026-12-19 | Labels: Jay-Z, Mastermind, Rick Ross, Singles, The Devil Is a Lie
 - [Nas, Hip Hop Is Dead: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/nas-hip-hop-dead.html) | 2026-12-19 | Labels: Album Anniversary, HIP HOP, Hip Hop Is Dead, Nas
@@ -365,8 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Art Neville: Born December 17, 1937](https://music.theotgnetwork.com/2026/12/art-neville-born-1937.html) | 2026-12-17 | Labels: Art Neville, Birthday, New Orleans Funk, The Meters
 - [The Beatles Bootleg Recordings 1963: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/beatles-bootleg-recordings-1963-released.html) | 2026-12-17 | Labels: Album Anniversary, Apple Records, Bootleg Recordings, The Beatles
 - [Lil' Romeo, Game Time: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/lil-romeo-game-time-2002.html) | 2026-12-17 | Labels: Album Anniversary, Game Time, Lil' Romeo, No Limit Records
-- [B.o.B, Underground Luxury: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/underground-luxury-bob-released-2013.html) | 2026-12-17 | Labels: Album Anniversary, B.o.B, HIP HOP, Underground Luxury
-- [Tyrese, I Wanna Go There: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/tyrese-i-wanna-go-there.html) | 2026-12-17 | Labels: Album Anniversary, I Wanna Go There, r&b, Tyrese
 
 ## O.T.G Shoes (Lane blog)
 
