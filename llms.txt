@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T17:06:06Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T18:02:37Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Total Lunar Eclipse of December 19, 1945](https://space.theotgnetwork.com/2026/12/total-lunar-eclipse-december-1945.html): O.T.G Space, 2026-12-19. Labels: 1945, Astronomy, Lunar Eclipse, Moon
+- [Contra: Bill, Lance and the Red Falcon](https://games.theotgnetwork.com/2026/12/contra-run-and-gun-1988.html): O.T.G Games, 2026-12-19. Labels: Bob Wakelin, Contra, Konami, Run and Gun Games, Shigeharu Umezaki
+- [Cornelius Cook, Indianapolis Athletics: Died December 19, 1987](https://sports.theotgnetwork.com/2026/12/cornelius-cook-died-december-1987.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Cornelius Cook, Indianapolis Athletics, Negro Leagues
+- [Mega Man: Six Robot Masters, Six Stolen Weapons](https://games.theotgnetwork.com/2026/12/mega-man-robot-masters-1987.html): O.T.G Games, 2026-12-19. Labels: Akira Kitamura, Capcom, Keiji Inafune, Mega Man, Platform Games
+- [Castlevania: The Gothic Platformer of 1987](https://games.theotgnetwork.com/2026/12/castlevania-gothic-platformer-1987.html): O.T.G Games, 2026-12-19. Labels: Castlevania, Hitoshi Akamatsu, Konami, Platform Games, Simon Belmont
+- [Louis Burgee, Hilldale Club Outfielder: Born December 19, 1890](https://sports.theotgnetwork.com/2026/12/louis-burgee-born-december-1890.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Hilldale Club, Louis Burgee, Negro Leagues
+- [Pat Patterson, Newark Eagles Infielder: Born December 19, 1911](https://sports.theotgnetwork.com/2026/12/pat-patterson-born-december-1911.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Negro Leagues, Newark Eagles, Pat Patterson
 - [Bee Selden, Indianapolis ABCs Infielder: Died December 19, 1941](https://sports.theotgnetwork.com/2026/12/bee-selden-died-december-1941.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Bee Selden, Indianapolis ABCs, Negro Leagues
 - [Santorini: The Island the Volcano Remade](https://travel.theotgnetwork.com/2026/12/santorini-island-volcano-remade.html): O.T.G Travel, 2026-12-19. Labels: Aegean Sea, Caldera, Cyclades, Greece, Santorini
 - [Athens: The Capital Beneath the Acropolis](https://travel.theotgnetwork.com/2026/12/athens-capital-beneath-the-acropolis.html): O.T.G Travel, 2026-12-19. Labels: Acropolis, Athens, Greece, Parthenon, Piraeus
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [A Christmas Melody: Premiered December 19, 2015](https://movies.theotgnetwork.com/2026/12/blog-post.html): O.T.G Movies, 2026-12-19. Labels: A Christmas Melody, Christmas Movies, Hallmark Channel, Lacey Chabert, Mariah Carey
 - [Breakin' 2: Electric Boogaloo: Released December 19, 1984](https://movies.theotgnetwork.com/2026/12/breakin-2-electric-boogaloo.html): O.T.G Movies, 2026-12-19. Labels: Breakin' 2, Cannon Films, Electric Boogaloo, Hip Hop Films, Shabba-Doo
 - [Mac Dre, 16 wit Dre, Vol. 2: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/16-wit-dre-vol-2.html): O.T.G Music, 2026-12-19. Labels: 16 wit Dre Vol. 2, DJ Backside, Hyphy, Mac Dre, Thizz
-- [Marvin Gaye, Hitch Hike: Released December 19, 1962](https://music.theotgnetwork.com/2026/12/hitch-hike-1962.html): O.T.G Music, 2026-12-19. Labels: Hitch Hike, Marvin Gaye, Motown, Singles, Tamla
-- [Styles P, Time Is Money: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/time-is-money.html): O.T.G Music, 2026-12-19. Labels: Albums, Ruff Ryders, Styles P, The LOX, Time Is Money
-- [Rick Ross, The Devil Is a Lie: Released December 19, 2013](https://music.theotgnetwork.com/2026/12/the-devil-is-a-lie.html): O.T.G Music, 2026-12-19. Labels: Jay-Z, Mastermind, Rick Ross, Singles, The Devil Is a Lie
-- [Nas, Hip Hop Is Dead: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/nas-hip-hop-dead.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, HIP HOP, Hip Hop Is Dead, Nas
-- [Snoop Dogg, Tha Last Meal: Released December 19, 2000](https://music.theotgnetwork.com/2026/12/snoop-dogg-last-meal.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, HIP HOP, Snoop Dogg, Tha Last Meal
-- [Chris Brown's Loyal, With Lil Wayne, Released December 19, 2013](https://music.theotgnetwork.com/2026/12/chris-brown-loyal.html): O.T.G Music, 2026-12-19. Labels: Chris Brown, Lil Wayne, Loyal, Single Anniversary
-- [Lil Wayne, Lights Out: Released December 19, 2000](https://music.theotgnetwork.com/2026/12/lil-wayne-lights-out.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, HIP HOP, Lights Out, Lil Wayne
 
 ## Optional
 

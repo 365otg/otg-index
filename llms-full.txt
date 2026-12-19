@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T17:06:06Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T18:02:37Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,7 +11,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 13.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 12.
 
 - [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html) | 2026-12-19 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
 - [Luigi Mangione Gets More Than 35 Years in Federal Prison in Brian Thompson Killing](https://www.otgdailynews.com/2026/12/luigi-mangione-sentenced-35-years-federal.html) | 2026-12-18 | Labels: Breaking News, Brian Thompson, Luigi Mangione, New York, O.T.G Daily News
@@ -25,11 +25,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The House of Dior Opened December 16, 1946 — 30 Avenue Montaigne, Paris](https://www.otgdailynews.com/2026/12/house-of-dior-december-16-1946.html) | 2026-12-16 | Labels: Christian Dior, Dior, Fashion, Paris
 - [The Recruit: Premiered December 16, 2022](https://www.otgdailynews.com/2026/12/the-recruit-netflix-premiered-december-16-2022.html) | 2026-12-16 | Labels: Alexi Hawley, Netflix, Noah Centineo, Spy Series, The Recruit
 - [Othello Turns 31 — Laurence Fishburne and Kenneth Branagh's Shakespeare, Released December 15, 1995](https://www.otgdailynews.com/2026/12/othello-1995-laurence-fishburne-december-15-1995.html) | 2026-12-16 | Labels: Film, Kenneth Branagh, Laurence Fishburne, Othello
-- [Honkytonk Man Turns 44 — Clint Eastwood's Depression-Era Ballad, Released December 15, 1982](https://www.otgdailynews.com/2026/12/honkytonk-man-clint-eastwood-december-15-1982.html) | 2026-12-16 | Labels: Clint Eastwood, drama, Film, Honkytonk Man
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 24.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 21.
 
 - [I Believe Turns 18 — R. Kelly's Obama Inauguration Song, Released December 16, 2008](https://www.pariseighty.blog/2026/12/i-believe-r-kelly-december-16-2008.html) | 2026-12-16 | Labels: I Believe, r&b, R. Kelly, Singles
 - [Herbert Turns 4 — Ab-Soul's Fifth Album, Released December 16, 2022](https://www.pariseighty.blog/2026/12/herbert-ab-soul-december-16-2022.html) | 2026-12-16 | Labels: Ab-Soul, albums, Herbert, Hip-Hop
@@ -52,9 +51,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Mesmerize Turns 24 — Ja Rule and Ashanti's No. 2 Hit, Released December 16, 2002](https://www.pariseighty.blog/2026/12/mesmerize-ja-rule-ashanti-december-16-2002.html) | 2026-12-16 | Labels: Ashanti, Hip-Hop, Ja Rule, Mesmerize
 - [6 Feet Underground Turns 26 — Ja Rule's Rule 3:36 Single, Released December 16, 2000](https://www.pariseighty.blog/2026/12/6-feet-underground-ja-rule-december-16-2000.html) | 2026-12-16 | Labels: 6 Feet Underground, Hip-Hop, Ja Rule, Singles
 - [It's the Time Turns 19 — Ron Carter's Japanese Session, Released December 15, 2007](https://www.pariseighty.blog/2026/12/its-the-time-ron-carter-december-15-2007.html) | 2026-12-16 | Labels: albums, It's the Time, Jazz, Ron Carter
-- [A Secret Place Turns 50 — Grover Washington Jr.'s Smooth Jazz No. 1, Released December 15, 1976](https://www.pariseighty.blog/2026/12/blog-post_661.html) | 2026-12-16 | Labels: A Secret Place, albums, Grover Washington Jr., Jazz
-- [Mood Muzik 3: For Better or for Worse Turns 19 — Joe Budden's Classic Tape, Released December 15, 2007](https://www.pariseighty.blog/2026/12/blog-post_856.html) | 2026-12-16 | Labels: Hip-Hop, Joe Budden, Mixtapes, Mood Muzik 3: For Better or for Worse
-- [Act II: Date @ 8 Turns 3 — 4Batz's Viral Breakthrough, Released December 15, 2023](https://www.pariseighty.blog/2026/12/act-ii-date-at-.html) | 2026-12-16 | Labels: 4Batz, Act II: Date @ 8, r&b, Singles
 
 ## Supply The Work (House blog)
 
@@ -68,7 +64,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 32.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
 - [Jimmy Rogers: Died December 19, 1997](https://history.theotgnetwork.com/2026/12/jimmy-rogers-died-december-19.html) | 2026-12-19 | Labels: Chess Records, Chicago Blues, Death Anniversary, Jimmy Rogers, Muddy Waters
 - [Bruce M. Wright: Born December 19, 1917](https://history.theotgnetwork.com/2026/12/bruce-wright-born-december-19.html) | 2026-12-19 | Labels: Birthday, Black Robes White Justice, Bruce M. Wright, Civil Rights, New York Courts
@@ -100,13 +96,14 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Humboldt Forum: Opened December 16, 2020](https://history.theotgnetwork.com/2026/12/humboldt-forum-opened-december-16-2020.html) | 2026-12-16 | Labels: Berlin, Berlin Palace, Humboldt Forum, Museum
 - [Aria Resort and Casino: Opened December 16, 2009](https://history.theotgnetwork.com/2026/12/aria-resort-and-casino-opened-december-16-2009.html) | 2026-12-16 | Labels: Aria Resort and Casino, CityCenter, Hotels, Las Vegas Strip, MGM Resorts
 - [Knoxville College: Established December 16, 1875](https://history.theotgnetwork.com/2026/12/knoxville-college-established-december-16-1875.html) | 2026-12-16 | Labels: Black Education, HBCU, Knoxville, Knoxville College, McKee Hall
-- [Carlton Pearson, 'Heretics': Aired December 16, 2005](https://history.theotgnetwork.com/2026/12/carlton-pearson-heretics-december-16-2005.html) | 2026-12-16 | Labels: Carlton Pearson, Gospel of Inclusion, Pentecostal History, This American Life, Tulsa
-- [Joe Louis vs. Al McCoy: December 16, 1940](https://history.theotgnetwork.com/2026/12/joe-louis-al-mccoy-december-16-1940.html) | 2026-12-16 | Labels: Al McCoy, Boston Garden, Boxing, Heavyweight Championship, Joe Louis
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 35.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 38.
 
+- [Cornelius Cook, Indianapolis Athletics: Died December 19, 1987](https://sports.theotgnetwork.com/2026/12/cornelius-cook-died-december-1987.html) | 2026-12-19 | Labels: Baseball History, Cornelius Cook, Indianapolis Athletics, Negro Leagues
+- [Louis Burgee, Hilldale Club Outfielder: Born December 19, 1890](https://sports.theotgnetwork.com/2026/12/louis-burgee-born-december-1890.html) | 2026-12-19 | Labels: Baseball History, Hilldale Club, Louis Burgee, Negro Leagues
+- [Pat Patterson, Newark Eagles Infielder: Born December 19, 1911](https://sports.theotgnetwork.com/2026/12/pat-patterson-born-december-1911.html) | 2026-12-19 | Labels: Baseball History, Negro Leagues, Newark Eagles, Pat Patterson
 - [Bee Selden, Indianapolis ABCs Infielder: Died December 19, 1941](https://sports.theotgnetwork.com/2026/12/bee-selden-died-december-1941.html) | 2026-12-19 | Labels: Baseball History, Bee Selden, Indianapolis ABCs, Negro Leagues
 - [Rafaelito Ortiz, Chicago American Giants: Died December 19, 1989](https://sports.theotgnetwork.com/2026/12/rafaelito-ortiz-died-december-1989.html) | 2026-12-19 | Labels: Baseball History, Chicago American Giants, Negro Leagues, Rafaelito Ortiz
 - [Sy Morton, Negro League Infielder: Born December 19, 1921](https://sports.theotgnetwork.com/2026/12/sy-morton-born-december-1921.html) | 2026-12-19 | Labels: Baseball History, Negro Leagues, Philadelphia Stars, Sy Morton
@@ -145,7 +142,7 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 15.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 14.
 
 - [Santorini: The Island the Volcano Remade](https://travel.theotgnetwork.com/2026/12/santorini-island-volcano-remade.html) | 2026-12-19 | Labels: Aegean Sea, Caldera, Cyclades, Greece, Santorini
 - [Athens: The Capital Beneath the Acropolis](https://travel.theotgnetwork.com/2026/12/athens-capital-beneath-the-acropolis.html) | 2026-12-19 | Labels: Acropolis, Athens, Greece, Parthenon, Piraeus
@@ -161,7 +158,6 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [London: The Capital on the Thames](https://travel.theotgnetwork.com/2026/12/london-capital-on-the-thames.html) | 2026-12-17 | Labels: City of London, England, Greater London, London, River Thames
 - [Paris: The City of Light on the Seine](https://travel.theotgnetwork.com/2026/12/paris-city-of-light.html) | 2026-12-17 | Labels: Arrondissements, Eiffel Tower, France, Paris, Seine
 - [Princess Anne County: The County That Became Virginia Beach](https://travel.theotgnetwork.com/2026/12/princess-anne-county-virginia-beach.html) | 2026-12-17 | Labels: Hampton Roads, Lynnhaven, Princess Anne County, Virginia Beach, Virginia History
-- [NMAAHC: Established December 16, 2003](https://travel.theotgnetwork.com/2026/12/nmaahc-established-december-16-2003.html) | 2026-12-16 | Labels: Museums, National Mall, NMAAHC, Smithsonian, Washington DC
 
 ## O.T.G Cars (Lane blog)
 
@@ -286,8 +282,11 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 10.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 13.
 
+- [Contra: Bill, Lance and the Red Falcon](https://games.theotgnetwork.com/2026/12/contra-run-and-gun-1988.html) | 2026-12-19 | Labels: Bob Wakelin, Contra, Konami, Run and Gun Games, Shigeharu Umezaki
+- [Mega Man: Six Robot Masters, Six Stolen Weapons](https://games.theotgnetwork.com/2026/12/mega-man-robot-masters-1987.html) | 2026-12-19 | Labels: Akira Kitamura, Capcom, Keiji Inafune, Mega Man, Platform Games
+- [Castlevania: The Gothic Platformer of 1987](https://games.theotgnetwork.com/2026/12/castlevania-gothic-platformer-1987.html) | 2026-12-19 | Labels: Castlevania, Hitoshi Akamatsu, Konami, Platform Games, Simon Belmont
 - [Final Fantasy: Released December 18, 1987](https://games.theotgnetwork.com/2026/12/final-fantasy-released-1987.html) | 2026-12-18 | Labels: Final Fantasy, Hironobu Sakaguchi, Nintendo, RPG, Square
 - [Metroid: The Exploration Game of 1986](https://games.theotgnetwork.com/2026/12/metroid-exploration-zebes-1986.html) | 2026-12-18 | Labels: Action-Adventure Games, Gunpei Yokoi, Metroid, Nintendo, Yoshio Sakamoto
 - [Super Mario Bros.: The Scrolling Platformer of 1985](https://games.theotgnetwork.com/2026/12/super-mario-bros-scrolling-platformer-1985.html) | 2026-12-18 | Labels: Nintendo, Platform Games, Shigeru Miyamoto, Super Mario Bros., Takashi Tezuka
@@ -383,8 +382,9 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 8.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 9.
 
+- [Total Lunar Eclipse of December 19, 1945](https://space.theotgnetwork.com/2026/12/total-lunar-eclipse-december-1945.html) | 2026-12-19 | Labels: 1945, Astronomy, Lunar Eclipse, Moon
 - [Nag Hammadi Library: The Buried Books of the Gnostics](https://space.theotgnetwork.com/2026/12/nag-hammadi-library-buried-codices.html) | 2026-12-18 | Labels: Apocryphon of John, Coptic Codices, Gnosticism, Gospel of Thomas, Nag Hammadi Library
 - [Gnosticism: Salvation by Knowledge in the Ancient World](https://space.theotgnetwork.com/2026/12/gnosticism-knowledge-salvation-demiurge.html) | 2026-12-18 | Labels: Abraxas, Demiurge, Gnosis, Gnosticism, Nag Hammadi Library
 - [Kabbalah: The Received Wisdom of Jewish Mysticism](https://space.theotgnetwork.com/2026/12/kabbalah-tree-of-life-sefirot.html) | 2026-12-18 | Labels: Ein Sof, Jewish Mysticism, Kabbalah, Sefirot, Zohar
