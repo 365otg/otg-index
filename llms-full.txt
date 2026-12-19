@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T08:05:32Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T08:19:53Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -85,8 +85,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 26.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
+- [University of Oklahoma: Founded at Norman on December 19, 1890](https://history.theotgnetwork.com/2026/12/university-of-oklahoma-1890.html) | 2026-12-19 | Labels: Ada Lois Sipuel Fisher, Civil Rights, Higher Education, Oklahoma
 - [Cicely Tyson: Born December 19, 1924](https://history.theotgnetwork.com/2026/12/cicely-tyson-born-1924.html) | 2026-12-19 | Labels: Birthday, Black History, Cicely Tyson, Presidential Medal of Freedom, Tony Awards
 - [Martin Luther King Sr.: Born December 19, 1897](https://history.theotgnetwork.com/2026/12/martin-luther-king-sr-born-1897.html) | 2026-12-19 | Labels: Atlanta, Birthday, Black History, Ebenezer Baptist Church, Martin Luther King Sr.
 - [Reggie White: Born December 19, 1961](https://history.theotgnetwork.com/2026/12/reggie-white-born-1961.html) | 2026-12-19 | Labels: Birthday, Green Bay Packers, NFL, Philadelphia Eagles, Reggie White
@@ -185,7 +186,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 48.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 47.
 
 - [Little Shop of Horrors: The Musical Film of December 19, 1986](https://movies.theotgnetwork.com/2026/12/little-shop-of-horrors-1986.html) | 2026-12-19 | Labels: Frank Oz, Musical, Rick Moranis, Tisha Campbell
 - [Skidoo: Preminger's Counterculture Comedy of December 19, 1968](https://movies.theotgnetwork.com/2026/12/skidoo-premiered-1968.html) | 2026-12-19 | Labels: Comedy, Groucho Marx, Jackie Gleason, Otto Preminger
@@ -234,7 +235,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Othello: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/othello-released-december-15-1995.html) | 2026-12-15 | Labels: Kenneth Branagh, Laurence Fishburne, Othello, Shakespeare
 - [Honkytonk Man: Released December 15, 1982](https://movies.theotgnetwork.com/2026/12/honkytonk-man-released-december-15-1982.html) | 2026-12-15 | Labels: Clint Eastwood, Honkytonk Man, Kyle Eastwood, Musical Drama
 - [Snowglobe: First Aired December 15, 2007](https://movies.theotgnetwork.com/2026/12/snowglobe-first-aired-december-15-2007.html) | 2026-12-15 | Labels: ABC Family, Christina Milian, Christmas Film, Snowglobe, Television Film
-- [Heat: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/heat-released-december-15-1995.html) | 2026-12-15 | Labels: Al Pacino, Crime Film, Heat, Michael Mann, Robert De Niro
 
 ## The Journeyman Guild (Lane blog)
 
