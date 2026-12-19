@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T08:59:15Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T10:06:03Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Chaco Culture National Historical Park, Created December 19, 1980](https://culture.theotgnetwork.com/2026/12/chaco-culture-historical-park.html): O.T.G Culture, 2026-12-19. Labels: Ancestral Puebloans, Chaco Culture, National Parks, New Mexico
+- [Professor Longhair Born December 19, 1918 in Bogalusa](https://history.theotgnetwork.com/2026/12/professor-longhair-born-bogalusa.html): O.T.G History, 2026-12-19. Labels: Black History, New Orleans Music, Piano Blues, Professor Longhair
+- [Miramax Films Founded in Buffalo on December 19, 1979](https://culture.theotgnetwork.com/2026/12/miramax-founded-buffalo.html): O.T.G Culture, 2026-12-19. Labels: Film History, Independent Film, Miramax, Movie Studios
+- [BBC World Service: Broadcasting Began on December 19, 1932](https://culture.theotgnetwork.com/2026/12/bbc-world-service-1932.html): O.T.G Culture, 2026-12-19. Labels: BBC, Britain, Broadcasting, Radio
+- [Butterfly: Tamasu's Table Tennis Brand, Founded December 19, 1950](https://culture.theotgnetwork.com/2026/12/butterfly-tamasu-founded-1950.html): O.T.G Culture, 2026-12-19. Labels: Business, Japan, Sports Brands, Table Tennis
 - [Asian Development Bank: Opened in Manila on December 19, 1966](https://history.theotgnetwork.com/2026/12/asian-development-bank-1966.html): O.T.G History, 2026-12-19. Labels: Asia, Development, Finance, Manila
 - [University of South Carolina: Chartered December 19, 1801](https://history.theotgnetwork.com/2026/12/university-of-south-carolina-1801.html): O.T.G History, 2026-12-19. Labels: A'ja Wilson, Civil Rights, Higher Education, South Carolina
 - [University of Oklahoma: Founded at Norman on December 19, 1890](https://history.theotgnetwork.com/2026/12/university-of-oklahoma-1890.html): O.T.G History, 2026-12-19. Labels: Ada Lois Sipuel Fisher, Civil Rights, Higher Education, Oklahoma
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Uptight: Released December 18, 1968](https://movies.theotgnetwork.com/2026/12/uptight-film-december-1968.html): O.T.G Movies, 2026-12-18. Labels: Jules Dassin, Ruby Dee, Stax Records, Uptight
 - [Taps: Released December 18, 1981](https://movies.theotgnetwork.com/2026/12/taps-film-december-1981.html): O.T.G Movies, 2026-12-18. Labels: Harold Becker, Military Drama, Taps, Timothy Hutton
 - [Monica, Code Red: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/monica-code-red-album-release.html): O.T.G Music, 2026-12-18. Labels: Album Anniversary, Code Red, Monica, r&b
-- [A$AP Ferg, New Level: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/asap-ferg-new-level-single.html): O.T.G Music, 2026-12-18. Labels: A$AP Ferg, Future, HIP HOP, New Level
-- [Ray Liotta: Born December 18, 1954](https://culture.theotgnetwork.com/2026/12/ray-liotta-born-december-18.html): O.T.G Culture, 2026-12-18. Labels: Actor, Birthday, Goodfellas, Ray Liotta
-- [Christina Aguilera: Born December 18, 1980](https://culture.theotgnetwork.com/2026/12/christina-aguilera-born-december-18.html): O.T.G Culture, 2026-12-18. Labels: Birthday, Christina Aguilera, Pop Music, Staten Island
-- [Billie Eilish, Grammy and Oscar Winner: Born December 18, 2001](https://culture.theotgnetwork.com/2026/12/billie-eilish-born-december-18.html): O.T.G Culture, 2026-12-18. Labels: Billie Eilish, Birthday, Grammy Awards, Ocean Eyes, Pop Music
-- [NHIndustries NH90 Helicopter: First Flight December 18, 1995](https://cars.theotgnetwork.com/2026/12/nh90-first-flight-december-18.html): O.T.G Cars, 2026-12-18. Labels: Airbus Helicopters, Aviation History, Helicopter, NH90, NHIndustries
 
 ## Optional
 

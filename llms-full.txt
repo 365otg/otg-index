@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T08:59:15Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T10:06:03Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,7 +11,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 22.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 21.
 
 - [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html) | 2026-12-19 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
 - [Luigi Mangione Gets More Than 35 Years in Federal Prison in Brian Thompson Killing](https://www.otgdailynews.com/2026/12/luigi-mangione-sentenced-35-years-federal.html) | 2026-12-18 | Labels: Breaking News, Brian Thompson, Luigi Mangione, New York, O.T.G Daily News
@@ -34,7 +34,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Rescuers Race to Reach Dozens Trapped Underground After India Coal Mine Explosion](https://www.otgdailynews.com/2026/12/india-coal-mine-explosion-rescue.html) | 2026-12-15 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
 - [Heat Turns 31 — Pacino Meets De Niro, Released December 15, 1995](https://www.otgdailynews.com/2026/12/heat-released-december-15-1995.html) | 2026-12-15 | Labels: Al Pacino, Film, Heat, Michael Mann
 - [Gone with the Wind Turns 87 — The Atlanta Premiere That Made Film History, December 15, 1939](https://www.otgdailynews.com/2026/12/gone-with-the-wind-premiered-december-15-1939.html) | 2026-12-15 | Labels: Atlanta, Classic Film, Film, Gone with the Wind
-- [Rammellzee Was Born December 15, 1960 — The Gothic Futurist of Far Rockaway](https://www.otgdailynews.com/2026/12/rammellzee-born-december-15-1960.html) | 2026-12-15 | Labels: Gothic Futurism, Graffiti, Hip-Hop, Rammellzee
 
 ## Paris Eighty (House blog)
 
@@ -84,8 +83,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 29.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
+- [Professor Longhair Born December 19, 1918 in Bogalusa](https://history.theotgnetwork.com/2026/12/professor-longhair-born-bogalusa.html) | 2026-12-19 | Labels: Black History, New Orleans Music, Piano Blues, Professor Longhair
 - [Asian Development Bank: Opened in Manila on December 19, 1966](https://history.theotgnetwork.com/2026/12/asian-development-bank-1966.html) | 2026-12-19 | Labels: Asia, Development, Finance, Manila
 - [University of South Carolina: Chartered December 19, 1801](https://history.theotgnetwork.com/2026/12/university-of-south-carolina-1801.html) | 2026-12-19 | Labels: A'ja Wilson, Civil Rights, Higher Education, South Carolina
 - [University of Oklahoma: Founded at Norman on December 19, 1890](https://history.theotgnetwork.com/2026/12/university-of-oklahoma-1890.html) | 2026-12-19 | Labels: Ada Lois Sipuel Fisher, Civil Rights, Higher Education, Oklahoma
@@ -187,7 +187,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 47.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 46.
 
 - [Little Shop of Horrors: The Musical Film of December 19, 1986](https://movies.theotgnetwork.com/2026/12/little-shop-of-horrors-1986.html) | 2026-12-19 | Labels: Frank Oz, Musical, Rick Moranis, Tisha Campbell
 - [Skidoo: Preminger's Counterculture Comedy of December 19, 1968](https://movies.theotgnetwork.com/2026/12/skidoo-premiered-1968.html) | 2026-12-19 | Labels: Comedy, Groucho Marx, Jackie Gleason, Otto Preminger
@@ -235,7 +235,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [25th Hour: Premiered December 16, 2002](https://movies.theotgnetwork.com/2026/12/25th-hour-premiered-december-16-2002.html) | 2026-12-16 | Labels: 25th Hour, Crime Drama, David Benioff, Edward Norton, Spike Lee
 - [Othello: Released December 15, 1995](https://movies.theotgnetwork.com/2026/12/othello-released-december-15-1995.html) | 2026-12-15 | Labels: Kenneth Branagh, Laurence Fishburne, Othello, Shakespeare
 - [Honkytonk Man: Released December 15, 1982](https://movies.theotgnetwork.com/2026/12/honkytonk-man-released-december-15-1982.html) | 2026-12-15 | Labels: Clint Eastwood, Honkytonk Man, Kyle Eastwood, Musical Drama
-- [Snowglobe: First Aired December 15, 2007](https://movies.theotgnetwork.com/2026/12/snowglobe-first-aired-december-15-2007.html) | 2026-12-15 | Labels: ABC Family, Christina Milian, Christmas Film, Snowglobe, Television Film
 
 ## The Journeyman Guild (Lane blog)
 
@@ -257,8 +256,12 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 24.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [Chaco Culture National Historical Park, Created December 19, 1980](https://culture.theotgnetwork.com/2026/12/chaco-culture-historical-park.html) | 2026-12-19 | Labels: Ancestral Puebloans, Chaco Culture, National Parks, New Mexico
+- [Miramax Films Founded in Buffalo on December 19, 1979](https://culture.theotgnetwork.com/2026/12/miramax-founded-buffalo.html) | 2026-12-19 | Labels: Film History, Independent Film, Miramax, Movie Studios
+- [BBC World Service: Broadcasting Began on December 19, 1932](https://culture.theotgnetwork.com/2026/12/bbc-world-service-1932.html) | 2026-12-19 | Labels: BBC, Britain, Broadcasting, Radio
+- [Butterfly: Tamasu's Table Tennis Brand, Founded December 19, 1950](https://culture.theotgnetwork.com/2026/12/butterfly-tamasu-founded-1950.html) | 2026-12-19 | Labels: Business, Japan, Sports Brands, Table Tennis
 - [Tim Reid: Born December 19, 1944](https://culture.theotgnetwork.com/2026/12/tim-reid-born-1944.html) | 2026-12-19 | Labels: Frank's Place, Sister, Tim Reid, WKRP in Cincinnati
 - [Ray Liotta: Born December 18, 1954](https://culture.theotgnetwork.com/2026/12/ray-liotta-born-december-18.html) | 2026-12-18 | Labels: Actor, Birthday, Goodfellas, Ray Liotta
 - [Christina Aguilera: Born December 18, 1980](https://culture.theotgnetwork.com/2026/12/christina-aguilera-born-december-18.html) | 2026-12-18 | Labels: Birthday, Christina Aguilera, Pop Music, Staten Island
@@ -280,9 +283,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Walt Disney Imagineering: Founded December 16, 1952](https://culture.theotgnetwork.com/2026/12/walt-disney-imagineering-founded-december-16-1952.html) | 2026-12-16 | Labels: Disneyland, Walt Disney, Walt Disney Imagineering, WED Enterprises
 - [The Washington Star: Founded December 16, 1852](https://culture.theotgnetwork.com/2026/12/the-washington-star-founded-december-16-1852.html) | 2026-12-16 | Labels: Evening Star, Newspaper History, The Washington Star, Washington D.C.
 - [Dior: Founded December 16, 1946](https://culture.theotgnetwork.com/2026/12/dior-founded-december-16-1946.html) | 2026-12-16 | Labels: Christian Dior, Dior, Haute Couture, New Look, Paris
-- [Walt Disney: Died December 15, 1966](https://culture.theotgnetwork.com/2026/12/walt-disney-died-december-15-1966.html) | 2026-12-15 | Labels: Animation, Burbank, Disneyland, Mickey Mouse, Walt Disney
-- [J. Paul Getty: Born December 15, 1892](https://culture.theotgnetwork.com/2026/12/j-paul-getty-born-december-15-1892.html) | 2026-12-15 | Labels: Birthday, Business, Getty Oil, J. Paul Getty, Minneapolis
-- [Don Johnson: Born December 15, 1949](https://culture.theotgnetwork.com/2026/12/don-johnson-born-december-15-1949.html) | 2026-12-15 | Labels: Birthday, Don Johnson, Miami Vice, Missouri, Nash Bridges
 
 ## O.T.G Games (Lane blog)
 
