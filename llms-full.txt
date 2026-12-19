@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T19:59:35Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T21:00:10Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -61,7 +61,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 28.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
 - [Jimmy Rogers: Died December 19, 1997](https://history.theotgnetwork.com/2026/12/jimmy-rogers-died-december-19.html) | 2026-12-19 | Labels: Chess Records, Chicago Blues, Death Anniversary, Jimmy Rogers, Muddy Waters
 - [Bruce M. Wright: Born December 19, 1917](https://history.theotgnetwork.com/2026/12/bruce-wright-born-december-19.html) | 2026-12-19 | Labels: Birthday, Black Robes White Justice, Bruce M. Wright, Civil Rights, New York Courts
@@ -90,7 +90,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [William Cooper Nell: Born December 16, 1816](https://history.theotgnetwork.com/2026/12/william-cooper-nell-born-december-16-1816.html) | 2026-12-16 | Labels: Abolitionist, Birthday, Black History, Boston, William Cooper Nell
 - [The Frick Collection: Opened December 16, 1935](https://history.theotgnetwork.com/2026/12/the-frick-collection-opened-december-16-1935.html) | 2026-12-16 | Labels: Frick Collection, Henry Clay Frick, Museum, New York City
 - [Boston Tea Party: December 16, 1773](https://history.theotgnetwork.com/2026/12/boston-tea-party-december-16-1773.html) | 2026-12-16 | Labels: American Revolution, Boston, Boston Tea Party, Sons of Liberty, Tea Act
-- [Humboldt Forum: Opened December 16, 2020](https://history.theotgnetwork.com/2026/12/humboldt-forum-opened-december-16-2020.html) | 2026-12-16 | Labels: Berlin, Berlin Palace, Humboldt Forum, Museum
 
 ## O.T.G Sports (Lane blog)
 
@@ -176,8 +175,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 47.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 48.
 
+- [National Lampoon's Pledge This! Came to DVD December 19, 2006](https://movies.theotgnetwork.com/2026/12/pledge-this-dvd-december-19-2006.html) | 2026-12-19 | Labels: Comedy, Film Anniversary, National Lampoon, Paris Hilton, Pledge This!
 - [Across 110th Street Was Released December 19, 1972](https://movies.theotgnetwork.com/2026/12/across-110th-street-released-december-1972.html) | 2026-12-19 | Labels: Across 110th Street, Anthony Quinn, Bobby Womack, Film Anniversary, Yaphet Kotto
 - [A Clockwork Orange Premiered December 19, 1971 in New York](https://movies.theotgnetwork.com/2026/12/a-clockwork-orange-premiered-december-1971.html) | 2026-12-19 | Labels: A Clockwork Orange, Film Anniversary, Malcolm McDowell, Stanley Kubrick
 - [Magic Island: Released December 19, 1995](https://movies.theotgnetwork.com/2026/12/magic-island-1995.html) | 2026-12-19 | Labels: Family Films, Full Moon, Magic Island, Moonbeam, Zachery Ty Bryan
@@ -315,6 +315,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Redman's Funkorama: Released December 19, 1995](https://music.theotgnetwork.com/2026/12/redman-funkorama-single-1995.html) | 2026-12-19 | Labels: Def Squad, Erick Sermon, Funkorama, Redman, Single Anniversary
+- [Bow Wow's The Price of Fame: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/bow-wow-price-of-fame-2006.html) | 2026-12-19 | Labels: Album Anniversary, Bow Wow, HIP HOP, Jermaine Dupri, The Price of Fame
+- [Common's The Dreamer/The Believer Was Released December 19, 2011](https://music.theotgnetwork.com/2026/12/common-dreamer-believer-december-19-2011.html) | 2026-12-19 | Labels: Album Anniversary, Common, HIP HOP, No I.D., The Dreamer The Believer
 - [Drakeo the Ruler: Died December 19, 2021](https://music.theotgnetwork.com/2026/12/drakeo-the-ruler-died-december-19.html) | 2026-12-19 | Labels: Death Anniversary, Drakeo the Ruler, HIP HOP, Los Angeles, The Truth Hurts
 - [Christine Kittrell: Died December 19, 2001](https://music.theotgnetwork.com/2026/12/christine-kittrell-died-december-19.html) | 2026-12-19 | Labels: Christine Kittrell, Death Anniversary, Nashville, r&b, Vee-Jay Records
 - [Floyd Jones: Died December 19, 1989](https://music.theotgnetwork.com/2026/12/floyd-jones-died-december-19.html) | 2026-12-19 | Labels: Blues, Chess Records, Chicago Blues, Death Anniversary, Floyd Jones
@@ -362,9 +365,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Angie Stone Was Born December 18, 1961 in Columbia](https://music.theotgnetwork.com/2026/12/angie-stone-born-december-18-1961.html) | 2026-12-18 | Labels: Angie Stone, Birthday, Neo soul, The Sequence
 - [Nas, Stillmatic: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/stillmatic-nas-december-2001.html) | 2026-12-18 | Labels: Album Anniversary, Columbia Records, HIP HOP, Nas, Stillmatic
 - [Chief Keef, Finally Rich: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/finally-rich-chief-keef-2012.html) | 2026-12-18 | Labels: Album Anniversary, Chief Keef, Drill, Finally Rich, Interscope
-- [Rah Digga: Born December 18, 1974](https://music.theotgnetwork.com/2026/12/rah-digga-born-1974.html) | 2026-12-18 | Labels: Birthday, Flipmode Squad, HIP HOP, Rah Digga
-- [Grace Jones, Love Bites: Released December 17, 1996](https://music.theotgnetwork.com/2026/12/grace-jones-love-bites.html) | 2026-12-17 | Labels: Dance Music, Grace Jones, Love Bites, Sci-Fi Channel
-- [Reef the Lost Cauze, High Life 2013: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/reef-high-life-2013.html) | 2026-12-17 | Labels: Album Anniversary, High Life 2013, Philadelphia Hip Hop, Reef the Lost Cauze
 
 ## O.T.G Shoes (Lane blog)
 
