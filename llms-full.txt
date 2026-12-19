@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T14:26:45Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-19T15:06:52Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -317,6 +317,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Grand Hustle, In da Streetz Volume 4: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/in-da-streetz-volume-4.html) | 2026-12-19 | Labels: Album Anniversary, Grand Hustle, HIP HOP, In da Streetz Volume 4, T.I.
+- [DJ Clue, The Professional 3: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/the-professional-3-released-december-19.html) | 2026-12-19 | Labels: Album Anniversary, Desert Storm Records, DJ Clue, HIP HOP, The Professional 3
 - [Mac Dre, 16 wit Dre, Vol. 2: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/16-wit-dre-vol-2.html) | 2026-12-19 | Labels: 16 wit Dre Vol. 2, DJ Backside, Hyphy, Mac Dre, Thizz
 - [Marvin Gaye, Hitch Hike: Released December 19, 1962](https://music.theotgnetwork.com/2026/12/hitch-hike-1962.html) | 2026-12-19 | Labels: Hitch Hike, Marvin Gaye, Motown, Singles, Tamla
 - [Styles P, Time Is Money: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/time-is-money.html) | 2026-12-19 | Labels: Albums, Ruff Ryders, Styles P, The LOX, Time Is Money
@@ -365,8 +367,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Sy Oliver: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/sy-oliver-born-1910.html) | 2026-12-17 | Labels: Big Band, Birthday, Jazz Arranger, Sy Oliver
 - [Spade Cooley: Born December 17, 1910](https://music.theotgnetwork.com/2026/12/spade-cooley-born-1910.html) | 2026-12-17 | Labels: Birthday, Oklahoma, Spade Cooley, Western Swing
 - [Art Neville: Born December 17, 1937](https://music.theotgnetwork.com/2026/12/art-neville-born-1937.html) | 2026-12-17 | Labels: Art Neville, Birthday, New Orleans Funk, The Meters
-- [The Beatles Bootleg Recordings 1963: Released December 17, 2013](https://music.theotgnetwork.com/2026/12/beatles-bootleg-recordings-1963-released.html) | 2026-12-17 | Labels: Album Anniversary, Apple Records, Bootleg Recordings, The Beatles
-- [Lil' Romeo, Game Time: Released December 17, 2002](https://music.theotgnetwork.com/2026/12/lil-romeo-game-time-2002.html) | 2026-12-17 | Labels: Album Anniversary, Game Time, Lil' Romeo, No Limit Records
 
 ## O.T.G Shoes (Lane blog)
 

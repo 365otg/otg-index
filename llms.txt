@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T14:26:45Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T15:06:52Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Grand Hustle, In da Streetz Volume 4: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/in-da-streetz-volume-4.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, Grand Hustle, HIP HOP, In da Streetz Volume 4, T.I.
+- [DJ Clue, The Professional 3: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/the-professional-3-released-december-19.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, Desert Storm Records, DJ Clue, HIP HOP, The Professional 3
 - [Jimmy Rogers: Died December 19, 1997](https://history.theotgnetwork.com/2026/12/jimmy-rogers-died-december-19.html): O.T.G History, 2026-12-19. Labels: Chess Records, Chicago Blues, Death Anniversary, Jimmy Rogers, Muddy Waters
 - [Bruce M. Wright: Born December 19, 1917](https://history.theotgnetwork.com/2026/12/bruce-wright-born-december-19.html): O.T.G History, 2026-12-19. Labels: Birthday, Black Robes White Justice, Bruce M. Wright, Civil Rights, New York Courts
 - [DSN Corporation: Founded December 19, 2012](https://culture.theotgnetwork.com/2026/12/dsn-corporation-2012.html): O.T.G Culture, 2026-12-19. Labels: Business, DSN Corporation, Japan, Satellites, SKY Perfect JSAT
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [The Jazz Singer: Neil Diamond's Debut, Released December 19, 1980](https://movies.theotgnetwork.com/2026/12/the-jazz-singer-1980.html): O.T.G Movies, 2026-12-19. Labels: Drama, Laurence Olivier, Neil Diamond, Soundtrack
 - [Seems Like Old Times: Neil Simon Comedy, December 19, 1980](https://movies.theotgnetwork.com/2026/12/seems-like-old-times-1980.html): O.T.G Movies, 2026-12-19. Labels: Chevy Chase, Comedy, Goldie Hawn, Neil Simon
 - [Almost an Angel: Released December 19, 1990](https://movies.theotgnetwork.com/2026/12/almost-an-angel-released-1990.html): O.T.G Movies, 2026-12-19. Labels: Almost an Angel, Comedy, John Cornell, Paramount Pictures, Paul Hogan
-- [Tim Reid: Born December 19, 1944](https://culture.theotgnetwork.com/2026/12/tim-reid-born-1944.html): O.T.G Culture, 2026-12-19. Labels: Frank's Place, Sister, Tim Reid, WKRP in Cincinnati
-- [Maurice White: Born December 19, 1941](https://music.theotgnetwork.com/2026/12/maurice-white-born-1941.html): O.T.G Music, 2026-12-19. Labels: Birthday, Earth, Maurice White, Soul, Wind & Fire
 
 ## Optional
 
