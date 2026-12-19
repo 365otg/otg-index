@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T12:59:19Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-19T14:07:56Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Bruce M. Wright: Born December 19, 1917](https://history.theotgnetwork.com/2026/12/bruce-wright-born-december-19.html): O.T.G History, 2026-12-19. Labels: Birthday, Black Robes White Justice, Bruce M. Wright, Civil Rights, New York Courts
+- [DSN Corporation: Founded December 19, 2012](https://culture.theotgnetwork.com/2026/12/dsn-corporation-2012.html): O.T.G Culture, 2026-12-19. Labels: Business, DSN Corporation, Japan, Satellites, SKY Perfect JSAT
+- [Magic Island: Released December 19, 1995](https://movies.theotgnetwork.com/2026/12/magic-island-1995.html): O.T.G Movies, 2026-12-19. Labels: Family Films, Full Moon, Magic Island, Moonbeam, Zachery Ty Bryan
+- [The Girl Can't Help It: Released December 19, 1956](https://movies.theotgnetwork.com/2026/12/the-girl-cant-help-it.html): O.T.G Movies, 2026-12-19. Labels: Frank Tashlin, Jayne Mansfield, Little Richard, Rock and Roll Films, The Girl Can't Help It
+- [A Christmas Melody: Premiered December 19, 2015](https://movies.theotgnetwork.com/2026/12/blog-post.html): O.T.G Movies, 2026-12-19. Labels: A Christmas Melody, Christmas Movies, Hallmark Channel, Lacey Chabert, Mariah Carey
 - [Breakin' 2: Electric Boogaloo: Released December 19, 1984](https://movies.theotgnetwork.com/2026/12/breakin-2-electric-boogaloo.html): O.T.G Movies, 2026-12-19. Labels: Breakin' 2, Cannon Films, Electric Boogaloo, Hip Hop Films, Shabba-Doo
 - [Mac Dre, 16 wit Dre, Vol. 2: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/16-wit-dre-vol-2.html): O.T.G Music, 2026-12-19. Labels: 16 wit Dre Vol. 2, DJ Backside, Hyphy, Mac Dre, Thizz
 - [Marvin Gaye, Hitch Hike: Released December 19, 1962](https://music.theotgnetwork.com/2026/12/hitch-hike-1962.html): O.T.G Music, 2026-12-19. Labels: Hitch Hike, Marvin Gaye, Motown, Singles, Tamla
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Tim Reid: Born December 19, 1944](https://culture.theotgnetwork.com/2026/12/tim-reid-born-1944.html): O.T.G Culture, 2026-12-19. Labels: Frank's Place, Sister, Tim Reid, WKRP in Cincinnati
 - [Maurice White: Born December 19, 1941](https://music.theotgnetwork.com/2026/12/maurice-white-born-1941.html): O.T.G Music, 2026-12-19. Labels: Birthday, Earth, Maurice White, Soul, Wind & Fire
 - [Cicely Tyson: Born December 19, 1924](https://history.theotgnetwork.com/2026/12/cicely-tyson-born-1924.html): O.T.G History, 2026-12-19. Labels: Birthday, Black History, Cicely Tyson, Presidential Medal of Freedom, Tony Awards
-- [Martin Luther King Sr.: Born December 19, 1897](https://history.theotgnetwork.com/2026/12/martin-luther-king-sr-born-1897.html): O.T.G History, 2026-12-19. Labels: Atlanta, Birthday, Black History, Ebenezer Baptist Church, Martin Luther King Sr.
-- [Reggie White: Born December 19, 1961](https://history.theotgnetwork.com/2026/12/reggie-white-born-1961.html): O.T.G History, 2026-12-19. Labels: Birthday, Green Bay Packers, NFL, Philadelphia Eagles, Reggie White
-- [Allen Iverson Traded to Denver: December 19, 2006](https://history.theotgnetwork.com/2026/12/allen-iverson-traded-denver-2006.html): O.T.G History, 2026-12-19. Labels: Allen Iverson, Black History, Denver Nuggets, NBA, Philadelphia 76ers
-- [Carter G. Woodson: Born December 19, 1875](https://history.theotgnetwork.com/2026/12/carter-woodson-born-1875.html): O.T.G History, 2026-12-19. Labels: ASALH, Birthday, Black History, Carter G. Woodson, Harvard University
-- [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html): O.T.G Daily News, 2026-12-19. Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
 
 ## Optional
 
