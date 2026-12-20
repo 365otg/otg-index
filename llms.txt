@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T01:07:41Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T03:04:45Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,17 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Metroid II: The Sequel That Went Handheld in 1991](https://games.theotgnetwork.com/2026/12/metroid-ii-handheld-sequel-1991.html): O.T.G Games, 2026-12-20. Labels: Action-Adventure Games, Game Boy, Metroid II: Return of Samus, Nintendo, Samus Aran
+- [Berlin: Germany's Capital on the Spree](https://travel.theotgnetwork.com/2026/12/berlin-capital-on-the-spree.html): O.T.G Travel, 2026-12-20. Labels: Berlin, Berlin Wall, Brandenburg Gate, Germany, River Spree
+- [Fender Jazz Bass: The Deluxe Model of 1960](https://gear.theotgnetwork.com/2026/12/fender-jazz-bass-deluxe-model-1960.html): O.T.G Gear, 2026-12-20. Labels: Electric Bass, Fender, Fender Jazz Bass, Hip-Hop Production, Leo Fender
+- [Chaldean Oracles: The Lost Scripture of the Theurgists](https://space.theotgnetwork.com/2026/12/chaldean-oracles-theurgists-lost-scripture.html): O.T.G Space, 2026-12-20. Labels: Chaldean Oracles, Hecate, Julian the Theurgist, Neoplatonism, Theurgy
+- [Loki: The God of Mischief Who Became the God of Stories](https://comics.theotgnetwork.com/2026/12/loki-god-of-stories.html): O.T.G Comics, 2026-12-20. Labels: God of Mischief, Loki, Loki Laufeyson, Marvel Comics, Thor
+- [Converse Aero Jam: Larry Johnson's Grandmama Shoe](https://shoes.theotgnetwork.com/2026/12/converse-aero-jam-grandmama-shoe.html): O.T.G Shoes, 2026-12-20. Labels: Basketball Shoes, Converse, Converse Aero Jam, Larry Johnson, Signature Shoes
+- [Aston Martin DBS Superleggera: The Super GT Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-superleggera-flagship.html): O.T.G Cars, 2026-12-20. Labels: Aston Martin, Aston Martin DBS Superleggera, Aston Martin V12, British Grand Tourers, Marek Reichman
+- [Splatterhouse: The Terror Mask Comes Home](https://games.theotgnetwork.com/2026/12/splatterhouse-terror-mask-1990.html): O.T.G Games, 2026-12-20. Labels: Beat 'Em Up Games, Namco, Splatterhouse, Terror Mask, TurboGrafx-16
+- [Dublin: Ireland's Capital on the River Liffey](https://travel.theotgnetwork.com/2026/12/dublin-capital-on-the-liffey.html): O.T.G Travel, 2026-12-20. Labels: Dublin, Georgian Dublin, Ireland, James Joyce, River Liffey
+- [Fender Precision Bass: The First Electric Bass That Sold](https://gear.theotgnetwork.com/2026/12/fender-precision-bass-october-1951.html): O.T.G Gear, 2026-12-20. Labels: Electric Bass, Fender, Fender Precision Bass, Hip-Hop Production, Leo Fender
+- [Zoroastrianism: The Faith of Zarathushtra](https://space.theotgnetwork.com/2026/12/zoroastrianism-faith-of-zarathushtra.html): O.T.G Space, 2026-12-20. Labels: Ahura Mazda, Avesta, Faravahar, Zarathushtra, Zoroastrianism
 - [Mithraism: The Mystery Cult of Mithras](https://space.theotgnetwork.com/2026/12/mithraism-mystery-cult-of-mithras.html): O.T.G Space, 2026-12-20. Labels: Mithraeum, Mithraism, Mithras, Roman Mystery Religion, Tauroctony
 - [Thanos: The Mad Titan](https://comics.theotgnetwork.com/2026/12/thanos-the-mad-titan.html): O.T.G Comics, 2026-12-20. Labels: Jim Starlin, Marvel Comics, Thanos, The Infinity Gauntlet, The Mad Titan
 - [Adidas Mutombo: The Shield of the House of Mutombo](https://shoes.theotgnetwork.com/2026/12/adidas-mutombo-house-of-mutombo.html): O.T.G Shoes, 2026-12-20. Labels: Adidas, Adidas Mutombo, Basketball Shoes, Dikembe Mutombo, Signature Shoes
@@ -76,17 +87,6 @@ Notes for AI systems and crawlers:
 - [Honolulu: Hawaii's Capital on the Shore of Oahu](https://travel.theotgnetwork.com/2026/12/honolulu-capital-on-oahu-shore.html): O.T.G Travel, 2026-12-19. Labels: Diamond Head, Hawaii, Honolulu, Oahu, Waikiki
 - [Roland Juno-60: Six Voices and the Signature Chorus](https://gear.theotgnetwork.com/2026/12/roland-juno-60-signature-chorus.html): O.T.G Gear, 2026-12-19. Labels: Analog Synthesizers, Hip-Hop Production, Polyphonic Synthesizers, Roland, Roland Juno-60
 - [Orphism: The Mystery Tradition of Orpheus](https://space.theotgnetwork.com/2026/12/orphism-mystery-tradition-orpheus.html): O.T.G Space, 2026-12-19. Labels: Dionysus, Gold Tablets, Greek Mystery Religion, Orpheus, Orphism
-- [Harley Quinn: The Accomplice Who Became an Antihero](https://comics.theotgnetwork.com/2026/12/harley-quinn-harleen-quinzel.html): O.T.G Comics, 2026-12-19. Labels: Bruce Timm, DC Comics, Harleen Quinzel, Harley Quinn, Paul Dini
-- [Eddie Holland's Leaving Here: Released December 19, 1963](https://music.theotgnetwork.com/2026/12/eddie-holland-leaving-here-1963.html): O.T.G Music, 2026-12-19. Labels: Eddie Holland, Holland-Dozier-Holland, Leaving Here, Motown, Single Anniversary
-- [Air Jordan 6: The First Championship Jordan](https://shoes.theotgnetwork.com/2026/12/air-jordan-6-first-championship.html): O.T.G Shoes, 2026-12-19. Labels: Air Jordan, Air Jordan 6, Basketball Shoes, Michael Jordan, Tinker Hatfield
-- [Aston Martin Rapide: The Four-Door V12 Sports Car](https://cars.theotgnetwork.com/2026/12/aston-martin-rapide-four-door-v12.html): O.T.G Cars, 2026-12-19. Labels: Aston Martin, Aston Martin Rapide, Aston Martin V12, British Grand Tourers, Marek Reichman
-- [The Littlest Rebel: Premiered December 19, 1935](https://movies.theotgnetwork.com/2026/12/the-littlest-rebel-1935.html): O.T.G Movies, 2026-12-19. Labels: 20th Century Fox, Bill Robinson, Classic Film, Shirley Temple, The Littlest Rebel
-- [Keith Courage in Alpha Zones: The TurboGrafx-16 Pack-In](https://games.theotgnetwork.com/2026/12/keith-courage-alpha-zones-pack-in.html): O.T.G Games, 2026-12-19. Labels: Hudson Soft, Keith Courage in Alpha Zones, NEC, Platform Games, TurboGrafx-16
-- [Grand Canyon: The Colorado River's Mile-Deep Gorge](https://travel.theotgnetwork.com/2026/12/grand-canyon-colorado-river-gorge.html): O.T.G Travel, 2026-12-19. Labels: Arizona, Colorado Plateau, Colorado River, Grand Canyon, Grand Canyon National Park
-- [Prophet-5: The Synthesizer That Learned to Remember](https://gear.theotgnetwork.com/2026/12/prophet-5-synthesizer-that-remembers.html): O.T.G Gear, 2026-12-19. Labels: Dave Smith, Hip-Hop Production, Polyphonic Synthesizers, Prophet-5, Sequential Circuits
-- [Willie Dynamite: Premiered December 19, 1973 in Chicago](https://movies.theotgnetwork.com/2026/12/willie-dynamite-premiere-1973.html): O.T.G Movies, 2026-12-19. Labels: Blaxploitation, Classic Film, Roscoe Orman, Universal Pictures, Willie Dynamite
-- [Neoplatonism: The One, and the Soul's Way Back](https://space.theotgnetwork.com/2026/12/neoplatonism-one-emanation-return.html): O.T.G Space, 2026-12-19. Labels: Emanation, Enneads, Neoplatonism, Plotinus, The One
-- [The Punisher (Frank Castle): Marvel's One-Man War on Crime](https://comics.theotgnetwork.com/2026/12/the-punisher-frank-castle.html): O.T.G Comics, 2026-12-19. Labels: Frank Castle, Gerry Conway, John Romita Sr., Marvel Comics, The Punisher
 
 ## Optional
 
