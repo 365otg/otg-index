@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T15:51:43Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T16:00:59Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -136,6 +136,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 21.
 
+- [Boeing 707: First Flight December 20, 1957](https://cars.theotgnetwork.com/2026/12/boeing-707-first-flight.html) | 2026-12-20 | Labels: Aviation History, Boeing 707, Jet Age, Pan Am
 - [Aston Martin DBX: The First SUV in 106 Years](https://cars.theotgnetwork.com/2026/12/aston-martin-dbx-first-suv.html) | 2026-12-20 | Labels: Aston Martin, Aston Martin DBX, British Luxury SUVs, Marek Reichman, Mercedes-AMG V8
 - [Aston Martin DBS Superleggera: The Super GT Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-superleggera-flagship.html) | 2026-12-20 | Labels: Aston Martin, Aston Martin DBS Superleggera, Aston Martin V12, British Grand Tourers, Marek Reichman
 - [Aston Martin Vantage: The AMG-Engined Entry Sports Car](https://cars.theotgnetwork.com/2026/12/aston-martin-vantage-amg-sports-car.html) | 2026-12-20 | Labels: Aston Martin, Aston Martin Vantage, British Sports Cars, Marek Reichman, Mercedes-AMG V8
@@ -156,7 +157,6 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Aston Martin DB6: The Kamm-Tail Four-Seater](https://cars.theotgnetwork.com/2026/12/aston-martin-db6-kamm-tail-four-seater.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB6, British Grand Tourers, Carrozzeria Touring, Tadek Marek
 - [Aston Martin DB5: The Goldfinger Grand Tourer](https://cars.theotgnetwork.com/2026/12/aston-martin-db5-goldfinger-grand-tourer.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB5, British Grand Tourers, Carrozzeria Touring, Tadek Marek
 - [Aston Martin DB4: The Clean-Sheet Car of 1958](https://cars.theotgnetwork.com/2026/12/aston-martin-db4-clean-sheet-1958.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB4, British Grand Tourers, Carrozzeria Touring, Tadek Marek
-- [Aston Martin DB2: The First of the David Brown Era](https://cars.theotgnetwork.com/2026/12/aston-martin-db2-david-brown-first.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB2, British Grand Tourers, David Brown, Le Mans
 
 ## O.T.G Movies (Lane blog)
 

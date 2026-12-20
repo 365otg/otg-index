@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T15:51:43Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T16:00:59Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Boeing 707: First Flight December 20, 1957](https://cars.theotgnetwork.com/2026/12/boeing-707-first-flight.html): O.T.G Cars, 2026-12-20. Labels: Aviation History, Boeing 707, Jet Age, Pan Am
 - [Whassup? Turns 27 — Budweiser's Catchphrase, First Aired December 20, 1999](https://www.otgdailynews.com/2026/12/whassup-budweiser-december-20-1999.html): O.T.G Daily News, 2026-12-20. Labels: 1990s, Budweiser, Commercials, Whassup?
 - [Life Is Beautiful: Released December 20, 1997](https://movies.theotgnetwork.com/2026/12/life-is-beautiful-released-december-20.html): O.T.G Movies, 2026-12-20. Labels: Academy Awards, Film Anniversary, Italian Cinema, Life Is Beautiful, Roberto Benigni
 - [The Breakthrough Turns 21 — Mary J. Blige's No. 1 Album, Released December 20, 2005](https://www.pariseighty.blog/2026/12/the-breakthrough-mary-j-blige-december-20-2005.html): PARIS EIGHTY, 2026-12-20. Labels: albums, Mary J. Blige, r&b, The Breakthrough
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Mary J. Blige, Ballads: Released December 20, 2000](https://music.theotgnetwork.com/2026/12/mary-j-blige-ballads-december-2000.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, Ballads, Mary J. Blige, r&b
 - [Jeezy, TM:103 Hustlerz Ambition: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/jeezy-tm103-hustlerz-ambition.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, HIP HOP, TM103, Young Jeezy
 - [Gucci Mane, East Atlanta Santa 3: Released December 20, 2019](https://music.theotgnetwork.com/2026/12/gucci-mane-east-atlanta-santa-3.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, East Atlanta Santa 3, Gucci Mane, HIP HOP
-- [Nicki Minaj, Stupid Hoe: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/nicki-minaj-stupid-hoe.html): O.T.G Music, 2026-12-20. Labels: HIP HOP, Nicki Minaj, Single Anniversary, Stupid Hoe
 
 ## Optional
 
