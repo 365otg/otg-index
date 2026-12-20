@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T10:33:50Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T11:04:25Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [SZA, Drive: Released December 20, 2024](https://music.theotgnetwork.com/2026/12/sza-drive-lana-single.html): O.T.G Music, 2026-12-20. Labels: Drive, r&b, Single Anniversary, SZA
+- [SZA, SOS Deluxe: Lana: Released December 20, 2024](https://music.theotgnetwork.com/2026/12/sza-sos-deluxe-lana.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, r&b, SOS, SZA
 - [Mary J. Blige, Ballads: Released December 20, 2000](https://music.theotgnetwork.com/2026/12/mary-j-blige-ballads-december-2000.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, Ballads, Mary J. Blige, r&b
 - [Jeezy, TM:103 Hustlerz Ambition: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/jeezy-tm103-hustlerz-ambition.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, HIP HOP, TM103, Young Jeezy
 - [Gucci Mane, East Atlanta Santa 3: Released December 20, 2019](https://music.theotgnetwork.com/2026/12/gucci-mane-east-atlanta-santa-3.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, East Atlanta Santa 3, Gucci Mane, HIP HOP
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Fender Jazz Bass: The Deluxe Model of 1960](https://gear.theotgnetwork.com/2026/12/fender-jazz-bass-deluxe-model-1960.html): O.T.G Gear, 2026-12-20. Labels: Electric Bass, Fender, Fender Jazz Bass, Hip-Hop Production, Leo Fender
 - [Chaldean Oracles: The Lost Scripture of the Theurgists](https://space.theotgnetwork.com/2026/12/chaldean-oracles-theurgists-lost-scripture.html): O.T.G Space, 2026-12-20. Labels: Chaldean Oracles, Hecate, Julian the Theurgist, Neoplatonism, Theurgy
 - [Loki: The God of Mischief Who Became the God of Stories](https://comics.theotgnetwork.com/2026/12/loki-god-of-stories.html): O.T.G Comics, 2026-12-20. Labels: God of Mischief, Loki, Loki Laufeyson, Marvel Comics, Thor
-- [Converse Aero Jam: Larry Johnson's Grandmama Shoe](https://shoes.theotgnetwork.com/2026/12/converse-aero-jam-grandmama-shoe.html): O.T.G Shoes, 2026-12-20. Labels: Basketball Shoes, Converse, Converse Aero Jam, Larry Johnson, Signature Shoes
-- [Aston Martin DBS Superleggera: The Super GT Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-superleggera-flagship.html): O.T.G Cars, 2026-12-20. Labels: Aston Martin, Aston Martin DBS Superleggera, Aston Martin V12, British Grand Tourers, Marek Reichman
 
 ## Optional
 
