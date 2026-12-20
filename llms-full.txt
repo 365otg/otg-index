@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T14:00:28Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T15:07:39Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,8 +11,10 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 5.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 7.
 
+- [Rickey Henderson Died December 20, 2024 — Baseball's Man of Steal, Remembered at 65](https://www.otgdailynews.com/2026/12/rickey-henderson-died-december-20-2024.html) | 2026-12-20 | Labels: Baseball, Hall of Fame, Oakland Athletics, Rickey Henderson
+- [The Godfather Part II Turns 52 — Released December 20, 1974, the Sequel That Won Best Picture](https://www.otgdailynews.com/2026/12/the-godfather-part-ii-december-20-1974.html) | 2026-12-20 | Labels: Al Pacino, Film, Francis Ford Coppola, The Godfather Part II
 - [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html) | 2026-12-19 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
 - [Luigi Mangione Gets More Than 35 Years in Federal Prison in Brian Thompson Killing](https://www.otgdailynews.com/2026/12/luigi-mangione-sentenced-35-years-federal.html) | 2026-12-18 | Labels: Breaking News, Brian Thompson, Luigi Mangione, New York, O.T.G Daily News
 - [Magnitude 7.2 Earthquake Shakes Eastern Hokkaido — No Tsunami Warning, No Damage Reported Yet](https://www.otgdailynews.com/2026/12/magnitude-72-earthquake-shakes-eastern.html) | 2026-12-18 | Labels: Breaking News, Earthquake, Japan, O.T.G Daily News, World News
@@ -21,22 +23,25 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). No stories from this blog are in the current 300-story window.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 1.
 
+- [Lord Infamous Died December 20, 2013 — The Three 6 Mafia Co-Founder, Remembered](https://www.pariseighty.blog/2026/12/lord-infamous-died-december-20-2013.html) | 2026-12-20 | Labels: DJ Paul, Hip-Hop, Lord Infamous, Three 6 Mafia
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). No stories from this blog are in the current 300-story window.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 1.
 
+- [Captain America Turns 86 — The First Appearance, On Sale December 20, 1940](https://www.supplythework.xyz/2026/12/captain-america-first-appearance-december-20-1940.html) | 2026-12-20 | Labels: Captain America, Comics, Jack Kirby, Joe Simon, Timely Comics
 
 ## O.T.G Deals (House blog)
 
-Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](https://deals.theotgnetwork.com/). [sitemap.xml](https://deals.theotgnetwork.com/sitemap.xml) | [atom.xml](https://deals.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
+Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](https://deals.theotgnetwork.com/). [sitemap.xml](https://deals.theotgnetwork.com/sitemap.xml) | [atom.xml](https://deals.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
+- [Streets of Rage 2 Turns 34 — Sega's Beat-'Em-Up Classic, Released December 20, 1992](https://deals.theotgnetwork.com/2026/12/streets-of-rage-2-december-20-1992.html) | 2026-12-20 | Labels: Games, Mega Drive, Sega, Streets of Rage 2
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 27.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
 - [De'Aaron Fox: Born December 20, 1997 in New Orleans](https://history.theotgnetwork.com/2026/12/deaaron-fox-born-december-20.html) | 2026-12-20 | Labels: Birthday, De'Aaron Fox, Kentucky Wildcats, NBA
 - [Blue Lives Matter: Formed December 20, 2014](https://history.theotgnetwork.com/2026/12/blue-lives-matter-formed.html) | 2026-12-20 | Labels: 2014, American Movements, Blue Lives Matter, New York City
@@ -63,13 +68,14 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Grover Washington Jr.: Died December 17, 1999](https://history.theotgnetwork.com/2026/12/grover-washington-jr-died-1999.html) | 2026-12-17 | Labels: Grover Washington Jr., Philadelphia, Saxophone, Smooth Jazz
 - [Arab Spring: Mohamed Bouazizi and December 17, 2010](https://history.theotgnetwork.com/2026/12/arab-spring-begins-2010.html) | 2026-12-17 | Labels: Arab Spring, Middle East History, Mohamed Bouazizi, Tunisia
 - [W Las Vegas Tower: Opened December 17, 2003](https://history.theotgnetwork.com/2026/12/w-las-vegas-opened-2003.html) | 2026-12-17 | Labels: Las Vegas History, Las Vegas Strip, Mandalay Bay, W Las Vegas
-- [Russell Maroon Shoatz: Died December 17, 2021](https://history.theotgnetwork.com/2026/12/russell-shoatz-died-december-17-2021.html) | 2026-12-17 | Labels: Black History, Black Liberation Army, Philadelphia, Russell Maroon Shoatz
-- [Rayful Edmond: Died December 17, 2024](https://history.theotgnetwork.com/2026/12/rayful-edmond-died-december-17-2024.html) | 2026-12-17 | Labels: Black History, Crack Era, Rayful Edmond, Washington D.C.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 28.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
+- [Jimmy Johnson: Born December 20, 1918](https://sports.theotgnetwork.com/2026/12/jimmy-johnson-born-december-20.html) | 2026-12-20 | Labels: Baseball History, Indianapolis Crawfords, Jimmy Johnson, Negro Leagues
+- [Mahlon Duckett: Born December 20, 1922](https://sports.theotgnetwork.com/2026/12/mahlon-duckett-born-december-20.html) | 2026-12-20 | Labels: Baseball History, Mahlon Duckett, Negro Leagues, Philadelphia Stars
+- [Marlin Carter: Died December 20, 1993](https://sports.theotgnetwork.com/2026/12/marlin-carter-died-december-20.html) | 2026-12-20 | Labels: Baseball History, Marlin Carter, Memphis Red Sox, Negro Leagues
 - [Mike Herrera: Born December 19, 1892 in Havana, Cuba](https://sports.theotgnetwork.com/2026/12/mike-herrera-born-december-19.html) | 2026-12-19 | Labels: Baseball History, Boston Red Sox, Cuban Baseball, Mike Herrera, Negro Leagues
 - [Cornelius Cook, Indianapolis Athletics: Died December 19, 1987](https://sports.theotgnetwork.com/2026/12/cornelius-cook-died-december-1987.html) | 2026-12-19 | Labels: Baseball History, Cornelius Cook, Indianapolis Athletics, Negro Leagues
 - [Louis Burgee, Hilldale Club Outfielder: Born December 19, 1890](https://sports.theotgnetwork.com/2026/12/louis-burgee-born-december-1890.html) | 2026-12-19 | Labels: Baseball History, Hilldale Club, Louis Burgee, Negro Leagues
@@ -152,7 +158,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 42.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 38.
 
 - [The Godfather Part II: Released December 20, 1974](https://movies.theotgnetwork.com/2026/12/godfather-part-ii-1974.html) | 2026-12-20 | Labels: Al Pacino, Crime Film, Francis Ford Coppola, The Godfather Part II
 - [The Littlest Rebel: Premiered December 19, 1935](https://movies.theotgnetwork.com/2026/12/the-littlest-rebel-1935.html) | 2026-12-19 | Labels: 20th Century Fox, Bill Robinson, Classic Film, Shirley Temple, The Littlest Rebel
@@ -192,10 +198,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Frank Miller's The Spirit: Premiered December 17, 2008](https://movies.theotgnetwork.com/2026/12/the-spirit-premiered-2008.html) | 2026-12-17 | Labels: Comic Book Film, Frank Miller, Samuel L. Jackson, The Spirit
 - [Pete 'n' Tillie: Released December 17, 1972](https://movies.theotgnetwork.com/2026/12/pete-n-tillie-released-1972.html) | 2026-12-17 | Labels: Carol Burnett, Martin Ritt, Pete 'n' Tillie, Walter Matthau
 - [A Christmas Story Live!: Premiered December 17, 2017](https://movies.theotgnetwork.com/2026/12/a-christmas-story-live-2017.html) | 2026-12-17 | Labels: A Christmas Story Live!, Holiday Special, Matthew Broderick, Maya Rudolph
-- [Rainbow on the River: Premiered December 17, 1936](https://movies.theotgnetwork.com/2026/12/rainbow-on-the-river-.html) | 2026-12-17 | Labels: Bobby Breen, Classic Hollywood, Louise Beavers, Rainbow on the River
-- [Tiptoes: Premiered December 17, 2002](https://movies.theotgnetwork.com/2026/12/tiptoes-premiered-december-17-2002.html) | 2026-12-17 | Labels: Gary Oldman, Matthew McConaughey, Peter Dinklage, Tiptoes
-- [Why Him?: Premiered December 17, 2016](https://movies.theotgnetwork.com/2026/12/why-him-premiered-december-17-2016.html) | 2026-12-17 | Labels: Bryan Cranston, Comedy Film, James Franco, Why Him?
-- [Lemony Snicket's Unfortunate Events: Released December 17, 2004](https://movies.theotgnetwork.com/2026/12/lemony-snicket-released-december-17-2004.html) | 2026-12-17 | Labels: Daniel Handler, Family Film, Jim Carrey, Lemony Snicket's A Series of Unfortunate Events
 
 ## The Journeyman Guild (Lane blog)
 
@@ -225,7 +227,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
 - [Novartis Began Operations on December 20, 1996](https://culture.theotgnetwork.com/2026/12/novartis-began-operations-1996.html) | 2026-12-20 | Labels: Business, Mergers, Novartis, Switzerland
 - [Sunshine Sammy Morrison: Born December 20, 1912](https://culture.theotgnetwork.com/2026/12/sunshine-sammy-morrison-our-gang.html) | 2026-12-20 | Labels: Black Film History, Child Actors, Our Gang, Sunshine Sammy Morrison
@@ -251,8 +253,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [The Simpsons Premiere and Bartmania: December 17, 1989](https://culture.theotgnetwork.com/2026/12/the-simpsons-premiere-and-bartmania.html) | 2026-12-17 | Labels: Animation History, Bartmania, Fox, The Simpsons
 - [Major League Soccer: Founded December 17, 1993](https://culture.theotgnetwork.com/2026/12/major-league-soccer-founded-1993.html) | 2026-12-17 | Labels: Major League Soccer, MLS, Soccer, World Cup
 - [Vogue Magazine: First Issue December 17, 1892](https://culture.theotgnetwork.com/2026/12/vogue-magazine-first-issue-1892.html) | 2026-12-17 | Labels: Fashion History, Magazine History, New York City, Vogue
-- [Timmie Rogers: Died December 17, 2006](https://culture.theotgnetwork.com/2026/12/timmie-rogers-died-december-17-2006.html) | 2026-12-17 | Labels: Comedy, Detroit, National Comedy Hall of Fame, Timmie Rogers
-- [Lil Rel Howery: Born December 17, 1979](https://culture.theotgnetwork.com/2026/12/lil-rel-howery-born-december-1979.html) | 2026-12-17 | Labels: Birthday, Chicago, Comedy, Get Out, Lil Rel Howery
 
 ## O.T.G Games (Lane blog)
 
@@ -303,6 +303,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Bobby Darin: Died December 20, 1973](https://music.theotgnetwork.com/2026/12/bobby-darin-died-december-20.html) | 2026-12-20 | Labels: Bobby Darin, Grammy Awards, Music History, Rock And Roll
 - [Don Law: Died December 20, 1982](https://music.theotgnetwork.com/2026/12/don-law-died-december-20.html) | 2026-12-20 | Labels: Columbia Records, Country music, Don Law, Music History, Robert Johnson
 - [Magnolia Shorty, Queen of Bounce: Died December 20, 2010](https://music.theotgnetwork.com/2026/12/magnolia-shorty-december-20.html) | 2026-12-20 | Labels: Bounce Music, Cash Money Records, Magnolia Shorty, New Orleans
 - [JoJo: Born December 20, 1990 in Brattleboro, Vermont](https://music.theotgnetwork.com/2026/12/jojo-born-december-20.html) | 2026-12-20 | Labels: Birthday, JoJo, Pop, r&b
@@ -352,7 +353,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Pee Wee Crayton, Blues Guitarist: Born December 18, 1914](https://music.theotgnetwork.com/2026/12/blog-post_15.html) | 2026-12-18 | Labels: Blues, Blues Guitar, Pee Wee Crayton, Texas
 - [Eddie 'Cleanhead' Vinson: Born December 18, 1917](https://music.theotgnetwork.com/2026/12/eddie-vinson-born-december-1917.html) | 2026-12-18 | Labels: Blues, Eddie Vinson, Houston, Jazz
 - [King Kolax, Chicago Bandleader: Died December 18, 1991](https://music.theotgnetwork.com/2026/12/king-kolax-died-december-1991.html) | 2026-12-18 | Labels: Big Band, Chicago, Jazz, King Kolax
-- [Lonnie Brooks: Born December 18, 1933](https://music.theotgnetwork.com/2026/12/lonnie-brooks-born-1933.html) | 2026-12-18 | Labels: Birthday, Blues, Chicago Blues, Lonnie Brooks
 
 ## O.T.G Shoes (Lane blog)
 
