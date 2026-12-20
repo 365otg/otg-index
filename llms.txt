@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T16:00:59Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T17:02:43Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,15 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Once Upon a Time in the West: Premiered December 20, 1968](https://movies.theotgnetwork.com/2026/12/once-upon-time-west-premiere.html): O.T.G Movies, 2026-12-20. Labels: Ennio Morricone, Film Anniversary, Once Upon a Time in the West, Sergio Leone, Westerns
+- [Ames Research Center Turns 87 — NASA's Silicon Valley Lab, Founded December 20, 1939](https://www.otgdailynews.com/2026/12/ames-research-center-december-20-1939.html): O.T.G Daily News, 2026-12-20. Labels: Ames Research Center, Aviation, Moffett Field, NASA
+- [It's a Wonderful Life: Premiered December 20, 1946](https://movies.theotgnetwork.com/2026/12/its-a-wonderful-life-premiere.html): O.T.G Movies, 2026-12-20. Labels: Christmas Films, Film Anniversary, Frank Capra, It's a Wonderful Life, James Stewart
+- [Unpredictable Turns 21 — Jamie Foxx's No. 1 Album, Released December 20, 2005](https://www.pariseighty.blog/2026/12/unpredictable-jamie-foxx-december-20-2005.html): PARIS EIGHTY, 2026-12-20. Labels: albums, Jamie Foxx, r&b, Unpredictable
+- [Gangs of New York: Released December 20, 2002](https://movies.theotgnetwork.com/2026/12/gangs-of-new-york-2002.html): O.T.G Movies, 2026-12-20. Labels: Daniel Day-Lewis, Film Anniversary, Gangs of New York, Leonardo DiCaprio, Martin Scorsese
+- [Pepe Turns 66 — Cantinflas' Hollywood Epic, Released December 20, 1960](https://www.otgdailynews.com/2026/12/pepe-film-december-20-1960-cantinflas.html): O.T.G Daily News, 2026-12-20. Labels: Cantinflas, Film, George Sidney, Pepe
+- [Budweiser's Whassup? Commercial: First Aired December 20, 1999](https://culture.theotgnetwork.com/2026/12/budweiser-whassup-commercial-debut.html): O.T.G Culture, 2026-12-20. Labels: Advertising, Budweiser, Charles Stone III, Super Bowl Commercials, Whassup?
+- [Sunshine Sammy Morrison Born December 20, 1912 — Our Gang's First Child Star](https://www.otgdailynews.com/2026/12/sunshine-sammy-morrison-born-december-20-1912.html): O.T.G Daily News, 2026-12-20. Labels: Child Stars, Little Rascals, Our Gang, Sunshine Sammy Morrison
+- [Meta's AI Couldn't Tell Jay-Z From a Stranger](https://www.otgdailynews.com/2026/12/meta-ai-couldnt-tell-jay-z-from-stranger.html): O.T.G Daily News, 2026-12-20. Labels: Editorial, Jay-Z, Meta AI, Over Time Grind, Paris Eighty
 - [Boeing 707: First Flight December 20, 1957](https://cars.theotgnetwork.com/2026/12/boeing-707-first-flight.html): O.T.G Cars, 2026-12-20. Labels: Aviation History, Boeing 707, Jet Age, Pan Am
 - [Whassup? Turns 27 — Budweiser's Catchphrase, First Aired December 20, 1999](https://www.otgdailynews.com/2026/12/whassup-budweiser-december-20-1999.html): O.T.G Daily News, 2026-12-20. Labels: 1990s, Budweiser, Commercials, Whassup?
 - [Life Is Beautiful: Released December 20, 1997](https://movies.theotgnetwork.com/2026/12/life-is-beautiful-released-december-20.html): O.T.G Movies, 2026-12-20. Labels: Academy Awards, Film Anniversary, Italian Cinema, Life Is Beautiful, Roberto Benigni
@@ -78,15 +87,6 @@ Notes for AI systems and crawlers:
 - [JoJo: Born December 20, 1990 in Brattleboro, Vermont](https://music.theotgnetwork.com/2026/12/jojo-born-december-20.html): O.T.G Music, 2026-12-20. Labels: Birthday, JoJo, Pop, r&b
 - [Jimmy McCracklin: Died December 20, 2012 in San Pablo](https://music.theotgnetwork.com/2026/12/jimmy-mccracklin-december-20.html): O.T.G Music, 2026-12-20. Labels: Blues, Checker Records, Jimmy McCracklin, r&b
 - [Sugar Pie DeSanto: Died December 20, 2024 in Oakland](https://music.theotgnetwork.com/2026/12/sugar-pie-desanto-december-20.html): O.T.G Music, 2026-12-20. Labels: Blues, Chess Records, r&b, Sugar Pie DeSanto
-- [The Concert for Bangladesh: Released December 20, 1971](https://music.theotgnetwork.com/2026/12/blog-post_16.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, Apple Records, George Harrison, The Concert for Bangladesh
-- [NOISE, Adult Swim's Compilation: Released December 20, 2016](https://music.theotgnetwork.com/2026/12/noise-adult-swim-compilation.html): O.T.G Music, 2026-12-20. Labels: Adult Swim, Album Anniversary, NOISE, Noise Music
-- [De'Aaron Fox: Born December 20, 1997 in New Orleans](https://history.theotgnetwork.com/2026/12/deaaron-fox-born-december-20.html): O.T.G History, 2026-12-20. Labels: Birthday, De'Aaron Fox, Kentucky Wildcats, NBA
-- [Ethel Barrymore Theatre: Opened December 20, 1928](https://music.theotgnetwork.com/2026/12/ethel-barrymore-theatre-opened.html): O.T.G Music, 2026-12-20. Labels: Broadway, Ethel Barrymore Theatre, New York City, Theatre History
-- [SZA, Drive: Released December 20, 2024](https://music.theotgnetwork.com/2026/12/sza-drive-lana-single.html): O.T.G Music, 2026-12-20. Labels: Drive, r&b, Single Anniversary, SZA
-- [SZA, SOS Deluxe: Lana: Released December 20, 2024](https://music.theotgnetwork.com/2026/12/sza-sos-deluxe-lana.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, r&b, SOS, SZA
-- [Mary J. Blige, Ballads: Released December 20, 2000](https://music.theotgnetwork.com/2026/12/mary-j-blige-ballads-december-2000.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, Ballads, Mary J. Blige, r&b
-- [Jeezy, TM:103 Hustlerz Ambition: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/jeezy-tm103-hustlerz-ambition.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, HIP HOP, TM103, Young Jeezy
-- [Gucci Mane, East Atlanta Santa 3: Released December 20, 2019](https://music.theotgnetwork.com/2026/12/gucci-mane-east-atlanta-santa-3.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, East Atlanta Santa 3, Gucci Mane, HIP HOP
 
 ## Optional
 

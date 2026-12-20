@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T16:00:59Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T17:02:43Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,8 +11,12 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 8.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 12.
 
+- [Ames Research Center Turns 87 — NASA's Silicon Valley Lab, Founded December 20, 1939](https://www.otgdailynews.com/2026/12/ames-research-center-december-20-1939.html) | 2026-12-20 | Labels: Ames Research Center, Aviation, Moffett Field, NASA
+- [Pepe Turns 66 — Cantinflas' Hollywood Epic, Released December 20, 1960](https://www.otgdailynews.com/2026/12/pepe-film-december-20-1960-cantinflas.html) | 2026-12-20 | Labels: Cantinflas, Film, George Sidney, Pepe
+- [Sunshine Sammy Morrison Born December 20, 1912 — Our Gang's First Child Star](https://www.otgdailynews.com/2026/12/sunshine-sammy-morrison-born-december-20-1912.html) | 2026-12-20 | Labels: Child Stars, Little Rascals, Our Gang, Sunshine Sammy Morrison
+- [Meta's AI Couldn't Tell Jay-Z From a Stranger](https://www.otgdailynews.com/2026/12/meta-ai-couldnt-tell-jay-z-from-stranger.html) | 2026-12-20 | Labels: Editorial, Jay-Z, Meta AI, Over Time Grind, Paris Eighty
 - [Whassup? Turns 27 — Budweiser's Catchphrase, First Aired December 20, 1999](https://www.otgdailynews.com/2026/12/whassup-budweiser-december-20-1999.html) | 2026-12-20 | Labels: 1990s, Budweiser, Commercials, Whassup?
 - [Rickey Henderson Died December 20, 2024 — Baseball's Man of Steal, Remembered at 65](https://www.otgdailynews.com/2026/12/rickey-henderson-died-december-20-2024.html) | 2026-12-20 | Labels: Baseball, Hall of Fame, Oakland Athletics, Rickey Henderson
 - [The Godfather Part II Turns 52 — Released December 20, 1974, the Sequel That Won Best Picture](https://www.otgdailynews.com/2026/12/the-godfather-part-ii-december-20-1974.html) | 2026-12-20 | Labels: Al Pacino, Film, Francis Ford Coppola, The Godfather Part II
@@ -24,8 +28,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 3.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 4.
 
+- [Unpredictable Turns 21 — Jamie Foxx's No. 1 Album, Released December 20, 2005](https://www.pariseighty.blog/2026/12/unpredictable-jamie-foxx-december-20-2005.html) | 2026-12-20 | Labels: albums, Jamie Foxx, r&b, Unpredictable
 - [The Breakthrough Turns 21 — Mary J. Blige's No. 1 Album, Released December 20, 2005](https://www.pariseighty.blog/2026/12/the-breakthrough-mary-j-blige-december-20-2005.html) | 2026-12-20 | Labels: albums, Mary J. Blige, r&b, The Breakthrough
 - [Kim Weston Turns 87 — The Motown Singer Born December 20, 1939](https://www.pariseighty.blog/2026/12/kim-weston-born-december-20-1939.html) | 2026-12-20 | Labels: Kim Weston, Marvin Gaye, Motown, Soul
 - [Lord Infamous Died December 20, 2013 — The Three 6 Mafia Co-Founder, Remembered](https://www.pariseighty.blog/2026/12/lord-infamous-died-december-20-2013.html) | 2026-12-20 | Labels: DJ Paul, Hip-Hop, Lord Infamous, Three 6 Mafia
@@ -44,7 +49,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 25.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
 - [De'Aaron Fox: Born December 20, 1997 in New Orleans](https://history.theotgnetwork.com/2026/12/deaaron-fox-born-december-20.html) | 2026-12-20 | Labels: Birthday, De'Aaron Fox, Kentucky Wildcats, NBA
 - [Blue Lives Matter: Formed December 20, 2014](https://history.theotgnetwork.com/2026/12/blue-lives-matter-formed.html) | 2026-12-20 | Labels: 2014, American Movements, Blue Lives Matter, New York City
@@ -70,7 +75,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Maria W. Stewart: Died December 17, 1879](https://history.theotgnetwork.com/2026/12/maria-w-stewart-died-1879.html) | 2026-12-17 | Labels: Abolition, Black History, Maria W. Stewart, Women's Rights
 - [Grover Washington Jr.: Died December 17, 1999](https://history.theotgnetwork.com/2026/12/grover-washington-jr-died-1999.html) | 2026-12-17 | Labels: Grover Washington Jr., Philadelphia, Saxophone, Smooth Jazz
 - [Arab Spring: Mohamed Bouazizi and December 17, 2010](https://history.theotgnetwork.com/2026/12/arab-spring-begins-2010.html) | 2026-12-17 | Labels: Arab Spring, Middle East History, Mohamed Bouazizi, Tunisia
-- [W Las Vegas Tower: Opened December 17, 2003](https://history.theotgnetwork.com/2026/12/w-las-vegas-opened-2003.html) | 2026-12-17 | Labels: Las Vegas History, Las Vegas Strip, Mandalay Bay, W Las Vegas
 
 ## O.T.G Sports (Lane blog)
 
@@ -110,7 +114,7 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 19.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 18.
 
 - [Berlin: Germany's Capital on the Spree](https://travel.theotgnetwork.com/2026/12/berlin-capital-on-the-spree.html) | 2026-12-20 | Labels: Berlin, Berlin Wall, Brandenburg Gate, Germany, River Spree
 - [Dublin: Ireland's Capital on the River Liffey](https://travel.theotgnetwork.com/2026/12/dublin-capital-on-the-liffey.html) | 2026-12-20 | Labels: Dublin, Georgian Dublin, Ireland, James Joyce, River Liffey
@@ -130,11 +134,10 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [Bangkok: The City of Angels on the Chao Phraya](https://travel.theotgnetwork.com/2026/12/bangkok-city-of-angels-chao-phraya.html) | 2026-12-17 | Labels: Bangkok, Chao Phraya River, Grand Palace, Thailand, Wat Phra Kaew
 - [Rome: The Eternal City on the Tiber](https://travel.theotgnetwork.com/2026/12/rome-eternal-city-tiber.html) | 2026-12-17 | Labels: Colosseum, Italy, River Tiber, Rome, Vatican City
 - [London: The Capital on the Thames](https://travel.theotgnetwork.com/2026/12/london-capital-on-the-thames.html) | 2026-12-17 | Labels: City of London, England, Greater London, London, River Thames
-- [Paris: The City of Light on the Seine](https://travel.theotgnetwork.com/2026/12/paris-city-of-light.html) | 2026-12-17 | Labels: Arrondissements, Eiffel Tower, France, Paris, Seine
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 21.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 20.
 
 - [Boeing 707: First Flight December 20, 1957](https://cars.theotgnetwork.com/2026/12/boeing-707-first-flight.html) | 2026-12-20 | Labels: Aviation History, Boeing 707, Jet Age, Pan Am
 - [Aston Martin DBX: The First SUV in 106 Years](https://cars.theotgnetwork.com/2026/12/aston-martin-dbx-first-suv.html) | 2026-12-20 | Labels: Aston Martin, Aston Martin DBX, British Luxury SUVs, Marek Reichman, Mercedes-AMG V8
@@ -156,12 +159,14 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Aston Martin DBS: William Towns's Clean Break](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-towns-clean-break.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DBS, British Grand Tourers, Tadek Marek, William Towns
 - [Aston Martin DB6: The Kamm-Tail Four-Seater](https://cars.theotgnetwork.com/2026/12/aston-martin-db6-kamm-tail-four-seater.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB6, British Grand Tourers, Carrozzeria Touring, Tadek Marek
 - [Aston Martin DB5: The Goldfinger Grand Tourer](https://cars.theotgnetwork.com/2026/12/aston-martin-db5-goldfinger-grand-tourer.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB5, British Grand Tourers, Carrozzeria Touring, Tadek Marek
-- [Aston Martin DB4: The Clean-Sheet Car of 1958](https://cars.theotgnetwork.com/2026/12/aston-martin-db4-clean-sheet-1958.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DB4, British Grand Tourers, Carrozzeria Touring, Tadek Marek
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 40.
 
+- [Once Upon a Time in the West: Premiered December 20, 1968](https://movies.theotgnetwork.com/2026/12/once-upon-time-west-premiere.html) | 2026-12-20 | Labels: Ennio Morricone, Film Anniversary, Once Upon a Time in the West, Sergio Leone, Westerns
+- [It's a Wonderful Life: Premiered December 20, 1946](https://movies.theotgnetwork.com/2026/12/its-a-wonderful-life-premiere.html) | 2026-12-20 | Labels: Christmas Films, Film Anniversary, Frank Capra, It's a Wonderful Life, James Stewart
+- [Gangs of New York: Released December 20, 2002](https://movies.theotgnetwork.com/2026/12/gangs-of-new-york-2002.html) | 2026-12-20 | Labels: Daniel Day-Lewis, Film Anniversary, Gangs of New York, Leonardo DiCaprio, Martin Scorsese
 - [Life Is Beautiful: Released December 20, 1997](https://movies.theotgnetwork.com/2026/12/life-is-beautiful-released-december-20.html) | 2026-12-20 | Labels: Academy Awards, Film Anniversary, Italian Cinema, Life Is Beautiful, Roberto Benigni
 - [The Godfather Part II: Released December 20, 1974](https://movies.theotgnetwork.com/2026/12/godfather-part-ii-1974.html) | 2026-12-20 | Labels: Al Pacino, Crime Film, Francis Ford Coppola, The Godfather Part II
 - [The Littlest Rebel: Premiered December 19, 1935](https://movies.theotgnetwork.com/2026/12/the-littlest-rebel-1935.html) | 2026-12-19 | Labels: 20th Century Fox, Bill Robinson, Classic Film, Shirley Temple, The Littlest Rebel
@@ -207,7 +212,7 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
 - [Captain America Comics #1: On Sale December 20, 1940](https://comics.theotgnetwork.com/2026/12/captain-america-comics-debut.html) | 2026-12-20 | Labels: Captain America, Captain America Comics, Golden Age Comics, Marvel Comics
 - [Silver Surfer: The Herald Who Turned on Galactus](https://comics.theotgnetwork.com/2026/12/silver-surfer-herald-who-turned.html) | 2026-12-20 | Labels: Galactus, Marvel Comics, Norrin Radd, Power Cosmic, Silver Surfer
@@ -224,12 +229,12 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 - [Spider-Man: The Teenager Who Carried Marvel](https://comics.theotgnetwork.com/2026/12/spider-man-peter-parker-marvel-flagship.html) | 2026-12-17 | Labels: Marvel Comics, Peter Parker, Spider-Man, Stan Lee, Steve Ditko
 - [Bob Kane: The 1936 Start That Led to Batman](https://comics.theotgnetwork.com/2026/12/bob-kane-1936-start-batman.html) | 2026-12-17 | Labels: Batman, Bill Finger, Bob Kane, DC Comics, Detective Comics
 - [Robert Kirkman: The Year Battle Pope Started It All](https://comics.theotgnetwork.com/2026/12/robert-kirkman-battle-pope-2000.html) | 2026-12-17 | Labels: Battle Pope, Image Comics, Invincible, Robert Kirkman, The Walking Dead
-- [Will Eisner: The Year He Stepped Into Comics](https://comics.theotgnetwork.com/2026/12/will-eisner-entered-comics-1935.html) | 2026-12-17 | Labels: Eisner & Iger, Golden Age Comics, Graphic Novels, The Spirit, Will Eisner
 
 ## O.T.G Culture (Lane blog)
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
+- [Budweiser's Whassup? Commercial: First Aired December 20, 1999](https://culture.theotgnetwork.com/2026/12/budweiser-whassup-commercial-debut.html) | 2026-12-20 | Labels: Advertising, Budweiser, Charles Stone III, Super Bowl Commercials, Whassup?
 - [ALI of Soul Artists: Born December 20, 1956](https://culture.theotgnetwork.com/2026/12/ali-graffiti-born-december-20.html) | 2026-12-20 | Labels: ALI, Culture History, Graffiti, Hip Hop, Zoo York
 - [Novartis Began Operations on December 20, 1996](https://culture.theotgnetwork.com/2026/12/novartis-began-operations-1996.html) | 2026-12-20 | Labels: Business, Mergers, Novartis, Switzerland
 - [Sunshine Sammy Morrison: Born December 20, 1912](https://culture.theotgnetwork.com/2026/12/sunshine-sammy-morrison-our-gang.html) | 2026-12-20 | Labels: Black Film History, Child Actors, Our Gang, Sunshine Sammy Morrison
@@ -253,11 +258,10 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Pope Francis: Born December 17, 1936](https://culture.theotgnetwork.com/2026/12/pope-francis-born-1936.html) | 2026-12-17 | Labels: Birthday, Catholic Church, Pope Francis, Vatican
 - [Milla Jovovich: Born December 17, 1975](https://culture.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-17 | Labels: Birthday, Milla Jovovich, Resident Evil, The Fifth Element
 - [The Simpsons Premiere and Bartmania: December 17, 1989](https://culture.theotgnetwork.com/2026/12/the-simpsons-premiere-and-bartmania.html) | 2026-12-17 | Labels: Animation History, Bartmania, Fox, The Simpsons
-- [Major League Soccer: Founded December 17, 1993](https://culture.theotgnetwork.com/2026/12/major-league-soccer-founded-1993.html) | 2026-12-17 | Labels: Major League Soccer, MLS, Soccer, World Cup
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 18.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 17.
 
 - [Streets of Rage 2: Released December 20, 1992](https://games.theotgnetwork.com/2026/12/streets-of-rage-2.html) | 2026-12-20 | Labels: Beat 'Em Up, December 20, Sega Genesis, Streets of Rage 2, Video Game Anniversary
 - [Metroid II: The Sequel That Went Handheld in 1991](https://games.theotgnetwork.com/2026/12/metroid-ii-handheld-sequel-1991.html) | 2026-12-20 | Labels: Action-Adventure Games, Game Boy, Metroid II: Return of Samus, Nintendo, Samus Aran
@@ -276,11 +280,10 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 - [Ms. Pac-Man: The 2600 Port That Got It Right](https://games.theotgnetwork.com/2026/12/ms-pac-man-atari-2600-port-1983.html) | 2026-12-17 | Labels: Atari 2600, General Computer Corporation, Maze Games, Midway, Ms. Pac-Man
 - [Galaga: Namco's Tractor-Beam Shooter of 1981](https://games.theotgnetwork.com/2026/12/galaga-arcade-tractor-beam-1981.html) | 2026-12-17 | Labels: Arcade Games, Fixed Shooters, Galaga, Namco, Shigeru Yokoyama
 - [Donkey Kong: The Arcade Climb That Launched Mario](https://games.theotgnetwork.com/2026/12/donkey-kong-arcade-climb-1981.html) | 2026-12-17 | Labels: Arcade Games, Donkey Kong, Nintendo, Platform Games, Shigeru Miyamoto
-- [Pac-Man: The Maze Game That Ate the Arcade](https://games.theotgnetwork.com/2026/12/pac-man-arcade-maze-1980.html) | 2026-12-17 | Labels: Arcade Games, Maze Games, Namco, Pac-Man, Toru Iwatani
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 15.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 14.
 
 - [Fender Jazz Bass: The Deluxe Model of 1960](https://gear.theotgnetwork.com/2026/12/fender-jazz-bass-deluxe-model-1960.html) | 2026-12-20 | Labels: Electric Bass, Fender, Fender Jazz Bass, Hip-Hop Production, Leo Fender
 - [Fender Precision Bass: The First Electric Bass That Sold](https://gear.theotgnetwork.com/2026/12/fender-precision-bass-october-1951.html) | 2026-12-20 | Labels: Electric Bass, Fender, Fender Precision Bass, Hip-Hop Production, Leo Fender
@@ -296,7 +299,6 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 - [Akai MPC One+: The One Gets Wireless and Goes Red](https://gear.theotgnetwork.com/2026/12/akai-mpc-one-plus-wireless-refresh.html) | 2026-12-17 | Labels: Akai, Akai MPC One+, Hip-Hop Production, MPC, Standalone Production
 - [Akai MPC One: The Standalone MPC for Everybody](https://gear.theotgnetwork.com/2026/12/akai-mpc-one-standalone-production-center.html) | 2026-12-17 | Labels: Akai, Akai MPC One, Hip-Hop Production, MPC, Standalone Production
 - [Akai MPC Renaissance: The MPC That Moved Into the Computer](https://gear.theotgnetwork.com/2026/12/akai-mpc-renaissance-hybrid-controller.html) | 2026-12-17 | Labels: Akai, Akai MPC Renaissance, Hip-Hop Production, MPC, Vintage Mode
-- [Akai MPC4000: The Flagship That Outran Its Successor](https://gear.theotgnetwork.com/2026/12/akai-mpc4000-flagship-sampler.html) | 2026-12-17 | Labels: Akai, Akai MPC4000, Hip-Hop Production, MPC, Roger Linn
 
 ## O.T.G Music (Lane blog)
 
@@ -355,7 +357,7 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 15.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 14.
 
 - [Nike Air Diamond Turf: Deion Sanders's Two-Sport Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-diamond-turf-prime-time.html) | 2026-12-20 | Labels: Cross Training Shoes, Deion Sanders, Nike, Nike Air Diamond Turf, Signature Shoes
 - [Converse Aero Jam: Larry Johnson's Grandmama Shoe](https://shoes.theotgnetwork.com/2026/12/converse-aero-jam-grandmama-shoe.html) | 2026-12-20 | Labels: Basketball Shoes, Converse, Converse Aero Jam, Larry Johnson, Signature Shoes
@@ -371,11 +373,10 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 - [Air Jordan 2: The Swooshless Luxury Shoe from Italy](https://shoes.theotgnetwork.com/2026/12/air-jordan-2-italy-luxury.html) | 2026-12-17 | Labels: Air Jordan, Air Jordan 2, Basketball Shoes, Bruce Kilgore, Peter Moore
 - [Converse Weapon: One Shoe for Bird and Magic](https://shoes.theotgnetwork.com/2026/12/converse-weapon-bird-and-magic.html) | 2026-12-17 | Labels: Basketball Shoes, Converse, Converse Weapon, Larry Bird, Magic Johnson
 - [Nike Dunk: From College Colors to the Skate Shop](https://shoes.theotgnetwork.com/2026/12/nike-dunk-college-colors-skate-shop.html) | 2026-12-17 | Labels: Basketball Shoes, Nike, Nike Dunk, Nike SB, Peter Moore
-- [Nike Air Force 1: The Shoe Baltimore Brought Back](https://shoes.theotgnetwork.com/2026/12/nike-air-force-1-baltimore-return.html) | 2026-12-17 | Labels: Baltimore, Basketball Shoes, Bruce Kilgore, Nike, Nike Air Force 1
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
 - [Total Lunar Eclipse: December 20, 2029](https://space.theotgnetwork.com/2026/12/december-2029-lunar-eclipse.html) | 2026-12-20 | Labels: Astronomy, December 2029, Lunar Eclipse, Moon
 - [Chaldean Oracles: The Lost Scripture of the Theurgists](https://space.theotgnetwork.com/2026/12/chaldean-oracles-theurgists-lost-scripture.html) | 2026-12-20 | Labels: Chaldean Oracles, Hecate, Julian the Theurgist, Neoplatonism, Theurgy
@@ -392,4 +393,3 @@ Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/
 - [Eleusinian Mysteries: The Secret Rites of Eleusis](https://space.theotgnetwork.com/2026/12/eleusinian-mysteries-secret-rites-eleusis.html) | 2026-12-17 | Labels: Demeter, Eleusinian Mysteries, Eleusis, Mystery Religions, Persephone
 - [The Emerald Tablet: As Above, So Below](https://space.theotgnetwork.com/2026/12/emerald-tablet-as-above-so-below.html) | 2026-12-17 | Labels: Alchemy, Hermes Trismegistus, Hermetica, Tabula Smaragdina, The Emerald Tablet
 - [Corpus Hermeticum: The Book of Seventeen Treatises](https://space.theotgnetwork.com/2026/12/corpus-hermeticum-seventeen-treatises.html) | 2026-12-17 | Labels: Corpus Hermeticum, Hermes Trismegistus, Hermetica, Marsilio Ficino, Poimandres
-- [Hermeticism: The Writings of Hermes Trismegistus](https://space.theotgnetwork.com/2026/12/hermeticism-hermes-trismegistus-writings.html) | 2026-12-17 | Labels: Alchemy, Corpus Hermeticum, Emerald Tablet, Hermes Trismegistus, Hermeticism
