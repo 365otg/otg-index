@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T11:04:25Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T12:04:55Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -303,6 +303,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Ethel Barrymore Theatre: Opened December 20, 1928](https://music.theotgnetwork.com/2026/12/ethel-barrymore-theatre-opened.html) | 2026-12-20 | Labels: Broadway, Ethel Barrymore Theatre, New York City, Theatre History
 - [SZA, Drive: Released December 20, 2024](https://music.theotgnetwork.com/2026/12/sza-drive-lana-single.html) | 2026-12-20 | Labels: Drive, r&b, Single Anniversary, SZA
 - [SZA, SOS Deluxe: Lana: Released December 20, 2024](https://music.theotgnetwork.com/2026/12/sza-sos-deluxe-lana.html) | 2026-12-20 | Labels: Album Anniversary, r&b, SOS, SZA
 - [Mary J. Blige, Ballads: Released December 20, 2000](https://music.theotgnetwork.com/2026/12/mary-j-blige-ballads-december-2000.html) | 2026-12-20 | Labels: Album Anniversary, Ballads, Mary J. Blige, r&b
@@ -352,7 +353,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Chris Brown, Royalty: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/chris-brown-royalty-album.html) | 2026-12-18 | Labels: Album Anniversary, Chris Brown, r&b, RCA Records
 - [Belly and The Weeknd, Might Not: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/belly-might-not-weeknd.html) | 2026-12-18 | Labels: Belly, HIP HOP, Might Not, The Weeknd
 - [Mary J. Blige, Growing Pains: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/mary-j-blige-growing-pains.html) | 2026-12-18 | Labels: Album Anniversary, Geffen Records, Mary J. Blige, r&b
-- [Mary J. Blige, Work That: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/mary-j-blige-work-that.html) | 2026-12-18 | Labels: Growing Pains, Mary J. Blige, r&b, Work That
 
 ## O.T.G Shoes (Lane blog)
 
