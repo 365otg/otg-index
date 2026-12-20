@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T23:01:16Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T23:04:40Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Jimmy Johnson Born December 20, 1918 — The Negro Leagues Pitcher Known as Slim](https://www.otgdailynews.com/2026/12/jimmy-johnson-born-december-20-1918.html): O.T.G Daily News, 2026-12-20. Labels: Baseball, Crawfords, Jimmy Johnson, Negro Leagues
 - [Mahlon Duckett Born December 20, 1922 — The Philadelphia Stars Second Baseman](https://www.otgdailynews.com/2026/12/mahlon-duckett-born-december-20-1922.html): O.T.G Daily News, 2026-12-20. Labels: Baseball, Mahlon Duckett, Negro Leagues, Philadelphia Stars
 - [Marlin Carter Died December 20, 1993 — The Negro Leagues Infielder, Remembered](https://www.otgdailynews.com/2026/12/marlin-carter-died-december-20-1993.html): O.T.G Daily News, 2026-12-20. Labels: Baseball, Marlin Carter, Memphis Red Sox, Negro Leagues
 - [Bobby Darin Remembered — Mack the Knife's Restless Star Died December 20, 1973](https://www.pariseighty.blog/2026/12/bobby-darin-died-december-20-1973-mack-.html): PARIS EIGHTY, 2026-12-20. Labels: Beyond the Sea, Bobby Darin, Mack the Knife, Pop
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [SOS Deluxe: Lana Turns 2 — SZA's Long-Awaited Deluxe, Released December 20, 2024](https://www.pariseighty.blog/2026/12/sos-deluxe-lana-sza-december-20-2024.html): PARIS EIGHTY, 2026-12-20. Labels: albums, r&b, SOS Deluxe: Lana, SZA
 - [Nelly, The Champ: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/nelly-the-champ-single.html): O.T.G Music, 2026-12-20. Labels: ESPN, HIP HOP, Nelly, The Champ
 - [Doctor Strange: The Surgeon Who Became Sorcerer Supreme](https://comics.theotgnetwork.com/2026/12/doctor-strange-sorcerer-supreme.html): O.T.G Comics, 2026-12-20. Labels: Doctor Strange, Marvel Comics, Sorcerer Supreme, Stephen Strange, Steve Ditko
-- [Air Jordan 9: The Shoe Jordan Never Played In](https://shoes.theotgnetwork.com/2026/12/air-jordan-9-never-played-in.html): O.T.G Shoes, 2026-12-20. Labels: Air Jordan, Air Jordan 9, Basketball Shoes, Michael Jordan, Tinker Hatfield
 
 ## Optional
 
