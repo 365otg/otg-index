@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T09:06:34Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T10:01:22Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -303,6 +303,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Jeezy, TM:103 Hustlerz Ambition: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/jeezy-tm103-hustlerz-ambition.html) | 2026-12-20 | Labels: Album Anniversary, HIP HOP, TM103, Young Jeezy
+- [Gucci Mane, East Atlanta Santa 3: Released December 20, 2019](https://music.theotgnetwork.com/2026/12/gucci-mane-east-atlanta-santa-3.html) | 2026-12-20 | Labels: Album Anniversary, East Atlanta Santa 3, Gucci Mane, HIP HOP
+- [Nicki Minaj, Stupid Hoe: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/nicki-minaj-stupid-hoe.html) | 2026-12-20 | Labels: HIP HOP, Nicki Minaj, Single Anniversary, Stupid Hoe
+- [Game, Martians vs. Goblins: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/martians-vs-goblins.html) | 2026-12-20 | Labels: Game, HIP HOP, Martians vs. Goblins, Single
 - [2Pac, If My Homie Calls: Released December 20, 1991](https://music.theotgnetwork.com/2026/12/2pac-if-my-homie-calls.html) | 2026-12-20 | Labels: 2Pac, HIP HOP, If My Homie Calls, Single
 - [Duets: The Final Chapter: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/duets-the-final-chapter.html) | 2026-12-20 | Labels: Album Anniversary, Duets The Final Chapter, HIP HOP, The Notorious B.I.G.
 - [Jamie Foxx, Unpredictable: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/jamie-foxx-unpredictable.html) | 2026-12-20 | Labels: Album Anniversary, Jamie Foxx, r&b, Unpredictable
@@ -349,10 +353,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Mystikal, Tarantula: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/mystikal-tarantula-album.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Jive Records, Mystikal
 - [Master P, Game Face: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/master-p-game-face-album.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Master P, No Limit Records
 - [A$AP Rocky, Long Live A$AP: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/long-live-asap-promotional-single.html) | 2026-12-18 | Labels: A$AP Rocky, HIP HOP, Long Live A$AP, Promotional Single
-- [Kid Cudi, King Wizard: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/kid-cudi-king-wizard-single.html) | 2026-12-18 | Labels: HIP HOP, Indicud, Kid Cudi, King Wizard
-- [King Push – Darkest Before Dawn: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/king-push-darkest-before-dawn.html) | 2026-12-18 | Labels: Album Anniversary, GOOD Music, HIP HOP, Pusha T
-- [Lupe Fiasco's The Cool: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/lupe-fiasco-the-cool.html) | 2026-12-18 | Labels: Album Anniversary, Atlantic Records, Concept Album, Lupe Fiasco, The Cool
-- [T.I., Trouble Man: Heavy Is the Head: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/ti-trouble-man-heavy-head.html) | 2026-12-18 | Labels: Album Anniversary, Grand Hustle, Southern Hip Hop, T.I., Trouble Man
 
 ## O.T.G Shoes (Lane blog)
 

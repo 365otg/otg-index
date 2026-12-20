@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T09:06:34Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T10:01:22Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Jeezy, TM:103 Hustlerz Ambition: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/jeezy-tm103-hustlerz-ambition.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, HIP HOP, TM103, Young Jeezy
+- [Gucci Mane, East Atlanta Santa 3: Released December 20, 2019](https://music.theotgnetwork.com/2026/12/gucci-mane-east-atlanta-santa-3.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, East Atlanta Santa 3, Gucci Mane, HIP HOP
+- [Nicki Minaj, Stupid Hoe: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/nicki-minaj-stupid-hoe.html): O.T.G Music, 2026-12-20. Labels: HIP HOP, Nicki Minaj, Single Anniversary, Stupid Hoe
+- [Game, Martians vs. Goblins: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/martians-vs-goblins.html): O.T.G Music, 2026-12-20. Labels: Game, HIP HOP, Martians vs. Goblins, Single
 - [2Pac, If My Homie Calls: Released December 20, 1991](https://music.theotgnetwork.com/2026/12/2pac-if-my-homie-calls.html): O.T.G Music, 2026-12-20. Labels: 2Pac, HIP HOP, If My Homie Calls, Single
 - [Duets: The Final Chapter: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/duets-the-final-chapter.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, Duets The Final Chapter, HIP HOP, The Notorious B.I.G.
 - [Novartis Began Operations on December 20, 1996](https://culture.theotgnetwork.com/2026/12/novartis-began-operations-1996.html): O.T.G Culture, 2026-12-20. Labels: Business, Mergers, Novartis, Switzerland
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Converse Aero Jam: Larry Johnson's Grandmama Shoe](https://shoes.theotgnetwork.com/2026/12/converse-aero-jam-grandmama-shoe.html): O.T.G Shoes, 2026-12-20. Labels: Basketball Shoes, Converse, Converse Aero Jam, Larry Johnson, Signature Shoes
 - [Aston Martin DBS Superleggera: The Super GT Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-superleggera-flagship.html): O.T.G Cars, 2026-12-20. Labels: Aston Martin, Aston Martin DBS Superleggera, Aston Martin V12, British Grand Tourers, Marek Reichman
 - [Splatterhouse: The Terror Mask Comes Home](https://games.theotgnetwork.com/2026/12/splatterhouse-terror-mask-1990.html): O.T.G Games, 2026-12-20. Labels: Beat 'Em Up Games, Namco, Splatterhouse, Terror Mask, TurboGrafx-16
-- [Dublin: Ireland's Capital on the River Liffey](https://travel.theotgnetwork.com/2026/12/dublin-capital-on-the-liffey.html): O.T.G Travel, 2026-12-20. Labels: Dublin, Georgian Dublin, Ireland, James Joyce, River Liffey
-- [Fender Precision Bass: The First Electric Bass That Sold](https://gear.theotgnetwork.com/2026/12/fender-precision-bass-october-1951.html): O.T.G Gear, 2026-12-20. Labels: Electric Bass, Fender, Fender Precision Bass, Hip-Hop Production, Leo Fender
-- [Zoroastrianism: The Faith of Zarathushtra](https://space.theotgnetwork.com/2026/12/zoroastrianism-faith-of-zarathushtra.html): O.T.G Space, 2026-12-20. Labels: Ahura Mazda, Avesta, Faravahar, Zarathushtra, Zoroastrianism
-- [Mithraism: The Mystery Cult of Mithras](https://space.theotgnetwork.com/2026/12/mithraism-mystery-cult-of-mithras.html): O.T.G Space, 2026-12-20. Labels: Mithraeum, Mithraism, Mithras, Roman Mystery Religion, Tauroctony
 
 ## Optional
 
