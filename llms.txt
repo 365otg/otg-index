@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T07:05:53Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T08:04:51Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Blue Lives Matter: Formed December 20, 2014](https://history.theotgnetwork.com/2026/12/blue-lives-matter-formed.html): O.T.G History, 2026-12-20. Labels: 2014, American Movements, Blue Lives Matter, New York City
+- [Ames Research Center: Founded December 20, 1939](https://history.theotgnetwork.com/2026/12/ames-research-center-founded.html): O.T.G History, 2026-12-20. Labels: 1939, Ames Research Center, California History, NASA
+- [Jamie Foxx, Unpredictable: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/jamie-foxx-unpredictable.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, Jamie Foxx, r&b, Unpredictable
 - [Sunshine Sammy Morrison: Born December 20, 1912](https://culture.theotgnetwork.com/2026/12/sunshine-sammy-morrison-our-gang.html): O.T.G Culture, 2026-12-20. Labels: Black Film History, Child Actors, Our Gang, Sunshine Sammy Morrison
 - [Whassup?: The Catchphrase Arrived December 20, 1999](https://culture.theotgnetwork.com/2026/12/whassup-budweiser-catchphrase.html): O.T.G Culture, 2026-12-20. Labels: Advertising, Budweiser, Pop Culture, Whassup
 - [Mary J. Blige, The Breakthrough: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/mary-j-blige-the-breakthrough.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, Mary J. Blige, r&b, The Breakthrough
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Thanos: The Mad Titan](https://comics.theotgnetwork.com/2026/12/thanos-the-mad-titan.html): O.T.G Comics, 2026-12-20. Labels: Jim Starlin, Marvel Comics, Thanos, The Infinity Gauntlet, The Mad Titan
 - [Adidas Mutombo: The Shield of the House of Mutombo](https://shoes.theotgnetwork.com/2026/12/adidas-mutombo-house-of-mutombo.html): O.T.G Shoes, 2026-12-20. Labels: Adidas, Adidas Mutombo, Basketball Shoes, Dikembe Mutombo, Signature Shoes
 - [Aston Martin Vantage: The AMG-Engined Entry Sports Car](https://cars.theotgnetwork.com/2026/12/aston-martin-vantage-amg-sports-car.html): O.T.G Cars, 2026-12-20. Labels: Aston Martin, Aston Martin Vantage, British Sports Cars, Marek Reichman, Mercedes-AMG V8
-- [Golden Axe: Three Warriors Against Death Adder](https://games.theotgnetwork.com/2026/12/golden-axe-three-warriors-1990.html): O.T.G Games, 2026-12-20. Labels: Beat 'Em Up Games, Death Adder, Golden Axe, Sega, Sega Genesis
-- [Mexico City: The Capital Built Over Tenochtitlan](https://travel.theotgnetwork.com/2026/12/mexico-city-capital-over-tenochtitlan.html): O.T.G Travel, 2026-12-20. Labels: Lake Texcoco, Mexico, Mexico City, Tenochtitlan, Valley of Mexico
-- [Yamaha Motif: The 2001 Music Production Synthesizer](https://gear.theotgnetwork.com/2026/12/yamaha-motif-2001-workstation.html): O.T.G Gear, 2026-12-20. Labels: AWM2 Synthesis, Hip-Hop Production, Music Workstations, Yamaha, Yamaha Motif
 
 ## Optional
 

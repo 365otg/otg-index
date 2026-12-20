@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T07:05:53Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T08:04:51Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -36,8 +36,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 24.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
+- [Blue Lives Matter: Formed December 20, 2014](https://history.theotgnetwork.com/2026/12/blue-lives-matter-formed.html) | 2026-12-20 | Labels: 2014, American Movements, Blue Lives Matter, New York City
+- [Ames Research Center: Founded December 20, 1939](https://history.theotgnetwork.com/2026/12/ames-research-center-founded.html) | 2026-12-20 | Labels: 1939, Ames Research Center, California History, NASA
 - [Rickey Henderson: Died December 20, 2024](https://history.theotgnetwork.com/2026/12/rickey-henderson-man-of-steal.html) | 2026-12-20 | Labels: Baseball Hall of Fame, Oakland Athletics, Rickey Henderson, Stolen Bases
 - [Jimmy Rogers: Died December 19, 1997](https://history.theotgnetwork.com/2026/12/jimmy-rogers-died-december-19.html) | 2026-12-19 | Labels: Chess Records, Chicago Blues, Death Anniversary, Jimmy Rogers, Muddy Waters
 - [Bruce M. Wright: Born December 19, 1917](https://history.theotgnetwork.com/2026/12/bruce-wright-born-december-19.html) | 2026-12-19 | Labels: Birthday, Black Robes White Justice, Bruce M. Wright, Civil Rights, New York Courts
@@ -150,7 +152,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 45.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 43.
 
 - [The Godfather Part II: Released December 20, 1974](https://movies.theotgnetwork.com/2026/12/godfather-part-ii-1974.html) | 2026-12-20 | Labels: Al Pacino, Crime Film, Francis Ford Coppola, The Godfather Part II
 - [The Littlest Rebel: Premiered December 19, 1935](https://movies.theotgnetwork.com/2026/12/the-littlest-rebel-1935.html) | 2026-12-19 | Labels: 20th Century Fox, Bill Robinson, Classic Film, Shirley Temple, The Littlest Rebel
@@ -195,8 +197,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Why Him?: Premiered December 17, 2016](https://movies.theotgnetwork.com/2026/12/why-him-premiered-december-17-2016.html) | 2026-12-17 | Labels: Bryan Cranston, Comedy Film, James Franco, Why Him?
 - [Lemony Snicket's Unfortunate Events: Released December 17, 2004](https://movies.theotgnetwork.com/2026/12/lemony-snicket-released-december-17-2004.html) | 2026-12-17 | Labels: Daniel Handler, Family Film, Jim Carrey, Lemony Snicket's A Series of Unfortunate Events
 - [Hush...Hush, Sweet Charlotte: Released December 16, 1964](https://movies.theotgnetwork.com/2026/12/hush-hush-sweet-charlotte-released-december-16-1964.html) | 2026-12-17 | Labels: 20th Century Fox, Bette Davis, Horror, Hush...Hush Sweet Charlotte, Robert Aldrich
-- [Blind Horizon: Released December 16, 2003](https://movies.theotgnetwork.com/2026/12/blind-horizon-released-december-2003.html) | 2026-12-17 | Labels: Blind Horizon, Conspiracy Thriller, Michael Haussman, Val Kilmer
-- [The Legend of Frenchie King: Released December 16, 1971](https://movies.theotgnetwork.com/2026/12/the-legend-of-frenchie-king-released-december-16-1971.html) | 2026-12-17 | Labels: Brigitte Bardot, Christian-Jaque, Claudia Cardinale, The Legend of Frenchie King, Western
 
 ## The Journeyman Guild (Lane blog)
 
@@ -303,6 +303,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Jamie Foxx, Unpredictable: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/jamie-foxx-unpredictable.html) | 2026-12-20 | Labels: Album Anniversary, Jamie Foxx, r&b, Unpredictable
 - [Mary J. Blige, The Breakthrough: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/mary-j-blige-the-breakthrough.html) | 2026-12-20 | Labels: Album Anniversary, Mary J. Blige, r&b, The Breakthrough
 - [Kim Weston: Born December 20, 1939](https://music.theotgnetwork.com/2026/12/kim-weston-motown-singer.html) | 2026-12-20 | Labels: Kim Weston, Marvin Gaye, Motown, Soul Music
 - [Lord Infamous: Died December 20, 2013](https://music.theotgnetwork.com/2026/12/lord-infamous-three-6-mafia.html) | 2026-12-20 | Labels: HIP HOP, Lord Infamous, Memphis Rap, Three 6 Mafia
@@ -352,7 +353,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [T.I., Trouble Man: Heavy Is the Head: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/ti-trouble-man-heavy-head.html) | 2026-12-18 | Labels: Album Anniversary, Grand Hustle, Southern Hip Hop, T.I., Trouble Man
 - [Lil Wayne, Gossip: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-gossip-single.html) | 2026-12-18 | Labels: Cash Money Records, Gossip, Lil Wayne, The Leak
 - [Eminem, Black Magic: Released December 18, 2020](https://music.theotgnetwork.com/2026/12/eminem-black-magic-2020.html) | 2026-12-18 | Labels: Black Magic, Eminem, Music to Be Murdered By, Skylar Grey
-- [Snoop Lion, Lighters Up: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/snoop-lion-lighters-up.html) | 2026-12-18 | Labels: Lighters Up, Mavado, Popcaan, Reggae, Snoop Lion
 
 ## O.T.G Shoes (Lane blog)
 
