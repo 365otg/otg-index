@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T21:01:15Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T21:58:33Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -34,8 +34,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 14.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 18.
 
+- [JoJo Turns 36 — Born December 20, 1990, the Teen Star Who Took Back Her Voice](https://www.pariseighty.blog/2026/12/jojo-turns-36-born-december-.html) | 2026-12-20 | Labels: JoJo, Leave (Get Out), Pop, r&b
+- [Jimmy McCracklin, Remembered — The Bluesman Died December 20, 2012](https://www.pariseighty.blog/2026/12/jimmy-mccracklin-died-december-20-.html) | 2026-12-20 | Labels: Blues, Jimmy McCracklin, r&b, Remembered
+- [Sugar Pie DeSanto, Remembered — The R&B Singer Died December 20, 2024](https://www.pariseighty.blog/2026/12/sugar-pie-desanto-died-december-.html) | 2026-12-20 | Labels: Blues, r&b, Remembered, Sugar Pie DeSanto
+- [The Concert for Bangladesh Turns 55 — George Harrison's Benefit Album, Released December 20, 1971](https://www.pariseighty.blog/2026/12/the-concert-for-bangladesh-december-20-1971.html) | 2026-12-20 | Labels: Benefit, George Harrison, Live Albums, The Concert for Bangladesh
 - [NOISE Turns 10 — Adult Swim's Free Noise Compilation, Released December 20, 2016](https://www.pariseighty.blog/2026/12/noise-adult-swim-compilation-december-20-2016.html) | 2026-12-20 | Labels: Adult Swim, Compilation, NOISE
 - [Ethel Barrymore Theatre Turns 98 — Broadway's House Opens December 20, 1928](https://www.pariseighty.blog/2026/12/ethel-barrymore-theatre-december-20-1928.html) | 2026-12-20 | Labels: Broadway, Ethel Barrymore Theatre, New York, Theatre
 - [Drive Turns 2 — SZA's Late-Night Ballad, Released December 20, 2024](https://www.pariseighty.blog/2026/12/drive-sza-december-20-2024.html) | 2026-12-20 | Labels: Drive, Lana, r&b, SZA
@@ -141,7 +145,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 17.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 16.
 
 - [Audi Sport Quattro: The Short Car Built for Group B](https://cars.theotgnetwork.com/2026/12/audi-sport-quattro-group-b-homologation.html) | 2026-12-20 | Labels: Audi, Audi Sport Quattro, Group B Rally, Homologation Specials, Walter Röhrl
 - [Audi Quattro: The Car That Put Drive on All Four Wheels](https://cars.theotgnetwork.com/2026/12/audi-quattro-four-wheel-drive-first.html) | 2026-12-20 | Labels: All-Wheel Drive, Audi, Audi Quattro, Group B Rally, Jörg Bensinger
@@ -159,12 +163,12 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Aston Martin Vanquish: Newport Pagnell's Last Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-vanquish-newport-pagnell-flagship.html) | 2026-12-18 | Labels: Aston Martin, Aston Martin V12, Aston Martin Vanquish, British Grand Tourers, Ian Callum
 - [Aston Martin DB7: The Car That Saved the Marque](https://cars.theotgnetwork.com/2026/12/aston-martin-db7-saved-the-marque.html) | 2026-12-18 | Labels: Aston Martin, Aston Martin DB7, British Grand Tourers, Ian Callum, TWR
 - [Wright Flyer: First Flight on December 17, 1903](https://cars.theotgnetwork.com/2026/12/wright-flyer-first-flight.html) | 2026-12-17 | Labels: Aviation History, Kitty Hawk, Wright Brothers, Wright Flyer
-- [Douglas DC-3: First Flight on December 17, 1935](https://cars.theotgnetwork.com/2026/12/douglas-dc-3-first-flight.html) | 2026-12-17 | Labels: Airliner History, American Airlines, Aviation History, Douglas DC-3
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 38.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
+- [My Fellow Americans: Released December 20, 1996](https://movies.theotgnetwork.com/2026/12/my-fellow-americans-1996.html) | 2026-12-20 | Labels: Comedy, December 20, Jack Lemmon, James Garner, My Fellow Americans
 - [Music in the Blood: Released December 20, 1955](https://movies.theotgnetwork.com/2026/12/music-in-the-blood-1955.html) | 2026-12-20 | Labels: Erik Ode, German Cinema, Music in the Blood, Viktor de Kowa
 - [The Graduate: Premiered December 20, 1967](https://movies.theotgnetwork.com/2026/12/the-graduate-premiere-1967.html) | 2026-12-20 | Labels: Dustin Hoffman, Film Anniversary, Mike Nichols, The Graduate
 - [The Godfather Part III: Premiered December 20, 1990](https://movies.theotgnetwork.com/2026/12/godfather-part-iii-premiere.html) | 2026-12-20 | Labels: Al Pacino, Film Anniversary, Francis Ford Coppola, The Godfather Part III
@@ -201,8 +205,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Leonard Part 6: Released December 18, 1987](https://movies.theotgnetwork.com/2026/12/leonard-part-6-released-december-1987.html) | 2026-12-18 | Labels: Bill Cosby, Columbia Pictures, Comedy, Leonard Part 6
 - [You've Got Mail: Released December 18, 1998](https://movies.theotgnetwork.com/2026/12/youve-got-mail-released-december-1998.html) | 2026-12-18 | Labels: Meg Ryan, Nora Ephron, Romantic Comedy, Tom Hanks, You've Got Mail
 - [The Color Purple: Premiered December 18, 1985](https://movies.theotgnetwork.com/2026/12/the-color-purple-release-1985.html) | 2026-12-18 | Labels: Alice Walker, Steven Spielberg, The Color Purple, Whoopi Goldberg
-- [The Wolf of Wall Street: Premiered December 17, 2013](https://movies.theotgnetwork.com/2026/12/wolf-of-wall-street-premiere.html) | 2026-12-17 | Labels: Jordan Belfort, Leonardo DiCaprio, Martin Scorsese, The Wolf of Wall Street
-- [Fanny and Alexander: Premiered December 17, 1982](https://movies.theotgnetwork.com/2026/12/fanny-and-alexander-premiered-1982.html) | 2026-12-17 | Labels: Academy Awards, Fanny and Alexander, Ingmar Bergman, Swedish Film
 
 ## The Journeyman Guild (Lane blog)
 
@@ -211,7 +213,7 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 13.
 
 - [The Thing: The Ever-Lovin' Heart of the Fantastic Four](https://comics.theotgnetwork.com/2026/12/the-thing-heart-of-the-four.html) | 2026-12-20 | Labels: Ben Grimm, Fantastic Four, Jack Kirby, Marvel Comics, The Thing
 - [Doctor Strange: The Surgeon Who Became Sorcerer Supreme](https://comics.theotgnetwork.com/2026/12/doctor-strange-sorcerer-supreme.html) | 2026-12-20 | Labels: Doctor Strange, Marvel Comics, Sorcerer Supreme, Stephen Strange, Steve Ditko
@@ -226,11 +228,10 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 - [Dream (Morpheus): Lord of the Dreaming](https://comics.theotgnetwork.com/2026/12/dream-morpheus-lord-of-the-dreaming.html) | 2026-12-19 | Labels: DC Comics, Dream (Morpheus), Morpheus, Neil Gaiman, The Sandman
 - [Iron Man: Tony Stark, the Armored Avenger](https://comics.theotgnetwork.com/2026/12/iron-man-tony-stark-armored-avenger.html) | 2026-12-18 | Labels: Don Heck, Iron Man, Marvel Comics, Stan Lee, Tony Stark
 - [Wonder Woman: Princess Diana of Themyscira](https://comics.theotgnetwork.com/2026/12/wonder-woman-diana-of-themyscira.html) | 2026-12-18 | Labels: DC Comics, Diana Prince, H. G. Peter, William Moulton Marston, Wonder Woman
-- [Superman: The Original Superhero](https://comics.theotgnetwork.com/2026/12/superman-clark-kent-man-of-steel.html) | 2026-12-17 | Labels: Clark Kent, DC Comics, Jerry Siegel, Joe Shuster, Superman
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 30.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 29.
 
 - [Todd Phillips: Born December 20, 1970](https://culture.theotgnetwork.com/2026/12/todd-phillips-born-december-20.html) | 2026-12-20 | Labels: Birthday, Directors, Joker, Todd Phillips
 - [Peter Criss: Born December 20, 1945](https://culture.theotgnetwork.com/2026/12/peter-criss-born-december-20.html) | 2026-12-20 | Labels: Birthday, Kiss, Peter Criss, Rock
@@ -261,7 +262,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [T. K. Carter Was Born December 18, 1956 in New Yor](https://culture.theotgnetwork.com/2026/12/t-k-carter-born-december-1956.html) | 2026-12-18 | Labels: Birthday, Punky Brewster, T. K. Carter, The Thing
 - [Pope Francis: Born December 17, 1936](https://culture.theotgnetwork.com/2026/12/pope-francis-born-1936.html) | 2026-12-17 | Labels: Birthday, Catholic Church, Pope Francis, Vatican
 - [Milla Jovovich: Born December 17, 1975](https://culture.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-17 | Labels: Birthday, Milla Jovovich, Resident Evil, The Fifth Element
-- [The Simpsons Premiere and Bartmania: December 17, 1989](https://culture.theotgnetwork.com/2026/12/the-simpsons-premiere-and-bartmania.html) | 2026-12-17 | Labels: Animation History, Bartmania, Fox, The Simpsons
 
 ## O.T.G Games (Lane blog)
 

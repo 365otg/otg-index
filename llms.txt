@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T21:01:15Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T21:58:33Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [JoJo Turns 36 — Born December 20, 1990, the Teen Star Who Took Back Her Voice](https://www.pariseighty.blog/2026/12/jojo-turns-36-born-december-.html): PARIS EIGHTY, 2026-12-20. Labels: JoJo, Leave (Get Out), Pop, r&b
+- [Jimmy McCracklin, Remembered — The Bluesman Died December 20, 2012](https://www.pariseighty.blog/2026/12/jimmy-mccracklin-died-december-20-.html): PARIS EIGHTY, 2026-12-20. Labels: Blues, Jimmy McCracklin, r&b, Remembered
+- [My Fellow Americans: Released December 20, 1996](https://movies.theotgnetwork.com/2026/12/my-fellow-americans-1996.html): O.T.G Movies, 2026-12-20. Labels: Comedy, December 20, Jack Lemmon, James Garner, My Fellow Americans
+- [Sugar Pie DeSanto, Remembered — The R&B Singer Died December 20, 2024](https://www.pariseighty.blog/2026/12/sugar-pie-desanto-died-december-.html): PARIS EIGHTY, 2026-12-20. Labels: Blues, r&b, Remembered, Sugar Pie DeSanto
+- [The Concert for Bangladesh Turns 55 — George Harrison's Benefit Album, Released December 20, 1971](https://www.pariseighty.blog/2026/12/the-concert-for-bangladesh-december-20-1971.html): PARIS EIGHTY, 2026-12-20. Labels: Benefit, George Harrison, Live Albums, The Concert for Bangladesh
 - [Aliante Station: Announced December 20, 2005](https://history.theotgnetwork.com/2026/12/aliante-station-announced.html): O.T.G History, 2026-12-20. Labels: Aliante, Boyd Gaming, Casinos, December 20, Las Vegas
 - [NOISE Turns 10 — Adult Swim's Free Noise Compilation, Released December 20, 2016](https://www.pariseighty.blog/2026/12/noise-adult-swim-compilation-december-20-2016.html): PARIS EIGHTY, 2026-12-20. Labels: Adult Swim, Compilation, NOISE
 - [The Zohar: The Book of Splendor at Kabbalah's Center](https://space.theotgnetwork.com/2026/12/the-zohar-book-of-splendor.html): O.T.G Space, 2026-12-20. Labels: Jewish Mysticism, Kabbalah, Moses de León, Shimon bar Yochai, The Zohar
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Todd Phillips: Born December 20, 1970](https://culture.theotgnetwork.com/2026/12/todd-phillips-born-december-20.html): O.T.G Culture, 2026-12-20. Labels: Birthday, Directors, Joker, Todd Phillips
 - [Audi Quattro: The Car That Put Drive on All Four Wheels](https://cars.theotgnetwork.com/2026/12/audi-quattro-four-wheel-drive-first.html): O.T.G Cars, 2026-12-20. Labels: All-Wheel Drive, Audi, Audi Quattro, Group B Rally, Jörg Bensinger
 - [TM103 Hustlerz Ambition Turns 15 — Jeezy's Long-Delayed Album, Released December 20, 2011](https://www.pariseighty.blog/2026/12/tm103-hustlerz-ambition-jeezy-december-20-2011.html): PARIS EIGHTY, 2026-12-20. Labels: albums, Hip-Hop, Jeezy, TM103 Hustlerz Ambition
-- [Streets of Rage: Three Ex-Cops Against Mr. X](https://games.theotgnetwork.com/2026/12/streets-of-rage-three-ex-cops.html): O.T.G Games, 2026-12-20. Labels: Beat 'Em Up Games, Sega, Sega Genesis, Streets of Rage, Yuzo Koshiro
-- [Peter Criss: Born December 20, 1945](https://culture.theotgnetwork.com/2026/12/peter-criss-born-december-20.html): O.T.G Culture, 2026-12-20. Labels: Birthday, Kiss, Peter Criss, Rock
-- [Dubrovnik: The Pearl of the Adriatic](https://travel.theotgnetwork.com/2026/12/dubrovnik-pearl-of-the-adriatic.html): O.T.G Travel, 2026-12-20. Labels: Adriatic Sea, Croatia, Dalmatia, Dubrovnik, Republic of Ragusa
-- [East Atlanta Santa 3 Turns 7 — Gucci Mane's Christmas Mixtape, Released December 20, 2019](https://www.pariseighty.blog/2026/12/east-atlanta-santa-3-gucci-mane-december-20-2019.html): PARIS EIGHTY, 2026-12-20. Labels: Christmas, East Atlanta Santa 3, Gucci Mane, Hip-Hop
-- [MIDI: The Standard That Let Every Instrument Talk](https://gear.theotgnetwork.com/2026/12/midi-specification-august-1983.html): O.T.G Gear, 2026-12-20. Labels: Dave Smith, Hip-Hop Production, Ikutaro Kakehashi, MIDI, Sequential Circuits
 
 ## Optional
 
