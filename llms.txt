@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T12:04:55Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T13:00:30Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Sugar Pie DeSanto: Died December 20, 2024 in Oakland](https://music.theotgnetwork.com/2026/12/sugar-pie-desanto-december-20.html): O.T.G Music, 2026-12-20. Labels: Blues, Chess Records, r&b, Sugar Pie DeSanto
+- [The Concert for Bangladesh: Released December 20, 1971](https://music.theotgnetwork.com/2026/12/blog-post_16.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, Apple Records, George Harrison, The Concert for Bangladesh
+- [NOISE, Adult Swim's Compilation: Released December 20, 2016](https://music.theotgnetwork.com/2026/12/noise-adult-swim-compilation.html): O.T.G Music, 2026-12-20. Labels: Adult Swim, Album Anniversary, NOISE, Noise Music
+- [De'Aaron Fox: Born December 20, 1997 in New Orleans](https://history.theotgnetwork.com/2026/12/deaaron-fox-born-december-20.html): O.T.G History, 2026-12-20. Labels: Birthday, De'Aaron Fox, Kentucky Wildcats, NBA
 - [Ethel Barrymore Theatre: Opened December 20, 1928](https://music.theotgnetwork.com/2026/12/ethel-barrymore-theatre-opened.html): O.T.G Music, 2026-12-20. Labels: Broadway, Ethel Barrymore Theatre, New York City, Theatre History
 - [SZA, Drive: Released December 20, 2024](https://music.theotgnetwork.com/2026/12/sza-drive-lana-single.html): O.T.G Music, 2026-12-20. Labels: Drive, r&b, Single Anniversary, SZA
 - [SZA, SOS Deluxe: Lana: Released December 20, 2024](https://music.theotgnetwork.com/2026/12/sza-sos-deluxe-lana.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, r&b, SOS, SZA
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Silver Surfer: The Herald Who Turned on Galactus](https://comics.theotgnetwork.com/2026/12/silver-surfer-herald-who-turned.html): O.T.G Comics, 2026-12-20. Labels: Galactus, Marvel Comics, Norrin Radd, Power Cosmic, Silver Surfer
 - [Nike Air Diamond Turf: Deion Sanders's Two-Sport Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-diamond-turf-prime-time.html): O.T.G Shoes, 2026-12-20. Labels: Cross Training Shoes, Deion Sanders, Nike, Nike Air Diamond Turf, Signature Shoes
 - [Aston Martin DBX: The First SUV in 106 Years](https://cars.theotgnetwork.com/2026/12/aston-martin-dbx-first-suv.html): O.T.G Cars, 2026-12-20. Labels: Aston Martin, Aston Martin DBX, British Luxury SUVs, Marek Reichman, Mercedes-AMG V8
-- [Metroid II: The Sequel That Went Handheld in 1991](https://games.theotgnetwork.com/2026/12/metroid-ii-handheld-sequel-1991.html): O.T.G Games, 2026-12-20. Labels: Action-Adventure Games, Game Boy, Metroid II: Return of Samus, Nintendo, Samus Aran
-- [Berlin: Germany's Capital on the Spree](https://travel.theotgnetwork.com/2026/12/berlin-capital-on-the-spree.html): O.T.G Travel, 2026-12-20. Labels: Berlin, Berlin Wall, Brandenburg Gate, Germany, River Spree
-- [Fender Jazz Bass: The Deluxe Model of 1960](https://gear.theotgnetwork.com/2026/12/fender-jazz-bass-deluxe-model-1960.html): O.T.G Gear, 2026-12-20. Labels: Electric Bass, Fender, Fender Jazz Bass, Hip-Hop Production, Leo Fender
-- [Chaldean Oracles: The Lost Scripture of the Theurgists](https://space.theotgnetwork.com/2026/12/chaldean-oracles-theurgists-lost-scripture.html): O.T.G Space, 2026-12-20. Labels: Chaldean Oracles, Hecate, Julian the Theurgist, Neoplatonism, Theurgy
 
 ## Optional
 

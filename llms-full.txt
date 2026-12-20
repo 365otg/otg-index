@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T12:04:55Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T13:00:30Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -36,8 +36,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 26.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
+- [De'Aaron Fox: Born December 20, 1997 in New Orleans](https://history.theotgnetwork.com/2026/12/deaaron-fox-born-december-20.html) | 2026-12-20 | Labels: Birthday, De'Aaron Fox, Kentucky Wildcats, NBA
 - [Blue Lives Matter: Formed December 20, 2014](https://history.theotgnetwork.com/2026/12/blue-lives-matter-formed.html) | 2026-12-20 | Labels: 2014, American Movements, Blue Lives Matter, New York City
 - [Ames Research Center: Founded December 20, 1939](https://history.theotgnetwork.com/2026/12/ames-research-center-founded.html) | 2026-12-20 | Labels: 1939, Ames Research Center, California History, NASA
 - [Rickey Henderson: Died December 20, 2024](https://history.theotgnetwork.com/2026/12/rickey-henderson-man-of-steal.html) | 2026-12-20 | Labels: Baseball Hall of Fame, Oakland Athletics, Rickey Henderson, Stolen Bases
@@ -67,7 +68,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 29.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 28.
 
 - [Mike Herrera: Born December 19, 1892 in Havana, Cuba](https://sports.theotgnetwork.com/2026/12/mike-herrera-born-december-19.html) | 2026-12-19 | Labels: Baseball History, Boston Red Sox, Cuban Baseball, Mike Herrera, Negro Leagues
 - [Cornelius Cook, Indianapolis Athletics: Died December 19, 1987](https://sports.theotgnetwork.com/2026/12/cornelius-cook-died-december-1987.html) | 2026-12-19 | Labels: Baseball History, Cornelius Cook, Indianapolis Athletics, Negro Leagues
@@ -97,7 +98,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Fred Bankhead, Memphis Red Sox Infielder: Died December 17, 1972](https://sports.theotgnetwork.com/2026/12/fred-bankhead-died-december-1972.html) | 2026-12-17 | Labels: Baseball History, Fred Bankhead, Memphis Red Sox, Negro Leagues
 - [Paul Mack, Negro Leagues Third Baseman: Born December 17, 1891](https://sports.theotgnetwork.com/2026/12/paul-mack-born-december-1891.html) | 2026-12-17 | Labels: Bacharach Giants, Baseball History, Negro Leagues, Paul Mack
 - [Cliff Blackmon, Negro Leagues Pitcher: Died December 17, 1995](https://sports.theotgnetwork.com/2026/12/cliff-blackmon-died-december-1995.html) | 2026-12-17 | Labels: Baseball History, Birmingham Black Barons, Cliff Blackmon, Negro Leagues
-- [Manny Pacquiao: Born December 17, 1978](https://sports.theotgnetwork.com/2026/12/manny-pacquiao-born-december-17-1978.html) | 2026-12-17 | Labels: Birthday, Boxing, Manny Pacquiao, Philippines
 
 ## O.T.G Travel (Lane blog)
 
@@ -303,6 +303,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Sugar Pie DeSanto: Died December 20, 2024 in Oakland](https://music.theotgnetwork.com/2026/12/sugar-pie-desanto-december-20.html) | 2026-12-20 | Labels: Blues, Chess Records, r&b, Sugar Pie DeSanto
+- [The Concert for Bangladesh: Released December 20, 1971](https://music.theotgnetwork.com/2026/12/blog-post_16.html) | 2026-12-20 | Labels: Album Anniversary, Apple Records, George Harrison, The Concert for Bangladesh
+- [NOISE, Adult Swim's Compilation: Released December 20, 2016](https://music.theotgnetwork.com/2026/12/noise-adult-swim-compilation.html) | 2026-12-20 | Labels: Adult Swim, Album Anniversary, NOISE, Noise Music
 - [Ethel Barrymore Theatre: Opened December 20, 1928](https://music.theotgnetwork.com/2026/12/ethel-barrymore-theatre-opened.html) | 2026-12-20 | Labels: Broadway, Ethel Barrymore Theatre, New York City, Theatre History
 - [SZA, Drive: Released December 20, 2024](https://music.theotgnetwork.com/2026/12/sza-drive-lana-single.html) | 2026-12-20 | Labels: Drive, r&b, Single Anniversary, SZA
 - [SZA, SOS Deluxe: Lana: Released December 20, 2024](https://music.theotgnetwork.com/2026/12/sza-sos-deluxe-lana.html) | 2026-12-20 | Labels: Album Anniversary, r&b, SOS, SZA
@@ -350,9 +353,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Ruff Ryders, Ryde or Die Vol. 3: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/ryde-or-die-vol-3.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Ruff Ryders, Ryde or Die
 - [Wu-Tang Clan, Iron Flag: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/wu-tang-iron-flag.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Iron Flag, Wu-Tang Clan
 - [Jaheim, The Makings of a Man: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/jaheim-makings-of-a-man.html) | 2026-12-18 | Labels: Album Anniversary, Jaheim, r&b, The Makings of a Man
-- [Chris Brown, Royalty: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/chris-brown-royalty-album.html) | 2026-12-18 | Labels: Album Anniversary, Chris Brown, r&b, RCA Records
-- [Belly and The Weeknd, Might Not: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/belly-might-not-weeknd.html) | 2026-12-18 | Labels: Belly, HIP HOP, Might Not, The Weeknd
-- [Mary J. Blige, Growing Pains: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/mary-j-blige-growing-pains.html) | 2026-12-18 | Labels: Album Anniversary, Geffen Records, Mary J. Blige, r&b
 
 ## O.T.G Shoes (Lane blog)
 
