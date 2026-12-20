@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T08:04:51Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T09:06:34Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -152,7 +152,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 43.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 42.
 
 - [The Godfather Part II: Released December 20, 1974](https://movies.theotgnetwork.com/2026/12/godfather-part-ii-1974.html) | 2026-12-20 | Labels: Al Pacino, Crime Film, Francis Ford Coppola, The Godfather Part II
 - [The Littlest Rebel: Premiered December 19, 1935](https://movies.theotgnetwork.com/2026/12/the-littlest-rebel-1935.html) | 2026-12-19 | Labels: 20th Century Fox, Bill Robinson, Classic Film, Shirley Temple, The Littlest Rebel
@@ -196,7 +196,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Tiptoes: Premiered December 17, 2002](https://movies.theotgnetwork.com/2026/12/tiptoes-premiered-december-17-2002.html) | 2026-12-17 | Labels: Gary Oldman, Matthew McConaughey, Peter Dinklage, Tiptoes
 - [Why Him?: Premiered December 17, 2016](https://movies.theotgnetwork.com/2026/12/why-him-premiered-december-17-2016.html) | 2026-12-17 | Labels: Bryan Cranston, Comedy Film, James Franco, Why Him?
 - [Lemony Snicket's Unfortunate Events: Released December 17, 2004](https://movies.theotgnetwork.com/2026/12/lemony-snicket-released-december-17-2004.html) | 2026-12-17 | Labels: Daniel Handler, Family Film, Jim Carrey, Lemony Snicket's A Series of Unfortunate Events
-- [Hush...Hush, Sweet Charlotte: Released December 16, 1964](https://movies.theotgnetwork.com/2026/12/hush-hush-sweet-charlotte-released-december-16-1964.html) | 2026-12-17 | Labels: 20th Century Fox, Bette Davis, Horror, Hush...Hush Sweet Charlotte, Robert Aldrich
 
 ## The Journeyman Guild (Lane blog)
 
@@ -226,8 +225,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 25.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
+- [Novartis Began Operations on December 20, 1996](https://culture.theotgnetwork.com/2026/12/novartis-began-operations-1996.html) | 2026-12-20 | Labels: Business, Mergers, Novartis, Switzerland
 - [Sunshine Sammy Morrison: Born December 20, 1912](https://culture.theotgnetwork.com/2026/12/sunshine-sammy-morrison-our-gang.html) | 2026-12-20 | Labels: Black Film History, Child Actors, Our Gang, Sunshine Sammy Morrison
 - [Whassup?: The Catchphrase Arrived December 20, 1999](https://culture.theotgnetwork.com/2026/12/whassup-budweiser-catchphrase.html) | 2026-12-20 | Labels: Advertising, Budweiser, Pop Culture, Whassup
 - [Jake Gyllenhaal Was Born December 19, 1980 in Los Angeles](https://culture.theotgnetwork.com/2026/12/jake-gyllenhaal-born-december-19-1980.html) | 2026-12-19 | Labels: Actor, Birthday, Brokeback Mountain, Donnie Darko, Jake Gyllenhaal
@@ -303,6 +303,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [2Pac, If My Homie Calls: Released December 20, 1991](https://music.theotgnetwork.com/2026/12/2pac-if-my-homie-calls.html) | 2026-12-20 | Labels: 2Pac, HIP HOP, If My Homie Calls, Single
+- [Duets: The Final Chapter: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/duets-the-final-chapter.html) | 2026-12-20 | Labels: Album Anniversary, Duets The Final Chapter, HIP HOP, The Notorious B.I.G.
 - [Jamie Foxx, Unpredictable: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/jamie-foxx-unpredictable.html) | 2026-12-20 | Labels: Album Anniversary, Jamie Foxx, r&b, Unpredictable
 - [Mary J. Blige, The Breakthrough: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/mary-j-blige-the-breakthrough.html) | 2026-12-20 | Labels: Album Anniversary, Mary J. Blige, r&b, The Breakthrough
 - [Kim Weston: Born December 20, 1939](https://music.theotgnetwork.com/2026/12/kim-weston-motown-singer.html) | 2026-12-20 | Labels: Kim Weston, Marvin Gaye, Motown, Soul Music
@@ -351,8 +353,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [King Push – Darkest Before Dawn: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/king-push-darkest-before-dawn.html) | 2026-12-18 | Labels: Album Anniversary, GOOD Music, HIP HOP, Pusha T
 - [Lupe Fiasco's The Cool: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/lupe-fiasco-the-cool.html) | 2026-12-18 | Labels: Album Anniversary, Atlantic Records, Concept Album, Lupe Fiasco, The Cool
 - [T.I., Trouble Man: Heavy Is the Head: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/ti-trouble-man-heavy-head.html) | 2026-12-18 | Labels: Album Anniversary, Grand Hustle, Southern Hip Hop, T.I., Trouble Man
-- [Lil Wayne, Gossip: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-gossip-single.html) | 2026-12-18 | Labels: Cash Money Records, Gossip, Lil Wayne, The Leak
-- [Eminem, Black Magic: Released December 18, 2020](https://music.theotgnetwork.com/2026/12/eminem-black-magic-2020.html) | 2026-12-18 | Labels: Black Magic, Eminem, Music to Be Murdered By, Skylar Grey
 
 ## O.T.G Shoes (Lane blog)
 
