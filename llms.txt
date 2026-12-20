@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T00:07:10Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T01:07:41Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Mithraism: The Mystery Cult of Mithras](https://space.theotgnetwork.com/2026/12/mithraism-mystery-cult-of-mithras.html): O.T.G Space, 2026-12-20. Labels: Mithraeum, Mithraism, Mithras, Roman Mystery Religion, Tauroctony
+- [Thanos: The Mad Titan](https://comics.theotgnetwork.com/2026/12/thanos-the-mad-titan.html): O.T.G Comics, 2026-12-20. Labels: Jim Starlin, Marvel Comics, Thanos, The Infinity Gauntlet, The Mad Titan
+- [Adidas Mutombo: The Shield of the House of Mutombo](https://shoes.theotgnetwork.com/2026/12/adidas-mutombo-house-of-mutombo.html): O.T.G Shoes, 2026-12-20. Labels: Adidas, Adidas Mutombo, Basketball Shoes, Dikembe Mutombo, Signature Shoes
+- [Aston Martin Vantage: The AMG-Engined Entry Sports Car](https://cars.theotgnetwork.com/2026/12/aston-martin-vantage-amg-sports-car.html): O.T.G Cars, 2026-12-20. Labels: Aston Martin, Aston Martin Vantage, British Sports Cars, Marek Reichman, Mercedes-AMG V8
+- [Golden Axe: Three Warriors Against Death Adder](https://games.theotgnetwork.com/2026/12/golden-axe-three-warriors-1990.html): O.T.G Games, 2026-12-20. Labels: Beat 'Em Up Games, Death Adder, Golden Axe, Sega, Sega Genesis
+- [Mexico City: The Capital Built Over Tenochtitlan](https://travel.theotgnetwork.com/2026/12/mexico-city-capital-over-tenochtitlan.html): O.T.G Travel, 2026-12-20. Labels: Lake Texcoco, Mexico, Mexico City, Tenochtitlan, Valley of Mexico
+- [Yamaha Motif: The 2001 Music Production Synthesizer](https://gear.theotgnetwork.com/2026/12/yamaha-motif-2001-workstation.html): O.T.G Gear, 2026-12-20. Labels: AWM2 Synthesis, Hip-Hop Production, Music Workstations, Yamaha, Yamaha Motif
+- [Aston Martin Valkyrie: Newey's Formula One Car for the Road](https://cars.theotgnetwork.com/2026/12/aston-martin-valkyrie-newey-red-bull-hypercar.html): O.T.G Cars, 2026-12-20. Labels: Adrian Newey, Aston Martin, Aston Martin V12, Aston Martin Valkyrie, British Hypercars
 - [Bonk's Adventure: The TurboGrafx-16's Head-First Mascot](https://games.theotgnetwork.com/2026/12/bonks-adventure-turbografx-16-mascot.html): O.T.G Games, 2026-12-19. Labels: Bonk's Adventure, Hudson Soft, NEC, Platform Games, TurboGrafx-16
 - [Maui: The Valley Isle Between Two Volcanoes](https://travel.theotgnetwork.com/2026/12/maui-valley-isle-two-volcanoes.html): O.T.G Travel, 2026-12-19. Labels: Haleakala, Hana Highway, Hawaii, Lahaina, Maui
 - [Roland Juno-106: The Juno That Brought MIDI](https://gear.theotgnetwork.com/2026/12/roland-juno-106-midi-juno.html): O.T.G Gear, 2026-12-19. Labels: Analog Synthesizers, Electronic Music, Polyphonic Synthesizers, Roland, Roland Juno-106
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Willie Dynamite: Premiered December 19, 1973 in Chicago](https://movies.theotgnetwork.com/2026/12/willie-dynamite-premiere-1973.html): O.T.G Movies, 2026-12-19. Labels: Blaxploitation, Classic Film, Roscoe Orman, Universal Pictures, Willie Dynamite
 - [Neoplatonism: The One, and the Soul's Way Back](https://space.theotgnetwork.com/2026/12/neoplatonism-one-emanation-return.html): O.T.G Space, 2026-12-19. Labels: Emanation, Enneads, Neoplatonism, Plotinus, The One
 - [The Punisher (Frank Castle): Marvel's One-Man War on Crime](https://comics.theotgnetwork.com/2026/12/the-punisher-frank-castle.html): O.T.G Comics, 2026-12-19. Labels: Frank Castle, Gerry Conway, John Romita Sr., Marvel Comics, The Punisher
-- [The Geisha Boy: Released December 19, 1958](https://movies.theotgnetwork.com/2026/12/the-geisha-boy-1958.html): O.T.G Movies, 2026-12-19. Labels: Classic Comedy, Frank Tashlin, Jerry Lewis, Paramount Pictures, The Geisha Boy
-- [Nike Air Trainer Max 91: The Last Bo Jackson Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-trainer-max-91-last-bo-trainer.html): O.T.G Shoes, 2026-12-19. Labels: Bo Jackson, Cross Training Shoes, Nike Air Trainer, Nike Air Trainer Max 91, Nike Training
-- [Nike Air Trainer SC: Bo Jackson's Cross-Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-trainer-sc-bo-knows.html): O.T.G Shoes, 2026-12-19. Labels: Auburn Tigers, Bo Jackson, Cross Training Shoes, Nike Air Trainer, Nike Air Trainer SC
-- [Mike Herrera: Born December 19, 1892 in Havana, Cuba](https://sports.theotgnetwork.com/2026/12/mike-herrera-born-december-19.html): O.T.G Sports, 2026-12-19. Labels: Baseball History, Boston Red Sox, Cuban Baseball, Mike Herrera, Negro Leagues
-- [Richard Pryor: The Funniest Man Dead or Alive, December 19, 2005](https://movies.theotgnetwork.com/2026/12/richard-pryor-funniest-man-bet.html): O.T.G Movies, 2026-12-19. Labels: BET, Comedy Special, Documentary, Reginald Hudlin, Richard Pryor
-- [Redman's Funkorama: Released December 19, 1995](https://music.theotgnetwork.com/2026/12/redman-funkorama-single-1995.html): O.T.G Music, 2026-12-19. Labels: Def Squad, Erick Sermon, Funkorama, Redman, Single Anniversary
-- [Bow Wow's The Price of Fame: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/bow-wow-price-of-fame-2006.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, Bow Wow, HIP HOP, Jermaine Dupri, The Price of Fame
-- [Common's The Dreamer/The Believer Was Released December 19, 2011](https://music.theotgnetwork.com/2026/12/common-dreamer-believer-december-19-2011.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, Common, HIP HOP, No I.D., The Dreamer The Believer
 
 ## Optional
 
