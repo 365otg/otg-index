@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T19:45:21Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T19:58:31Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,8 +11,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 15.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 16.
 
+- [Home of the Brave Turns 20 — Samuel L. Jackson's Iraq War Drama, Released December 20, 2006](https://www.otgdailynews.com/2026/12/home-of-the-brave-december-20-2006-samuel-l-jackson.html) | 2026-12-20 | Labels: 50 Cent, Film, Home of the Brave, Samuel L. Jackson
 - [Aliante Station Announced December 20, 2005 — North Las Vegas Casino-to-Be](https://www.otgdailynews.com/2026/12/aliante-station-announced-december-20-.html) | 2026-12-20 | Labels: Aliante Casino and Hotel, Casinos, North Las Vegas, Station Casinos
 - [Novartis Turns 30 — The Swiss Drug Giant Formed December 20, 1996](https://www.otgdailynews.com/2026/12/novartis-december-20-1996.html) | 2026-12-20 | Labels: Basel, Ciba-Geigy, Novartis, Sandoz
 - [Blue Lives Matter Turns 12 — The Pro-Police Movement Founded December 20, 2014](https://www.otgdailynews.com/2026/12/blue-lives-matter-december-20-2014.html) | 2026-12-20 | Labels: 2014, Blue Lives Matter, Law Enforcement, NYPD
@@ -86,7 +87,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
 - [Jimmy Johnson: Born December 20, 1918](https://sports.theotgnetwork.com/2026/12/jimmy-johnson-born-december-20.html) | 2026-12-20 | Labels: Baseball History, Indianapolis Crawfords, Jimmy Johnson, Negro Leagues
 - [Mahlon Duckett: Born December 20, 1922](https://sports.theotgnetwork.com/2026/12/mahlon-duckett-born-december-20.html) | 2026-12-20 | Labels: Baseball History, Mahlon Duckett, Negro Leagues, Philadelphia Stars
@@ -113,7 +114,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Rufus Lewis, Newark Eagles Pitcher: Died December 17, 1999](https://sports.theotgnetwork.com/2026/12/rufus-lewis-died-december-1999.html) | 2026-12-17 | Labels: Baseball History, Negro Leagues, Newark Eagles, Rufus Lewis
 - [Frank Miller, Cuban Giants Infielder: Born December 17, 1865](https://sports.theotgnetwork.com/2026/12/frank-miller-born-december-1865.html) | 2026-12-17 | Labels: Baseball History, Cuban Giants, Frank Miller, Negro Leagues
 - [Samuel Dewitt, Negro Leagues Infielder: Born December 17, 1893](https://sports.theotgnetwork.com/2026/12/samuel-dewitt-born-december-1893.html) | 2026-12-17 | Labels: Baseball History, Dayton Marcos, Negro Leagues, Samuel Dewitt
-- [Lovell Harden, Buckeyes Pitcher: Born December 17, 1917](https://sports.theotgnetwork.com/2026/12/lovell-harden-born-december-1917.html) | 2026-12-17 | Labels: Baseball History, Cleveland Buckeyes, Lovell Harden, Negro Leagues
 
 ## O.T.G Travel (Lane blog)
 
@@ -140,8 +140,9 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 18.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 19.
 
+- [Audi Sport Quattro: The Short Car Built for Group B](https://cars.theotgnetwork.com/2026/12/audi-sport-quattro-group-b-homologation.html) | 2026-12-20 | Labels: Audi, Audi Sport Quattro, Group B Rally, Homologation Specials, Walter Röhrl
 - [Audi Quattro: The Car That Put Drive on All Four Wheels](https://cars.theotgnetwork.com/2026/12/audi-quattro-four-wheel-drive-first.html) | 2026-12-20 | Labels: All-Wheel Drive, Audi, Audi Quattro, Group B Rally, Jörg Bensinger
 - [Aston Martin Valhalla: The Son of Valkyrie](https://cars.theotgnetwork.com/2026/12/aston-martin-valhalla-son-of-valkyrie.html) | 2026-12-20 | Labels: Adrian Newey, Aston Martin, Aston Martin Valhalla, British Hypercars, Red Bull Racing
 - [Boeing 707: First Flight December 20, 1957](https://cars.theotgnetwork.com/2026/12/boeing-707-first-flight.html) | 2026-12-20 | Labels: Aviation History, Boeing 707, Jet Age, Pan Am
@@ -264,8 +265,9 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 17.
 
+- [The Legend of Zelda: A Link to the Past: Two Worlds, One Hyrule](https://games.theotgnetwork.com/2026/12/a-link-to-the-past-two-worlds.html) | 2026-12-20 | Labels: Action-Adventure Games, Koji Kondo, Nintendo, Takashi Tezuka, The Legend of Zelda: A Link to the Past
 - [Streets of Rage: Three Ex-Cops Against Mr. X](https://games.theotgnetwork.com/2026/12/streets-of-rage-three-ex-cops.html) | 2026-12-20 | Labels: Beat 'Em Up Games, Sega, Sega Genesis, Streets of Rage, Yuzo Koshiro
 - [Sonic the Hedgehog: Sega's Answer, Built for Speed](https://games.theotgnetwork.com/2026/12/sonic-the-hedgehog-sega-answer-speed.html) | 2026-12-20 | Labels: Platform Games, Sega Genesis, Sonic Team, Sonic the Hedgehog, Yuji Naka
 - [Streets of Rage 2: Released December 20, 1992](https://games.theotgnetwork.com/2026/12/streets-of-rage-2.html) | 2026-12-20 | Labels: Beat 'Em Up, December 20, Sega Genesis, Streets of Rage 2, Video Game Anniversary
@@ -285,7 +287,7 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 13.
 
 - [Roland SC-55: The First General MIDI Module](https://gear.theotgnetwork.com/2026/12/roland-sc-55-first-general-midi.html) | 2026-12-20 | Labels: General MIDI, Roland GS, Roland SC-55, Sound Canvas, Sound Modules
 - [MIDI: The Standard That Let Every Instrument Talk](https://gear.theotgnetwork.com/2026/12/midi-specification-august-1983.html) | 2026-12-20 | Labels: Dave Smith, Hip-Hop Production, Ikutaro Kakehashi, MIDI, Sequential Circuits
@@ -300,7 +302,6 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 - [Synclavier: Dartmouth's Digital Instrument](https://gear.theotgnetwork.com/2026/12/synclavier-dartmouth-digital-instrument.html) | 2026-12-18 | Labels: Digital Synthesizers, FM Synthesis, New England Digital, Sampling, Synclavier
 - [E-mu SP-1200: The Sampler That Sculpted the Golden Age](https://gear.theotgnetwork.com/2026/12/emu-sp-1200-golden-age-sampler.html) | 2026-12-18 | Labels: Drum Machines, E-mu SP-1200, E-mu Systems, Hip-Hop Production, Sampling Percussion
 - [E-mu SP-12: The Drum Machine That Learned to Sample](https://gear.theotgnetwork.com/2026/12/emu-sp-12-sampling-percussion.html) | 2026-12-18 | Labels: Drum Machines, E-mu SP-12, E-mu Systems, Hip-Hop Production, Sampling Percussion
-- [Roland SP-404MKII: The Lo-Fi King, Rebuilt](https://gear.theotgnetwork.com/2026/12/roland-sp-404mkii-lofi-rebuilt.html) | 2026-12-17 | Labels: Hip-Hop Production, Lo-Fi Hip-Hop, Roland, Roland SP-404MKII, SP Samplers
 
 ## O.T.G Music (Lane blog)
 
@@ -376,7 +377,7 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 15.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 14.
 
 - [Freemasonry: The Craft of the Square and Compasses](https://space.theotgnetwork.com/2026/12/freemasonry-square-and-compasses-craft.html) | 2026-12-20 | Labels: Freemasonry, Grand Lodge, Prince Hall Freemasonry, Speculative Masonry, Square and Compasses
 - [Rosicrucianism: The Invisible Brotherhood of the Rose Cross](https://space.theotgnetwork.com/2026/12/rosicrucianism-invisible-brotherhood-rose-cross.html) | 2026-12-20 | Labels: Christian Rosenkreuz, Fama Fraternitatis, Johann Valentin Andreae, Rose Cross, Rosicrucianism
@@ -392,4 +393,3 @@ Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/
 - [Nag Hammadi Library: The Buried Books of the Gnostics](https://space.theotgnetwork.com/2026/12/nag-hammadi-library-buried-codices.html) | 2026-12-18 | Labels: Apocryphon of John, Coptic Codices, Gnosticism, Gospel of Thomas, Nag Hammadi Library
 - [Gnosticism: Salvation by Knowledge in the Ancient World](https://space.theotgnetwork.com/2026/12/gnosticism-knowledge-salvation-demiurge.html) | 2026-12-18 | Labels: Abraxas, Demiurge, Gnosis, Gnosticism, Nag Hammadi Library
 - [Kabbalah: The Received Wisdom of Jewish Mysticism](https://space.theotgnetwork.com/2026/12/kabbalah-tree-of-life-sefirot.html) | 2026-12-18 | Labels: Ein Sof, Jewish Mysticism, Kabbalah, Sefirot, Zohar
-- [Alchemy: The Long Parent of Chemistry](https://space.theotgnetwork.com/2026/12/alchemy-parent-of-chemistry.html) | 2026-12-17 | Labels: Alchemy, Chrysopoeia, Hermes Trismegistus, Magnum Opus, Philosopher's Stone

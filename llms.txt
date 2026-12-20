@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T19:45:21Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T19:58:31Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Audi Sport Quattro: The Short Car Built for Group B](https://cars.theotgnetwork.com/2026/12/audi-sport-quattro-group-b-homologation.html): O.T.G Cars, 2026-12-20. Labels: Audi, Audi Sport Quattro, Group B Rally, Homologation Specials, Walter Röhrl
+- [Home of the Brave Turns 20 — Samuel L. Jackson's Iraq War Drama, Released December 20, 2006](https://www.otgdailynews.com/2026/12/home-of-the-brave-december-20-2006-samuel-l-jackson.html): O.T.G Daily News, 2026-12-20. Labels: 50 Cent, Film, Home of the Brave, Samuel L. Jackson
+- [The Legend of Zelda: A Link to the Past: Two Worlds, One Hyrule](https://games.theotgnetwork.com/2026/12/a-link-to-the-past-two-worlds.html): O.T.G Games, 2026-12-20. Labels: Action-Adventure Games, Koji Kondo, Nintendo, Takashi Tezuka, The Legend of Zelda: A Link to the Past
 - [Music in the Blood: Released December 20, 1955](https://movies.theotgnetwork.com/2026/12/music-in-the-blood-1955.html): O.T.G Movies, 2026-12-20. Labels: Erik Ode, German Cinema, Music in the Blood, Viktor de Kowa
 - [Amalfi Coast: The Divine Coast of Campania](https://travel.theotgnetwork.com/2026/12/amalfi-coast-divine-coast-campania.html): O.T.G Travel, 2026-12-20. Labels: Amalfi, Amalfi Coast, Campania, Gulf of Salerno, UNESCO World Heritage
 - [Drive Turns 2 — SZA's Late-Night Ballad, Released December 20, 2024](https://www.pariseighty.blog/2026/12/drive-sza-december-20-2024.html): PARIS EIGHTY, 2026-12-20. Labels: Drive, Lana, r&b, SZA
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Martians vs. Goblins Turns 15 — The Game's Video With Tyler, the Creator, Released December 20, 2011](https://www.pariseighty.blog/2026/12/martians-vs-goblins-the-game-december-20-2011.html): PARIS EIGHTY, 2026-12-20. Labels: Hip-Hop, Martians vs. Goblins, The Game, Tyler the Creator
 - [John Steinbeck: Died December 20, 1968](https://culture.theotgnetwork.com/2026/12/john-steinbeck-died-1968.html): O.T.G Culture, 2026-12-20. Labels: American Literature, John Steinbeck, Nobel Prize, The Grapes of Wrath
 - [Aston Martin Valhalla: The Son of Valkyrie](https://cars.theotgnetwork.com/2026/12/aston-martin-valhalla-son-of-valkyrie.html): O.T.G Cars, 2026-12-20. Labels: Adrian Newey, Aston Martin, Aston Martin Valhalla, British Hypercars, Red Bull Racing
-- [Sonic the Hedgehog: Sega's Answer, Built for Speed](https://games.theotgnetwork.com/2026/12/sonic-the-hedgehog-sega-answer-speed.html): O.T.G Games, 2026-12-20. Labels: Platform Games, Sega Genesis, Sonic Team, Sonic the Hedgehog, Yuji Naka
-- [If My Homie Calls Turns 35 — 2Pac's Third Single, Released December 20, 1991](https://www.pariseighty.blog/2026/12/if-my-homie-calls-2pac-december-20-1991.html): PARIS EIGHTY, 2026-12-20. Labels: 2pac, Hip-Hop, If My Homie Calls, Tupac Shakur
-- [Carl Sagan: Died December 20, 1996](https://culture.theotgnetwork.com/2026/12/carl-sagan-died-1996.html): O.T.G Culture, 2026-12-20. Labels: Astronomy, Carl Sagan, Cosmos, Science
 
 ## Optional
 
