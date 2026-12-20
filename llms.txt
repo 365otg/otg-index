@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-19T22:59:28Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T00:02:01Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Bonk's Adventure: The TurboGrafx-16's Head-First Mascot](https://games.theotgnetwork.com/2026/12/bonks-adventure-turbografx-16-mascot.html): O.T.G Games, 2026-12-19. Labels: Bonk's Adventure, Hudson Soft, NEC, Platform Games, TurboGrafx-16
+- [Maui: The Valley Isle Between Two Volcanoes](https://travel.theotgnetwork.com/2026/12/maui-valley-isle-two-volcanoes.html): O.T.G Travel, 2026-12-19. Labels: Haleakala, Hana Highway, Hawaii, Lahaina, Maui
+- [Roland Juno-106: The Juno That Brought MIDI](https://gear.theotgnetwork.com/2026/12/roland-juno-106-midi-juno.html): O.T.G Gear, 2026-12-19. Labels: Analog Synthesizers, Electronic Music, Polyphonic Synthesizers, Roland, Roland Juno-106
+- [Rorschach: Walter Kovacs, the Inkblot Vigilante](https://comics.theotgnetwork.com/2026/12/rorschach-walter-kovacs-inkblot-vigilante.html): O.T.G Comics, 2026-12-19. Labels: Alan Moore, Dave Gibbons, DC Comics, Rorschach, Walter Kovacs
+- [Reebok Shaq Attaq: Shaq's First Signature Shoe](https://shoes.theotgnetwork.com/2026/12/reebok-shaq-attaq-first-signature.html): O.T.G Shoes, 2026-12-19. Labels: Basketball Shoes, Reebok, Reebok Pump, Reebok Shaq Attaq, Shaquille O'Neal
+- [Trick Daddy, Back by Thug Demand: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/trick-daddy-back-by-thug-demand-2006.html): O.T.G Music, 2026-12-19. Labels: 2006, Back by Thug Demand, December 19, Slip-n-Slide Records, Trick Daddy
+- [Aston Martin DB11: The First Car of the Second Century](https://cars.theotgnetwork.com/2026/12/aston-martin-db11-second-century-first.html): O.T.G Cars, 2026-12-19. Labels: Aston Martin, Aston Martin DB11, Aston Martin V12, British Grand Tourers, Marek Reichman
+- [Tetris: The Game Boy Pack-In of 1989](https://games.theotgnetwork.com/2026/12/tetris-game-boy-pack-in-1989.html): O.T.G Games, 2026-12-19. Labels: Alexey Pajitnov, Game Boy, Henk Rogers, Puzzle Games, Tetris
 - [Honolulu: Hawaii's Capital on the Shore of Oahu](https://travel.theotgnetwork.com/2026/12/honolulu-capital-on-oahu-shore.html): O.T.G Travel, 2026-12-19. Labels: Diamond Head, Hawaii, Honolulu, Oahu, Waikiki
 - [Roland Juno-60: Six Voices and the Signature Chorus](https://gear.theotgnetwork.com/2026/12/roland-juno-60-signature-chorus.html): O.T.G Gear, 2026-12-19. Labels: Analog Synthesizers, Hip-Hop Production, Polyphonic Synthesizers, Roland, Roland Juno-60
 - [Orphism: The Mystery Tradition of Orpheus](https://space.theotgnetwork.com/2026/12/orphism-mystery-tradition-orpheus.html): O.T.G Space, 2026-12-19. Labels: Dionysus, Gold Tablets, Greek Mystery Religion, Orpheus, Orphism
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Redman's Funkorama: Released December 19, 1995](https://music.theotgnetwork.com/2026/12/redman-funkorama-single-1995.html): O.T.G Music, 2026-12-19. Labels: Def Squad, Erick Sermon, Funkorama, Redman, Single Anniversary
 - [Bow Wow's The Price of Fame: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/bow-wow-price-of-fame-2006.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, Bow Wow, HIP HOP, Jermaine Dupri, The Price of Fame
 - [Common's The Dreamer/The Believer Was Released December 19, 2011](https://music.theotgnetwork.com/2026/12/common-dreamer-believer-december-19-2011.html): O.T.G Music, 2026-12-19. Labels: Album Anniversary, Common, HIP HOP, No I.D., The Dreamer The Believer
-- [National Lampoon's Pledge This! Came to DVD December 19, 2006](https://movies.theotgnetwork.com/2026/12/pledge-this-dvd-december-19-2006.html): O.T.G Movies, 2026-12-19. Labels: Comedy, Film Anniversary, National Lampoon, Paris Hilton, Pledge This!
-- [Jake Gyllenhaal Was Born December 19, 1980 in Los Angeles](https://culture.theotgnetwork.com/2026/12/jake-gyllenhaal-born-december-19-1980.html): O.T.G Culture, 2026-12-19. Labels: Actor, Birthday, Brokeback Mountain, Donnie Darko, Jake Gyllenhaal
-- [The Continental Army Reached Valley Forge December 19, 1777](https://culture.theotgnetwork.com/2026/12/continental-army-valley-forge-december-1777.html): O.T.G Culture, 2026-12-19. Labels: American Revolution, Continental Army, George Washington, History, Valley Forge
-- [Arvydas Sabonis Was Born December 19, 1964 in Kaunas](https://culture.theotgnetwork.com/2026/12/arvydas-sabonis-born-december-19-1964.html): O.T.G Culture, 2026-12-19. Labels: Arvydas Sabonis, Basketball, Birthday, Hall of Fame, Portland Trail Blazers
-- [Alyssa Milano Was Born December 19, 1972 in Brooklyn](https://culture.theotgnetwork.com/2026/12/alyssa-milano-born-december-19-1972.html): O.T.G Culture, 2026-12-19. Labels: Actress, Alyssa Milano, Birthday, Charmed, Who's the Boss?
-- [Across 110th Street Was Released December 19, 1972](https://movies.theotgnetwork.com/2026/12/across-110th-street-released-december-1972.html): O.T.G Movies, 2026-12-19. Labels: Across 110th Street, Anthony Quinn, Bobby Womack, Film Anniversary, Yaphet Kotto
-- [A Clockwork Orange Premiered December 19, 1971 in New York](https://movies.theotgnetwork.com/2026/12/a-clockwork-orange-premiered-december-1971.html): O.T.G Movies, 2026-12-19. Labels: A Clockwork Orange, Film Anniversary, Malcolm McDowell, Stanley Kubrick
-- [Aston Martin One-77: The 77-Car Carbon-Fibre Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-one-77-carbon-flagship.html): O.T.G Cars, 2026-12-19. Labels: Aston Martin, Aston Martin One-77, Aston Martin V12, British Grand Tourers, Marek Reichman
 
 ## Optional
 
