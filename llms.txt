@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T13:00:30Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T14:00:28Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Don Law: Died December 20, 1982](https://music.theotgnetwork.com/2026/12/don-law-died-december-20.html): O.T.G Music, 2026-12-20. Labels: Columbia Records, Country music, Don Law, Music History, Robert Johnson
+- [Magnolia Shorty, Queen of Bounce: Died December 20, 2010](https://music.theotgnetwork.com/2026/12/magnolia-shorty-december-20.html): O.T.G Music, 2026-12-20. Labels: Bounce Music, Cash Money Records, Magnolia Shorty, New Orleans
+- [JoJo: Born December 20, 1990 in Brattleboro, Vermont](https://music.theotgnetwork.com/2026/12/jojo-born-december-20.html): O.T.G Music, 2026-12-20. Labels: Birthday, JoJo, Pop, r&b
+- [Jimmy McCracklin: Died December 20, 2012 in San Pablo](https://music.theotgnetwork.com/2026/12/jimmy-mccracklin-december-20.html): O.T.G Music, 2026-12-20. Labels: Blues, Checker Records, Jimmy McCracklin, r&b
 - [Sugar Pie DeSanto: Died December 20, 2024 in Oakland](https://music.theotgnetwork.com/2026/12/sugar-pie-desanto-december-20.html): O.T.G Music, 2026-12-20. Labels: Blues, Chess Records, r&b, Sugar Pie DeSanto
 - [The Concert for Bangladesh: Released December 20, 1971](https://music.theotgnetwork.com/2026/12/blog-post_16.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, Apple Records, George Harrison, The Concert for Bangladesh
 - [NOISE, Adult Swim's Compilation: Released December 20, 2016](https://music.theotgnetwork.com/2026/12/noise-adult-swim-compilation.html): O.T.G Music, 2026-12-20. Labels: Adult Swim, Album Anniversary, NOISE, Noise Music
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Rickey Henderson: Died December 20, 2024](https://history.theotgnetwork.com/2026/12/rickey-henderson-man-of-steal.html): O.T.G History, 2026-12-20. Labels: Baseball Hall of Fame, Oakland Athletics, Rickey Henderson, Stolen Bases
 - [Streets of Rage 2: Released December 20, 1992](https://games.theotgnetwork.com/2026/12/streets-of-rage-2.html): O.T.G Games, 2026-12-20. Labels: Beat 'Em Up, December 20, Sega Genesis, Streets of Rage 2, Video Game Anniversary
 - [The Godfather Part II: Released December 20, 1974](https://movies.theotgnetwork.com/2026/12/godfather-part-ii-1974.html): O.T.G Movies, 2026-12-20. Labels: Al Pacino, Crime Film, Francis Ford Coppola, The Godfather Part II
-- [Captain America Comics #1: On Sale December 20, 1940](https://comics.theotgnetwork.com/2026/12/captain-america-comics-debut.html): O.T.G Comics, 2026-12-20. Labels: Captain America, Captain America Comics, Golden Age Comics, Marvel Comics
-- [Silver Surfer: The Herald Who Turned on Galactus](https://comics.theotgnetwork.com/2026/12/silver-surfer-herald-who-turned.html): O.T.G Comics, 2026-12-20. Labels: Galactus, Marvel Comics, Norrin Radd, Power Cosmic, Silver Surfer
-- [Nike Air Diamond Turf: Deion Sanders's Two-Sport Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-diamond-turf-prime-time.html): O.T.G Shoes, 2026-12-20. Labels: Cross Training Shoes, Deion Sanders, Nike, Nike Air Diamond Turf, Signature Shoes
-- [Aston Martin DBX: The First SUV in 106 Years](https://cars.theotgnetwork.com/2026/12/aston-martin-dbx-first-suv.html): O.T.G Cars, 2026-12-20. Labels: Aston Martin, Aston Martin DBX, British Luxury SUVs, Marek Reichman, Mercedes-AMG V8
 
 ## Optional
 
