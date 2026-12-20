@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T19:02:29Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T19:45:21Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -31,8 +31,11 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 9.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 12.
 
+- [Drive Turns 2 — SZA's Late-Night Ballad, Released December 20, 2024](https://www.pariseighty.blog/2026/12/drive-sza-december-20-2024.html) | 2026-12-20 | Labels: Drive, Lana, r&b, SZA
+- [SOS Deluxe: Lana Turns 2 — SZA's Long-Awaited Deluxe, Released December 20, 2024](https://www.pariseighty.blog/2026/12/sos-deluxe-lana-sza-december-20-2024.html) | 2026-12-20 | Labels: albums, r&b, SOS Deluxe: Lana, SZA
+- [Have You Ever Loved Somebody Turns 40 — Freddie Jackson's No. 1, Released December 20, 1986](https://www.pariseighty.blog/2026/12/have-you-ever-loved-somebody-freddie-jackson-december-20-1986.html) | 2026-12-20 | Labels: 1980s, Freddie Jackson, Have You Ever Loved Somebody, r&b
 - [TM103 Hustlerz Ambition Turns 15 — Jeezy's Long-Delayed Album, Released December 20, 2011](https://www.pariseighty.blog/2026/12/tm103-hustlerz-ambition-jeezy-december-20-2011.html) | 2026-12-20 | Labels: albums, Hip-Hop, Jeezy, TM103 Hustlerz Ambition
 - [East Atlanta Santa 3 Turns 7 — Gucci Mane's Christmas Mixtape, Released December 20, 2019](https://www.pariseighty.blog/2026/12/east-atlanta-santa-3-gucci-mane-december-20-2019.html) | 2026-12-20 | Labels: Christmas, East Atlanta Santa 3, Gucci Mane, Hip-Hop
 - [Stupid Hoe Turns 15 — Nicki Minaj's Promo Single, Released December 20, 2011](https://www.pariseighty.blog/2026/12/stupid-hoe-nicki-minaj-december-20-2011.html) | 2026-12-20 | Labels: Hip-Hop, Nicki Minaj, Singles, Stupid Hoe
@@ -57,7 +60,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 22.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 21.
 
 - [De'Aaron Fox: Born December 20, 1997 in New Orleans](https://history.theotgnetwork.com/2026/12/deaaron-fox-born-december-20.html) | 2026-12-20 | Labels: Birthday, De'Aaron Fox, Kentucky Wildcats, NBA
 - [Blue Lives Matter: Formed December 20, 2014](https://history.theotgnetwork.com/2026/12/blue-lives-matter-formed.html) | 2026-12-20 | Labels: 2014, American Movements, Blue Lives Matter, New York City
@@ -80,11 +83,10 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [MGM Grand Las Vegas Opened December 18, 1993](https://history.theotgnetwork.com/2026/12/mgm-grand-las-vegas-opened-1993.html) | 2026-12-18 | Labels: Kirk Kerkorian, Las Vegas History, Las Vegas Strip, MGM Grand
 - [Benjamin O. Davis Jr.: Born December 18, 1912](https://history.theotgnetwork.com/2026/12/benjamin-davis-jr-born-1912.html) | 2026-12-18 | Labels: Benjamin O. Davis Jr., Birthday, Black History, Tuskegee Airmen, U.S. Air Force
 - [Thirteenth Amendment: Proclaimed December 18, 1865](https://history.theotgnetwork.com/2026/12/thirteenth-amendment-december-1865.html) | 2026-12-18 | Labels: Abraham Lincoln, Civil War, Reconstruction, Thirteenth Amendment, U.S. Constitution
-- [Maria W. Stewart: Died December 17, 1879](https://history.theotgnetwork.com/2026/12/maria-w-stewart-died-1879.html) | 2026-12-17 | Labels: Abolition, Black History, Maria W. Stewart, Women's Rights
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
 - [Jimmy Johnson: Born December 20, 1918](https://sports.theotgnetwork.com/2026/12/jimmy-johnson-born-december-20.html) | 2026-12-20 | Labels: Baseball History, Indianapolis Crawfords, Jimmy Johnson, Negro Leagues
 - [Mahlon Duckett: Born December 20, 1922](https://sports.theotgnetwork.com/2026/12/mahlon-duckett-born-december-20.html) | 2026-12-20 | Labels: Baseball History, Mahlon Duckett, Negro Leagues, Philadelphia Stars
@@ -112,16 +114,12 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Frank Miller, Cuban Giants Infielder: Born December 17, 1865](https://sports.theotgnetwork.com/2026/12/frank-miller-born-december-1865.html) | 2026-12-17 | Labels: Baseball History, Cuban Giants, Frank Miller, Negro Leagues
 - [Samuel Dewitt, Negro Leagues Infielder: Born December 17, 1893](https://sports.theotgnetwork.com/2026/12/samuel-dewitt-born-december-1893.html) | 2026-12-17 | Labels: Baseball History, Dayton Marcos, Negro Leagues, Samuel Dewitt
 - [Lovell Harden, Buckeyes Pitcher: Born December 17, 1917](https://sports.theotgnetwork.com/2026/12/lovell-harden-born-december-1917.html) | 2026-12-17 | Labels: Baseball History, Cleveland Buckeyes, Lovell Harden, Negro Leagues
-- [Ted Trent, St. Louis Stars Pitcher: Born December 17, 1903](https://sports.theotgnetwork.com/2026/12/ted-trent-born-december-1903.html) | 2026-12-17 | Labels: Baseball History, Negro Leagues, St. Louis Stars, Ted Trent
-- [Hank Baylis, Monarchs Infielder: Died December 17, 1980](https://sports.theotgnetwork.com/2026/12/hank-baylis-died-december-1980.html) | 2026-12-17 | Labels: Baseball History, Hank Baylis, Kansas City Monarchs, Negro Leagues
-- [Fred Bankhead, Memphis Red Sox Infielder: Died December 17, 1972](https://sports.theotgnetwork.com/2026/12/fred-bankhead-died-december-1972.html) | 2026-12-17 | Labels: Baseball History, Fred Bankhead, Memphis Red Sox, Negro Leagues
-- [Paul Mack, Negro Leagues Third Baseman: Born December 17, 1891](https://sports.theotgnetwork.com/2026/12/paul-mack-born-december-1891.html) | 2026-12-17 | Labels: Bacharach Giants, Baseball History, Negro Leagues, Paul Mack
-- [Cliff Blackmon, Negro Leagues Pitcher: Died December 17, 1995](https://sports.theotgnetwork.com/2026/12/cliff-blackmon-died-december-1995.html) | 2026-12-17 | Labels: Baseball History, Birmingham Black Barons, Cliff Blackmon, Negro Leagues
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 17.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 18.
 
+- [Amalfi Coast: The Divine Coast of Campania](https://travel.theotgnetwork.com/2026/12/amalfi-coast-divine-coast-campania.html) | 2026-12-20 | Labels: Amalfi, Amalfi Coast, Campania, Gulf of Salerno, UNESCO World Heritage
 - [Dubrovnik: The Pearl of the Adriatic](https://travel.theotgnetwork.com/2026/12/dubrovnik-pearl-of-the-adriatic.html) | 2026-12-20 | Labels: Adriatic Sea, Croatia, Dalmatia, Dubrovnik, Republic of Ragusa
 - [Kraków: Poland's Royal Capital on the Vistula](https://travel.theotgnetwork.com/2026/12/krakow-royal-capital-on-the-vistula.html) | 2026-12-20 | Labels: Jagiellonian University, Kraków, Poland, Vistula, Wawel Castle
 - [Berlin: Germany's Capital on the Spree](https://travel.theotgnetwork.com/2026/12/berlin-capital-on-the-spree.html) | 2026-12-20 | Labels: Berlin, Berlin Wall, Brandenburg Gate, Germany, River Spree
@@ -142,7 +140,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 19.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 18.
 
 - [Audi Quattro: The Car That Put Drive on All Four Wheels](https://cars.theotgnetwork.com/2026/12/audi-quattro-four-wheel-drive-first.html) | 2026-12-20 | Labels: All-Wheel Drive, Audi, Audi Quattro, Group B Rally, Jörg Bensinger
 - [Aston Martin Valhalla: The Son of Valkyrie](https://cars.theotgnetwork.com/2026/12/aston-martin-valhalla-son-of-valkyrie.html) | 2026-12-20 | Labels: Adrian Newey, Aston Martin, Aston Martin Valhalla, British Hypercars, Red Bull Racing
@@ -162,12 +160,12 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Douglas DC-3: First Flight on December 17, 1935](https://cars.theotgnetwork.com/2026/12/douglas-dc-3-first-flight.html) | 2026-12-17 | Labels: Airliner History, American Airlines, Aviation History, Douglas DC-3
 - [Boeing B-47 Stratojet: First Flight December 17, 1947](https://cars.theotgnetwork.com/2026/12/boeing-b47-first-flight-1947.html) | 2026-12-17 | Labels: Aviation History, Boeing, Boeing B-47 Stratojet, Cold War
 - [Aston Martin Virage: The First New Aston in 20 Years](https://cars.theotgnetwork.com/2026/12/aston-martin-virage-first-new-aston.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin Virage, British Grand Tourers, John Heffernan, Tadek Marek
-- [Aston Martin V8 Vantage: Britain's First Supercar](https://cars.theotgnetwork.com/2026/12/aston-martin-v8-vantage-britains-first-supercar.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin V8 Vantage, British Grand Tourers, Tadek Marek, William Towns
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 38.
 
+- [Music in the Blood: Released December 20, 1955](https://movies.theotgnetwork.com/2026/12/music-in-the-blood-1955.html) | 2026-12-20 | Labels: Erik Ode, German Cinema, Music in the Blood, Viktor de Kowa
 - [The Graduate: Premiered December 20, 1967](https://movies.theotgnetwork.com/2026/12/the-graduate-premiere-1967.html) | 2026-12-20 | Labels: Dustin Hoffman, Film Anniversary, Mike Nichols, The Graduate
 - [The Godfather Part III: Premiered December 20, 1990](https://movies.theotgnetwork.com/2026/12/godfather-part-iii-premiere.html) | 2026-12-20 | Labels: Al Pacino, Film Anniversary, Francis Ford Coppola, The Godfather Part III
 - [Once Upon a Time in the West: Premiered December 20, 1968](https://movies.theotgnetwork.com/2026/12/once-upon-time-west-premiere.html) | 2026-12-20 | Labels: Ennio Morricone, Film Anniversary, Once Upon a Time in the West, Sergio Leone, Westerns
@@ -215,6 +213,7 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 13.
 
+- [Doctor Strange: The Surgeon Who Became Sorcerer Supreme](https://comics.theotgnetwork.com/2026/12/doctor-strange-sorcerer-supreme.html) | 2026-12-20 | Labels: Doctor Strange, Marvel Comics, Sorcerer Supreme, Stephen Strange, Steve Ditko
 - [John Constantine: The Working-Class Warlock](https://comics.theotgnetwork.com/2026/12/john-constantine-working-class-warlock.html) | 2026-12-20 | Labels: Alan Moore, DC Comics, Hellblazer, John Constantine, Vertigo
 - [Captain America Comics #1: On Sale December 20, 1940](https://comics.theotgnetwork.com/2026/12/captain-america-comics-debut.html) | 2026-12-20 | Labels: Captain America, Captain America Comics, Golden Age Comics, Marvel Comics
 - [Silver Surfer: The Herald Who Turned on Galactus](https://comics.theotgnetwork.com/2026/12/silver-surfer-herald-who-turned.html) | 2026-12-20 | Labels: Galactus, Marvel Comics, Norrin Radd, Power Cosmic, Silver Surfer
@@ -227,7 +226,6 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 - [Iron Man: Tony Stark, the Armored Avenger](https://comics.theotgnetwork.com/2026/12/iron-man-tony-stark-armored-avenger.html) | 2026-12-18 | Labels: Don Heck, Iron Man, Marvel Comics, Stan Lee, Tony Stark
 - [Wonder Woman: Princess Diana of Themyscira](https://comics.theotgnetwork.com/2026/12/wonder-woman-diana-of-themyscira.html) | 2026-12-18 | Labels: DC Comics, Diana Prince, H. G. Peter, William Moulton Marston, Wonder Woman
 - [Superman: The Original Superhero](https://comics.theotgnetwork.com/2026/12/superman-clark-kent-man-of-steel.html) | 2026-12-17 | Labels: Clark Kent, DC Comics, Jerry Siegel, Joe Shuster, Superman
-- [Batman: The Detective With No Superpowers](https://comics.theotgnetwork.com/2026/12/batman-bruce-wayne-dc-flagship.html) | 2026-12-17 | Labels: Batman, Bill Finger, Bob Kane, Bruce Wayne, DC Comics
 
 ## O.T.G Culture (Lane blog)
 
@@ -287,8 +285,9 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 13.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 14.
 
+- [Roland SC-55: The First General MIDI Module](https://gear.theotgnetwork.com/2026/12/roland-sc-55-first-general-midi.html) | 2026-12-20 | Labels: General MIDI, Roland GS, Roland SC-55, Sound Canvas, Sound Modules
 - [MIDI: The Standard That Let Every Instrument Talk](https://gear.theotgnetwork.com/2026/12/midi-specification-august-1983.html) | 2026-12-20 | Labels: Dave Smith, Hip-Hop Production, Ikutaro Kakehashi, MIDI, Sequential Circuits
 - [Fender Stratocaster: The Contour Body of 1954](https://gear.theotgnetwork.com/2026/12/fender-stratocaster-contour-body-1954.html) | 2026-12-20 | Labels: Electric Guitar, Fender, Fender Stratocaster, Hip-Hop Production, Leo Fender
 - [Fender Jazz Bass: The Deluxe Model of 1960](https://gear.theotgnetwork.com/2026/12/fender-jazz-bass-deluxe-model-1960.html) | 2026-12-20 | Labels: Electric Bass, Fender, Fender Jazz Bass, Hip-Hop Production, Leo Fender
@@ -307,6 +306,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Nelly, The Champ: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/nelly-the-champ-single.html) | 2026-12-20 | Labels: ESPN, HIP HOP, Nelly, The Champ
 - [Bobby Darin: Died December 20, 1973](https://music.theotgnetwork.com/2026/12/bobby-darin-died-december-20.html) | 2026-12-20 | Labels: Bobby Darin, Grammy Awards, Music History, Rock And Roll
 - [Don Law: Died December 20, 1982](https://music.theotgnetwork.com/2026/12/don-law-died-december-20.html) | 2026-12-20 | Labels: Columbia Records, Country music, Don Law, Music History, Robert Johnson
 - [Magnolia Shorty, Queen of Bounce: Died December 20, 2010](https://music.theotgnetwork.com/2026/12/magnolia-shorty-december-20.html) | 2026-12-20 | Labels: Bounce Music, Cash Money Records, Magnolia Shorty, New Orleans
@@ -356,12 +356,12 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Cuban Link of Terror Squad: Born December 18, 1974](https://music.theotgnetwork.com/2026/12/cuban-link-born-december-1974.html) | 2026-12-18 | Labels: Big Pun, Cuban Link, HIP HOP, Terror Squad
 - [Pee Wee Crayton, Blues Guitarist: Born December 18, 1914](https://music.theotgnetwork.com/2026/12/blog-post_15.html) | 2026-12-18 | Labels: Blues, Blues Guitar, Pee Wee Crayton, Texas
 - [Eddie 'Cleanhead' Vinson: Born December 18, 1917](https://music.theotgnetwork.com/2026/12/eddie-vinson-born-december-1917.html) | 2026-12-18 | Labels: Blues, Eddie Vinson, Houston, Jazz
-- [King Kolax, Chicago Bandleader: Died December 18, 1991](https://music.theotgnetwork.com/2026/12/king-kolax-died-december-1991.html) | 2026-12-18 | Labels: Big Band, Chicago, Jazz, King Kolax
 
 ## O.T.G Shoes (Lane blog)
 
 Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 12.
 
+- [Air Jordan 9: The Shoe Jordan Never Played In](https://shoes.theotgnetwork.com/2026/12/air-jordan-9-never-played-in.html) | 2026-12-20 | Labels: Air Jordan, Air Jordan 9, Basketball Shoes, Michael Jordan, Tinker Hatfield
 - [Air Jordan 8: The Strapped Shoe of the Three-Peat](https://shoes.theotgnetwork.com/2026/12/air-jordan-8-strapped-three-peat.html) | 2026-12-20 | Labels: Air Jordan, Air Jordan 8, Basketball Shoes, Michael Jordan, Tinker Hatfield
 - [Nike Air Diamond Turf: Deion Sanders's Two-Sport Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-diamond-turf-prime-time.html) | 2026-12-20 | Labels: Cross Training Shoes, Deion Sanders, Nike, Nike Air Diamond Turf, Signature Shoes
 - [Converse Aero Jam: Larry Johnson's Grandmama Shoe](https://shoes.theotgnetwork.com/2026/12/converse-aero-jam-grandmama-shoe.html) | 2026-12-20 | Labels: Basketball Shoes, Converse, Converse Aero Jam, Larry Johnson, Signature Shoes
@@ -373,12 +373,12 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 - [Nike Air Max 90: The Shoe That Looked Fast](https://shoes.theotgnetwork.com/2026/12/nike-air-max-90-looked-fast.html) | 2026-12-18 | Labels: Infrared, Nike Air Max, Nike Air Max 90, Running Shoes, Tinker Hatfield
 - [Ewing 33 Hi: The Flagship of the First Player-Owned Brand](https://shoes.theotgnetwork.com/2026/12/ewing-33-hi-player-owned-flagship.html) | 2026-12-18 | Labels: Basketball Shoes, Ewing 33 Hi, Ewing Athletics, New York Knicks, Patrick Ewing
 - [Air Jordan 4: The Shoe That Took Flight](https://shoes.theotgnetwork.com/2026/12/air-jordan-4-took-flight.html) | 2026-12-17 | Labels: Air Jordan, Air Jordan 4, Basketball Shoes, Michael Jordan, Tinker Hatfield
-- [Air Jordan 3: The Shoe That Kept Jordan at Nike](https://shoes.theotgnetwork.com/2026/12/air-jordan-3-kept-jordan-at-nike.html) | 2026-12-17 | Labels: Air Jordan, Air Jordan 3, Basketball Shoes, Michael Jordan, Tinker Hatfield
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [Freemasonry: The Craft of the Square and Compasses](https://space.theotgnetwork.com/2026/12/freemasonry-square-and-compasses-craft.html) | 2026-12-20 | Labels: Freemasonry, Grand Lodge, Prince Hall Freemasonry, Speculative Masonry, Square and Compasses
 - [Rosicrucianism: The Invisible Brotherhood of the Rose Cross](https://space.theotgnetwork.com/2026/12/rosicrucianism-invisible-brotherhood-rose-cross.html) | 2026-12-20 | Labels: Christian Rosenkreuz, Fama Fraternitatis, Johann Valentin Andreae, Rose Cross, Rosicrucianism
 - [Theurgy: God-Work, the Rite of Ascent](https://space.theotgnetwork.com/2026/12/theurgy-god-work-rite-of-ascent.html) | 2026-12-20 | Labels: Chaldean Oracles, Henosis, Iamblichus, Neoplatonism, Theurgy
 - [Total Lunar Eclipse: December 20, 2029](https://space.theotgnetwork.com/2026/12/december-2029-lunar-eclipse.html) | 2026-12-20 | Labels: Astronomy, December 2029, Lunar Eclipse, Moon
