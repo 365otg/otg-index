@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T15:07:39Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T15:51:43Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,8 +11,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 7.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 8.
 
+- [Whassup? Turns 27 — Budweiser's Catchphrase, First Aired December 20, 1999](https://www.otgdailynews.com/2026/12/whassup-budweiser-december-20-1999.html) | 2026-12-20 | Labels: 1990s, Budweiser, Commercials, Whassup?
 - [Rickey Henderson Died December 20, 2024 — Baseball's Man of Steal, Remembered at 65](https://www.otgdailynews.com/2026/12/rickey-henderson-died-december-20-2024.html) | 2026-12-20 | Labels: Baseball, Hall of Fame, Oakland Athletics, Rickey Henderson
 - [The Godfather Part II Turns 52 — Released December 20, 1974, the Sequel That Won Best Picture](https://www.otgdailynews.com/2026/12/the-godfather-part-ii-december-20-1974.html) | 2026-12-20 | Labels: Al Pacino, Film, Francis Ford Coppola, The Godfather Part II
 - [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html) | 2026-12-19 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
@@ -23,8 +24,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 1.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 3.
 
+- [The Breakthrough Turns 21 — Mary J. Blige's No. 1 Album, Released December 20, 2005](https://www.pariseighty.blog/2026/12/the-breakthrough-mary-j-blige-december-20-2005.html) | 2026-12-20 | Labels: albums, Mary J. Blige, r&b, The Breakthrough
+- [Kim Weston Turns 87 — The Motown Singer Born December 20, 1939](https://www.pariseighty.blog/2026/12/kim-weston-born-december-20-1939.html) | 2026-12-20 | Labels: Kim Weston, Marvin Gaye, Motown, Soul
 - [Lord Infamous Died December 20, 2013 — The Three 6 Mafia Co-Founder, Remembered](https://www.pariseighty.blog/2026/12/lord-infamous-died-december-20-2013.html) | 2026-12-20 | Labels: DJ Paul, Hip-Hop, Lord Infamous, Three 6 Mafia
 
 ## Supply The Work (House blog)
@@ -107,7 +110,7 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 20.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 19.
 
 - [Berlin: Germany's Capital on the Spree](https://travel.theotgnetwork.com/2026/12/berlin-capital-on-the-spree.html) | 2026-12-20 | Labels: Berlin, Berlin Wall, Brandenburg Gate, Germany, River Spree
 - [Dublin: Ireland's Capital on the River Liffey](https://travel.theotgnetwork.com/2026/12/dublin-capital-on-the-liffey.html) | 2026-12-20 | Labels: Dublin, Georgian Dublin, Ireland, James Joyce, River Liffey
@@ -128,7 +131,6 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [Rome: The Eternal City on the Tiber](https://travel.theotgnetwork.com/2026/12/rome-eternal-city-tiber.html) | 2026-12-17 | Labels: Colosseum, Italy, River Tiber, Rome, Vatican City
 - [London: The Capital on the Thames](https://travel.theotgnetwork.com/2026/12/london-capital-on-the-thames.html) | 2026-12-17 | Labels: City of London, England, Greater London, London, River Thames
 - [Paris: The City of Light on the Seine](https://travel.theotgnetwork.com/2026/12/paris-city-of-light.html) | 2026-12-17 | Labels: Arrondissements, Eiffel Tower, France, Paris, Seine
-- [Princess Anne County: The County That Became Virginia Beach](https://travel.theotgnetwork.com/2026/12/princess-anne-county-virginia-beach.html) | 2026-12-17 | Labels: Hampton Roads, Lynnhaven, Princess Anne County, Virginia Beach, Virginia History
 
 ## O.T.G Cars (Lane blog)
 
@@ -158,8 +160,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 38.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
+- [Life Is Beautiful: Released December 20, 1997](https://movies.theotgnetwork.com/2026/12/life-is-beautiful-released-december-20.html) | 2026-12-20 | Labels: Academy Awards, Film Anniversary, Italian Cinema, Life Is Beautiful, Roberto Benigni
 - [The Godfather Part II: Released December 20, 1974](https://movies.theotgnetwork.com/2026/12/godfather-part-ii-1974.html) | 2026-12-20 | Labels: Al Pacino, Crime Film, Francis Ford Coppola, The Godfather Part II
 - [The Littlest Rebel: Premiered December 19, 1935](https://movies.theotgnetwork.com/2026/12/the-littlest-rebel-1935.html) | 2026-12-19 | Labels: 20th Century Fox, Bill Robinson, Classic Film, Shirley Temple, The Littlest Rebel
 - [Willie Dynamite: Premiered December 19, 1973 in Chicago](https://movies.theotgnetwork.com/2026/12/willie-dynamite-premiere-1973.html) | 2026-12-19 | Labels: Blaxploitation, Classic Film, Roscoe Orman, Universal Pictures, Willie Dynamite
@@ -196,8 +199,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Pelican Brief: Released December 17, 1993 with Julia Roberts](https://movies.theotgnetwork.com/2026/12/the-pelican-brief-1993.html) | 2026-12-17 | Labels: Denzel Washington, John Grisham, Julia Roberts, Legal Thriller, The Pelican Brief
 - [Candy (1968): Released in the United States December 17, 1968](https://movies.theotgnetwork.com/2026/12/candy-film-released-1968.html) | 2026-12-17 | Labels: 1960s Film, Candy, Christian Marquand, Ewa Aulin
 - [Frank Miller's The Spirit: Premiered December 17, 2008](https://movies.theotgnetwork.com/2026/12/the-spirit-premiered-2008.html) | 2026-12-17 | Labels: Comic Book Film, Frank Miller, Samuel L. Jackson, The Spirit
-- [Pete 'n' Tillie: Released December 17, 1972](https://movies.theotgnetwork.com/2026/12/pete-n-tillie-released-1972.html) | 2026-12-17 | Labels: Carol Burnett, Martin Ritt, Pete 'n' Tillie, Walter Matthau
-- [A Christmas Story Live!: Premiered December 17, 2017](https://movies.theotgnetwork.com/2026/12/a-christmas-story-live-2017.html) | 2026-12-17 | Labels: A Christmas Story Live!, Holiday Special, Matthew Broderick, Maya Rudolph
 
 ## The Journeyman Guild (Lane blog)
 
@@ -229,6 +230,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
+- [ALI of Soul Artists: Born December 20, 1956](https://culture.theotgnetwork.com/2026/12/ali-graffiti-born-december-20.html) | 2026-12-20 | Labels: ALI, Culture History, Graffiti, Hip Hop, Zoo York
 - [Novartis Began Operations on December 20, 1996](https://culture.theotgnetwork.com/2026/12/novartis-began-operations-1996.html) | 2026-12-20 | Labels: Business, Mergers, Novartis, Switzerland
 - [Sunshine Sammy Morrison: Born December 20, 1912](https://culture.theotgnetwork.com/2026/12/sunshine-sammy-morrison-our-gang.html) | 2026-12-20 | Labels: Black Film History, Child Actors, Our Gang, Sunshine Sammy Morrison
 - [Whassup?: The Catchphrase Arrived December 20, 1999](https://culture.theotgnetwork.com/2026/12/whassup-budweiser-catchphrase.html) | 2026-12-20 | Labels: Advertising, Budweiser, Pop Culture, Whassup
@@ -252,11 +254,10 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Milla Jovovich: Born December 17, 1975](https://culture.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-17 | Labels: Birthday, Milla Jovovich, Resident Evil, The Fifth Element
 - [The Simpsons Premiere and Bartmania: December 17, 1989](https://culture.theotgnetwork.com/2026/12/the-simpsons-premiere-and-bartmania.html) | 2026-12-17 | Labels: Animation History, Bartmania, Fox, The Simpsons
 - [Major League Soccer: Founded December 17, 1993](https://culture.theotgnetwork.com/2026/12/major-league-soccer-founded-1993.html) | 2026-12-17 | Labels: Major League Soccer, MLS, Soccer, World Cup
-- [Vogue Magazine: First Issue December 17, 1892](https://culture.theotgnetwork.com/2026/12/vogue-magazine-first-issue-1892.html) | 2026-12-17 | Labels: Fashion History, Magazine History, New York City, Vogue
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 20.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 18.
 
 - [Streets of Rage 2: Released December 20, 1992](https://games.theotgnetwork.com/2026/12/streets-of-rage-2.html) | 2026-12-20 | Labels: Beat 'Em Up, December 20, Sega Genesis, Streets of Rage 2, Video Game Anniversary
 - [Metroid II: The Sequel That Went Handheld in 1991](https://games.theotgnetwork.com/2026/12/metroid-ii-handheld-sequel-1991.html) | 2026-12-20 | Labels: Action-Adventure Games, Game Boy, Metroid II: Return of Samus, Nintendo, Samus Aran
@@ -276,8 +277,6 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 - [Galaga: Namco's Tractor-Beam Shooter of 1981](https://games.theotgnetwork.com/2026/12/galaga-arcade-tractor-beam-1981.html) | 2026-12-17 | Labels: Arcade Games, Fixed Shooters, Galaga, Namco, Shigeru Yokoyama
 - [Donkey Kong: The Arcade Climb That Launched Mario](https://games.theotgnetwork.com/2026/12/donkey-kong-arcade-climb-1981.html) | 2026-12-17 | Labels: Arcade Games, Donkey Kong, Nintendo, Platform Games, Shigeru Miyamoto
 - [Pac-Man: The Maze Game That Ate the Arcade](https://games.theotgnetwork.com/2026/12/pac-man-arcade-maze-1980.html) | 2026-12-17 | Labels: Arcade Games, Maze Games, Namco, Pac-Man, Toru Iwatani
-- [Ted Dabney: The Engineer Who Built Atari's Circuit](https://games.theotgnetwork.com/2026/12/ted-dabney-engineer-behind-pong.html) | 2026-12-17 | Labels: Atari, Computer Space, Nolan Bushnell, Pong, Ted Dabney
-- [Nolan Bushnell: The Man Who Co-Founded Atari](https://games.theotgnetwork.com/2026/12/nolan-bushnell-atari-co-founder.html) | 2026-12-17 | Labels: Atari, Chuck E. Cheese, Nolan Bushnell, Pong, Ted Dabney
 
 ## O.T.G Gear (Lane blog)
 
@@ -376,8 +375,9 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 15.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 16.
 
+- [Total Lunar Eclipse: December 20, 2029](https://space.theotgnetwork.com/2026/12/december-2029-lunar-eclipse.html) | 2026-12-20 | Labels: Astronomy, December 2029, Lunar Eclipse, Moon
 - [Chaldean Oracles: The Lost Scripture of the Theurgists](https://space.theotgnetwork.com/2026/12/chaldean-oracles-theurgists-lost-scripture.html) | 2026-12-20 | Labels: Chaldean Oracles, Hecate, Julian the Theurgist, Neoplatonism, Theurgy
 - [Zoroastrianism: The Faith of Zarathushtra](https://space.theotgnetwork.com/2026/12/zoroastrianism-faith-of-zarathushtra.html) | 2026-12-20 | Labels: Ahura Mazda, Avesta, Faravahar, Zarathushtra, Zoroastrianism
 - [Mithraism: The Mystery Cult of Mithras](https://space.theotgnetwork.com/2026/12/mithraism-mystery-cult-of-mithras.html) | 2026-12-20 | Labels: Mithraeum, Mithraism, Mithras, Roman Mystery Religion, Tauroctony

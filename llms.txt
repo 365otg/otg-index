@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T15:07:39Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T15:51:43Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Whassup? Turns 27 — Budweiser's Catchphrase, First Aired December 20, 1999](https://www.otgdailynews.com/2026/12/whassup-budweiser-december-20-1999.html): O.T.G Daily News, 2026-12-20. Labels: 1990s, Budweiser, Commercials, Whassup?
+- [Life Is Beautiful: Released December 20, 1997](https://movies.theotgnetwork.com/2026/12/life-is-beautiful-released-december-20.html): O.T.G Movies, 2026-12-20. Labels: Academy Awards, Film Anniversary, Italian Cinema, Life Is Beautiful, Roberto Benigni
+- [The Breakthrough Turns 21 — Mary J. Blige's No. 1 Album, Released December 20, 2005](https://www.pariseighty.blog/2026/12/the-breakthrough-mary-j-blige-december-20-2005.html): PARIS EIGHTY, 2026-12-20. Labels: albums, Mary J. Blige, r&b, The Breakthrough
+- [Total Lunar Eclipse: December 20, 2029](https://space.theotgnetwork.com/2026/12/december-2029-lunar-eclipse.html): O.T.G Space, 2026-12-20. Labels: Astronomy, December 2029, Lunar Eclipse, Moon
+- [Kim Weston Turns 87 — The Motown Singer Born December 20, 1939](https://www.pariseighty.blog/2026/12/kim-weston-born-december-20-1939.html): PARIS EIGHTY, 2026-12-20. Labels: Kim Weston, Marvin Gaye, Motown, Soul
+- [ALI of Soul Artists: Born December 20, 1956](https://culture.theotgnetwork.com/2026/12/ali-graffiti-born-december-20.html): O.T.G Culture, 2026-12-20. Labels: ALI, Culture History, Graffiti, Hip Hop, Zoo York
 - [Lord Infamous Died December 20, 2013 — The Three 6 Mafia Co-Founder, Remembered](https://www.pariseighty.blog/2026/12/lord-infamous-died-december-20-2013.html): PARIS EIGHTY, 2026-12-20. Labels: DJ Paul, Hip-Hop, Lord Infamous, Three 6 Mafia
 - [Jimmy Johnson: Born December 20, 1918](https://sports.theotgnetwork.com/2026/12/jimmy-johnson-born-december-20.html): O.T.G Sports, 2026-12-20. Labels: Baseball History, Indianapolis Crawfords, Jimmy Johnson, Negro Leagues
 - [Rickey Henderson Died December 20, 2024 — Baseball's Man of Steal, Remembered at 65](https://www.otgdailynews.com/2026/12/rickey-henderson-died-december-20-2024.html): O.T.G Daily News, 2026-12-20. Labels: Baseball, Hall of Fame, Oakland Athletics, Rickey Henderson
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Jeezy, TM:103 Hustlerz Ambition: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/jeezy-tm103-hustlerz-ambition.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, HIP HOP, TM103, Young Jeezy
 - [Gucci Mane, East Atlanta Santa 3: Released December 20, 2019](https://music.theotgnetwork.com/2026/12/gucci-mane-east-atlanta-santa-3.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, East Atlanta Santa 3, Gucci Mane, HIP HOP
 - [Nicki Minaj, Stupid Hoe: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/nicki-minaj-stupid-hoe.html): O.T.G Music, 2026-12-20. Labels: HIP HOP, Nicki Minaj, Single Anniversary, Stupid Hoe
-- [Game, Martians vs. Goblins: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/martians-vs-goblins.html): O.T.G Music, 2026-12-20. Labels: Game, HIP HOP, Martians vs. Goblins, Single
-- [2Pac, If My Homie Calls: Released December 20, 1991](https://music.theotgnetwork.com/2026/12/2pac-if-my-homie-calls.html): O.T.G Music, 2026-12-20. Labels: 2Pac, HIP HOP, If My Homie Calls, Single
-- [Duets: The Final Chapter: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/duets-the-final-chapter.html): O.T.G Music, 2026-12-20. Labels: Album Anniversary, Duets The Final Chapter, HIP HOP, The Notorious B.I.G.
-- [Novartis Began Operations on December 20, 1996](https://culture.theotgnetwork.com/2026/12/novartis-began-operations-1996.html): O.T.G Culture, 2026-12-20. Labels: Business, Mergers, Novartis, Switzerland
-- [Blue Lives Matter: Formed December 20, 2014](https://history.theotgnetwork.com/2026/12/blue-lives-matter-formed.html): O.T.G History, 2026-12-20. Labels: 2014, American Movements, Blue Lives Matter, New York City
-- [Ames Research Center: Founded December 20, 1939](https://history.theotgnetwork.com/2026/12/ames-research-center-founded.html): O.T.G History, 2026-12-20. Labels: 1939, Ames Research Center, California History, NASA
 
 ## Optional
 
