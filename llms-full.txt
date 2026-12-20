@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T18:02:36Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T19:02:29Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -31,8 +31,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 5.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 9.
 
+- [TM103 Hustlerz Ambition Turns 15 — Jeezy's Long-Delayed Album, Released December 20, 2011](https://www.pariseighty.blog/2026/12/tm103-hustlerz-ambition-jeezy-december-20-2011.html) | 2026-12-20 | Labels: albums, Hip-Hop, Jeezy, TM103 Hustlerz Ambition
+- [East Atlanta Santa 3 Turns 7 — Gucci Mane's Christmas Mixtape, Released December 20, 2019](https://www.pariseighty.blog/2026/12/east-atlanta-santa-3-gucci-mane-december-20-2019.html) | 2026-12-20 | Labels: Christmas, East Atlanta Santa 3, Gucci Mane, Hip-Hop
+- [Stupid Hoe Turns 15 — Nicki Minaj's Promo Single, Released December 20, 2011](https://www.pariseighty.blog/2026/12/stupid-hoe-nicki-minaj-december-20-2011.html) | 2026-12-20 | Labels: Hip-Hop, Nicki Minaj, Singles, Stupid Hoe
+- [Martians vs. Goblins Turns 15 — The Game's Video With Tyler, the Creator, Released December 20, 2011](https://www.pariseighty.blog/2026/12/martians-vs-goblins-the-game-december-20-2011.html) | 2026-12-20 | Labels: Hip-Hop, Martians vs. Goblins, The Game, Tyler the Creator
 - [If My Homie Calls Turns 35 — 2Pac's Third Single, Released December 20, 1991](https://www.pariseighty.blog/2026/12/if-my-homie-calls-2pac-december-20-1991.html) | 2026-12-20 | Labels: 2pac, Hip-Hop, If My Homie Calls, Tupac Shakur
 - [Unpredictable Turns 21 — Jamie Foxx's No. 1 Album, Released December 20, 2005](https://www.pariseighty.blog/2026/12/unpredictable-jamie-foxx-december-20-2005.html) | 2026-12-20 | Labels: albums, Jamie Foxx, r&b, Unpredictable
 - [The Breakthrough Turns 21 — Mary J. Blige's No. 1 Album, Released December 20, 2005](https://www.pariseighty.blog/2026/12/the-breakthrough-mary-j-blige-december-20-2005.html) | 2026-12-20 | Labels: albums, Mary J. Blige, r&b, The Breakthrough
@@ -53,7 +57,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 24.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 22.
 
 - [De'Aaron Fox: Born December 20, 1997 in New Orleans](https://history.theotgnetwork.com/2026/12/deaaron-fox-born-december-20.html) | 2026-12-20 | Labels: Birthday, De'Aaron Fox, Kentucky Wildcats, NBA
 - [Blue Lives Matter: Formed December 20, 2014](https://history.theotgnetwork.com/2026/12/blue-lives-matter-formed.html) | 2026-12-20 | Labels: 2014, American Movements, Blue Lives Matter, New York City
@@ -77,8 +81,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Benjamin O. Davis Jr.: Born December 18, 1912](https://history.theotgnetwork.com/2026/12/benjamin-davis-jr-born-1912.html) | 2026-12-18 | Labels: Benjamin O. Davis Jr., Birthday, Black History, Tuskegee Airmen, U.S. Air Force
 - [Thirteenth Amendment: Proclaimed December 18, 1865](https://history.theotgnetwork.com/2026/12/thirteenth-amendment-december-1865.html) | 2026-12-18 | Labels: Abraham Lincoln, Civil War, Reconstruction, Thirteenth Amendment, U.S. Constitution
 - [Maria W. Stewart: Died December 17, 1879](https://history.theotgnetwork.com/2026/12/maria-w-stewart-died-1879.html) | 2026-12-17 | Labels: Abolition, Black History, Maria W. Stewart, Women's Rights
-- [Grover Washington Jr.: Died December 17, 1999](https://history.theotgnetwork.com/2026/12/grover-washington-jr-died-1999.html) | 2026-12-17 | Labels: Grover Washington Jr., Philadelphia, Saxophone, Smooth Jazz
-- [Arab Spring: Mohamed Bouazizi and December 17, 2010](https://history.theotgnetwork.com/2026/12/arab-spring-begins-2010.html) | 2026-12-17 | Labels: Arab Spring, Middle East History, Mohamed Bouazizi, Tunisia
 
 ## O.T.G Sports (Lane blog)
 
@@ -118,8 +120,9 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 18.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 17.
 
+- [Dubrovnik: The Pearl of the Adriatic](https://travel.theotgnetwork.com/2026/12/dubrovnik-pearl-of-the-adriatic.html) | 2026-12-20 | Labels: Adriatic Sea, Croatia, Dalmatia, Dubrovnik, Republic of Ragusa
 - [Kraków: Poland's Royal Capital on the Vistula](https://travel.theotgnetwork.com/2026/12/krakow-royal-capital-on-the-vistula.html) | 2026-12-20 | Labels: Jagiellonian University, Kraków, Poland, Vistula, Wawel Castle
 - [Berlin: Germany's Capital on the Spree](https://travel.theotgnetwork.com/2026/12/berlin-capital-on-the-spree.html) | 2026-12-20 | Labels: Berlin, Berlin Wall, Brandenburg Gate, Germany, River Spree
 - [Dublin: Ireland's Capital on the River Liffey](https://travel.theotgnetwork.com/2026/12/dublin-capital-on-the-liffey.html) | 2026-12-20 | Labels: Dublin, Georgian Dublin, Ireland, James Joyce, River Liffey
@@ -136,13 +139,12 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [Florence: The Cradle of the Renaissance on the Arno](https://travel.theotgnetwork.com/2026/12/florence-cradle-of-renaissance-arno.html) | 2026-12-18 | Labels: Arno, Florence, Florence Cathedral, Tuscany, Uffizi
 - [Prague: The City of a Hundred Spires on the Vltava](https://travel.theotgnetwork.com/2026/12/prague-city-of-hundred-spires.html) | 2026-12-18 | Labels: Charles Bridge, Czech Republic, Prague, Prague Castle, Vltava
 - [Barcelona: Gaudí's City on the Mediterranean](https://travel.theotgnetwork.com/2026/12/barcelona-gaudi-city-mediterranean.html) | 2026-12-17 | Labels: Antoni Gaudí, Barcelona, Catalonia, Eixample, Sagrada Família
-- [Bangkok: The City of Angels on the Chao Phraya](https://travel.theotgnetwork.com/2026/12/bangkok-city-of-angels-chao-phraya.html) | 2026-12-17 | Labels: Bangkok, Chao Phraya River, Grand Palace, Thailand, Wat Phra Kaew
-- [Rome: The Eternal City on the Tiber](https://travel.theotgnetwork.com/2026/12/rome-eternal-city-tiber.html) | 2026-12-17 | Labels: Colosseum, Italy, River Tiber, Rome, Vatican City
 
 ## O.T.G Cars (Lane blog)
 
 Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 19.
 
+- [Audi Quattro: The Car That Put Drive on All Four Wheels](https://cars.theotgnetwork.com/2026/12/audi-quattro-four-wheel-drive-first.html) | 2026-12-20 | Labels: All-Wheel Drive, Audi, Audi Quattro, Group B Rally, Jörg Bensinger
 - [Aston Martin Valhalla: The Son of Valkyrie](https://cars.theotgnetwork.com/2026/12/aston-martin-valhalla-son-of-valkyrie.html) | 2026-12-20 | Labels: Adrian Newey, Aston Martin, Aston Martin Valhalla, British Hypercars, Red Bull Racing
 - [Boeing 707: First Flight December 20, 1957](https://cars.theotgnetwork.com/2026/12/boeing-707-first-flight.html) | 2026-12-20 | Labels: Aviation History, Boeing 707, Jet Age, Pan Am
 - [Aston Martin DBX: The First SUV in 106 Years](https://cars.theotgnetwork.com/2026/12/aston-martin-dbx-first-suv.html) | 2026-12-20 | Labels: Aston Martin, Aston Martin DBX, British Luxury SUVs, Marek Reichman, Mercedes-AMG V8
@@ -161,11 +163,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Boeing B-47 Stratojet: First Flight December 17, 1947](https://cars.theotgnetwork.com/2026/12/boeing-b47-first-flight-1947.html) | 2026-12-17 | Labels: Aviation History, Boeing, Boeing B-47 Stratojet, Cold War
 - [Aston Martin Virage: The First New Aston in 20 Years](https://cars.theotgnetwork.com/2026/12/aston-martin-virage-first-new-aston.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin Virage, British Grand Tourers, John Heffernan, Tadek Marek
 - [Aston Martin V8 Vantage: Britain's First Supercar](https://cars.theotgnetwork.com/2026/12/aston-martin-v8-vantage-britains-first-supercar.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin V8 Vantage, British Grand Tourers, Tadek Marek, William Towns
-- [Aston Martin DBS: William Towns's Clean Break](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-towns-clean-break.html) | 2026-12-17 | Labels: Aston Martin, Aston Martin DBS, British Grand Tourers, Tadek Marek, William Towns
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 41.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
 - [The Graduate: Premiered December 20, 1967](https://movies.theotgnetwork.com/2026/12/the-graduate-premiere-1967.html) | 2026-12-20 | Labels: Dustin Hoffman, Film Anniversary, Mike Nichols, The Graduate
 - [The Godfather Part III: Premiered December 20, 1990](https://movies.theotgnetwork.com/2026/12/godfather-part-iii-premiere.html) | 2026-12-20 | Labels: Al Pacino, Film Anniversary, Francis Ford Coppola, The Godfather Part III
@@ -204,10 +205,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Color Purple: Premiered December 18, 1985](https://movies.theotgnetwork.com/2026/12/the-color-purple-release-1985.html) | 2026-12-18 | Labels: Alice Walker, Steven Spielberg, The Color Purple, Whoopi Goldberg
 - [The Wolf of Wall Street: Premiered December 17, 2013](https://movies.theotgnetwork.com/2026/12/wolf-of-wall-street-premiere.html) | 2026-12-17 | Labels: Jordan Belfort, Leonardo DiCaprio, Martin Scorsese, The Wolf of Wall Street
 - [Fanny and Alexander: Premiered December 17, 1982](https://movies.theotgnetwork.com/2026/12/fanny-and-alexander-premiered-1982.html) | 2026-12-17 | Labels: Academy Awards, Fanny and Alexander, Ingmar Bergman, Swedish Film
-- [Dennis Quaid, Flight of the Phoenix: Released December 17, 2004](https://movies.theotgnetwork.com/2026/12/flight-of-the-phoenix-2004.html) | 2026-12-17 | Labels: Dennis Quaid, Flight of the Phoenix, Survival Film, Tyrese Gibson
-- [Clint Eastwood, Any Which Way You Can: Released December 17, 1980](https://movies.theotgnetwork.com/2026/12/any-which-way-you-can-1980.html) | 2026-12-17 | Labels: Action Comedy, Any Which Way You Can, Buddy Van Horn, Clint Eastwood
-- [The Pelican Brief: Released December 17, 1993 with Julia Roberts](https://movies.theotgnetwork.com/2026/12/the-pelican-brief-1993.html) | 2026-12-17 | Labels: Denzel Washington, John Grisham, Julia Roberts, Legal Thriller, The Pelican Brief
-- [Candy (1968): Released in the United States December 17, 1968](https://movies.theotgnetwork.com/2026/12/candy-film-released-1968.html) | 2026-12-17 | Labels: 1960s Film, Candy, Christian Marquand, Ewa Aulin
 
 ## The Journeyman Guild (Lane blog)
 
@@ -218,6 +215,7 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 13.
 
+- [John Constantine: The Working-Class Warlock](https://comics.theotgnetwork.com/2026/12/john-constantine-working-class-warlock.html) | 2026-12-20 | Labels: Alan Moore, DC Comics, Hellblazer, John Constantine, Vertigo
 - [Captain America Comics #1: On Sale December 20, 1940](https://comics.theotgnetwork.com/2026/12/captain-america-comics-debut.html) | 2026-12-20 | Labels: Captain America, Captain America Comics, Golden Age Comics, Marvel Comics
 - [Silver Surfer: The Herald Who Turned on Galactus](https://comics.theotgnetwork.com/2026/12/silver-surfer-herald-who-turned.html) | 2026-12-20 | Labels: Galactus, Marvel Comics, Norrin Radd, Power Cosmic, Silver Surfer
 - [Loki: The God of Mischief Who Became the God of Stories](https://comics.theotgnetwork.com/2026/12/loki-god-of-stories.html) | 2026-12-20 | Labels: God of Mischief, Loki, Loki Laufeyson, Marvel Comics, Thor
@@ -230,12 +228,15 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 - [Wonder Woman: Princess Diana of Themyscira](https://comics.theotgnetwork.com/2026/12/wonder-woman-diana-of-themyscira.html) | 2026-12-18 | Labels: DC Comics, Diana Prince, H. G. Peter, William Moulton Marston, Wonder Woman
 - [Superman: The Original Superhero](https://comics.theotgnetwork.com/2026/12/superman-clark-kent-man-of-steel.html) | 2026-12-17 | Labels: Clark Kent, DC Comics, Jerry Siegel, Joe Shuster, Superman
 - [Batman: The Detective With No Superpowers](https://comics.theotgnetwork.com/2026/12/batman-bruce-wayne-dc-flagship.html) | 2026-12-17 | Labels: Batman, Bill Finger, Bob Kane, Bruce Wayne, DC Comics
-- [Spider-Man: The Teenager Who Carried Marvel](https://comics.theotgnetwork.com/2026/12/spider-man-peter-parker-marvel-flagship.html) | 2026-12-17 | Labels: Marvel Comics, Peter Parker, Spider-Man, Stan Lee, Steve Ditko
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
+- [Todd Phillips: Born December 20, 1970](https://culture.theotgnetwork.com/2026/12/todd-phillips-born-december-20.html) | 2026-12-20 | Labels: Birthday, Directors, Joker, Todd Phillips
+- [Peter Criss: Born December 20, 1945](https://culture.theotgnetwork.com/2026/12/peter-criss-born-december-20.html) | 2026-12-20 | Labels: Birthday, Kiss, Peter Criss, Rock
+- [Kylian Mbappé: Born December 20, 1998](https://culture.theotgnetwork.com/2026/12/kylian-mbappe-born-december-20.html) | 2026-12-20 | Labels: Birthday, Football, France, Kylian Mbappé, Real Madrid
+- [Jonah Hill: Born December 20, 1983](https://culture.theotgnetwork.com/2026/12/jonah-hill-born-1983.html) | 2026-12-20 | Labels: Birthday, Comedy, Jonah Hill, Superbad
 - [John Steinbeck: Died December 20, 1968](https://culture.theotgnetwork.com/2026/12/john-steinbeck-died-1968.html) | 2026-12-20 | Labels: American Literature, John Steinbeck, Nobel Prize, The Grapes of Wrath
 - [Carl Sagan: Died December 20, 1996](https://culture.theotgnetwork.com/2026/12/carl-sagan-died-1996.html) | 2026-12-20 | Labels: Astronomy, Carl Sagan, Cosmos, Science
 - [Budweiser's Whassup? Commercial: First Aired December 20, 1999](https://culture.theotgnetwork.com/2026/12/budweiser-whassup-commercial-debut.html) | 2026-12-20 | Labels: Advertising, Budweiser, Charles Stone III, Super Bowl Commercials, Whassup?
@@ -265,8 +266,9 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 17.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 16.
 
+- [Streets of Rage: Three Ex-Cops Against Mr. X](https://games.theotgnetwork.com/2026/12/streets-of-rage-three-ex-cops.html) | 2026-12-20 | Labels: Beat 'Em Up Games, Sega, Sega Genesis, Streets of Rage, Yuzo Koshiro
 - [Sonic the Hedgehog: Sega's Answer, Built for Speed](https://games.theotgnetwork.com/2026/12/sonic-the-hedgehog-sega-answer-speed.html) | 2026-12-20 | Labels: Platform Games, Sega Genesis, Sonic Team, Sonic the Hedgehog, Yuji Naka
 - [Streets of Rage 2: Released December 20, 1992](https://games.theotgnetwork.com/2026/12/streets-of-rage-2.html) | 2026-12-20 | Labels: Beat 'Em Up, December 20, Sega Genesis, Streets of Rage 2, Video Game Anniversary
 - [Metroid II: The Sequel That Went Handheld in 1991](https://games.theotgnetwork.com/2026/12/metroid-ii-handheld-sequel-1991.html) | 2026-12-20 | Labels: Action-Adventure Games, Game Boy, Metroid II: Return of Samus, Nintendo, Samus Aran
@@ -282,13 +284,12 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 - [Metroid: The Exploration Game of 1986](https://games.theotgnetwork.com/2026/12/metroid-exploration-zebes-1986.html) | 2026-12-18 | Labels: Action-Adventure Games, Gunpei Yokoi, Metroid, Nintendo, Yoshio Sakamoto
 - [Super Mario Bros.: The Scrolling Platformer of 1985](https://games.theotgnetwork.com/2026/12/super-mario-bros-scrolling-platformer-1985.html) | 2026-12-18 | Labels: Nintendo, Platform Games, Shigeru Miyamoto, Super Mario Bros., Takashi Tezuka
 - [Star Wars: The Color Vector Trench Run of 1983](https://games.theotgnetwork.com/2026/12/star-wars-arcade-vector-trench-run-1983.html) | 2026-12-17 | Labels: Arcade Games, Atari, Mike Hally, Star Wars, Vector Games
-- [Ms. Pac-Man: The 2600 Port That Got It Right](https://games.theotgnetwork.com/2026/12/ms-pac-man-atari-2600-port-1983.html) | 2026-12-17 | Labels: Atari 2600, General Computer Corporation, Maze Games, Midway, Ms. Pac-Man
-- [Galaga: Namco's Tractor-Beam Shooter of 1981](https://games.theotgnetwork.com/2026/12/galaga-arcade-tractor-beam-1981.html) | 2026-12-17 | Labels: Arcade Games, Fixed Shooters, Galaga, Namco, Shigeru Yokoyama
 
 ## O.T.G Gear (Lane blog)
 
 Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 13.
 
+- [MIDI: The Standard That Let Every Instrument Talk](https://gear.theotgnetwork.com/2026/12/midi-specification-august-1983.html) | 2026-12-20 | Labels: Dave Smith, Hip-Hop Production, Ikutaro Kakehashi, MIDI, Sequential Circuits
 - [Fender Stratocaster: The Contour Body of 1954](https://gear.theotgnetwork.com/2026/12/fender-stratocaster-contour-body-1954.html) | 2026-12-20 | Labels: Electric Guitar, Fender, Fender Stratocaster, Hip-Hop Production, Leo Fender
 - [Fender Jazz Bass: The Deluxe Model of 1960](https://gear.theotgnetwork.com/2026/12/fender-jazz-bass-deluxe-model-1960.html) | 2026-12-20 | Labels: Electric Bass, Fender, Fender Jazz Bass, Hip-Hop Production, Leo Fender
 - [Fender Precision Bass: The First Electric Bass That Sold](https://gear.theotgnetwork.com/2026/12/fender-precision-bass-october-1951.html) | 2026-12-20 | Labels: Electric Bass, Fender, Fender Precision Bass, Hip-Hop Production, Leo Fender
@@ -301,7 +302,6 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 - [E-mu SP-1200: The Sampler That Sculpted the Golden Age](https://gear.theotgnetwork.com/2026/12/emu-sp-1200-golden-age-sampler.html) | 2026-12-18 | Labels: Drum Machines, E-mu SP-1200, E-mu Systems, Hip-Hop Production, Sampling Percussion
 - [E-mu SP-12: The Drum Machine That Learned to Sample](https://gear.theotgnetwork.com/2026/12/emu-sp-12-sampling-percussion.html) | 2026-12-18 | Labels: Drum Machines, E-mu SP-12, E-mu Systems, Hip-Hop Production, Sampling Percussion
 - [Roland SP-404MKII: The Lo-Fi King, Rebuilt](https://gear.theotgnetwork.com/2026/12/roland-sp-404mkii-lofi-rebuilt.html) | 2026-12-17 | Labels: Hip-Hop Production, Lo-Fi Hip-Hop, Roland, Roland SP-404MKII, SP Samplers
-- [Akai MPC One+: The One Gets Wireless and Goes Red](https://gear.theotgnetwork.com/2026/12/akai-mpc-one-plus-wireless-refresh.html) | 2026-12-17 | Labels: Akai, Akai MPC One+, Hip-Hop Production, MPC, Standalone Production
 
 ## O.T.G Music (Lane blog)
 
@@ -362,6 +362,7 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 
 Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 12.
 
+- [Air Jordan 8: The Strapped Shoe of the Three-Peat](https://shoes.theotgnetwork.com/2026/12/air-jordan-8-strapped-three-peat.html) | 2026-12-20 | Labels: Air Jordan, Air Jordan 8, Basketball Shoes, Michael Jordan, Tinker Hatfield
 - [Nike Air Diamond Turf: Deion Sanders's Two-Sport Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-diamond-turf-prime-time.html) | 2026-12-20 | Labels: Cross Training Shoes, Deion Sanders, Nike, Nike Air Diamond Turf, Signature Shoes
 - [Converse Aero Jam: Larry Johnson's Grandmama Shoe](https://shoes.theotgnetwork.com/2026/12/converse-aero-jam-grandmama-shoe.html) | 2026-12-20 | Labels: Basketball Shoes, Converse, Converse Aero Jam, Larry Johnson, Signature Shoes
 - [Adidas Mutombo: The Shield of the House of Mutombo](https://shoes.theotgnetwork.com/2026/12/adidas-mutombo-house-of-mutombo.html) | 2026-12-20 | Labels: Adidas, Adidas Mutombo, Basketball Shoes, Dikembe Mutombo, Signature Shoes
@@ -373,12 +374,12 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 - [Ewing 33 Hi: The Flagship of the First Player-Owned Brand](https://shoes.theotgnetwork.com/2026/12/ewing-33-hi-player-owned-flagship.html) | 2026-12-18 | Labels: Basketball Shoes, Ewing 33 Hi, Ewing Athletics, New York Knicks, Patrick Ewing
 - [Air Jordan 4: The Shoe That Took Flight](https://shoes.theotgnetwork.com/2026/12/air-jordan-4-took-flight.html) | 2026-12-17 | Labels: Air Jordan, Air Jordan 4, Basketball Shoes, Michael Jordan, Tinker Hatfield
 - [Air Jordan 3: The Shoe That Kept Jordan at Nike](https://shoes.theotgnetwork.com/2026/12/air-jordan-3-kept-jordan-at-nike.html) | 2026-12-17 | Labels: Air Jordan, Air Jordan 3, Basketball Shoes, Michael Jordan, Tinker Hatfield
-- [Air Jordan 2: The Swooshless Luxury Shoe from Italy](https://shoes.theotgnetwork.com/2026/12/air-jordan-2-italy-luxury.html) | 2026-12-17 | Labels: Air Jordan, Air Jordan 2, Basketball Shoes, Bruce Kilgore, Peter Moore
 
 ## O.T.G Space (Lane blog)
 
 Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 14.
 
+- [Rosicrucianism: The Invisible Brotherhood of the Rose Cross](https://space.theotgnetwork.com/2026/12/rosicrucianism-invisible-brotherhood-rose-cross.html) | 2026-12-20 | Labels: Christian Rosenkreuz, Fama Fraternitatis, Johann Valentin Andreae, Rose Cross, Rosicrucianism
 - [Theurgy: God-Work, the Rite of Ascent](https://space.theotgnetwork.com/2026/12/theurgy-god-work-rite-of-ascent.html) | 2026-12-20 | Labels: Chaldean Oracles, Henosis, Iamblichus, Neoplatonism, Theurgy
 - [Total Lunar Eclipse: December 20, 2029](https://space.theotgnetwork.com/2026/12/december-2029-lunar-eclipse.html) | 2026-12-20 | Labels: Astronomy, December 2029, Lunar Eclipse, Moon
 - [Chaldean Oracles: The Lost Scripture of the Theurgists](https://space.theotgnetwork.com/2026/12/chaldean-oracles-theurgists-lost-scripture.html) | 2026-12-20 | Labels: Chaldean Oracles, Hecate, Julian the Theurgist, Neoplatonism, Theurgy
@@ -392,4 +393,3 @@ Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/
 - [Gnosticism: Salvation by Knowledge in the Ancient World](https://space.theotgnetwork.com/2026/12/gnosticism-knowledge-salvation-demiurge.html) | 2026-12-18 | Labels: Abraxas, Demiurge, Gnosis, Gnosticism, Nag Hammadi Library
 - [Kabbalah: The Received Wisdom of Jewish Mysticism](https://space.theotgnetwork.com/2026/12/kabbalah-tree-of-life-sefirot.html) | 2026-12-18 | Labels: Ein Sof, Jewish Mysticism, Kabbalah, Sefirot, Zohar
 - [Alchemy: The Long Parent of Chemistry](https://space.theotgnetwork.com/2026/12/alchemy-parent-of-chemistry.html) | 2026-12-17 | Labels: Alchemy, Chrysopoeia, Hermes Trismegistus, Magnum Opus, Philosopher's Stone
-- [Eleusinian Mysteries: The Secret Rites of Eleusis](https://space.theotgnetwork.com/2026/12/eleusinian-mysteries-secret-rites-eleusis.html) | 2026-12-17 | Labels: Demeter, Eleusinian Mysteries, Eleusis, Mystery Religions, Persephone
