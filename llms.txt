@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T05:04:21Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T06:03:22Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Lord Infamous: Died December 20, 2013](https://music.theotgnetwork.com/2026/12/lord-infamous-three-6-mafia.html): O.T.G Music, 2026-12-20. Labels: HIP HOP, Lord Infamous, Memphis Rap, Three 6 Mafia
+- [Rickey Henderson: Died December 20, 2024](https://history.theotgnetwork.com/2026/12/rickey-henderson-man-of-steal.html): O.T.G History, 2026-12-20. Labels: Baseball Hall of Fame, Oakland Athletics, Rickey Henderson, Stolen Bases
+- [Streets of Rage 2: Released December 20, 1992](https://games.theotgnetwork.com/2026/12/streets-of-rage-2.html): O.T.G Games, 2026-12-20. Labels: Beat 'Em Up, December 20, Sega Genesis, Streets of Rage 2, Video Game Anniversary
+- [The Godfather Part II: Released December 20, 1974](https://movies.theotgnetwork.com/2026/12/godfather-part-ii-1974.html): O.T.G Movies, 2026-12-20. Labels: Al Pacino, Crime Film, Francis Ford Coppola, The Godfather Part II
 - [Captain America Comics #1: On Sale December 20, 1940](https://comics.theotgnetwork.com/2026/12/captain-america-comics-debut.html): O.T.G Comics, 2026-12-20. Labels: Captain America, Captain America Comics, Golden Age Comics, Marvel Comics
 - [Silver Surfer: The Herald Who Turned on Galactus](https://comics.theotgnetwork.com/2026/12/silver-surfer-herald-who-turned.html): O.T.G Comics, 2026-12-20. Labels: Galactus, Marvel Comics, Norrin Radd, Power Cosmic, Silver Surfer
 - [Nike Air Diamond Turf: Deion Sanders's Two-Sport Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-diamond-turf-prime-time.html): O.T.G Shoes, 2026-12-20. Labels: Cross Training Shoes, Deion Sanders, Nike, Nike Air Diamond Turf, Signature Shoes
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Bonk's Adventure: The TurboGrafx-16's Head-First Mascot](https://games.theotgnetwork.com/2026/12/bonks-adventure-turbografx-16-mascot.html): O.T.G Games, 2026-12-19. Labels: Bonk's Adventure, Hudson Soft, NEC, Platform Games, TurboGrafx-16
 - [Maui: The Valley Isle Between Two Volcanoes](https://travel.theotgnetwork.com/2026/12/maui-valley-isle-two-volcanoes.html): O.T.G Travel, 2026-12-19. Labels: Haleakala, Hana Highway, Hawaii, Lahaina, Maui
 - [Roland Juno-106: The Juno That Brought MIDI](https://gear.theotgnetwork.com/2026/12/roland-juno-106-midi-juno.html): O.T.G Gear, 2026-12-19. Labels: Analog Synthesizers, Electronic Music, Polyphonic Synthesizers, Roland, Roland Juno-106
-- [Rorschach: Walter Kovacs, the Inkblot Vigilante](https://comics.theotgnetwork.com/2026/12/rorschach-walter-kovacs-inkblot-vigilante.html): O.T.G Comics, 2026-12-19. Labels: Alan Moore, Dave Gibbons, DC Comics, Rorschach, Walter Kovacs
-- [Reebok Shaq Attaq: Shaq's First Signature Shoe](https://shoes.theotgnetwork.com/2026/12/reebok-shaq-attaq-first-signature.html): O.T.G Shoes, 2026-12-19. Labels: Basketball Shoes, Reebok, Reebok Pump, Reebok Shaq Attaq, Shaquille O'Neal
-- [Trick Daddy, Back by Thug Demand: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/trick-daddy-back-by-thug-demand-2006.html): O.T.G Music, 2026-12-19. Labels: 2006, Back by Thug Demand, December 19, Slip-n-Slide Records, Trick Daddy
-- [Aston Martin DB11: The First Car of the Second Century](https://cars.theotgnetwork.com/2026/12/aston-martin-db11-second-century-first.html): O.T.G Cars, 2026-12-19. Labels: Aston Martin, Aston Martin DB11, Aston Martin V12, British Grand Tourers, Marek Reichman
 
 ## Optional
 
