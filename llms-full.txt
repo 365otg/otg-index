@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T03:04:45Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T04:04:50Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -64,7 +64,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 29.
 
 - [Mike Herrera: Born December 19, 1892 in Havana, Cuba](https://sports.theotgnetwork.com/2026/12/mike-herrera-born-december-19.html) | 2026-12-19 | Labels: Baseball History, Boston Red Sox, Cuban Baseball, Mike Herrera, Negro Leagues
 - [Cornelius Cook, Indianapolis Athletics: Died December 19, 1987](https://sports.theotgnetwork.com/2026/12/cornelius-cook-died-december-1987.html) | 2026-12-19 | Labels: Baseball History, Cornelius Cook, Indianapolis Athletics, Negro Leagues
@@ -95,8 +95,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Paul Mack, Negro Leagues Third Baseman: Born December 17, 1891](https://sports.theotgnetwork.com/2026/12/paul-mack-born-december-1891.html) | 2026-12-17 | Labels: Bacharach Giants, Baseball History, Negro Leagues, Paul Mack
 - [Cliff Blackmon, Negro Leagues Pitcher: Died December 17, 1995](https://sports.theotgnetwork.com/2026/12/cliff-blackmon-died-december-1995.html) | 2026-12-17 | Labels: Baseball History, Birmingham Black Barons, Cliff Blackmon, Negro Leagues
 - [Manny Pacquiao: Born December 17, 1978](https://sports.theotgnetwork.com/2026/12/manny-pacquiao-born-december-17-1978.html) | 2026-12-17 | Labels: Birthday, Boxing, Manny Pacquiao, Philippines
-- [Morrow Massey: Died December 16, 1966](https://sports.theotgnetwork.com/2026/12/morrow-massey-died-december-1966.html) | 2026-12-16 | Labels: Baseball, Kentucky, Louisville Black Caps, Morrow Massey, Negro Leagues
-- [Woodrow Wilson: Born December 16, 1916](https://sports.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1916.html) | 2026-12-16 | Labels: Baseball, Birthday, Memphis Red Sox, Negro Leagues, Woodrow Wilson
 
 ## O.T.G Travel (Lane blog)
 
@@ -125,8 +123,9 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 20.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 21.
 
+- [Aston Martin DBX: The First SUV in 106 Years](https://cars.theotgnetwork.com/2026/12/aston-martin-dbx-first-suv.html) | 2026-12-20 | Labels: Aston Martin, Aston Martin DBX, British Luxury SUVs, Marek Reichman, Mercedes-AMG V8
 - [Aston Martin DBS Superleggera: The Super GT Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-superleggera-flagship.html) | 2026-12-20 | Labels: Aston Martin, Aston Martin DBS Superleggera, Aston Martin V12, British Grand Tourers, Marek Reichman
 - [Aston Martin Vantage: The AMG-Engined Entry Sports Car](https://cars.theotgnetwork.com/2026/12/aston-martin-vantage-amg-sports-car.html) | 2026-12-20 | Labels: Aston Martin, Aston Martin Vantage, British Sports Cars, Marek Reichman, Mercedes-AMG V8
 - [Aston Martin Valkyrie: Newey's Formula One Car for the Road](https://cars.theotgnetwork.com/2026/12/aston-martin-valkyrie-newey-red-bull-hypercar.html) | 2026-12-20 | Labels: Adrian Newey, Aston Martin, Aston Martin V12, Aston Martin Valkyrie, British Hypercars
@@ -150,7 +149,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 47.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 46.
 
 - [The Littlest Rebel: Premiered December 19, 1935](https://movies.theotgnetwork.com/2026/12/the-littlest-rebel-1935.html) | 2026-12-19 | Labels: 20th Century Fox, Bill Robinson, Classic Film, Shirley Temple, The Littlest Rebel
 - [Willie Dynamite: Premiered December 19, 1973 in Chicago](https://movies.theotgnetwork.com/2026/12/willie-dynamite-premiere-1973.html) | 2026-12-19 | Labels: Blaxploitation, Classic Film, Roscoe Orman, Universal Pictures, Willie Dynamite
@@ -198,7 +197,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Legend of Frenchie King: Released December 16, 1971](https://movies.theotgnetwork.com/2026/12/the-legend-of-frenchie-king-released-december-16-1971.html) | 2026-12-17 | Labels: Brigitte Bardot, Christian-Jaque, Claudia Cardinale, The Legend of Frenchie King, Western
 - [PlayTime: Released December 16, 1967](https://movies.theotgnetwork.com/2026/12/playtime-released-december-1967.html) | 2026-12-17 | Labels: Comedy Film, French Cinema, Jacques Tati, Monsieur Hulot, PlayTime
 - [Andrei Rublev: Premiered December 16, 1966](https://movies.theotgnetwork.com/2026/12/andrei-rublev-premiered-december-1966.html) | 2026-12-17 | Labels: Andrei Rublev, Andrei Tarkovsky, Film Premiere, Mosfilm, Soviet Cinema
-- [Lawrence of Arabia: Released December 16, 1962](https://movies.theotgnetwork.com/2026/12/lawrence-of-arabia-released-december-1962.html) | 2026-12-17 | Labels: Columbia Pictures, David Lean, Epic Film, Lawrence of Arabia, Peter O'Toole
 
 ## The Journeyman Guild (Lane blog)
 
@@ -207,8 +205,9 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [Silver Surfer: The Herald Who Turned on Galactus](https://comics.theotgnetwork.com/2026/12/silver-surfer-herald-who-turned.html) | 2026-12-20 | Labels: Galactus, Marvel Comics, Norrin Radd, Power Cosmic, Silver Surfer
 - [Loki: The God of Mischief Who Became the God of Stories](https://comics.theotgnetwork.com/2026/12/loki-god-of-stories.html) | 2026-12-20 | Labels: God of Mischief, Loki, Loki Laufeyson, Marvel Comics, Thor
 - [Thanos: The Mad Titan](https://comics.theotgnetwork.com/2026/12/thanos-the-mad-titan.html) | 2026-12-20 | Labels: Jim Starlin, Marvel Comics, Thanos, The Infinity Gauntlet, The Mad Titan
 - [Rorschach: Walter Kovacs, the Inkblot Vigilante](https://comics.theotgnetwork.com/2026/12/rorschach-walter-kovacs-inkblot-vigilante.html) | 2026-12-19 | Labels: Alan Moore, Dave Gibbons, DC Comics, Rorschach, Walter Kovacs
@@ -357,8 +356,9 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [Nike Air Diamond Turf: Deion Sanders's Two-Sport Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-diamond-turf-prime-time.html) | 2026-12-20 | Labels: Cross Training Shoes, Deion Sanders, Nike, Nike Air Diamond Turf, Signature Shoes
 - [Converse Aero Jam: Larry Johnson's Grandmama Shoe](https://shoes.theotgnetwork.com/2026/12/converse-aero-jam-grandmama-shoe.html) | 2026-12-20 | Labels: Basketball Shoes, Converse, Converse Aero Jam, Larry Johnson, Signature Shoes
 - [Adidas Mutombo: The Shield of the House of Mutombo](https://shoes.theotgnetwork.com/2026/12/adidas-mutombo-house-of-mutombo.html) | 2026-12-20 | Labels: Adidas, Adidas Mutombo, Basketball Shoes, Dikembe Mutombo, Signature Shoes
 - [Reebok Shaq Attaq: Shaq's First Signature Shoe](https://shoes.theotgnetwork.com/2026/12/reebok-shaq-attaq-first-signature.html) | 2026-12-19 | Labels: Basketball Shoes, Reebok, Reebok Pump, Reebok Shaq Attaq, Shaquille O'Neal
