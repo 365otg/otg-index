@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T21:58:33Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T23:01:16Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Mahlon Duckett Born December 20, 1922 — The Philadelphia Stars Second Baseman](https://www.otgdailynews.com/2026/12/mahlon-duckett-born-december-20-1922.html): O.T.G Daily News, 2026-12-20. Labels: Baseball, Mahlon Duckett, Negro Leagues, Philadelphia Stars
+- [Marlin Carter Died December 20, 1993 — The Negro Leagues Infielder, Remembered](https://www.otgdailynews.com/2026/12/marlin-carter-died-december-20-1993.html): O.T.G Daily News, 2026-12-20. Labels: Baseball, Marlin Carter, Memphis Red Sox, Negro Leagues
+- [Bobby Darin Remembered — Mack the Knife's Restless Star Died December 20, 1973](https://www.pariseighty.blog/2026/12/bobby-darin-died-december-20-1973-mack-.html): PARIS EIGHTY, 2026-12-20. Labels: Beyond the Sea, Bobby Darin, Mack the Knife, Pop
+- [Don Law Remembered — The Producer Behind Robert Johnson and Johnny Cash Died December 20, 1982](https://www.pariseighty.blog/2026/12/don-law-died-december-20-1982-robert-.html): PARIS EIGHTY, 2026-12-20. Labels: Country, Don Law, Johnny Cash, Robert Johnson
 - [JoJo Turns 36 — Born December 20, 1990, the Teen Star Who Took Back Her Voice](https://www.pariseighty.blog/2026/12/jojo-turns-36-born-december-.html): PARIS EIGHTY, 2026-12-20. Labels: JoJo, Leave (Get Out), Pop, r&b
 - [Jimmy McCracklin, Remembered — The Bluesman Died December 20, 2012](https://www.pariseighty.blog/2026/12/jimmy-mccracklin-died-december-20-.html): PARIS EIGHTY, 2026-12-20. Labels: Blues, Jimmy McCracklin, r&b, Remembered
 - [My Fellow Americans: Released December 20, 1996](https://movies.theotgnetwork.com/2026/12/my-fellow-americans-1996.html): O.T.G Movies, 2026-12-20. Labels: Comedy, December 20, Jack Lemmon, James Garner, My Fellow Americans
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Nelly, The Champ: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/nelly-the-champ-single.html): O.T.G Music, 2026-12-20. Labels: ESPN, HIP HOP, Nelly, The Champ
 - [Doctor Strange: The Surgeon Who Became Sorcerer Supreme](https://comics.theotgnetwork.com/2026/12/doctor-strange-sorcerer-supreme.html): O.T.G Comics, 2026-12-20. Labels: Doctor Strange, Marvel Comics, Sorcerer Supreme, Stephen Strange, Steve Ditko
 - [Air Jordan 9: The Shoe Jordan Never Played In](https://shoes.theotgnetwork.com/2026/12/air-jordan-9-never-played-in.html): O.T.G Shoes, 2026-12-20. Labels: Air Jordan, Air Jordan 9, Basketball Shoes, Michael Jordan, Tinker Hatfield
-- [Have You Ever Loved Somebody Turns 40 — Freddie Jackson's No. 1, Released December 20, 1986](https://www.pariseighty.blog/2026/12/have-you-ever-loved-somebody-freddie-jackson-december-20-1986.html): PARIS EIGHTY, 2026-12-20. Labels: 1980s, Freddie Jackson, Have You Ever Loved Somebody, r&b
-- [Todd Phillips: Born December 20, 1970](https://culture.theotgnetwork.com/2026/12/todd-phillips-born-december-20.html): O.T.G Culture, 2026-12-20. Labels: Birthday, Directors, Joker, Todd Phillips
-- [Audi Quattro: The Car That Put Drive on All Four Wheels](https://cars.theotgnetwork.com/2026/12/audi-quattro-four-wheel-drive-first.html): O.T.G Cars, 2026-12-20. Labels: All-Wheel Drive, Audi, Audi Quattro, Group B Rally, Jörg Bensinger
-- [TM103 Hustlerz Ambition Turns 15 — Jeezy's Long-Delayed Album, Released December 20, 2011](https://www.pariseighty.blog/2026/12/tm103-hustlerz-ambition-jeezy-december-20-2011.html): PARIS EIGHTY, 2026-12-20. Labels: albums, Hip-Hop, Jeezy, TM103 Hustlerz Ambition
 
 ## Optional
 

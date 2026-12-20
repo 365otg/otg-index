@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T21:58:33Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T23:01:16Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,8 +11,10 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 18.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 19.
 
+- [Mahlon Duckett Born December 20, 1922 — The Philadelphia Stars Second Baseman](https://www.otgdailynews.com/2026/12/mahlon-duckett-born-december-20-1922.html) | 2026-12-20 | Labels: Baseball, Mahlon Duckett, Negro Leagues, Philadelphia Stars
+- [Marlin Carter Died December 20, 1993 — The Negro Leagues Infielder, Remembered](https://www.otgdailynews.com/2026/12/marlin-carter-died-december-20-1993.html) | 2026-12-20 | Labels: Baseball, Marlin Carter, Memphis Red Sox, Negro Leagues
 - [De'Aaron Fox Turns 29 — The Spurs Guard Born December 20, 1997](https://www.otgdailynews.com/2026/12/de-aaron-fox-born-december-20-1997.html) | 2026-12-20 | Labels: De'Aaron Fox, nba, Sacramento Kings, San Antonio Spurs
 - [Finding Forrester Turns 26 — Sean Connery's Bronx Mentor, Released December 20, 2000](https://www.otgdailynews.com/2026/12/finding-forrester-december-20-2000-sean-connery.html) | 2026-12-20 | Labels: Film, Finding Forrester, Gus Van Sant, Sean Connery
 - [Home of the Brave Turns 20 — Samuel L. Jackson's Iraq War Drama, Released December 20, 2006](https://www.otgdailynews.com/2026/12/home-of-the-brave-december-20-2006-samuel-l-jackson.html) | 2026-12-20 | Labels: 50 Cent, Film, Home of the Brave, Samuel L. Jackson
@@ -30,12 +32,13 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Luigi Mangione Gets More Than 35 Years in Federal Prison in Brian Thompson Killing](https://www.otgdailynews.com/2026/12/luigi-mangione-sentenced-35-years-federal.html) | 2026-12-18 | Labels: Breaking News, Brian Thompson, Luigi Mangione, New York, O.T.G Daily News
 - [Magnitude 7.2 Earthquake Shakes Eastern Hokkaido — No Tsunami Warning, No Damage Reported Yet](https://www.otgdailynews.com/2026/12/magnitude-72-earthquake-shakes-eastern.html) | 2026-12-18 | Labels: Breaking News, Earthquake, Japan, O.T.G Daily News, World News
 - [DMX: Born December 18, 1970](https://www.otgdailynews.com/2026/12/dmx-birthday-december-18.html) | 2026-12-18 | Labels: Birthday, December 18, DMX, HIP HOP, Ruff Ryders
-- [Flooding and Thunderstorms Trigger Ground Stops at Miami and Fort Lauderdale Airports](https://www.otgdailynews.com/2026/12/flooding-and-thunderstorms-trigger.html) | 2026-12-17 | Labels: Breaking News, FAA, Florida, Fort Lauderdale, Miami, O.T.G Daily News, Travel, Weather
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 18.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 20.
 
+- [Bobby Darin Remembered — Mack the Knife's Restless Star Died December 20, 1973](https://www.pariseighty.blog/2026/12/bobby-darin-died-december-20-1973-mack-.html) | 2026-12-20 | Labels: Beyond the Sea, Bobby Darin, Mack the Knife, Pop
+- [Don Law Remembered — The Producer Behind Robert Johnson and Johnny Cash Died December 20, 1982](https://www.pariseighty.blog/2026/12/don-law-died-december-20-1982-robert-.html) | 2026-12-20 | Labels: Country, Don Law, Johnny Cash, Robert Johnson
 - [JoJo Turns 36 — Born December 20, 1990, the Teen Star Who Took Back Her Voice](https://www.pariseighty.blog/2026/12/jojo-turns-36-born-december-.html) | 2026-12-20 | Labels: JoJo, Leave (Get Out), Pop, r&b
 - [Jimmy McCracklin, Remembered — The Bluesman Died December 20, 2012](https://www.pariseighty.blog/2026/12/jimmy-mccracklin-died-december-20-.html) | 2026-12-20 | Labels: Blues, Jimmy McCracklin, r&b, Remembered
 - [Sugar Pie DeSanto, Remembered — The R&B Singer Died December 20, 2024](https://www.pariseighty.blog/2026/12/sugar-pie-desanto-died-december-.html) | 2026-12-20 | Labels: Blues, r&b, Remembered, Sugar Pie DeSanto
@@ -145,7 +148,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
 - [Audi Sport Quattro: The Short Car Built for Group B](https://cars.theotgnetwork.com/2026/12/audi-sport-quattro-group-b-homologation.html) | 2026-12-20 | Labels: Audi, Audi Sport Quattro, Group B Rally, Homologation Specials, Walter Röhrl
 - [Audi Quattro: The Car That Put Drive on All Four Wheels](https://cars.theotgnetwork.com/2026/12/audi-quattro-four-wheel-drive-first.html) | 2026-12-20 | Labels: All-Wheel Drive, Audi, Audi Quattro, Group B Rally, Jörg Bensinger
@@ -162,7 +165,6 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [NHIndustries NH90 Helicopter: First Flight December 18, 1995](https://cars.theotgnetwork.com/2026/12/nh90-first-flight-december-18.html) | 2026-12-18 | Labels: Airbus Helicopters, Aviation History, Helicopter, NH90, NHIndustries
 - [Aston Martin Vanquish: Newport Pagnell's Last Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-vanquish-newport-pagnell-flagship.html) | 2026-12-18 | Labels: Aston Martin, Aston Martin V12, Aston Martin Vanquish, British Grand Tourers, Ian Callum
 - [Aston Martin DB7: The Car That Saved the Marque](https://cars.theotgnetwork.com/2026/12/aston-martin-db7-saved-the-marque.html) | 2026-12-18 | Labels: Aston Martin, Aston Martin DB7, British Grand Tourers, Ian Callum, TWR
-- [Wright Flyer: First Flight on December 17, 1903](https://cars.theotgnetwork.com/2026/12/wright-flyer-first-flight.html) | 2026-12-17 | Labels: Aviation History, Kitty Hawk, Wright Brothers, Wright Flyer
 
 ## O.T.G Movies (Lane blog)
 
@@ -231,7 +233,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 29.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
 - [Todd Phillips: Born December 20, 1970](https://culture.theotgnetwork.com/2026/12/todd-phillips-born-december-20.html) | 2026-12-20 | Labels: Birthday, Directors, Joker, Todd Phillips
 - [Peter Criss: Born December 20, 1945](https://culture.theotgnetwork.com/2026/12/peter-criss-born-december-20.html) | 2026-12-20 | Labels: Birthday, Kiss, Peter Criss, Rock
@@ -260,8 +262,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Brad Pitt, Academy Award Winner: Born December 18, 1963](https://culture.theotgnetwork.com/2026/12/brad-pitt-born-december-18.html) | 2026-12-18 | Labels: Academy Awards, Actor, Birthday, Brad Pitt, Film History
 - [Baron Vaughn Was Born December 18, 1980 in Portales](https://culture.theotgnetwork.com/2026/12/baron-vaughn-born-december-18-1980.html) | 2026-12-18 | Labels: Baron Vaughn, Birthday, Grace and Frankie, Mystery Science Theater 3000
 - [T. K. Carter Was Born December 18, 1956 in New Yor](https://culture.theotgnetwork.com/2026/12/t-k-carter-born-december-1956.html) | 2026-12-18 | Labels: Birthday, Punky Brewster, T. K. Carter, The Thing
-- [Pope Francis: Born December 17, 1936](https://culture.theotgnetwork.com/2026/12/pope-francis-born-1936.html) | 2026-12-17 | Labels: Birthday, Catholic Church, Pope Francis, Vatican
-- [Milla Jovovich: Born December 17, 1975](https://culture.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-17 | Labels: Birthday, Milla Jovovich, Resident Evil, The Fifth Element
 
 ## O.T.G Games (Lane blog)
 
