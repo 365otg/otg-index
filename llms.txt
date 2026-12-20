@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T04:04:50Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-20T05:04:21Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Captain America Comics #1: On Sale December 20, 1940](https://comics.theotgnetwork.com/2026/12/captain-america-comics-debut.html): O.T.G Comics, 2026-12-20. Labels: Captain America, Captain America Comics, Golden Age Comics, Marvel Comics
 - [Silver Surfer: The Herald Who Turned on Galactus](https://comics.theotgnetwork.com/2026/12/silver-surfer-herald-who-turned.html): O.T.G Comics, 2026-12-20. Labels: Galactus, Marvel Comics, Norrin Radd, Power Cosmic, Silver Surfer
 - [Nike Air Diamond Turf: Deion Sanders's Two-Sport Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-diamond-turf-prime-time.html): O.T.G Shoes, 2026-12-20. Labels: Cross Training Shoes, Deion Sanders, Nike, Nike Air Diamond Turf, Signature Shoes
 - [Aston Martin DBX: The First SUV in 106 Years](https://cars.theotgnetwork.com/2026/12/aston-martin-dbx-first-suv.html): O.T.G Cars, 2026-12-20. Labels: Aston Martin, Aston Martin DBX, British Luxury SUVs, Marek Reichman, Mercedes-AMG V8
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Reebok Shaq Attaq: Shaq's First Signature Shoe](https://shoes.theotgnetwork.com/2026/12/reebok-shaq-attaq-first-signature.html): O.T.G Shoes, 2026-12-19. Labels: Basketball Shoes, Reebok, Reebok Pump, Reebok Shaq Attaq, Shaquille O'Neal
 - [Trick Daddy, Back by Thug Demand: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/trick-daddy-back-by-thug-demand-2006.html): O.T.G Music, 2026-12-19. Labels: 2006, Back by Thug Demand, December 19, Slip-n-Slide Records, Trick Daddy
 - [Aston Martin DB11: The First Car of the Second Century](https://cars.theotgnetwork.com/2026/12/aston-martin-db11-second-century-first.html): O.T.G Cars, 2026-12-19. Labels: Aston Martin, Aston Martin DB11, Aston Martin V12, British Grand Tourers, Marek Reichman
-- [Tetris: The Game Boy Pack-In of 1989](https://games.theotgnetwork.com/2026/12/tetris-game-boy-pack-in-1989.html): O.T.G Games, 2026-12-19. Labels: Alexey Pajitnov, Game Boy, Henk Rogers, Puzzle Games, Tetris
 
 ## Optional
 
