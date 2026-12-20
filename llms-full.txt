@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T10:01:22Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T10:33:50Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -303,6 +303,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Mary J. Blige, Ballads: Released December 20, 2000](https://music.theotgnetwork.com/2026/12/mary-j-blige-ballads-december-2000.html) | 2026-12-20 | Labels: Album Anniversary, Ballads, Mary J. Blige, r&b
 - [Jeezy, TM:103 Hustlerz Ambition: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/jeezy-tm103-hustlerz-ambition.html) | 2026-12-20 | Labels: Album Anniversary, HIP HOP, TM103, Young Jeezy
 - [Gucci Mane, East Atlanta Santa 3: Released December 20, 2019](https://music.theotgnetwork.com/2026/12/gucci-mane-east-atlanta-santa-3.html) | 2026-12-20 | Labels: Album Anniversary, East Atlanta Santa 3, Gucci Mane, HIP HOP
 - [Nicki Minaj, Stupid Hoe: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/nicki-minaj-stupid-hoe.html) | 2026-12-20 | Labels: HIP HOP, Nicki Minaj, Single Anniversary, Stupid Hoe
@@ -352,7 +353,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Mary J. Blige, Work That: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/mary-j-blige-work-that.html) | 2026-12-18 | Labels: Growing Pains, Mary J. Blige, r&b, Work That
 - [Mystikal, Tarantula: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/mystikal-tarantula-album.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Jive Records, Mystikal
 - [Master P, Game Face: Released December 18, 2001](https://music.theotgnetwork.com/2026/12/master-p-game-face-album.html) | 2026-12-18 | Labels: Album Anniversary, HIP HOP, Master P, No Limit Records
-- [A$AP Rocky, Long Live A$AP: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/long-live-asap-promotional-single.html) | 2026-12-18 | Labels: A$AP Rocky, HIP HOP, Long Live A$AP, Promotional Single
 
 ## O.T.G Shoes (Lane blog)
 
