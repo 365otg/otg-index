@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T06:03:22Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T07:05:53Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -228,6 +228,8 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [Sunshine Sammy Morrison: Born December 20, 1912](https://culture.theotgnetwork.com/2026/12/sunshine-sammy-morrison-our-gang.html) | 2026-12-20 | Labels: Black Film History, Child Actors, Our Gang, Sunshine Sammy Morrison
+- [Whassup?: The Catchphrase Arrived December 20, 1999](https://culture.theotgnetwork.com/2026/12/whassup-budweiser-catchphrase.html) | 2026-12-20 | Labels: Advertising, Budweiser, Pop Culture, Whassup
 - [Jake Gyllenhaal Was Born December 19, 1980 in Los Angeles](https://culture.theotgnetwork.com/2026/12/jake-gyllenhaal-born-december-19-1980.html) | 2026-12-19 | Labels: Actor, Birthday, Brokeback Mountain, Donnie Darko, Jake Gyllenhaal
 - [The Continental Army Reached Valley Forge December 19, 1777](https://culture.theotgnetwork.com/2026/12/continental-army-valley-forge-december-1777.html) | 2026-12-19 | Labels: American Revolution, Continental Army, George Washington, History, Valley Forge
 - [Arvydas Sabonis Was Born December 19, 1964 in Kaunas](https://culture.theotgnetwork.com/2026/12/arvydas-sabonis-born-december-19-1964.html) | 2026-12-19 | Labels: Arvydas Sabonis, Basketball, Birthday, Hall of Fame, Portland Trail Blazers
@@ -251,8 +253,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Vogue Magazine: First Issue December 17, 1892](https://culture.theotgnetwork.com/2026/12/vogue-magazine-first-issue-1892.html) | 2026-12-17 | Labels: Fashion History, Magazine History, New York City, Vogue
 - [Timmie Rogers: Died December 17, 2006](https://culture.theotgnetwork.com/2026/12/timmie-rogers-died-december-17-2006.html) | 2026-12-17 | Labels: Comedy, Detroit, National Comedy Hall of Fame, Timmie Rogers
 - [Lil Rel Howery: Born December 17, 1979](https://culture.theotgnetwork.com/2026/12/lil-rel-howery-born-december-1979.html) | 2026-12-17 | Labels: Birthday, Chicago, Comedy, Get Out, Lil Rel Howery
-- [Krysten Ritter: Born December 16, 1981](https://culture.theotgnetwork.com/2026/12/krysten-ritter-born-december-1981.html) | 2026-12-17 | Labels: Actresses, Birthday, Breaking Bad, Jessica Jones, Krysten Ritter
-- [Colonel Sanders: Died December 16, 1980](https://culture.theotgnetwork.com/2026/12/colonel-sanders-died-december-1980.html) | 2026-12-17 | Labels: Business History, Colonel Sanders, Food History, Kentucky, KFC
 
 ## O.T.G Games (Lane blog)
 
@@ -303,6 +303,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Mary J. Blige, The Breakthrough: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/mary-j-blige-the-breakthrough.html) | 2026-12-20 | Labels: Album Anniversary, Mary J. Blige, r&b, The Breakthrough
+- [Kim Weston: Born December 20, 1939](https://music.theotgnetwork.com/2026/12/kim-weston-motown-singer.html) | 2026-12-20 | Labels: Kim Weston, Marvin Gaye, Motown, Soul Music
 - [Lord Infamous: Died December 20, 2013](https://music.theotgnetwork.com/2026/12/lord-infamous-three-6-mafia.html) | 2026-12-20 | Labels: HIP HOP, Lord Infamous, Memphis Rap, Three 6 Mafia
 - [Trick Daddy, Back by Thug Demand: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/trick-daddy-back-by-thug-demand-2006.html) | 2026-12-19 | Labels: 2006, Back by Thug Demand, December 19, Slip-n-Slide Records, Trick Daddy
 - [Eddie Holland's Leaving Here: Released December 19, 1963](https://music.theotgnetwork.com/2026/12/eddie-holland-leaving-here-1963.html) | 2026-12-19 | Labels: Eddie Holland, Holland-Dozier-Holland, Leaving Here, Motown, Single Anniversary
@@ -351,8 +353,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Lil Wayne, Gossip: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-gossip-single.html) | 2026-12-18 | Labels: Cash Money Records, Gossip, Lil Wayne, The Leak
 - [Eminem, Black Magic: Released December 18, 2020](https://music.theotgnetwork.com/2026/12/eminem-black-magic-2020.html) | 2026-12-18 | Labels: Black Magic, Eminem, Music to Be Murdered By, Skylar Grey
 - [Snoop Lion, Lighters Up: Released December 18, 2012](https://music.theotgnetwork.com/2026/12/snoop-lion-lighters-up.html) | 2026-12-18 | Labels: Lighters Up, Mavado, Popcaan, Reggae, Snoop Lion
-- [Jay-Z, Money, Cash, Hoes: Released December 18, 1998](https://music.theotgnetwork.com/2026/12/jay-z-money-cash-hoes.html) | 2026-12-18 | Labels: 1990s Hip Hop, DMX, Jay-Z, Money Cash Hoes, Swizz Beatz
-- [Kirk Franklin, The Fight of My Life: Released December 18, 2007](https://music.theotgnetwork.com/2026/12/kirk-franklin-fight-of-my-life.html) | 2026-12-18 | Labels: Album Anniversary, Gospel, Kirk Franklin, The Fight of My Life
 
 ## O.T.G Shoes (Lane blog)
 
