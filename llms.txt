@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T22:04:32Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T23:04:42Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Flying Down to Rio: Premiered December 21, 1933](https://movies.theotgnetwork.com/2026/12/blog-post_294.html): O.T.G Movies, 2026-12-21. Labels: December 21, Flying Down to Rio, Fred Astaire, Ginger Rogers, Musical Film
+- [Alvin Ailey's Ariette Oubliée Turns 68 — The December 21, 1958 Premiere](https://www.otgdailynews.com/2026/12/alvin-ailey-ariette-oubliee-december-21-1958.html): O.T.G Daily News, 2026-12-21. Labels: Alvin Ailey, Ariette Oubliée, Black History, Dance
+- [Monster Trucks: First Released December 21, 2016](https://movies.theotgnetwork.com/2026/12/blog-post_773.html): O.T.G Movies, 2026-12-21. Labels: Chris Wedge, December 21, Family Film, Monster Trucks, Paramount Pictures
+- [St Trinian's: Released December 21, 2007](https://movies.theotgnetwork.com/2026/12/blog-post_944.html): O.T.G Movies, 2026-12-21. Labels: British Film, Comedy Film, December 21, Rupert Everett, St Trinian's
+- [The F-14 Tomcat Turns 56 — First Flight December 21, 1970](https://www.supplythework.xyz/2026/12/f-14-tomcat-first-flight-december-21-1970.html): Supply The Work, 2026-12-21. Labels: Aircraft, F-14 Tomcat, Grumman, U.S. Navy
+- [China Strike Force: Released December 21, 2000](https://movies.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G Movies, 2026-12-21. Labels: Aaron Kwok, Action Film, China Strike Force, December 21, Hong Kong Cinema
 - [Chris Evert Turns 72 — The Tennis Great Born December 21, 1954](https://www.otgdailynews.com/2026/12/chris-evert-born-december-21-1954.html): O.T.G Daily News, 2026-12-21. Labels: Chris Evert, Grand Slam, Sports, Tennis
 - [Party All Night (Sleep All Day): Released December 21, 2010](https://music.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G Music, 2026-12-21. Labels: December 21, Party All Night (Sleep All Day), Pop Music, Sean Kingston, Single
 - [Battleship Potemkin Premiered December 21, 1925 — Eisenstein's Silent Masterpiece Turns 101](https://www.otgdailynews.com/2026/12/battleship-potemkin-premiered-december-21-1925.html): O.T.G Daily News, 2026-12-21. Labels: Battleship Potemkin, Film, Sergei Eisenstein
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Howard Ross: Died December 21, 1963](https://sports.theotgnetwork.com/2026/12/howard-ross-negro-league-pitcher.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, Cleveland Hornets, December 21, Howard Ross, Negro Leagues
 - [The Mind of Mannie Fresh Turns 22 — The Cash Money Producer's Solo Debut, Released December 21, 2004](https://www.pariseighty.blog/2026/12/the-mind-of-mannie-fresh-december-21-2004.html): PARIS EIGHTY, 2026-12-21. Labels: Cash Money Records, Hip-Hop, Mannie Fresh, The Mind of Mannie Fresh
 - [Jimmy Reese: Born December 21, 1912](https://sports.theotgnetwork.com/2026/12/jimmy-reese-negro-league-pitcher.html): O.T.G Sports, 2026-12-21. Labels: Atlanta Black Crackers, Baltimore Elite Giants, Baseball History, Jimmy Reese, Negro Leagues
-- [Djembe: The Goblet Drum of the Mande World](https://gear.theotgnetwork.com/2026/12/djembe-goblet-drum-mande-world.html): O.T.G Gear, 2026-12-21. Labels: Djembe, Goblet Drum, Hand Drums, Percussion Instruments, West African Music
-- [Thermo Kings Turns 30 — 808 State's Remix Album, Released December 21, 1996](https://www.pariseighty.blog/2026/12/thermo-kings-808-state-december-21-1996.html): PARIS EIGHTY, 2026-12-21. Labels: 808 State, albums, Electronic, Thermo Kings
-- [Carlos Manuel Santiago: Died December 21, 2008](https://sports.theotgnetwork.com/2026/12/carlos-santiago-negro-leagues.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, Carlos Manuel Santiago, Negro Leagues, New York Cubans, Puerto Rico
-- [Carsten Woll: Died December 21, 1962](https://music.theotgnetwork.com/2026/12/carsten-woll-norwegian-tenor.html): O.T.G Music, 2026-12-21. Labels: Brunswick Records, Carsten Woll, Norwegian-American, Recording History, Tenor
-- [World Party Turns 27 — Goodie Mob's Third Album, Released December 21, 1999](https://www.pariseighty.blog/2026/12/world-party-goodie-mob-december-21-1999.html): PARIS EIGHTY, 2026-12-21. Labels: CeeLo Green, Goodie Mob, Hip-Hop, World Party
-- [Huncho Jack, Jack Huncho: Released December 21, 2017](https://music.theotgnetwork.com/2026/12/huncho-jack-jack-huncho-album.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, HIP HOP, Huncho Jack, Quavo, Travis Scott
 
 ## Optional
 
