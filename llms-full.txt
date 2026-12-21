@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-21T17:05:36Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-21T18:05:39Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,11 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 36.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 39.
 
+- [We Are Young Money Turns 17 — The Label's First Compilation, Released December 21, 2009](https://www.pariseighty.blog/2026/12/we-are-young-money-december-21-2009.html) | 2026-12-21 | Labels: Hip-Hop, Lil Wayne, We Are Young Money, Young Money
+- [The Mind of Mannie Fresh Turns 22 — The Cash Money Producer's Solo Debut, Released December 21, 2004](https://www.pariseighty.blog/2026/12/the-mind-of-mannie-fresh-december-21-2004.html) | 2026-12-21 | Labels: Cash Money Records, Hip-Hop, Mannie Fresh, The Mind of Mannie Fresh
+- [Thermo Kings Turns 30 — 808 State's Remix Album, Released December 21, 1996](https://www.pariseighty.blog/2026/12/thermo-kings-808-state-december-21-1996.html) | 2026-12-21 | Labels: 808 State, albums, Electronic, Thermo Kings
 - [World Party Turns 27 — Goodie Mob's Third Album, Released December 21, 1999](https://www.pariseighty.blog/2026/12/world-party-goodie-mob-december-21-1999.html) | 2026-12-21 | Labels: CeeLo Green, Goodie Mob, Hip-Hop, World Party
 - [Calling All Hearts Turns 16 — Keyshia Cole's Fourth Album, Released December 21, 2010](https://www.pariseighty.blog/2026/12/calling-all-hearts-keyshia-cole-december-21-2010.html) | 2026-12-21 | Labels: albums, Calling All Hearts, Keyshia Cole, r&b
 - [Echoes of Silence Turns 15 — The Weeknd's Third Mixtape, Released December 21, 2011](https://www.pariseighty.blog/2026/12/echoes-of-silence-the-weeknd-december-21-2011.html) | 2026-12-21 | Labels: Echoes of Silence, r&b, The Weeknd, XO
@@ -142,15 +145,19 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 3.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 7.
 
+- [Lionel Decuir: Born December 21, 1914](https://sports.theotgnetwork.com/2026/12/lionel-decuir-negro-league-catcher.html) | 2026-12-21 | Labels: Baseball History, December 21, Kansas City Monarchs, Lionel Decuir, Negro Leagues
+- [Howard Ross: Died December 21, 1963](https://sports.theotgnetwork.com/2026/12/howard-ross-negro-league-pitcher.html) | 2026-12-21 | Labels: Baseball History, Cleveland Hornets, December 21, Howard Ross, Negro Leagues
+- [Jimmy Reese: Born December 21, 1912](https://sports.theotgnetwork.com/2026/12/jimmy-reese-negro-league-pitcher.html) | 2026-12-21 | Labels: Atlanta Black Crackers, Baltimore Elite Giants, Baseball History, Jimmy Reese, Negro Leagues
+- [Carlos Manuel Santiago: Died December 21, 2008](https://sports.theotgnetwork.com/2026/12/carlos-santiago-negro-leagues.html) | 2026-12-21 | Labels: Baseball History, Carlos Manuel Santiago, Negro Leagues, New York Cubans, Puerto Rico
 - [Jimmy Johnson: Born December 20, 1918](https://sports.theotgnetwork.com/2026/12/jimmy-johnson-born-december-20.html) | 2026-12-20 | Labels: Baseball History, Indianapolis Crawfords, Jimmy Johnson, Negro Leagues
 - [Mahlon Duckett: Born December 20, 1922](https://sports.theotgnetwork.com/2026/12/mahlon-duckett-born-december-20.html) | 2026-12-20 | Labels: Baseball History, Mahlon Duckett, Negro Leagues, Philadelphia Stars
 - [Marlin Carter: Died December 20, 1993](https://sports.theotgnetwork.com/2026/12/marlin-carter-died-december-20.html) | 2026-12-20 | Labels: Baseball History, Marlin Carter, Memphis Red Sox, Negro Leagues
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
 - [Bruges: The Canal City That Kept Its Medieval Heart](https://travel.theotgnetwork.com/2026/12/bruges-canal-city-medieval-heart.html) | 2026-12-21 | Labels: Belfry of Bruges, Bruges, Flanders, Hanseatic League, West Flanders
 - [Zermatt: The Car-Free Village at the Foot of the Matterhorn](https://travel.theotgnetwork.com/2026/12/zermatt-car-free-village-matterhorn.html) | 2026-12-21 | Labels: Matterhorn, Swiss Alps, Switzerland, Valais, Zermatt
@@ -167,11 +174,10 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [Dublin: Ireland's Capital on the River Liffey](https://travel.theotgnetwork.com/2026/12/dublin-capital-on-the-liffey.html) | 2026-12-20 | Labels: Dublin, Georgian Dublin, Ireland, James Joyce, River Liffey
 - [Mexico City: The Capital Built Over Tenochtitlan](https://travel.theotgnetwork.com/2026/12/mexico-city-capital-over-tenochtitlan.html) | 2026-12-20 | Labels: Lake Texcoco, Mexico, Mexico City, Tenochtitlan, Valley of Mexico
 - [Maui: The Valley Isle Between Two Volcanoes](https://travel.theotgnetwork.com/2026/12/maui-valley-isle-two-volcanoes.html) | 2026-12-19 | Labels: Haleakala, Hana Highway, Hawaii, Lahaina, Maui
-- [Honolulu: Hawaii's Capital on the Shore of Oahu](https://travel.theotgnetwork.com/2026/12/honolulu-capital-on-oahu-shore.html) | 2026-12-19 | Labels: Diamond Head, Hawaii, Honolulu, Oahu, Waikiki
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
 - [Audi Q7: The First Audi SUV, Previewed by Pikes Peak](https://cars.theotgnetwork.com/2026/12/audi-q7-first-audi-suv.html) | 2026-12-21 | Labels: Audi, Audi Q7, Pikes Peak quattro, quattro, SUVs
 - [Audi RS6 (C5): The Biturbo V8 That Stepped Up From the RS4](https://cars.theotgnetwork.com/2026/12/audi-rs6-c5-biturbo-v8-flagship.html) | 2026-12-21 | Labels: Audi, Audi RS6 (C5), Cosworth, quattro, RS Models
@@ -188,7 +194,6 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Aston Martin DBS Superleggera: The Super GT Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-superleggera-flagship.html) | 2026-12-20 | Labels: Aston Martin, Aston Martin DBS Superleggera, Aston Martin V12, British Grand Tourers, Marek Reichman
 - [Aston Martin Vantage: The AMG-Engined Entry Sports Car](https://cars.theotgnetwork.com/2026/12/aston-martin-vantage-amg-sports-car.html) | 2026-12-20 | Labels: Aston Martin, Aston Martin Vantage, British Sports Cars, Marek Reichman, Mercedes-AMG V8
 - [Aston Martin Valkyrie: Newey's Formula One Car for the Road](https://cars.theotgnetwork.com/2026/12/aston-martin-valkyrie-newey-red-bull-hypercar.html) | 2026-12-20 | Labels: Adrian Newey, Aston Martin, Aston Martin V12, Aston Martin Valkyrie, British Hypercars
-- [Aston Martin DB11: The First Car of the Second Century](https://cars.theotgnetwork.com/2026/12/aston-martin-db11-second-century-first.html) | 2026-12-19 | Labels: Aston Martin, Aston Martin DB11, Aston Martin V12, British Grand Tourers, Marek Reichman
 
 ## O.T.G Movies (Lane blog)
 
@@ -222,7 +227,7 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
 - [Moon Knight: Marc Spector, the Fist of Khonshu](https://comics.theotgnetwork.com/2026/12/moon-knight-marc-spector-fist-khonshu.html) | 2026-12-21 | Labels: Doug Moench, Khonshu, Marc Spector, Marvel Comics, Moon Knight
 - [Green Goblin: Norman Osborn, Spider-Man's Greatest Enemy](https://comics.theotgnetwork.com/2026/12/green-goblin-norman-osborn-greatest-enemy.html) | 2026-12-21 | Labels: Green Goblin, Norman Osborn, Spider-Man, Stan Lee, Steve Ditko
@@ -239,7 +244,6 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 - [Loki: The God of Mischief Who Became the God of Stories](https://comics.theotgnetwork.com/2026/12/loki-god-of-stories.html) | 2026-12-20 | Labels: God of Mischief, Loki, Loki Laufeyson, Marvel Comics, Thor
 - [Thanos: The Mad Titan](https://comics.theotgnetwork.com/2026/12/thanos-the-mad-titan.html) | 2026-12-20 | Labels: Jim Starlin, Marvel Comics, Thanos, The Infinity Gauntlet, The Mad Titan
 - [Rorschach: Walter Kovacs, the Inkblot Vigilante](https://comics.theotgnetwork.com/2026/12/rorschach-walter-kovacs-inkblot-vigilante.html) | 2026-12-19 | Labels: Alan Moore, Dave Gibbons, DC Comics, Rorschach, Walter Kovacs
-- [Harley Quinn: The Accomplice Who Became an Antihero](https://comics.theotgnetwork.com/2026/12/harley-quinn-harleen-quinzel.html) | 2026-12-19 | Labels: Bruce Timm, DC Comics, Harleen Quinzel, Harley Quinn, Paul Dini
 
 ## O.T.G Culture (Lane blog)
 
@@ -261,7 +265,7 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 17.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 16.
 
 - [Night Trap: The Game That Built the Ratings Board](https://games.theotgnetwork.com/2026/12/night-trap-senate-hearings-ratings-board.html) | 2026-12-21 | Labels: Digital Pictures, ESRB, Full-Motion Video, Night Trap, Sega CD
 - [NBA Jam Tournament Edition: The Update That Went Three Deep](https://games.theotgnetwork.com/2026/12/nba-jam-tournament-edition-three-deep.html) | 2026-12-21 | Labels: Acclaim, Midway, NBA Jam Tournament Edition, Sega Genesis, Sports Games
@@ -279,12 +283,12 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 - [Splatterhouse: The Terror Mask Comes Home](https://games.theotgnetwork.com/2026/12/splatterhouse-terror-mask-1990.html) | 2026-12-20 | Labels: Beat 'Em Up Games, Namco, Splatterhouse, Terror Mask, TurboGrafx-16
 - [Golden Axe: Three Warriors Against Death Adder](https://games.theotgnetwork.com/2026/12/golden-axe-three-warriors-1990.html) | 2026-12-20 | Labels: Beat 'Em Up Games, Death Adder, Golden Axe, Sega, Sega Genesis
 - [Bonk's Adventure: The TurboGrafx-16's Head-First Mascot](https://games.theotgnetwork.com/2026/12/bonks-adventure-turbografx-16-mascot.html) | 2026-12-19 | Labels: Bonk's Adventure, Hudson Soft, NEC, Platform Games, TurboGrafx-16
-- [Tetris: The Game Boy Pack-In of 1989](https://games.theotgnetwork.com/2026/12/tetris-game-boy-pack-in-1989.html) | 2026-12-19 | Labels: Alexey Pajitnov, Game Boy, Henk Rogers, Puzzle Games, Tetris
 
 ## O.T.G Gear (Lane blog)
 
 Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [Djembe: The Goblet Drum of the Mande World](https://gear.theotgnetwork.com/2026/12/djembe-goblet-drum-mande-world.html) | 2026-12-21 | Labels: Djembe, Goblet Drum, Hand Drums, Percussion Instruments, West African Music
 - [Vox Clyde McCoy Wah: The First Wah Ever Sold](https://gear.theotgnetwork.com/2026/12/vox-clyde-mccoy-first-wah.html) | 2026-12-21 | Labels: Clyde McCoy, Guitar Effects Pedals, Signature Pedals, Vox, Vox Clyde McCoy
 - [Wah-Wah Pedal: The Accident That Taught Guitars to Cry](https://gear.theotgnetwork.com/2026/12/wah-wah-pedal-november-1966-accident.html) | 2026-12-21 | Labels: Clyde McCoy, Cry Baby, Guitar Effects Pedals, Vox, Wah-Wah Pedal
 - [Banjo: The African Instrument America Made Its Own](https://gear.theotgnetwork.com/2026/12/banjo-african-roots-american-making.html) | 2026-12-21 | Labels: Banjo, Bluegrass, Clawhammer, Five-String Banjo, String Instruments
@@ -299,11 +303,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 - [Fender Precision Bass: The First Electric Bass That Sold](https://gear.theotgnetwork.com/2026/12/fender-precision-bass-october-1951.html) | 2026-12-20 | Labels: Electric Bass, Fender, Fender Precision Bass, Hip-Hop Production, Leo Fender
 - [Yamaha Motif: The 2001 Music Production Synthesizer](https://gear.theotgnetwork.com/2026/12/yamaha-motif-2001-workstation.html) | 2026-12-20 | Labels: AWM2 Synthesis, Hip-Hop Production, Music Workstations, Yamaha, Yamaha Motif
 - [Roland Juno-106: The Juno That Brought MIDI](https://gear.theotgnetwork.com/2026/12/roland-juno-106-midi-juno.html) | 2026-12-19 | Labels: Analog Synthesizers, Electronic Music, Polyphonic Synthesizers, Roland, Roland Juno-106
-- [Roland Juno-60: Six Voices and the Signature Chorus](https://gear.theotgnetwork.com/2026/12/roland-juno-60-signature-chorus.html) | 2026-12-19 | Labels: Analog Synthesizers, Hip-Hop Production, Polyphonic Synthesizers, Roland, Roland Juno-60
 
 ## O.T.G Music (Lane blog)
 
-Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 46.
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 44.
 
 - [Carsten Woll: Died December 21, 1962](https://music.theotgnetwork.com/2026/12/carsten-woll-norwegian-tenor.html) | 2026-12-21 | Labels: Brunswick Records, Carsten Woll, Norwegian-American, Recording History, Tenor
 - [Huncho Jack, Jack Huncho: Released December 21, 2017](https://music.theotgnetwork.com/2026/12/huncho-jack-jack-huncho-album.html) | 2026-12-21 | Labels: Album Anniversary, HIP HOP, Huncho Jack, Quavo, Travis Scott
@@ -349,8 +352,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Mary J. Blige, The Breakthrough: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/mary-j-blige-the-breakthrough.html) | 2026-12-20 | Labels: Album Anniversary, Mary J. Blige, r&b, The Breakthrough
 - [Kim Weston: Born December 20, 1939](https://music.theotgnetwork.com/2026/12/kim-weston-motown-singer.html) | 2026-12-20 | Labels: Kim Weston, Marvin Gaye, Motown, Soul Music
 - [Lord Infamous: Died December 20, 2013](https://music.theotgnetwork.com/2026/12/lord-infamous-three-6-mafia.html) | 2026-12-20 | Labels: HIP HOP, Lord Infamous, Memphis Rap, Three 6 Mafia
-- [Trick Daddy, Back by Thug Demand: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/trick-daddy-back-by-thug-demand-2006.html) | 2026-12-19 | Labels: 2006, Back by Thug Demand, December 19, Slip-n-Slide Records, Trick Daddy
-- [Eddie Holland's Leaving Here: Released December 19, 1963](https://music.theotgnetwork.com/2026/12/eddie-holland-leaving-here-1963.html) | 2026-12-19 | Labels: Eddie Holland, Holland-Dozier-Holland, Leaving Here, Motown, Single Anniversary
 
 ## O.T.G Shoes (Lane blog)
 
@@ -373,7 +374,7 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 18.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 17.
 
 - [I Ching: The Book of Changes and Its Sixty-Four Hexagrams](https://space.theotgnetwork.com/2026/12/i-ching-book-of-changes-hexagrams.html) | 2026-12-21 | Labels: Book of Changes, Chinese Classics, Hexagrams, I Ching, Ten Wings
 - [Tarot: Triumphs, Trumps and the Book of Thoth](https://space.theotgnetwork.com/2026/12/tarot-game-to-book-of-thoth.html) | 2026-12-21 | Labels: Court de Gébelin, Hermetic Order of the Golden Dawn, Major Arcana, Tarot, Tarot de Marseille
@@ -392,4 +393,3 @@ Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/
 - [Chaldean Oracles: The Lost Scripture of the Theurgists](https://space.theotgnetwork.com/2026/12/chaldean-oracles-theurgists-lost-scripture.html) | 2026-12-20 | Labels: Chaldean Oracles, Hecate, Julian the Theurgist, Neoplatonism, Theurgy
 - [Zoroastrianism: The Faith of Zarathushtra](https://space.theotgnetwork.com/2026/12/zoroastrianism-faith-of-zarathushtra.html) | 2026-12-20 | Labels: Ahura Mazda, Avesta, Faravahar, Zarathushtra, Zoroastrianism
 - [Mithraism: The Mystery Cult of Mithras](https://space.theotgnetwork.com/2026/12/mithraism-mystery-cult-of-mithras.html) | 2026-12-20 | Labels: Mithraeum, Mithraism, Mithras, Roman Mystery Religion, Tauroctony
-- [Orphism: The Mystery Tradition of Orpheus](https://space.theotgnetwork.com/2026/12/orphism-mystery-tradition-orpheus.html) | 2026-12-19 | Labels: Dionysus, Gold Tablets, Greek Mystery Religion, Orpheus, Orphism

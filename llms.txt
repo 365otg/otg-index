@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T17:05:36Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T18:05:39Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Lionel Decuir: Born December 21, 1914](https://sports.theotgnetwork.com/2026/12/lionel-decuir-negro-league-catcher.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, December 21, Kansas City Monarchs, Lionel Decuir, Negro Leagues
+- [We Are Young Money Turns 17 — The Label's First Compilation, Released December 21, 2009](https://www.pariseighty.blog/2026/12/we-are-young-money-december-21-2009.html): PARIS EIGHTY, 2026-12-21. Labels: Hip-Hop, Lil Wayne, We Are Young Money, Young Money
+- [Howard Ross: Died December 21, 1963](https://sports.theotgnetwork.com/2026/12/howard-ross-negro-league-pitcher.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, Cleveland Hornets, December 21, Howard Ross, Negro Leagues
+- [The Mind of Mannie Fresh Turns 22 — The Cash Money Producer's Solo Debut, Released December 21, 2004](https://www.pariseighty.blog/2026/12/the-mind-of-mannie-fresh-december-21-2004.html): PARIS EIGHTY, 2026-12-21. Labels: Cash Money Records, Hip-Hop, Mannie Fresh, The Mind of Mannie Fresh
+- [Jimmy Reese: Born December 21, 1912](https://sports.theotgnetwork.com/2026/12/jimmy-reese-negro-league-pitcher.html): O.T.G Sports, 2026-12-21. Labels: Atlanta Black Crackers, Baltimore Elite Giants, Baseball History, Jimmy Reese, Negro Leagues
+- [Djembe: The Goblet Drum of the Mande World](https://gear.theotgnetwork.com/2026/12/djembe-goblet-drum-mande-world.html): O.T.G Gear, 2026-12-21. Labels: Djembe, Goblet Drum, Hand Drums, Percussion Instruments, West African Music
+- [Thermo Kings Turns 30 — 808 State's Remix Album, Released December 21, 1996](https://www.pariseighty.blog/2026/12/thermo-kings-808-state-december-21-1996.html): PARIS EIGHTY, 2026-12-21. Labels: 808 State, albums, Electronic, Thermo Kings
+- [Carlos Manuel Santiago: Died December 21, 2008](https://sports.theotgnetwork.com/2026/12/carlos-santiago-negro-leagues.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, Carlos Manuel Santiago, Negro Leagues, New York Cubans, Puerto Rico
 - [Carsten Woll: Died December 21, 1962](https://music.theotgnetwork.com/2026/12/carsten-woll-norwegian-tenor.html): O.T.G Music, 2026-12-21. Labels: Brunswick Records, Carsten Woll, Norwegian-American, Recording History, Tenor
 - [World Party Turns 27 — Goodie Mob's Third Album, Released December 21, 1999](https://www.pariseighty.blog/2026/12/world-party-goodie-mob-december-21-1999.html): PARIS EIGHTY, 2026-12-21. Labels: CeeLo Green, Goodie Mob, Hip-Hop, World Party
 - [Huncho Jack, Jack Huncho: Released December 21, 2017](https://music.theotgnetwork.com/2026/12/huncho-jack-jack-huncho-album.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, HIP HOP, Huncho Jack, Quavo, Travis Scott
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Welcome to Marwen: Released December 21, 2018](https://movies.theotgnetwork.com/2026/12/welcome-to-marwen-release-date.html): O.T.G Movies, 2026-12-21. Labels: December 21, Robert Zemeckis, Steve Carell, Universal Pictures, Welcome to Marwen
 - [Here I Am Turns 61 — Dionne Warwick's Fifth Album, Released December 21, 1965](https://www.pariseighty.blog/2026/12/here-i-am-dionne-warwick-december-21-1965.html): PARIS EIGHTY, 2026-12-21. Labels: Burt Bacharach, Dionne Warwick, Here I Am, Soul
 - [Anhoni: Premiered December 21, 1973](https://movies.theotgnetwork.com/2026/12/anhoni-waheed-murad-1973.html): O.T.G Movies, 2026-12-21. Labels: Anhoni, December 21, Pakistani Cinema, Urdu Film, Waheed Murad
-- [You Turns 59 — Marvin Gaye's Tamla Single, Released December 21, 1967](https://www.pariseighty.blog/2026/12/you-marvin-gaye-december-21-1967.html): PARIS EIGHTY, 2026-12-21. Labels: Marvin Gaye, Motown, Soul, You
-- [I Ching: The Book of Changes and Its Sixty-Four Hexagrams](https://space.theotgnetwork.com/2026/12/i-ching-book-of-changes-hexagrams.html): O.T.G Space, 2026-12-21. Labels: Book of Changes, Chinese Classics, Hexagrams, I Ching, Ten Wings
-- [I Am Greater than I Was Turns 8 — 21 Savage's First No. 1 Album, Released December 21, 2018](https://www.pariseighty.blog/2026/12/i-am-greater-than-i-was-21-savage-december-21-2018.html): PARIS EIGHTY, 2026-12-21. Labels: 21 Savage, albums, Hip-Hop, I Am Greater than I Was
-- [Keyshia Cole, Calling All Hearts: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/keyshia-cole-calling-all-hearts.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, December 21, Keyshia Cole, Oakland, r&b
-- [Moon Knight: Marc Spector, the Fist of Khonshu](https://comics.theotgnetwork.com/2026/12/moon-knight-marc-spector-fist-khonshu.html): O.T.G Comics, 2026-12-21. Labels: Doug Moench, Khonshu, Marc Spector, Marvel Comics, Moon Knight
-- [The Marathon Turns 16 — Nipsey Hussle's First All Money In Mixtape, Released December 21, 2010](https://www.pariseighty.blog/2026/12/the-marathon-nipsey-hussle-december-21-2010.html): PARIS EIGHTY, 2026-12-21. Labels: All Money In, Hip-Hop, Nipsey Hussle, The Marathon
-- [The Weeknd, Echoes of Silence: Released December 21, 2011](https://music.theotgnetwork.com/2026/12/weeknd-echoes-of-silence.html): O.T.G Music, 2026-12-21. Labels: Alternative R&B, December 21, Mixtape, The Weeknd, Toronto
-- [Nike Air Max CB 34: Barkley's Godzilla Signature of 1995](https://shoes.theotgnetwork.com/2026/12/nike-air-max-cb-34-godzilla-signature.html): O.T.G Shoes, 2026-12-21. Labels: Basketball Shoes, Charles Barkley, Nike, Nike Air Max CB 34, Signature Shoes
 
 ## Optional
 
