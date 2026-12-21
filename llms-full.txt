@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-20T23:58:53Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-21T00:58:23Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,8 +11,12 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 22.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 26.
 
+- [Once Upon a Time in the West Turns 58 — Sergio Leone's Epic, Premiered in Rome December 20, 1968](https://www.otgdailynews.com/2026/12/once-upon-a-time-in-the-west-premiered-december-20-1968.html) | 2026-12-21 | Labels: Film, Henry Fonda, Once Upon a Time in the West, Sergio Leone
+- [It's a Wonderful Life Turns 80 — Frank Capra's Christmas Classic, Premiered December 20, 1946](https://www.otgdailynews.com/2026/12/its-a-wonderful-life-premiered-december-20-1946.html) | 2026-12-21 | Labels: Film, Frank Capra, It's a Wonderful Life, James Stewart
+- [Gangs of New York Turns 24 — Scorsese's Five Points Epic, Released December 20, 2002](https://www.otgdailynews.com/2026/12/gangs-of-new-york-released-december-20-2002-scorsese.html) | 2026-12-21 | Labels: Film, Gangs of New York, Leonardo DiCaprio, Martin Scorsese
+- [Budweiser Whassup Commercial First Aired December 20, 1999 — The Call That Became a Catchphrase](https://www.otgdailynews.com/2026/12/budweiser-whassup-commercial-december-20-1999.html) | 2026-12-21 | Labels: Advertising, Budweiser, Commercials, Whassup
 - [Life Is Beautiful Turns 29 — Roberto Benigni's Oscar-Winning Tale, Released December 20, 1997](https://www.otgdailynews.com/2026/12/life-is-beautiful-released-december-20-1997-roberto-benigni.html) | 2026-12-20 | Labels: Film, Life Is Beautiful, Nicoletta Braschi, Roberto Benigni
 - [Ali Born December 20, 1956 — The Graffiti Artist Who Named New York Zoo York](https://www.otgdailynews.com/2026/12/ali-graffiti-artist-born-december-20-1956.html) | 2026-12-20 | Labels: Ali, Graffiti, Soul Artists, Zoo York
 - [Jimmy Johnson Born December 20, 1918 — The Negro Leagues Pitcher Known as Slim](https://www.otgdailynews.com/2026/12/jimmy-johnson-born-december-20-1918.html) | 2026-12-20 | Labels: Baseball, Crawfords, Jimmy Johnson, Negro Leagues
@@ -151,7 +155,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 15.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 14.
 
 - [Audi Sport Quattro: The Short Car Built for Group B](https://cars.theotgnetwork.com/2026/12/audi-sport-quattro-group-b-homologation.html) | 2026-12-20 | Labels: Audi, Audi Sport Quattro, Group B Rally, Homologation Specials, Walter Röhrl
 - [Audi Quattro: The Car That Put Drive on All Four Wheels](https://cars.theotgnetwork.com/2026/12/audi-quattro-four-wheel-drive-first.html) | 2026-12-20 | Labels: All-Wheel Drive, Audi, Audi Quattro, Group B Rally, Jörg Bensinger
@@ -167,7 +171,6 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Aston Martin DBS V12: The Casino Royale Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-dbs-v12-casino-royale-car.html) | 2026-12-19 | Labels: Aston Martin, Aston Martin DBS V12, Aston Martin V12, British Grand Tourers, Marek Reichman
 - [NHIndustries NH90 Helicopter: First Flight December 18, 1995](https://cars.theotgnetwork.com/2026/12/nh90-first-flight-december-18.html) | 2026-12-18 | Labels: Airbus Helicopters, Aviation History, Helicopter, NH90, NHIndustries
 - [Aston Martin Vanquish: Newport Pagnell's Last Flagship](https://cars.theotgnetwork.com/2026/12/aston-martin-vanquish-newport-pagnell-flagship.html) | 2026-12-18 | Labels: Aston Martin, Aston Martin V12, Aston Martin Vanquish, British Grand Tourers, Ian Callum
-- [Aston Martin DB7: The Car That Saved the Marque](https://cars.theotgnetwork.com/2026/12/aston-martin-db7-saved-the-marque.html) | 2026-12-18 | Labels: Aston Martin, Aston Martin DB7, British Grand Tourers, Ian Callum, TWR
 
 ## O.T.G Movies (Lane blog)
 
@@ -218,7 +221,7 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 13.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 12.
 
 - [The Thing: The Ever-Lovin' Heart of the Fantastic Four](https://comics.theotgnetwork.com/2026/12/the-thing-heart-of-the-four.html) | 2026-12-20 | Labels: Ben Grimm, Fantastic Four, Jack Kirby, Marvel Comics, The Thing
 - [Doctor Strange: The Surgeon Who Became Sorcerer Supreme](https://comics.theotgnetwork.com/2026/12/doctor-strange-sorcerer-supreme.html) | 2026-12-20 | Labels: Doctor Strange, Marvel Comics, Sorcerer Supreme, Stephen Strange, Steve Ditko
@@ -232,7 +235,6 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 - [The Punisher (Frank Castle): Marvel's One-Man War on Crime](https://comics.theotgnetwork.com/2026/12/the-punisher-frank-castle.html) | 2026-12-19 | Labels: Frank Castle, Gerry Conway, John Romita Sr., Marvel Comics, The Punisher
 - [Dream (Morpheus): Lord of the Dreaming](https://comics.theotgnetwork.com/2026/12/dream-morpheus-lord-of-the-dreaming.html) | 2026-12-19 | Labels: DC Comics, Dream (Morpheus), Morpheus, Neil Gaiman, The Sandman
 - [Iron Man: Tony Stark, the Armored Avenger](https://comics.theotgnetwork.com/2026/12/iron-man-tony-stark-armored-avenger.html) | 2026-12-18 | Labels: Don Heck, Iron Man, Marvel Comics, Stan Lee, Tony Stark
-- [Wonder Woman: Princess Diana of Themyscira](https://comics.theotgnetwork.com/2026/12/wonder-woman-diana-of-themyscira.html) | 2026-12-18 | Labels: DC Comics, Diana Prince, H. G. Peter, William Moulton Marston, Wonder Woman
 
 ## O.T.G Culture (Lane blog)
 
@@ -360,7 +362,7 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 12.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 11.
 
 - [Nike Air Diamond Turf II: Deion Sanders's Second Signature](https://shoes.theotgnetwork.com/2026/12/nike-air-diamond-turf-ii-second-signature.html) | 2026-12-20 | Labels: Cross Training Shoes, Deion Sanders, Nike, Nike Air Diamond Turf II, Signature Shoes
 - [Air Jordan 9: The Shoe Jordan Never Played In](https://shoes.theotgnetwork.com/2026/12/air-jordan-9-never-played-in.html) | 2026-12-20 | Labels: Air Jordan, Air Jordan 9, Basketball Shoes, Michael Jordan, Tinker Hatfield
@@ -373,11 +375,10 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 - [Nike Air Trainer Max 91: The Last Bo Jackson Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-trainer-max-91-last-bo-trainer.html) | 2026-12-19 | Labels: Bo Jackson, Cross Training Shoes, Nike Air Trainer, Nike Air Trainer Max 91, Nike Training
 - [Nike Air Trainer SC: Bo Jackson's Cross-Trainer](https://shoes.theotgnetwork.com/2026/12/nike-air-trainer-sc-bo-knows.html) | 2026-12-19 | Labels: Auburn Tigers, Bo Jackson, Cross Training Shoes, Nike Air Trainer, Nike Air Trainer SC
 - [Nike Air Max 90: The Shoe That Looked Fast](https://shoes.theotgnetwork.com/2026/12/nike-air-max-90-looked-fast.html) | 2026-12-18 | Labels: Infrared, Nike Air Max, Nike Air Max 90, Running Shoes, Tinker Hatfield
-- [Ewing 33 Hi: The Flagship of the First Player-Owned Brand](https://shoes.theotgnetwork.com/2026/12/ewing-33-hi-player-owned-flagship.html) | 2026-12-18 | Labels: Basketball Shoes, Ewing 33 Hi, Ewing Athletics, New York Knicks, Patrick Ewing
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 13.
 
 - [The Zohar: The Book of Splendor at Kabbalah's Center](https://space.theotgnetwork.com/2026/12/the-zohar-book-of-splendor.html) | 2026-12-20 | Labels: Jewish Mysticism, Kabbalah, Moses de León, Shimon bar Yochai, The Zohar
 - [Freemasonry: The Craft of the Square and Compasses](https://space.theotgnetwork.com/2026/12/freemasonry-square-and-compasses-craft.html) | 2026-12-20 | Labels: Freemasonry, Grand Lodge, Prince Hall Freemasonry, Speculative Masonry, Square and Compasses
@@ -392,4 +393,3 @@ Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/
 - [Total Lunar Eclipse of December 19, 1964](https://space.theotgnetwork.com/2026/12/total-lunar-eclipse-december-1964.html) | 2026-12-19 | Labels: 1964, Astronomy, Lunar Eclipse, Moon
 - [Total Lunar Eclipse of December 19, 1945](https://space.theotgnetwork.com/2026/12/total-lunar-eclipse-december-1945.html) | 2026-12-19 | Labels: 1945, Astronomy, Lunar Eclipse, Moon
 - [Nag Hammadi Library: The Buried Books of the Gnostics](https://space.theotgnetwork.com/2026/12/nag-hammadi-library-buried-codices.html) | 2026-12-18 | Labels: Apocryphon of John, Coptic Codices, Gnosticism, Gospel of Thomas, Nag Hammadi Library
-- [Gnosticism: Salvation by Knowledge in the Ancient World](https://space.theotgnetwork.com/2026/12/gnosticism-knowledge-salvation-demiurge.html) | 2026-12-18 | Labels: Abraxas, Demiurge, Gnosis, Gnosticism, Nag Hammadi Library

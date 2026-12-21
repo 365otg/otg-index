@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-20T23:58:53Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T00:58:23Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Once Upon a Time in the West Turns 58 — Sergio Leone's Epic, Premiered in Rome December 20, 1968](https://www.otgdailynews.com/2026/12/once-upon-a-time-in-the-west-premiered-december-20-1968.html): O.T.G Daily News, 2026-12-21. Labels: Film, Henry Fonda, Once Upon a Time in the West, Sergio Leone
+- [It's a Wonderful Life Turns 80 — Frank Capra's Christmas Classic, Premiered December 20, 1946](https://www.otgdailynews.com/2026/12/its-a-wonderful-life-premiered-december-20-1946.html): O.T.G Daily News, 2026-12-21. Labels: Film, Frank Capra, It's a Wonderful Life, James Stewart
+- [Gangs of New York Turns 24 — Scorsese's Five Points Epic, Released December 20, 2002](https://www.otgdailynews.com/2026/12/gangs-of-new-york-released-december-20-2002-scorsese.html): O.T.G Daily News, 2026-12-21. Labels: Film, Gangs of New York, Leonardo DiCaprio, Martin Scorsese
+- [Budweiser Whassup Commercial First Aired December 20, 1999 — The Call That Became a Catchphrase](https://www.otgdailynews.com/2026/12/budweiser-whassup-commercial-december-20-1999.html): O.T.G Daily News, 2026-12-21. Labels: Advertising, Budweiser, Commercials, Whassup
 - [Boeing 707 First Flight December 20, 1957 — The Jet That Opened the Jet Age](https://www.supplythework.xyz/2026/12/boeing-707-first-flight-december-20-1957.html): Supply The Work, 2026-12-20. Labels: Aviation, Boeing 707, Jet Age, Pan Am
 - [Life Is Beautiful Turns 29 — Roberto Benigni's Oscar-Winning Tale, Released December 20, 1997](https://www.otgdailynews.com/2026/12/life-is-beautiful-released-december-20-1997-roberto-benigni.html): O.T.G Daily News, 2026-12-20. Labels: Film, Life Is Beautiful, Nicoletta Braschi, Roberto Benigni
 - [Ali Born December 20, 1956 — The Graffiti Artist Who Named New York Zoo York](https://www.otgdailynews.com/2026/12/ali-graffiti-artist-born-december-20-1956.html): O.T.G Daily News, 2026-12-20. Labels: Ali, Graffiti, Soul Artists, Zoo York
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Home of the Brave Turns 20 — Samuel L. Jackson's Iraq War Drama, Released December 20, 2006](https://www.otgdailynews.com/2026/12/home-of-the-brave-december-20-2006-samuel-l-jackson.html): O.T.G Daily News, 2026-12-20. Labels: 50 Cent, Film, Home of the Brave, Samuel L. Jackson
 - [The Legend of Zelda: A Link to the Past: Two Worlds, One Hyrule](https://games.theotgnetwork.com/2026/12/a-link-to-the-past-two-worlds.html): O.T.G Games, 2026-12-20. Labels: Action-Adventure Games, Koji Kondo, Nintendo, Takashi Tezuka, The Legend of Zelda: A Link to the Past
 - [Music in the Blood: Released December 20, 1955](https://movies.theotgnetwork.com/2026/12/music-in-the-blood-1955.html): O.T.G Movies, 2026-12-20. Labels: Erik Ode, German Cinema, Music in the Blood, Viktor de Kowa
-- [Amalfi Coast: The Divine Coast of Campania](https://travel.theotgnetwork.com/2026/12/amalfi-coast-divine-coast-campania.html): O.T.G Travel, 2026-12-20. Labels: Amalfi, Amalfi Coast, Campania, Gulf of Salerno, UNESCO World Heritage
-- [Drive Turns 2 — SZA's Late-Night Ballad, Released December 20, 2024](https://www.pariseighty.blog/2026/12/drive-sza-december-20-2024.html): PARIS EIGHTY, 2026-12-20. Labels: Drive, Lana, r&b, SZA
-- [Roland SC-55: The First General MIDI Module](https://gear.theotgnetwork.com/2026/12/roland-sc-55-first-general-midi.html): O.T.G Gear, 2026-12-20. Labels: General MIDI, Roland GS, Roland SC-55, Sound Canvas, Sound Modules
-- [Freemasonry: The Craft of the Square and Compasses](https://space.theotgnetwork.com/2026/12/freemasonry-square-and-compasses-craft.html): O.T.G Space, 2026-12-20. Labels: Freemasonry, Grand Lodge, Prince Hall Freemasonry, Speculative Masonry, Square and Compasses
 
 ## Optional
 
