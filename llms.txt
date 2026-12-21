@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T21:04:04Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T22:04:32Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Chris Evert Turns 72 — The Tennis Great Born December 21, 1954](https://www.otgdailynews.com/2026/12/chris-evert-born-december-21-1954.html): O.T.G Daily News, 2026-12-21. Labels: Chris Evert, Grand Slam, Sports, Tennis
+- [Party All Night (Sleep All Day): Released December 21, 2010](https://music.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G Music, 2026-12-21. Labels: December 21, Party All Night (Sleep All Day), Pop Music, Sean Kingston, Single
+- [Battleship Potemkin Premiered December 21, 1925 — Eisenstein's Silent Masterpiece Turns 101](https://www.otgdailynews.com/2026/12/battleship-potemkin-premiered-december-21-1925.html): O.T.G Daily News, 2026-12-21. Labels: Battleship Potemkin, Film, Sergei Eisenstein
+- [Samuel L. Jackson: Born December 21, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G Culture, 2026-12-21. Labels: Actor, Birthday, December 21, Pulp Fiction, Samuel L. Jackson
+- [Ray Romano: Born December 21, 1957](https://culture.theotgnetwork.com/2026/12/ray-romano-born-1957.html): O.T.G Culture, 2026-12-21. Labels: Birthday, Comedy, December 21, Everybody Loves Raymond, Ray Romano
+- [Antonov An-225 Mriya First Flew December 21, 1988 — The Largest Plane Ever Built](https://www.supplythework.xyz/2026/12/antonov-an-225-mriya-first-flight-december-21-1988.html): Supply The Work, 2026-12-21. Labels: An-225, Antonov An-225 Mriya, Aviation
 - [Jane Fonda: Born December 21, 1937](https://culture.theotgnetwork.com/2026/12/jane-fonda-born-1937.html): O.T.G Culture, 2026-12-21. Labels: Academy Awards, Actress, Birthday, December 21, Jane Fonda
 - [Frank Zappa: Born December 21, 1940](https://culture.theotgnetwork.com/2026/12/frank-zappa-born-1940.html): O.T.G Culture, 2026-12-21. Labels: Baltimore, Birthday, December 21, Frank Zappa, Rock Music
 - [Alvin Ailey's Ariette Oubliée Premiered December 21, 1958](https://history.theotgnetwork.com/2026/12/alvin-ailey-ariette-oubliee-1958.html): O.T.G History, 2026-12-21. Labels: Alvin Ailey, Black History, Dance Theater, December 21, Modern Dance
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Carsten Woll: Died December 21, 1962](https://music.theotgnetwork.com/2026/12/carsten-woll-norwegian-tenor.html): O.T.G Music, 2026-12-21. Labels: Brunswick Records, Carsten Woll, Norwegian-American, Recording History, Tenor
 - [World Party Turns 27 — Goodie Mob's Third Album, Released December 21, 1999](https://www.pariseighty.blog/2026/12/world-party-goodie-mob-december-21-1999.html): PARIS EIGHTY, 2026-12-21. Labels: CeeLo Green, Goodie Mob, Hip-Hop, World Party
 - [Huncho Jack, Jack Huncho: Released December 21, 2017](https://music.theotgnetwork.com/2026/12/huncho-jack-jack-huncho-album.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, HIP HOP, Huncho Jack, Quavo, Travis Scott
-- [Willie D, Controversy: Released December 21, 1989](https://music.theotgnetwork.com/2026/12/willie-d-controversy-album.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, Controversy, HIP HOP, Rap-A-Lot Records, Willie D
-- [Marca Turns 88 — Spain's Sports Daily, Founded December 21, 1938](https://www.supplythework.xyz/2026/12/marca-newspaper-founded-december-21-1938.html): Supply The Work, 2026-12-21. Labels: Football, Marca, Newspapers, Spain
-- [Young Money, We Are Young Money: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/we-are-young-money-album.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, HIP HOP, Lil Wayne, We Are Young Money, Young Money Entertainment
-- [Boone and Crockett Club Turns 139 — Theodore Roosevelt's Club, Founded December 21, 1887](https://www.otgdailynews.com/2026/12/boone-and-crockett-club-founded-december-21-1887.html): O.T.G Daily News, 2026-12-21. Labels: Boone and Crockett Club, Conservation, History, Theodore Roosevelt
-- [The Mind of Mannie Fresh: Released December 21, 2004](https://music.theotgnetwork.com/2026/12/mind-of-mannie-fresh-album.html): O.T.G Music, 2026-12-21. Labels: Cash Money Records, December 21, Mannie Fresh, Southern Rap, The Mind of Mannie Fresh
-- [American Colonization Society Turns 210 — Founded December 21, 1816, in Washington, D.C.](https://www.otgdailynews.com/2026/12/american-colonization-society-founded-december-21-1816.html): O.T.G Daily News, 2026-12-21. Labels: American Colonization Society, History, Liberia, Robert Finley
 
 ## Optional
 
