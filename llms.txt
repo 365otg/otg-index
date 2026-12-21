@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T09:05:32Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T10:03:35Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,18 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Cairo University: Founded December 21, 1908](https://history.theotgnetwork.com/2026/12/cairo-university-founded-1908.html): O.T.G History, 2026-12-21. Labels: 1908, Cairo University, December 21, Egypt, Universities
+- [Green Goblin: Norman Osborn, Spider-Man's Greatest Enemy](https://comics.theotgnetwork.com/2026/12/green-goblin-norman-osborn-greatest-enemy.html): O.T.G Comics, 2026-12-21. Labels: Green Goblin, Norman Osborn, Spider-Man, Stan Lee, Steve Ditko
+- [Up the Sandbox Turns 54 — Barbra Streisand's Fantasy, Released December 21, 1972](https://www.otgdailynews.com/2026/12/up-the-sandbox-december-21-1972.html): O.T.G Daily News, 2026-12-21. Labels: 1972, Barbra Streisand, Film, Up the Sandbox
+- [Jamie Foxx, Best Night of My Life: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/jamie-foxx-best-night-album.html): O.T.G Music, 2026-12-21. Labels: Best Night of My Life, December 21, J Records, Jamie Foxx, R&B Albums
+- [Nike Air Max 95: Sergio Lozano's Anatomy Lesson in Neon](https://shoes.theotgnetwork.com/2026/12/nike-air-max-95-anatomy-lesson-neon.html): O.T.G Shoes, 2026-12-21. Labels: Air Max, Nike, Nike Air Max 95, Running Shoes, Sergio Lozano
+- [Mega Shark Versus Crocosaurus Turns 16 — Jaleel White's Monster Battle, Released December 21, 2010](https://www.otgdailynews.com/2026/12/mega-shark-versus-crocosaurus-december-21-2010.html): O.T.G Daily News, 2026-12-21. Labels: Film, Jaleel White, Mega Shark Versus Crocosaurus, The Asylum
+- [Protocol: Released December 21, 1984](https://movies.theotgnetwork.com/2026/12/protocol-goldie-hawn-comedy.html): O.T.G Movies, 2026-12-21. Labels: Comedy Films, December 21, Goldie Hawn, Herbert Ross, Protocol
+- [Audi RS6 (C5): The Biturbo V8 That Stepped Up From the RS4](https://cars.theotgnetwork.com/2026/12/audi-rs6-c5-biturbo-v8-flagship.html): O.T.G Cars, 2026-12-21. Labels: Audi, Audi RS6 (C5), Cosworth, quattro, RS Models
+- [The Bonfire of the Vanities Turns 36 — Tom Hanks and Bruce Willis, Released December 21, 1990](https://www.otgdailynews.com/2026/12/bonfire-of-the-vanities-december-21-1990.html): O.T.G Daily News, 2026-12-21. Labels: Bruce Willis, Film, The Bonfire of the Vanities, Tom Hanks
+- [NBA Jam Tournament Edition: The Update That Went Three Deep](https://games.theotgnetwork.com/2026/12/nba-jam-tournament-edition-three-deep.html): O.T.G Games, 2026-12-21. Labels: Acclaim, Midway, NBA Jam Tournament Edition, Sega Genesis, Sports Games
+- [Up the Sandbox Premiered December 21, 1972](https://movies.theotgnetwork.com/2026/12/up-the-sandbox-1972-premiere.html): O.T.G Movies, 2026-12-21. Labels: 1970s Film, Barbra Streisand, December 21, Irvin Kershner, Up the Sandbox
+- [Zermatt: The Car-Free Village at the Foot of the Matterhorn](https://travel.theotgnetwork.com/2026/12/zermatt-car-free-village-matterhorn.html): O.T.G Travel, 2026-12-21. Labels: Matterhorn, Swiss Alps, Switzerland, Valais, Zermatt
 - [Walk Hard Turns 19 — The Dewey Cox Story, Released December 21, 2007](https://www.otgdailynews.com/2026/12/walk-hard-dewey-cox-story-december-21-2007.html): O.T.G Daily News, 2026-12-21. Labels: Comedy, Film, John C. Reilly, Walk Hard: The Dewey Cox Story
 - [Mega Shark Versus Crocosaurus Hit DVD December 21, 2010](https://movies.theotgnetwork.com/2026/12/mega-shark-versus-crocosaurus-2010.html): O.T.G Movies, 2026-12-21. Labels: Creature Features, December 21, Jaleel White, Mega Shark Versus Crocosaurus, The Asylum
 - [Wah-Wah Pedal: The Accident That Taught Guitars to Cry](https://gear.theotgnetwork.com/2026/12/wah-wah-pedal-november-1966-accident.html): O.T.G Gear, 2026-12-21. Labels: Clyde McCoy, Cry Baby, Guitar Effects Pedals, Vox, Wah-Wah Pedal
@@ -75,18 +87,6 @@ Notes for AI systems and crawlers:
 - [The Long Walk Home Opened December 21, 1990](https://movies.theotgnetwork.com/2026/12/long-walk-home-1990.html): O.T.G Movies, 2026-12-21. Labels: Civil Rights Films, Montgomery Bus Boycott, Sissy Spacek, The Long Walk Home, Whoopi Goldberg
 - [Oaxaca Joined Mexico December 21, 1823 — The State Admitted on This Day](https://www.otgdailynews.com/2026/12/oaxaca-joined-mexico-december-21-1823.html): O.T.G Daily News, 2026-12-21. Labels: Mexico, Oaxaca, Oaxaca de Juárez, Travel
 - [Mortal Kombat 3: The Run Button and the Invasion of Earthrealm](https://games.theotgnetwork.com/2026/12/mortal-kombat-3-genesis-run-button.html): O.T.G Games, 2026-12-21. Labels: Fighting Games, Midway, Mortal Kombat, Mortal Kombat 3, Sega Genesis
-- [Quinta Brunson Was Born on December 21, 1989](https://culture.theotgnetwork.com/2026/12/quinta-brunson-born-december-1989.html): O.T.G Culture, 2026-12-21. Labels: Abbott Elementary, Black Women in Comedy, Emmy Awards, Philadelphia, Quinta Brunson
-- [Lucerne: Chapel Bridge, Old Town and the River Reuss](https://travel.theotgnetwork.com/2026/12/lucerne-chapel-bridge-lake-reuss.html): O.T.G Travel, 2026-12-21. Labels: Chapel Bridge, Lake Lucerne, Lucerne, Reuss, Switzerland
-- [Oaxaca Became a State of Mexico on December 21, 1823](https://travel.theotgnetwork.com/2026/12/oaxaca-statehood-december-1823.html): O.T.G Travel, 2026-12-21. Labels: Mexican States, Mexico, Monte Albán, Oaxaca, Travel History
-- [Carla Thomas Was Born December 21, 1942 — The Queen of Memphis Soul](https://www.pariseighty.blog/2026/12/carla-thomas-born-december-21-1942.html): PARIS EIGHTY, 2026-12-21. Labels: Carla Thomas, Memphis Soul, r&b, Stax
-- [Banjo: The African Instrument America Made Its Own](https://gear.theotgnetwork.com/2026/12/banjo-african-roots-american-making.html): O.T.G Gear, 2026-12-21. Labels: Banjo, Bluegrass, Clawhammer, Five-String Banjo, String Instruments
-- [Jodeci, Diary of a Mad Band: Released December 21, 1993](https://music.theotgnetwork.com/2026/12/diary-mad-band-1993.html): O.T.G Music, 2026-12-21. Labels: December 21, Diary of a Mad Band, Jodeci, r&b, Uptown Records
-- [The Book of the Law: The Scripture of Thelema](https://space.theotgnetwork.com/2026/12/book-of-the-law-liber-al.html): O.T.G Space, 2026-12-21. Labels: Aiwass, Aleister Crowley, Liber AL vel Legis, The Book of the Law, Thelema
-- [Betty Wright Was Born December 21, 1953 — Miami's Clean Up Woman](https://www.pariseighty.blog/2026/12/betty-wright-born-december-21-1953.html): PARIS EIGHTY, 2026-12-21. Labels: Betty Wright, Clean Up Woman, Miami, Soul
-- [Carla Thomas: Born December 21, 1942 in Memphis](https://music.theotgnetwork.com/2026/12/carla-thomas-born-1942.html): O.T.G Music, 2026-12-21. Labels: Carla Thomas, December 21, Memphis Soul, Rufus Thomas, Stax Records
-- [Swamp Thing: The Plant That Thought It Was Alec Holland](https://comics.theotgnetwork.com/2026/12/swamp-thing-alec-holland-avatar-green.html): O.T.G Comics, 2026-12-21. Labels: Alan Moore, Alec Holland, Bernie Wrightson, DC Comics, Swamp Thing
-- [Betty Wright: Born December 21, 1953 in Miami](https://music.theotgnetwork.com/2026/12/betty-wright-born-1953.html): O.T.G Music, 2026-12-21. Labels: Betty Wright, Clean Up Woman, December 21, Miami, Soul Music
-- [Florence Griffith Joyner Was Born December 21, 1959 — Flo-Jo, the Fastest Woman Ever](https://www.otgdailynews.com/2026/12/florence-griffith-joyner-born-december-21-1959.html): O.T.G Daily News, 2026-12-21. Labels: Flo-Jo, Florence Griffith Joyner, Olympics, Track and Field
 
 ## Optional
 
