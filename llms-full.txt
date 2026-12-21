@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-21T06:07:49Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-21T07:02:49Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,8 +11,10 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 36.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 37.
 
+- [Florence Griffith Joyner Was Born December 21, 1959 — Flo-Jo, the Fastest Woman Ever](https://www.otgdailynews.com/2026/12/florence-griffith-joyner-born-december-21-1959.html) | 2026-12-21 | Labels: Flo-Jo, Florence Griffith Joyner, Olympics, Track and Field
+- [Josh Gibson Was Born December 21, 1911 — The Black Babe Ruth of the Negro Leagues](https://www.otgdailynews.com/2026/12/josh-gibson-born-december-21-1911.html) | 2026-12-21 | Labels: Baseball, Homestead Grays, Josh Gibson, Negro Leagues
 - [Montgomery's Buses Were Integrated December 21, 1956 — The Boycott Ended After 381 Days](https://www.otgdailynews.com/2026/12/montgomery-buses-integrated-december-21-1956.html) | 2026-12-21 | Labels: Civil Rights, Martin Luther King Jr., Montgomery Bus Boycott, Rosa Parks
 - [How High Turns 25 — Method Man and Redman's Harvard Comedy, Released December 21, 2001](https://www.otgdailynews.com/2026/12/how-high-method-man-redman-december-21-2001.html) | 2026-12-21 | Labels: Hip-Hop, How High, Method Man, Redman
 - [O.T.G Daily News Reports — December 21, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-21-.html) | 2026-12-21 | Labels: 2026, Almanac, December 21, O.T.G Daily News, Podcast
@@ -48,12 +50,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Whassup? Turns 27 — Budweiser's Catchphrase, First Aired December 20, 1999](https://www.otgdailynews.com/2026/12/whassup-budweiser-december-20-1999.html) | 2026-12-20 | Labels: 1990s, Budweiser, Commercials, Whassup?
 - [Rickey Henderson Died December 20, 2024 — Baseball's Man of Steal, Remembered at 65](https://www.otgdailynews.com/2026/12/rickey-henderson-died-december-20-2024.html) | 2026-12-20 | Labels: Baseball, Hall of Fame, Oakland Athletics, Rickey Henderson
 - [The Godfather Part II Turns 52 — Released December 20, 1974, the Sequel That Won Best Picture](https://www.otgdailynews.com/2026/12/the-godfather-part-ii-december-20-1974.html) | 2026-12-20 | Labels: Al Pacino, Film, Francis Ford Coppola, The Godfather Part II
-- [Death Toll at Explosion-Hit Coal Mine in Eastern India Rises to 42, With Workers Still Trapped Underground](https://www.otgdailynews.com/2026/12/india-coal-mine-death-toll-42.html) | 2026-12-19 | Labels: Breaking News, Coal Mine, India, O.T.G Daily News, World News
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 22.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 23.
 
+- [Betty Wright Was Born December 21, 1953 — Miami's Clean Up Woman](https://www.pariseighty.blog/2026/12/betty-wright-born-december-21-1953.html) | 2026-12-21 | Labels: Betty Wright, Clean Up Woman, Miami, Soul
 - [Morning Star Turns 54 — Hubert Laws' CTI Classic, Released December 20, 1972](https://www.pariseighty.blog/2026/12/morning-star-hubert-laws-december-20-1972.html) | 2026-12-21 | Labels: CTI Records, Hubert Laws, Jazz, Morning Star
 - [The Champ Turns 15 — Nelly's ESPN Bowl Song, Released December 20, 2011](https://www.pariseighty.blog/2026/12/the-champ-nelly-december-20-.html) | 2026-12-21 | Labels: ESPN, Hip-Hop, Nelly, The Champ
 - [Bobby Darin Remembered — Mack the Knife's Restless Star Died December 20, 1973](https://www.pariseighty.blog/2026/12/bobby-darin-died-december-20-1973-mack-.html) | 2026-12-20 | Labels: Beyond the Sea, Bobby Darin, Mack the Knife, Pop
@@ -96,6 +98,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 18.
 
+- [Florence Griffith Joyner: Born December 21, 1959](https://history.theotgnetwork.com/2026/12/florence-griffith-joyner-birthday.html) | 2026-12-21 | Labels: December 21, Florence Griffith Joyner, Olympic Games, Track and Field, World Records
 - [Josh Gibson: Born December 21, 1911](https://history.theotgnetwork.com/2026/12/josh-gibson-born-1911.html) | 2026-12-21 | Labels: Baseball Hall of Fame, December 21, Homestead Grays, Josh Gibson, Negro Leagues
 - [Montgomery Buses Integrated: December 21, 1956](https://history.theotgnetwork.com/2026/12/montgomery-buses-integrated-1956.html) | 2026-12-21 | Labels: Civil Rights Movement, December 21, Martin Luther King Jr., Montgomery Bus Boycott, Rosa Parks
 - [Aliante Station: Announced December 20, 2005](https://history.theotgnetwork.com/2026/12/aliante-station-announced.html) | 2026-12-20 | Labels: Aliante, Boyd Gaming, Casinos, December 20, Las Vegas
@@ -113,7 +116,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Martin Luther King Sr.: Born December 19, 1897](https://history.theotgnetwork.com/2026/12/martin-luther-king-sr-born-1897.html) | 2026-12-19 | Labels: Atlanta, Birthday, Black History, Ebenezer Baptist Church, Martin Luther King Sr.
 - [Reggie White: Born December 19, 1961](https://history.theotgnetwork.com/2026/12/reggie-white-born-1961.html) | 2026-12-19 | Labels: Birthday, Green Bay Packers, NFL, Philadelphia Eagles, Reggie White
 - [Allen Iverson Traded to Denver: December 19, 2006](https://history.theotgnetwork.com/2026/12/allen-iverson-traded-denver-2006.html) | 2026-12-19 | Labels: Allen Iverson, Black History, Denver Nuggets, NBA, Philadelphia 76ers
-- [Carter G. Woodson: Born December 19, 1875](https://history.theotgnetwork.com/2026/12/carter-woodson-born-1875.html) | 2026-12-19 | Labels: ASALH, Birthday, Black History, Carter G. Woodson, Harvard University
 
 ## O.T.G Sports (Lane blog)
 
@@ -134,7 +136,7 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 18.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 17.
 
 - [Zurich: Switzerland's Largest City on Lake and River](https://travel.theotgnetwork.com/2026/12/zurich-largest-city-lake-limmat.html) | 2026-12-21 | Labels: Altstadt, Lake Zurich, Limmat, Switzerland, Zurich
 - [Cinque Terre: Five Villages on the Ligurian Cliffs](https://travel.theotgnetwork.com/2026/12/cinque-terre-five-villages-ligurian-coast.html) | 2026-12-21 | Labels: Cinque Terre, Cinque Terre National Park, Italian Riviera, Liguria, UNESCO World Heritage Sites
@@ -153,12 +155,12 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [Athens: The Capital Beneath the Acropolis](https://travel.theotgnetwork.com/2026/12/athens-capital-beneath-the-acropolis.html) | 2026-12-19 | Labels: Acropolis, Athens, Greece, Parthenon, Piraeus
 - [Vienna: Austria's Imperial Capital on the Danube](https://travel.theotgnetwork.com/2026/12/vienna-imperial-capital-on-the-danube.html) | 2026-12-19 | Labels: Austria, Danube, Ringstrasse, Schönbrunn Palace, Vienna
 - [Lisbon: Portugal's Capital of Seven Hills on the Tagus](https://travel.theotgnetwork.com/2026/12/lisbon-seven-hills-on-the-tagus.html) | 2026-12-19 | Labels: Belém Tower, Lisbon, Lisbon Trams, Portugal, Tagus
-- [New Jersey: Admitted to the Union December 18, 1787](https://travel.theotgnetwork.com/2026/12/new-jersey-statehood-december-1787.html) | 2026-12-19 | Labels: American History, New Jersey, Paterson, Statehood
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 15.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 16.
 
+- [Audi TT (8N): The Design Icon Built Around the Circle](https://cars.theotgnetwork.com/2026/12/audi-tt-8n-design-icon-circle.html) | 2026-12-21 | Labels: Audi, Audi TT (8N), Freeman Thomas, quattro, Sports Cars
 - [Audi RS2 Avant: The First RS, Built by Porsche](https://cars.theotgnetwork.com/2026/12/audi-rs2-avant-first-rs-porsche.html) | 2026-12-21 | Labels: Audi, Audi RS2 Avant, Porsche, quattro, RS Models
 - [Audi A8 (D2): The Aluminium Space Frame Flagship](https://cars.theotgnetwork.com/2026/12/audi-a8-d2-aluminium-space-frame.html) | 2026-12-21 | Labels: Audi, Audi A8, Audi Space Frame, Luxury Saloons, quattro
 - [Audi V8: Audi's First V8, the Flagship Before the A8](https://cars.theotgnetwork.com/2026/12/audi-v8-first-flagship-quattro.html) | 2026-12-21 | Labels: Audi, Audi V8, DTM, Luxury Saloons, quattro
@@ -177,7 +179,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 32.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
 - [How High: Method Man and Redman, Released December 21, 2001](https://movies.theotgnetwork.com/2026/12/how-high-film-2001.html) | 2026-12-21 | Labels: Comedy Films, December 21, How High, Method Man, Redman
 - [My Fellow Americans: Released December 20, 1996](https://movies.theotgnetwork.com/2026/12/my-fellow-americans-1996.html) | 2026-12-20 | Labels: Comedy, December 20, Jack Lemmon, James Garner, My Fellow Americans
@@ -205,12 +207,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Jazz Singer: Neil Diamond's Debut, Released December 19, 1980](https://movies.theotgnetwork.com/2026/12/the-jazz-singer-1980.html) | 2026-12-19 | Labels: Drama, Laurence Olivier, Neil Diamond, Soundtrack
 - [Seems Like Old Times: Neil Simon Comedy, December 19, 1980](https://movies.theotgnetwork.com/2026/12/seems-like-old-times-1980.html) | 2026-12-19 | Labels: Chevy Chase, Comedy, Goldie Hawn, Neil Simon
 - [Almost an Angel: Released December 19, 1990](https://movies.theotgnetwork.com/2026/12/almost-an-angel-released-1990.html) | 2026-12-19 | Labels: Almost an Angel, Comedy, John Cornell, Paramount Pictures, Paul Hogan
-- [The Shaggy D.A.: Released December 18, 1976](https://movies.theotgnetwork.com/2026/12/the-shaggy-da.html) | 2026-12-19 | Labels: Dean Jones, Disney Comedy, Robert Stevenson, The Shaggy D.A.
-- [Sharky's Machine: Released December 18, 1981](https://movies.theotgnetwork.com/2026/12/sharkys-machine-film-1981.html) | 2026-12-19 | Labels: Burt Reynolds, Neo-Noir, Rachel Ward, Sharky's Machine
-- [Allan Quatermain, Lost City of Gold: Released December 18, 1986](https://movies.theotgnetwork.com/2026/12/allan-quatermain-lost-city-gold.html) | 2026-12-19 | Labels: Adventure Film, Allan Quatermain and the Lost City of Gold, Richard Chamberlain, Sharon Stone
-- [Outside Ozona: Released December 18, 1998](https://movies.theotgnetwork.com/2026/12/outside-ozona-film-release.html) | 2026-12-19 | Labels: Comedy Drama, J. S. Cardone, Outside Ozona, Robert Forster
-- [Uptight: Released December 18, 1968](https://movies.theotgnetwork.com/2026/12/uptight-film-december-1968.html) | 2026-12-18 | Labels: Jules Dassin, Ruby Dee, Stax Records, Uptight
-- [Taps: Released December 18, 1981](https://movies.theotgnetwork.com/2026/12/taps-film-december-1981.html) | 2026-12-18 | Labels: Harold Becker, Military Drama, Taps, Timothy Hutton
 
 ## The Journeyman Guild (Lane blog)
 
@@ -219,8 +215,9 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [Swamp Thing: The Plant That Thought It Was Alec Holland](https://comics.theotgnetwork.com/2026/12/swamp-thing-alec-holland-avatar-green.html) | 2026-12-21 | Labels: Alan Moore, Alec Holland, Bernie Wrightson, DC Comics, Swamp Thing
 - [Omni-Man: Nolan Grayson, the Hero Who Came to Conquer](https://comics.theotgnetwork.com/2026/12/omni-man-nolan-grayson-viltrumite-conqueror.html) | 2026-12-21 | Labels: Image Comics, Invincible, Nolan Grayson, Omni-Man, Robert Kirkman
 - [Batgirl: Barbara Gordon, From the Library to Oracle](https://comics.theotgnetwork.com/2026/12/batgirl-barbara-gordon-self-made-hero.html) | 2026-12-21 | Labels: Barbara Gordon, Batgirl, Birds of Prey, DC Comics, Gardner Fox
 - [Rogue: Anna Marie and the Touch That Takes](https://comics.theotgnetwork.com/2026/12/rogue-anna-marie-touch-that-takes.html) | 2026-12-21 | Labels: Anna Marie, Chris Claremont, Marvel Comics, Rogue, X-Men
@@ -287,8 +284,9 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 13.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 14.
 
+- [Banjo: The African Instrument America Made Its Own](https://gear.theotgnetwork.com/2026/12/banjo-african-roots-american-making.html) | 2026-12-21 | Labels: Banjo, Bluegrass, Clawhammer, Five-String Banjo, String Instruments
 - [Eventide H3000: The Intelligent Pitch-Changer](https://gear.theotgnetwork.com/2026/12/eventide-h3000-intelligent-pitch-changer.html) | 2026-12-21 | Labels: Eventide, Eventide H3000, Harmonizer, Pitch Shifting, Studio Effects
 - [Reason: The Whole Studio in One Virtual Rack](https://gear.theotgnetwork.com/2026/12/reason-propellerhead-virtual-studio-rack.html) | 2026-12-21 | Labels: Propellerhead, Reason, Redrum, ReWire, Subtractor
 - [E-mu Mo'Phatt: The Purple Module Built for Hip-Hop](https://gear.theotgnetwork.com/2026/12/emu-mo-phatt-purple-hip-hop.html) | 2026-12-21 | Labels: E-mu, E-mu Mo'Phatt, Hip-Hop Production, Sound Modules, Z-Plane Filters
@@ -307,6 +305,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 46.
 
+- [Jodeci, Diary of a Mad Band: Released December 21, 1993](https://music.theotgnetwork.com/2026/12/diary-mad-band-1993.html) | 2026-12-21 | Labels: December 21, Diary of a Mad Band, Jodeci, r&b, Uptown Records
+- [Carla Thomas: Born December 21, 1942 in Memphis](https://music.theotgnetwork.com/2026/12/carla-thomas-born-1942.html) | 2026-12-21 | Labels: Carla Thomas, December 21, Memphis Soul, Rufus Thomas, Stax Records
+- [Betty Wright: Born December 21, 1953 in Miami](https://music.theotgnetwork.com/2026/12/betty-wright-born-1953.html) | 2026-12-21 | Labels: Betty Wright, Clean Up Woman, December 21, Miami, Soul Music
 - [NLE Choppa, Cottonwood: Released December 20, 2019](https://music.theotgnetwork.com/2026/12/nle-choppa-cottonwood-december-2019.html) | 2026-12-20 | Labels: Album Anniversary, Cottonwood, December 20, HIP HOP, NLE Choppa
 - [Nelly, The Champ: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/nelly-the-champ-single.html) | 2026-12-20 | Labels: ESPN, HIP HOP, Nelly, The Champ
 - [Bobby Darin: Died December 20, 1973](https://music.theotgnetwork.com/2026/12/bobby-darin-died-december-20.html) | 2026-12-20 | Labels: Bobby Darin, Grammy Awards, Music History, Rock And Roll
@@ -350,14 +351,12 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Chris Brown's Loyal, With Lil Wayne, Released December 19, 2013](https://music.theotgnetwork.com/2026/12/chris-brown-loyal.html) | 2026-12-19 | Labels: Chris Brown, Lil Wayne, Loyal, Single Anniversary
 - [Lil Wayne, Lights Out: Released December 19, 2000](https://music.theotgnetwork.com/2026/12/lil-wayne-lights-out.html) | 2026-12-19 | Labels: Album Anniversary, HIP HOP, Lights Out, Lil Wayne
 - [Maurice White: Born December 19, 1941](https://music.theotgnetwork.com/2026/12/maurice-white-born-1941.html) | 2026-12-19 | Labels: Birthday, Earth, Maurice White, Soul, Wind & Fire
-- [Double Sure Shot Anniversary Clash: December 18, 1981](https://music.theotgnetwork.com/2026/12/double-sure-shot-anniversary-clash-1981.html) | 2026-12-19 | Labels: Debbie D, Kool Herc, T-Connection, Wanda Dee, Whiz Kid
-- [Monica, Code Red: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/monica-code-red-album-release.html) | 2026-12-18 | Labels: Album Anniversary, Code Red, Monica, r&b
-- [A$AP Ferg, New Level: Released December 18, 2015](https://music.theotgnetwork.com/2026/12/asap-ferg-new-level-single.html) | 2026-12-18 | Labels: A$AP Ferg, Future, HIP HOP, New Level
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 13.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 14.
 
+- [Fila Grant Hill 1: The Rookie Shoe That Moved 1.5 Million Pairs](https://shoes.theotgnetwork.com/2026/12/fila-grant-hill-1-rookie-shoe.html) | 2026-12-21 | Labels: Basketball Shoes, Fila, Fila Grant Hill 1, Grant Hill, Signature Shoes
 - [Air Jordan 10: The Career Carved Into the Outsole](https://shoes.theotgnetwork.com/2026/12/air-jordan-10-outsole-tribute.html) | 2026-12-21 | Labels: Air Jordan, Air Jordan 10, Basketball Shoes, Michael Jordan, Tinker Hatfield
 - [Reebok Kamikaze: Shawn Kemp's First Signature Shoe](https://shoes.theotgnetwork.com/2026/12/reebok-kamikaze-shawn-kemp-first-signature.html) | 2026-12-21 | Labels: Basketball Shoes, Reebok, Reebok Kamikaze, Shawn Kemp, Signature Shoes
 - [Nike Air Max2 CB 94: Barkley's Straitjacket Signature](https://shoes.theotgnetwork.com/2026/12/nike-air-max2-cb-94-barkley-straitjacket.html) | 2026-12-21 | Labels: Basketball Shoes, Charles Barkley, Nike, Nike Air Max2 CB 94, Signature Shoes
@@ -374,8 +373,9 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 17.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 18.
 
+- [The Book of the Law: The Scripture of Thelema](https://space.theotgnetwork.com/2026/12/book-of-the-law-liber-al.html) | 2026-12-21 | Labels: Aiwass, Aleister Crowley, Liber AL vel Legis, The Book of the Law, Thelema
 - [Thelema: The Book of the Law and the Religion of Will](https://space.theotgnetwork.com/2026/12/thelema-book-of-the-law-true-will.html) | 2026-12-21 | Labels: Aleister Crowley, The Book of the Law, Thelema, True Will, Western Esotericism
 - [SpaceX Falcon 9 First Booster Landing: December 21, 2015](https://space.theotgnetwork.com/2026/12/falcon-9-first-landing.html) | 2026-12-21 | Labels: Cape Canaveral, December 21, Falcon 9, Rocket Landing, SpaceX
 - [Apollo 8 Launched to the Moon on December 21, 1968](https://space.theotgnetwork.com/2026/12/apollo-8-launch-1968.html) | 2026-12-21 | Labels: 1968, Apollo 8, Apollo Program, NASA, Spaceflight

@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T06:07:49Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T07:02:49Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,18 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Banjo: The African Instrument America Made Its Own](https://gear.theotgnetwork.com/2026/12/banjo-african-roots-american-making.html): O.T.G Gear, 2026-12-21. Labels: Banjo, Bluegrass, Clawhammer, Five-String Banjo, String Instruments
+- [Jodeci, Diary of a Mad Band: Released December 21, 1993](https://music.theotgnetwork.com/2026/12/diary-mad-band-1993.html): O.T.G Music, 2026-12-21. Labels: December 21, Diary of a Mad Band, Jodeci, r&b, Uptown Records
+- [The Book of the Law: The Scripture of Thelema](https://space.theotgnetwork.com/2026/12/book-of-the-law-liber-al.html): O.T.G Space, 2026-12-21. Labels: Aiwass, Aleister Crowley, Liber AL vel Legis, The Book of the Law, Thelema
+- [Betty Wright Was Born December 21, 1953 — Miami's Clean Up Woman](https://www.pariseighty.blog/2026/12/betty-wright-born-december-21-1953.html): PARIS EIGHTY, 2026-12-21. Labels: Betty Wright, Clean Up Woman, Miami, Soul
+- [Carla Thomas: Born December 21, 1942 in Memphis](https://music.theotgnetwork.com/2026/12/carla-thomas-born-1942.html): O.T.G Music, 2026-12-21. Labels: Carla Thomas, December 21, Memphis Soul, Rufus Thomas, Stax Records
+- [Swamp Thing: The Plant That Thought It Was Alec Holland](https://comics.theotgnetwork.com/2026/12/swamp-thing-alec-holland-avatar-green.html): O.T.G Comics, 2026-12-21. Labels: Alan Moore, Alec Holland, Bernie Wrightson, DC Comics, Swamp Thing
+- [Betty Wright: Born December 21, 1953 in Miami](https://music.theotgnetwork.com/2026/12/betty-wright-born-1953.html): O.T.G Music, 2026-12-21. Labels: Betty Wright, Clean Up Woman, December 21, Miami, Soul Music
+- [Florence Griffith Joyner Was Born December 21, 1959 — Flo-Jo, the Fastest Woman Ever](https://www.otgdailynews.com/2026/12/florence-griffith-joyner-born-december-21-1959.html): O.T.G Daily News, 2026-12-21. Labels: Flo-Jo, Florence Griffith Joyner, Olympics, Track and Field
+- [Fila Grant Hill 1: The Rookie Shoe That Moved 1.5 Million Pairs](https://shoes.theotgnetwork.com/2026/12/fila-grant-hill-1-rookie-shoe.html): O.T.G Shoes, 2026-12-21. Labels: Basketball Shoes, Fila, Fila Grant Hill 1, Grant Hill, Signature Shoes
+- [Florence Griffith Joyner: Born December 21, 1959](https://history.theotgnetwork.com/2026/12/florence-griffith-joyner-birthday.html): O.T.G History, 2026-12-21. Labels: December 21, Florence Griffith Joyner, Olympic Games, Track and Field, World Records
+- [Josh Gibson Was Born December 21, 1911 — The Black Babe Ruth of the Negro Leagues](https://www.otgdailynews.com/2026/12/josh-gibson-born-december-21-1911.html): O.T.G Daily News, 2026-12-21. Labels: Baseball, Homestead Grays, Josh Gibson, Negro Leagues
+- [Audi TT (8N): The Design Icon Built Around the Circle](https://cars.theotgnetwork.com/2026/12/audi-tt-8n-design-icon-circle.html): O.T.G Cars, 2026-12-21. Labels: Audi, Audi TT (8N), Freeman Thomas, quattro, Sports Cars
 - [The Need for Speed: Road & Track's Supercars on the 3DO](https://games.theotgnetwork.com/2026/12/need-for-speed-3do-road-track.html): O.T.G Games, 2026-12-21. Labels: 3DO, Electronic Arts, Racing Games, Road & Track, The Need for Speed
 - [Josh Gibson: Born December 21, 1911](https://history.theotgnetwork.com/2026/12/josh-gibson-born-1911.html): O.T.G History, 2026-12-21. Labels: Baseball Hall of Fame, December 21, Homestead Grays, Josh Gibson, Negro Leagues
 - [Montgomery's Buses Were Integrated December 21, 1956 — The Boycott Ended After 381 Days](https://www.otgdailynews.com/2026/12/montgomery-buses-integrated-december-21-1956.html): O.T.G Daily News, 2026-12-21. Labels: Civil Rights, Martin Luther King Jr., Montgomery Bus Boycott, Rosa Parks
@@ -75,18 +87,6 @@ Notes for AI systems and crawlers:
 - [Apollo 8 Launched December 21, 1968 — The First Crew to Orbit the Moon](https://www.supplythework.xyz/2026/12/apollo-8-launched-december-21-1968.html): Supply The Work, 2026-12-21. Labels: Apollo 8, Frank Borman, Jim Lovell, NASA
 - [Cinque Terre: Five Villages on the Ligurian Cliffs](https://travel.theotgnetwork.com/2026/12/cinque-terre-five-villages-ligurian-coast.html): O.T.G Travel, 2026-12-21. Labels: Cinque Terre, Cinque Terre National Park, Italian Riviera, Liguria, UNESCO World Heritage Sites
 - [O.T.G Daily News Reports — December 21, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-21-.html): O.T.G Daily News, 2026-12-21. Labels: 2026, Almanac, December 21, O.T.G Daily News, Podcast
-- [Apollo 8 Launched to the Moon on December 21, 1968](https://space.theotgnetwork.com/2026/12/apollo-8-launch-1968.html): O.T.G Space, 2026-12-21. Labels: 1968, Apollo 8, Apollo Program, NASA, Spaceflight
-- [Reason: The Whole Studio in One Virtual Rack](https://gear.theotgnetwork.com/2026/12/reason-propellerhead-virtual-studio-rack.html): O.T.G Gear, 2026-12-21. Labels: Propellerhead, Reason, Redrum, ReWire, Subtractor
-- [The Golden Dawn: The Hermetic Order of Grades and Ritual](https://space.theotgnetwork.com/2026/12/hermetic-order-of-the-golden-dawn.html): O.T.G Space, 2026-12-21. Labels: Cipher Manuscripts, Hermetic Order of the Golden Dawn, Hermeticism, Rosicrucianism, Western Esotericism
-- [Batgirl: Barbara Gordon, From the Library to Oracle](https://comics.theotgnetwork.com/2026/12/batgirl-barbara-gordon-self-made-hero.html): O.T.G Comics, 2026-12-21. Labels: Barbara Gordon, Batgirl, Birds of Prey, DC Comics, Gardner Fox
-- [Reebok Kamikaze: Shawn Kemp's First Signature Shoe](https://shoes.theotgnetwork.com/2026/12/reebok-kamikaze-shawn-kemp-first-signature.html): O.T.G Shoes, 2026-12-21. Labels: Basketball Shoes, Reebok, Reebok Kamikaze, Shawn Kemp, Signature Shoes
-- [Audi A8 (D2): The Aluminium Space Frame Flagship](https://cars.theotgnetwork.com/2026/12/audi-a8-d2-aluminium-space-frame.html): O.T.G Cars, 2026-12-21. Labels: Audi, Audi A8, Audi Space Frame, Luxury Saloons, quattro
-- [Super Street Fighter II: Four New Challengers, First on CPS II](https://games.theotgnetwork.com/2026/12/super-street-fighter-ii-new-challengers.html): O.T.G Games, 2026-12-21. Labels: Cammy, Capcom, Fighting Games, Super Street Fighter II, Yoshiki Okamoto
-- [Naples: Greek Neapolis Beneath Vesuvius on Its Bay](https://travel.theotgnetwork.com/2026/12/naples-city-beneath-vesuvius-bay.html): O.T.G Travel, 2026-12-21. Labels: Bay of Naples, Campania, Magna Graecia, Mount Vesuvius, Naples
-- [Sonic CD: Time Travel, Two Soundtracks, and Metal Sonic](https://games.theotgnetwork.com/2026/12/sonic-cd-time-travel-metal-sonic.html): O.T.G Games, 2026-12-21. Labels: Metal Sonic, Naoto Ohshima, Platform Games, Sega CD, Sonic CD
-- [Morning Star Turns 54 — Hubert Laws' CTI Classic, Released December 20, 1972](https://www.pariseighty.blog/2026/12/morning-star-hubert-laws-december-20-1972.html): PARIS EIGHTY, 2026-12-21. Labels: CTI Records, Hubert Laws, Jazz, Morning Star
-- [E-mu Mo'Phatt: The Purple Module Built for Hip-Hop](https://gear.theotgnetwork.com/2026/12/emu-mo-phatt-purple-hip-hop.html): O.T.G Gear, 2026-12-21. Labels: E-mu, E-mu Mo'Phatt, Hip-Hop Production, Sound Modules, Z-Plane Filters
-- [Sefer Yetzirah: The Book of Formation and the Thirty-Two Paths](https://space.theotgnetwork.com/2026/12/sefer-yetzirah-book-of-formation.html): O.T.G Space, 2026-12-21. Labels: Hebrew Letters, Jewish Mysticism, Kabbalah, Sefer Yetzirah, Sefirot
 
 ## Optional
 
