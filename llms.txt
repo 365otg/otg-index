@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T10:03:35Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T10:58:09Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [2Pac and Outlawz, Still I Rise: Released December 21, 1999](https://music.theotgnetwork.com/2026/12/2pac-outlawz-still-i-rise.html): O.T.G Music, 2026-12-21. Labels: 2Pac, December 21, Interscope Records, Outlawz, Still I Rise
+- [Cairo University Turns 118 — Egypt's National University, Founded December 21, 1908](https://www.otgdailynews.com/2026/12/cairo-university-december-21-1908.html): O.T.G Daily News, 2026-12-21. Labels: Black History, Cairo University, education, Egypt
+- [Vox Clyde McCoy Wah: The First Wah Ever Sold](https://gear.theotgnetwork.com/2026/12/vox-clyde-mccoy-first-wah.html): O.T.G Gear, 2026-12-21. Labels: Clyde McCoy, Guitar Effects Pedals, Signature Pedals, Vox, Vox Clyde McCoy
+- [Best Night of My Life Turns 16 — Jamie Foxx's Fourth Album, Released December 21, 2010](https://www.pariseighty.blog/2026/12/best-night-of-my-life-jamie-foxx-december-21-2010.html): PARIS EIGHTY, 2026-12-21. Labels: albums, Best Night of My Life, Jamie Foxx, r&b
+- [Albert King: Died December 21, 1992](https://history.theotgnetwork.com/2026/12/albert-king-died-1992.html): O.T.G History, 2026-12-21. Labels: Albert King, Blues, December 21, Memphis, Stax Records
+- [Tarot: Triumphs, Trumps and the Book of Thoth](https://space.theotgnetwork.com/2026/12/tarot-game-to-book-of-thoth.html): O.T.G Space, 2026-12-21. Labels: Court de Gébelin, Hermetic Order of the Golden Dawn, Major Arcana, Tarot, Tarot de Marseille
+- [Protocol Turns 42 — Goldie Hawn Goes to Washington, Released December 21, 1984](https://www.otgdailynews.com/2026/12/protocol-december-21-1984.html): O.T.G Daily News, 2026-12-21. Labels: Comedy, Film, Goldie Hawn, Protocol
 - [Cairo University: Founded December 21, 1908](https://history.theotgnetwork.com/2026/12/cairo-university-founded-1908.html): O.T.G History, 2026-12-21. Labels: 1908, Cairo University, December 21, Egypt, Universities
 - [Green Goblin: Norman Osborn, Spider-Man's Greatest Enemy](https://comics.theotgnetwork.com/2026/12/green-goblin-norman-osborn-greatest-enemy.html): O.T.G Comics, 2026-12-21. Labels: Green Goblin, Norman Osborn, Spider-Man, Stan Lee, Steve Ditko
 - [Up the Sandbox Turns 54 — Barbra Streisand's Fantasy, Released December 21, 1972](https://www.otgdailynews.com/2026/12/up-the-sandbox-december-21-1972.html): O.T.G Daily News, 2026-12-21. Labels: 1972, Barbra Streisand, Film, Up the Sandbox
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [Girl, Interrupted Opened in Theaters December 21, 1999](https://movies.theotgnetwork.com/2026/12/girl-interrupted-1999-release.html): O.T.G Movies, 2026-12-21. Labels: 1990s Drama, Angelina Jolie, December 21, Girl Interrupted, Winona Ryder
 - [Judge Dredd: The Lawman Who Never Shows His Face](https://comics.theotgnetwork.com/2026/12/judge-dredd-the-faceless-lawman.html): O.T.G Comics, 2026-12-21. Labels: British Comics, Carlos Ezquerra, John Wagner, Judge Dredd, Mega-City One
 - [The Long Walk Home Arrived December 21, 1990 — The Montgomery Boycott on Film](https://www.otgdailynews.com/2026/12/the-long-walk-home-december-21-1990.html): O.T.G Daily News, 2026-12-21. Labels: Film, Sissy Spacek, The Long Walk Home, Whoopi Goldberg
-- [Fila Stackhouse: The Rookie Shoe of the FILADELPHIA Campaign](https://shoes.theotgnetwork.com/2026/12/fila-stackhouse-rookie-spaghetti-shoe.html): O.T.G Shoes, 2026-12-21. Labels: Basketball Shoes, Fila, Fila Stackhouse, Jerry Stackhouse, Signature Shoes
-- [The President's Analyst Opened December 21, 1967](https://movies.theotgnetwork.com/2026/12/presidents-analyst-1967-release.html): O.T.G Movies, 2026-12-21. Labels: 1960s Satire, Cult Films, December 21, James Coburn, The President's Analyst
-- [Quinta Brunson Was Born December 21, 1989 — The Creator of Abbott Elementary](https://www.supplythework.xyz/2026/12/quinta-brunson-born-december-21-1989.html): Supply The Work, 2026-12-21. Labels: Abbott Elementary, Comedy, Quinta Brunson, Television
-- [Audi RS4 (B5): The Cosworth Wagon That Succeeded the RS2](https://cars.theotgnetwork.com/2026/12/audi-rs4-b5-cosworth-avant.html): O.T.G Cars, 2026-12-21. Labels: Audi, Audi RS4 (B5), Cosworth, quattro, RS Models
-- [The Long Walk Home Opened December 21, 1990](https://movies.theotgnetwork.com/2026/12/long-walk-home-1990.html): O.T.G Movies, 2026-12-21. Labels: Civil Rights Films, Montgomery Bus Boycott, Sissy Spacek, The Long Walk Home, Whoopi Goldberg
-- [Oaxaca Joined Mexico December 21, 1823 — The State Admitted on This Day](https://www.otgdailynews.com/2026/12/oaxaca-joined-mexico-december-21-1823.html): O.T.G Daily News, 2026-12-21. Labels: Mexico, Oaxaca, Oaxaca de Juárez, Travel
-- [Mortal Kombat 3: The Run Button and the Invasion of Earthrealm](https://games.theotgnetwork.com/2026/12/mortal-kombat-3-genesis-run-button.html): O.T.G Games, 2026-12-21. Labels: Fighting Games, Midway, Mortal Kombat, Mortal Kombat 3, Sega Genesis
 
 ## Optional
 
