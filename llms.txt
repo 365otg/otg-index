@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T13:06:29Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T14:11:01Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,15 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Echoes of Silence Turns 15 — The Weeknd's Third Mixtape, Released December 21, 2011](https://www.pariseighty.blog/2026/12/echoes-of-silence-the-weeknd-december-21-2011.html): PARIS EIGHTY, 2026-12-21. Labels: Echoes of Silence, r&b, The Weeknd, XO
+- [Welcome to Marwen: Released December 21, 2018](https://movies.theotgnetwork.com/2026/12/welcome-to-marwen-release-date.html): O.T.G Movies, 2026-12-21. Labels: December 21, Robert Zemeckis, Steve Carell, Universal Pictures, Welcome to Marwen
+- [Here I Am Turns 61 — Dionne Warwick's Fifth Album, Released December 21, 1965](https://www.pariseighty.blog/2026/12/here-i-am-dionne-warwick-december-21-1965.html): PARIS EIGHTY, 2026-12-21. Labels: Burt Bacharach, Dionne Warwick, Here I Am, Soul
+- [Anhoni: Premiered December 21, 1973](https://movies.theotgnetwork.com/2026/12/anhoni-waheed-murad-1973.html): O.T.G Movies, 2026-12-21. Labels: Anhoni, December 21, Pakistani Cinema, Urdu Film, Waheed Murad
+- [You Turns 59 — Marvin Gaye's Tamla Single, Released December 21, 1967](https://www.pariseighty.blog/2026/12/you-marvin-gaye-december-21-1967.html): PARIS EIGHTY, 2026-12-21. Labels: Marvin Gaye, Motown, Soul, You
+- [I Ching: The Book of Changes and Its Sixty-Four Hexagrams](https://space.theotgnetwork.com/2026/12/i-ching-book-of-changes-hexagrams.html): O.T.G Space, 2026-12-21. Labels: Book of Changes, Chinese Classics, Hexagrams, I Ching, Ten Wings
+- [I Am Greater than I Was Turns 8 — 21 Savage's First No. 1 Album, Released December 21, 2018](https://www.pariseighty.blog/2026/12/i-am-greater-than-i-was-21-savage-december-21-2018.html): PARIS EIGHTY, 2026-12-21. Labels: 21 Savage, albums, Hip-Hop, I Am Greater than I Was
+- [Keyshia Cole, Calling All Hearts: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/keyshia-cole-calling-all-hearts.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, December 21, Keyshia Cole, Oakland, r&b
+- [Moon Knight: Marc Spector, the Fist of Khonshu](https://comics.theotgnetwork.com/2026/12/moon-knight-marc-spector-fist-khonshu.html): O.T.G Comics, 2026-12-21. Labels: Doug Moench, Khonshu, Marc Spector, Marvel Comics, Moon Knight
 - [The Marathon Turns 16 — Nipsey Hussle's First All Money In Mixtape, Released December 21, 2010](https://www.pariseighty.blog/2026/12/the-marathon-nipsey-hussle-december-21-2010.html): PARIS EIGHTY, 2026-12-21. Labels: All Money In, Hip-Hop, Nipsey Hussle, The Marathon
 - [The Weeknd, Echoes of Silence: Released December 21, 2011](https://music.theotgnetwork.com/2026/12/weeknd-echoes-of-silence.html): O.T.G Music, 2026-12-21. Labels: Alternative R&B, December 21, Mixtape, The Weeknd, Toronto
 - [Nike Air Max CB 34: Barkley's Godzilla Signature of 1995](https://shoes.theotgnetwork.com/2026/12/nike-air-max-cb-34-godzilla-signature.html): O.T.G Shoes, 2026-12-21. Labels: Basketball Shoes, Charles Barkley, Nike, Nike Air Max CB 34, Signature Shoes
@@ -78,15 +87,6 @@ Notes for AI systems and crawlers:
 - [2Pac and Outlawz, Still I Rise: Released December 21, 1999](https://music.theotgnetwork.com/2026/12/2pac-outlawz-still-i-rise.html): O.T.G Music, 2026-12-21. Labels: 2Pac, December 21, Interscope Records, Outlawz, Still I Rise
 - [Cairo University Turns 118 — Egypt's National University, Founded December 21, 1908](https://www.otgdailynews.com/2026/12/cairo-university-december-21-1908.html): O.T.G Daily News, 2026-12-21. Labels: Black History, Cairo University, education, Egypt
 - [Vox Clyde McCoy Wah: The First Wah Ever Sold](https://gear.theotgnetwork.com/2026/12/vox-clyde-mccoy-first-wah.html): O.T.G Gear, 2026-12-21. Labels: Clyde McCoy, Guitar Effects Pedals, Signature Pedals, Vox, Vox Clyde McCoy
-- [Best Night of My Life Turns 16 — Jamie Foxx's Fourth Album, Released December 21, 2010](https://www.pariseighty.blog/2026/12/best-night-of-my-life-jamie-foxx-december-21-2010.html): PARIS EIGHTY, 2026-12-21. Labels: albums, Best Night of My Life, Jamie Foxx, r&b
-- [Albert King: Died December 21, 1992](https://history.theotgnetwork.com/2026/12/albert-king-died-1992.html): O.T.G History, 2026-12-21. Labels: Albert King, Blues, December 21, Memphis, Stax Records
-- [Tarot: Triumphs, Trumps and the Book of Thoth](https://space.theotgnetwork.com/2026/12/tarot-game-to-book-of-thoth.html): O.T.G Space, 2026-12-21. Labels: Court de Gébelin, Hermetic Order of the Golden Dawn, Major Arcana, Tarot, Tarot de Marseille
-- [Protocol Turns 42 — Goldie Hawn Goes to Washington, Released December 21, 1984](https://www.otgdailynews.com/2026/12/protocol-december-21-1984.html): O.T.G Daily News, 2026-12-21. Labels: Comedy, Film, Goldie Hawn, Protocol
-- [Cairo University: Founded December 21, 1908](https://history.theotgnetwork.com/2026/12/cairo-university-founded-1908.html): O.T.G History, 2026-12-21. Labels: 1908, Cairo University, December 21, Egypt, Universities
-- [Green Goblin: Norman Osborn, Spider-Man's Greatest Enemy](https://comics.theotgnetwork.com/2026/12/green-goblin-norman-osborn-greatest-enemy.html): O.T.G Comics, 2026-12-21. Labels: Green Goblin, Norman Osborn, Spider-Man, Stan Lee, Steve Ditko
-- [Up the Sandbox Turns 54 — Barbra Streisand's Fantasy, Released December 21, 1972](https://www.otgdailynews.com/2026/12/up-the-sandbox-december-21-1972.html): O.T.G Daily News, 2026-12-21. Labels: 1972, Barbra Streisand, Film, Up the Sandbox
-- [Jamie Foxx, Best Night of My Life: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/jamie-foxx-best-night-album.html): O.T.G Music, 2026-12-21. Labels: Best Night of My Life, December 21, J Records, Jamie Foxx, R&B Albums
-- [Nike Air Max 95: Sergio Lozano's Anatomy Lesson in Neon](https://shoes.theotgnetwork.com/2026/12/nike-air-max-95-anatomy-lesson-neon.html): O.T.G Shoes, 2026-12-21. Labels: Air Max, Nike, Nike Air Max 95, Running Shoes, Sergio Lozano
 
 ## Optional
 

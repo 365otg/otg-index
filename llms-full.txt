@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-21T13:06:29Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-21T14:11:01Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -65,8 +65,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 30.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 34.
 
+- [Echoes of Silence Turns 15 — The Weeknd's Third Mixtape, Released December 21, 2011](https://www.pariseighty.blog/2026/12/echoes-of-silence-the-weeknd-december-21-2011.html) | 2026-12-21 | Labels: Echoes of Silence, r&b, The Weeknd, XO
+- [Here I Am Turns 61 — Dionne Warwick's Fifth Album, Released December 21, 1965](https://www.pariseighty.blog/2026/12/here-i-am-dionne-warwick-december-21-1965.html) | 2026-12-21 | Labels: Burt Bacharach, Dionne Warwick, Here I Am, Soul
+- [You Turns 59 — Marvin Gaye's Tamla Single, Released December 21, 1967](https://www.pariseighty.blog/2026/12/you-marvin-gaye-december-21-1967.html) | 2026-12-21 | Labels: Marvin Gaye, Motown, Soul, You
+- [I Am Greater than I Was Turns 8 — 21 Savage's First No. 1 Album, Released December 21, 2018](https://www.pariseighty.blog/2026/12/i-am-greater-than-i-was-21-savage-december-21-2018.html) | 2026-12-21 | Labels: 21 Savage, albums, Hip-Hop, I Am Greater than I Was
 - [The Marathon Turns 16 — Nipsey Hussle's First All Money In Mixtape, Released December 21, 2010](https://www.pariseighty.blog/2026/12/the-marathon-nipsey-hussle-december-21-2010.html) | 2026-12-21 | Labels: All Money In, Hip-Hop, Nipsey Hussle, The Marathon
 - [...And Then There Was X Turns 27 — DMX's Third Straight No. 1 Album, Released December 21, 1999](https://www.pariseighty.blog/2026/12/and-then-there-was-x-dmx-december-21-1999.html) | 2026-12-21 | Labels: ... And Then There Was X, DMX, Hip-Hop, Ruff Ryders
 - [Apollo Kids Turns 16 — Ghostface Killah's Ninth Album, Released December 21, 2010](https://www.pariseighty.blog/2026/12/apollo-kids-ghostface-killah-december-21-2010.html) | 2026-12-21 | Labels: Apollo Kids, Ghostface Killah, Hip-Hop, Wu-Tang Clan
@@ -184,8 +188,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 25.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
+- [Welcome to Marwen: Released December 21, 2018](https://movies.theotgnetwork.com/2026/12/welcome-to-marwen-release-date.html) | 2026-12-21 | Labels: December 21, Robert Zemeckis, Steve Carell, Universal Pictures, Welcome to Marwen
+- [Anhoni: Premiered December 21, 1973](https://movies.theotgnetwork.com/2026/12/anhoni-waheed-murad-1973.html) | 2026-12-21 | Labels: Anhoni, December 21, Pakistani Cinema, Urdu Film, Waheed Murad
 - [Protocol: Released December 21, 1984](https://movies.theotgnetwork.com/2026/12/protocol-goldie-hawn-comedy.html) | 2026-12-21 | Labels: Comedy Films, December 21, Goldie Hawn, Herbert Ross, Protocol
 - [Up the Sandbox Premiered December 21, 1972](https://movies.theotgnetwork.com/2026/12/up-the-sandbox-1972-premiere.html) | 2026-12-21 | Labels: 1970s Film, Barbra Streisand, December 21, Irvin Kershner, Up the Sandbox
 - [Mega Shark Versus Crocosaurus Hit DVD December 21, 2010](https://movies.theotgnetwork.com/2026/12/mega-shark-versus-crocosaurus-2010.html) | 2026-12-21 | Labels: Creature Features, December 21, Jaleel White, Mega Shark Versus Crocosaurus, The Asylum
@@ -208,9 +214,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Willie Dynamite: Premiered December 19, 1973 in Chicago](https://movies.theotgnetwork.com/2026/12/willie-dynamite-premiere-1973.html) | 2026-12-19 | Labels: Blaxploitation, Classic Film, Roscoe Orman, Universal Pictures, Willie Dynamite
 - [The Geisha Boy: Released December 19, 1958](https://movies.theotgnetwork.com/2026/12/the-geisha-boy-1958.html) | 2026-12-19 | Labels: Classic Comedy, Frank Tashlin, Jerry Lewis, Paramount Pictures, The Geisha Boy
 - [Richard Pryor: The Funniest Man Dead or Alive, December 19, 2005](https://movies.theotgnetwork.com/2026/12/richard-pryor-funniest-man-bet.html) | 2026-12-19 | Labels: BET, Comedy Special, Documentary, Reginald Hudlin, Richard Pryor
-- [National Lampoon's Pledge This! Came to DVD December 19, 2006](https://movies.theotgnetwork.com/2026/12/pledge-this-dvd-december-19-2006.html) | 2026-12-19 | Labels: Comedy, Film Anniversary, National Lampoon, Paris Hilton, Pledge This!
-- [Across 110th Street Was Released December 19, 1972](https://movies.theotgnetwork.com/2026/12/across-110th-street-released-december-1972.html) | 2026-12-19 | Labels: Across 110th Street, Anthony Quinn, Bobby Womack, Film Anniversary, Yaphet Kotto
-- [A Clockwork Orange Premiered December 19, 1971 in New York](https://movies.theotgnetwork.com/2026/12/a-clockwork-orange-premiered-december-1971.html) | 2026-12-19 | Labels: A Clockwork Orange, Film Anniversary, Malcolm McDowell, Stanley Kubrick
 
 ## The Journeyman Guild (Lane blog)
 
@@ -219,8 +222,9 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 17.
 
+- [Moon Knight: Marc Spector, the Fist of Khonshu](https://comics.theotgnetwork.com/2026/12/moon-knight-marc-spector-fist-khonshu.html) | 2026-12-21 | Labels: Doug Moench, Khonshu, Marc Spector, Marvel Comics, Moon Knight
 - [Green Goblin: Norman Osborn, Spider-Man's Greatest Enemy](https://comics.theotgnetwork.com/2026/12/green-goblin-norman-osborn-greatest-enemy.html) | 2026-12-21 | Labels: Green Goblin, Norman Osborn, Spider-Man, Stan Lee, Steve Ditko
 - [Judge Dredd: The Lawman Who Never Shows His Face](https://comics.theotgnetwork.com/2026/12/judge-dredd-the-faceless-lawman.html) | 2026-12-21 | Labels: British Comics, Carlos Ezquerra, John Wagner, Judge Dredd, Mega-City One
 - [Swamp Thing: The Plant That Thought It Was Alec Holland](https://comics.theotgnetwork.com/2026/12/swamp-thing-alec-holland-avatar-green.html) | 2026-12-21 | Labels: Alan Moore, Alec Holland, Bernie Wrightson, DC Comics, Swamp Thing
@@ -240,7 +244,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 12.
 
 - [Quinta Brunson Was Born on December 21, 1989](https://culture.theotgnetwork.com/2026/12/quinta-brunson-born-december-1989.html) | 2026-12-21 | Labels: Abbott Elementary, Black Women in Comedy, Emmy Awards, Philadelphia, Quinta Brunson
 - [Todd Phillips: Born December 20, 1970](https://culture.theotgnetwork.com/2026/12/todd-phillips-born-december-20.html) | 2026-12-20 | Labels: Birthday, Directors, Joker, Todd Phillips
@@ -254,10 +258,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Novartis Began Operations on December 20, 1996](https://culture.theotgnetwork.com/2026/12/novartis-began-operations-1996.html) | 2026-12-20 | Labels: Business, Mergers, Novartis, Switzerland
 - [Sunshine Sammy Morrison: Born December 20, 1912](https://culture.theotgnetwork.com/2026/12/sunshine-sammy-morrison-our-gang.html) | 2026-12-20 | Labels: Black Film History, Child Actors, Our Gang, Sunshine Sammy Morrison
 - [Whassup?: The Catchphrase Arrived December 20, 1999](https://culture.theotgnetwork.com/2026/12/whassup-budweiser-catchphrase.html) | 2026-12-20 | Labels: Advertising, Budweiser, Pop Culture, Whassup
-- [Jake Gyllenhaal Was Born December 19, 1980 in Los Angeles](https://culture.theotgnetwork.com/2026/12/jake-gyllenhaal-born-december-19-1980.html) | 2026-12-19 | Labels: Actor, Birthday, Brokeback Mountain, Donnie Darko, Jake Gyllenhaal
-- [The Continental Army Reached Valley Forge December 19, 1777](https://culture.theotgnetwork.com/2026/12/continental-army-valley-forge-december-1777.html) | 2026-12-19 | Labels: American Revolution, Continental Army, George Washington, History, Valley Forge
-- [Arvydas Sabonis Was Born December 19, 1964 in Kaunas](https://culture.theotgnetwork.com/2026/12/arvydas-sabonis-born-december-19-1964.html) | 2026-12-19 | Labels: Arvydas Sabonis, Basketball, Birthday, Hall of Fame, Portland Trail Blazers
-- [Alyssa Milano Was Born December 19, 1972 in Brooklyn](https://culture.theotgnetwork.com/2026/12/alyssa-milano-born-december-19-1972.html) | 2026-12-19 | Labels: Actress, Alyssa Milano, Birthday, Charmed, Who's the Boss?
 
 ## O.T.G Games (Lane blog)
 
@@ -305,8 +305,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 ## O.T.G Music (Lane blog)
 
-Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 41.
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 40.
 
+- [Keyshia Cole, Calling All Hearts: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/keyshia-cole-calling-all-hearts.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Keyshia Cole, Oakland, r&b
 - [The Weeknd, Echoes of Silence: Released December 21, 2011](https://music.theotgnetwork.com/2026/12/weeknd-echoes-of-silence.html) | 2026-12-21 | Labels: Alternative R&B, December 21, Mixtape, The Weeknd, Toronto
 - [Dionne Warwick, Here I Am: Released December 21, 1965](https://music.theotgnetwork.com/2026/12/dionne-warwick-here-i-am.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Dionne Warwick, Scepter Records, Soul
 - [Marvin Gaye, You: Released December 21, 1967](https://music.theotgnetwork.com/2026/12/marvin-gaye-you-single.html) | 2026-12-21 | Labels: December 21, Marvin Gaye, Motown, Tamla, You
@@ -346,8 +347,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Trick Daddy, Back by Thug Demand: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/trick-daddy-back-by-thug-demand-2006.html) | 2026-12-19 | Labels: 2006, Back by Thug Demand, December 19, Slip-n-Slide Records, Trick Daddy
 - [Eddie Holland's Leaving Here: Released December 19, 1963](https://music.theotgnetwork.com/2026/12/eddie-holland-leaving-here-1963.html) | 2026-12-19 | Labels: Eddie Holland, Holland-Dozier-Holland, Leaving Here, Motown, Single Anniversary
 - [Redman's Funkorama: Released December 19, 1995](https://music.theotgnetwork.com/2026/12/redman-funkorama-single-1995.html) | 2026-12-19 | Labels: Def Squad, Erick Sermon, Funkorama, Redman, Single Anniversary
-- [Bow Wow's The Price of Fame: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/bow-wow-price-of-fame-2006.html) | 2026-12-19 | Labels: Album Anniversary, Bow Wow, HIP HOP, Jermaine Dupri, The Price of Fame
-- [Common's The Dreamer/The Believer Was Released December 19, 2011](https://music.theotgnetwork.com/2026/12/common-dreamer-believer-december-19-2011.html) | 2026-12-19 | Labels: Album Anniversary, Common, HIP HOP, No I.D., The Dreamer The Believer
 
 ## O.T.G Shoes (Lane blog)
 
@@ -373,8 +372,9 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 18.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 19.
 
+- [I Ching: The Book of Changes and Its Sixty-Four Hexagrams](https://space.theotgnetwork.com/2026/12/i-ching-book-of-changes-hexagrams.html) | 2026-12-21 | Labels: Book of Changes, Chinese Classics, Hexagrams, I Ching, Ten Wings
 - [Tarot: Triumphs, Trumps and the Book of Thoth](https://space.theotgnetwork.com/2026/12/tarot-game-to-book-of-thoth.html) | 2026-12-21 | Labels: Court de Gébelin, Hermetic Order of the Golden Dawn, Major Arcana, Tarot, Tarot de Marseille
 - [Theosophy: Divine Wisdom, Masters and the Road to Adyar](https://space.theotgnetwork.com/2026/12/theosophy-divine-wisdom-theosophical-society.html) | 2026-12-21 | Labels: Helena Blavatsky, The Secret Doctrine, Theosophical Society, Theosophy, Western Esotericism
 - [The Book of the Law: The Scripture of Thelema](https://space.theotgnetwork.com/2026/12/book-of-the-law-liber-al.html) | 2026-12-21 | Labels: Aiwass, Aleister Crowley, Liber AL vel Legis, The Book of the Law, Thelema
