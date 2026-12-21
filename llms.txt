@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T18:33:47Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T19:59:16Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Battleship Potemkin First Screened December 21, 1925](https://movies.theotgnetwork.com/2026/12/battleship-potemkin-first-screening-1925.html): O.T.G Movies, 2026-12-21. Labels: Battleship Potemkin, December 21, Film History, Sergei Eisenstein, Silent Film
+- [Antonov An-225 Mriya First Flew on December 21, 1988](https://cars.theotgnetwork.com/2026/12/antonov-an-225-mriya-first-flight.html): O.T.G Cars, 2026-12-21. Labels: Antonov An-225, Aviation History, Cargo Aircraft, December 21, O.T.G Cars
+- [Ali Siddiq's Mondays Special Premiered December 21, 2025](https://culture.theotgnetwork.com/2026/12/ali-siddiq-mondays-special-premiere.html): O.T.G Culture, 2026-12-21. Labels: Ali Siddiq, Comedy Specials, December 21, O.T.G Culture, Stand-Up Comedy
+- [Sherley Moore, Louisville Pitcher, Died December 21, 1971](https://sports.theotgnetwork.com/2026/12/sherley-moore-louisville-pitcher.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, December 21, Louisville White Sox, Negro Leagues, Sherley Moore
+- [Carsten Woll Died December 21, 1962 — The Norwegian-American Singer, Remembered](https://www.pariseighty.blog/2026/12/carsten-woll-died-december-21-1962.html): PARIS EIGHTY, 2026-12-21. Labels: Carsten Woll, Music, Norwegian-American Music
 - [Mickey Taborn, Monarchs Catcher, Died December 21, 1996](https://sports.theotgnetwork.com/2026/12/mickey-taborn-monarchs-catcher.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, December 21, Kansas City Monarchs, Mickey Taborn, Negro Leagues
 - [Huncho Jack, Jack Huncho Turns 9 — Travis Scott and Quavo's Album, Released December 21, 2017](https://www.pariseighty.blog/2026/12/huncho-jack-jack-huncho-december-21-2017.html): PARIS EIGHTY, 2026-12-21. Labels: Hip-Hop, Huncho Jack, Jack Huncho, Quavo, Travis Scott
 - [Laudie Walker: Died December 21, 1962](https://sports.theotgnetwork.com/2026/12/laudie-walker-homestead-grays.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, December 21, Homestead Grays, Laudie Walker, Negro Leagues
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Goodie Mob, World Party: Released December 21, 1999](https://music.theotgnetwork.com/2026/12/goodie-mob-world-party-album.html): O.T.G Music, 2026-12-21. Labels: December 21, Goodie Mob, LaFace Records, Southern Rap, World Party
 - [Welcome to Marwen Turns 8 — Steve Carell's Film About Healing, Released December 21, 2018](https://www.otgdailynews.com/2026/12/welcome-to-marwen-turns-8-december-21-2018.html): O.T.G Daily News, 2026-12-21. Labels: Film, Robert Zemeckis, Steve Carell, Welcome to Marwen
 - [Florynce Kennedy: Died December 21, 2000](https://history.theotgnetwork.com/2026/12/florynce-kennedy-death-2000.html): O.T.G History, 2026-12-21. Labels: Black History, Civil Rights, December 21, Feminism, Florynce Kennedy
-- [Marca: First Published December 21, 1938](https://culture.theotgnetwork.com/2026/12/marca-newspaper-first-issue.html): O.T.G Culture, 2026-12-21. Labels: December 21, Madrid, Marca, Spain, Sports Newspaper
-- [Dark Blue Turns 24 — Kurt Russell's Dirty-Cop Thriller, Premiered December 21, 2002](https://www.otgdailynews.com/2026/12/dark-blue-kurt-russell-december-21-2002.html): O.T.G Daily News, 2026-12-21. Labels: Dark Blue, Film, Kurt Russell, Ron Shelton
-- [American Colonization Society: Founded December 21, 1816](https://history.theotgnetwork.com/2026/12/blog-post.html): O.T.G History, 2026-12-21. Labels: American Colonization Society, Black History, December 21, Liberia, Robert Finley
-- [Calling All Hearts Turns 16 — Keyshia Cole's Fourth Album, Released December 21, 2010](https://www.pariseighty.blog/2026/12/calling-all-hearts-keyshia-cole-december-21-2010.html): PARIS EIGHTY, 2026-12-21. Labels: albums, Calling All Hearts, Keyshia Cole, r&b
-- [Echoes of Silence Turns 15 — The Weeknd's Third Mixtape, Released December 21, 2011](https://www.pariseighty.blog/2026/12/echoes-of-silence-the-weeknd-december-21-2011.html): PARIS EIGHTY, 2026-12-21. Labels: Echoes of Silence, r&b, The Weeknd, XO
 
 ## Optional
 
