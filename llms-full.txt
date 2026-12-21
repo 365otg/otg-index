@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-21T08:03:16Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-21T08:50:26Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,8 +11,11 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 38.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 41.
 
+- [Girl, Interrupted Turns 27 — Winona Ryder and Angelina Jolie, Released December 21, 1999](https://www.otgdailynews.com/2026/12/girl-interrupted-december-21-1999.html) | 2026-12-21 | Labels: Angelina Jolie, Film, Girl, Interrupted, Winona Ryder
+- [The President's Analyst Turns 59 — James Coburn's Cold War Satire, Released December 21, 1967](https://www.otgdailynews.com/2026/12/the-presidents-analyst-december-21-1967.html) | 2026-12-21 | Labels: 1967, Film, James Coburn, The President's Analyst
+- [The Long Walk Home Arrived December 21, 1990 — The Montgomery Boycott on Film](https://www.otgdailynews.com/2026/12/the-long-walk-home-december-21-1990.html) | 2026-12-21 | Labels: Film, Sissy Spacek, The Long Walk Home, Whoopi Goldberg
 - [Oaxaca Joined Mexico December 21, 1823 — The State Admitted on This Day](https://www.otgdailynews.com/2026/12/oaxaca-joined-mexico-december-21-1823.html) | 2026-12-21 | Labels: Mexico, Oaxaca, Oaxaca de Juárez, Travel
 - [Florence Griffith Joyner Was Born December 21, 1959 — Flo-Jo, the Fastest Woman Ever](https://www.otgdailynews.com/2026/12/florence-griffith-joyner-born-december-21-1959.html) | 2026-12-21 | Labels: Flo-Jo, Florence Griffith Joyner, Olympics, Track and Field
 - [Josh Gibson Was Born December 21, 1911 — The Black Babe Ruth of the Negro Leagues](https://www.otgdailynews.com/2026/12/josh-gibson-born-december-21-1911.html) | 2026-12-21 | Labels: Baseball, Homestead Grays, Josh Gibson, Negro Leagues
@@ -99,7 +102,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 14.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 10.
 
 - [Florence Griffith Joyner: Born December 21, 1959](https://history.theotgnetwork.com/2026/12/florence-griffith-joyner-birthday.html) | 2026-12-21 | Labels: December 21, Florence Griffith Joyner, Olympic Games, Track and Field, World Records
 - [Josh Gibson: Born December 21, 1911](https://history.theotgnetwork.com/2026/12/josh-gibson-born-1911.html) | 2026-12-21 | Labels: Baseball Hall of Fame, December 21, Homestead Grays, Josh Gibson, Negro Leagues
@@ -111,10 +114,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Rickey Henderson: Died December 20, 2024](https://history.theotgnetwork.com/2026/12/rickey-henderson-man-of-steal.html) | 2026-12-20 | Labels: Baseball Hall of Fame, Oakland Athletics, Rickey Henderson, Stolen Bases
 - [Jimmy Rogers: Died December 19, 1997](https://history.theotgnetwork.com/2026/12/jimmy-rogers-died-december-19.html) | 2026-12-19 | Labels: Chess Records, Chicago Blues, Death Anniversary, Jimmy Rogers, Muddy Waters
 - [Bruce M. Wright: Born December 19, 1917](https://history.theotgnetwork.com/2026/12/bruce-wright-born-december-19.html) | 2026-12-19 | Labels: Birthday, Black Robes White Justice, Bruce M. Wright, Civil Rights, New York Courts
-- [Professor Longhair Born December 19, 1918 in Bogalusa](https://history.theotgnetwork.com/2026/12/professor-longhair-born-bogalusa.html) | 2026-12-19 | Labels: Black History, New Orleans Music, Piano Blues, Professor Longhair
-- [Asian Development Bank: Opened in Manila on December 19, 1966](https://history.theotgnetwork.com/2026/12/asian-development-bank-1966.html) | 2026-12-19 | Labels: Asia, Development, Finance, Manila
-- [University of South Carolina: Chartered December 19, 1801](https://history.theotgnetwork.com/2026/12/university-of-south-carolina-1801.html) | 2026-12-19 | Labels: A'ja Wilson, Civil Rights, Higher Education, South Carolina
-- [University of Oklahoma: Founded at Norman on December 19, 1890](https://history.theotgnetwork.com/2026/12/university-of-oklahoma-1890.html) | 2026-12-19 | Labels: Ada Lois Sipuel Fisher, Civil Rights, Higher Education, Oklahoma
 
 ## O.T.G Sports (Lane blog)
 
@@ -181,8 +180,11 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 23.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
+- [The Bonfire of the Vanities Opened December 21, 1990](https://movies.theotgnetwork.com/2026/12/bonfire-of-the-vanities-1990.html) | 2026-12-21 | Labels: Brian De Palma, December 21, The Bonfire of the Vanities, Tom Hanks, Tom Wolfe
+- [Walk Hard: The Dewey Cox Story Opened December 21, 2007](https://movies.theotgnetwork.com/2026/12/walk-hard-dewey-cox-2007.html) | 2026-12-21 | Labels: Comedy Films, John C. Reilly, Judd Apatow, Music Biopic Parody, Walk Hard
+- [Girl, Interrupted Opened in Theaters December 21, 1999](https://movies.theotgnetwork.com/2026/12/girl-interrupted-1999-release.html) | 2026-12-21 | Labels: 1990s Drama, Angelina Jolie, December 21, Girl Interrupted, Winona Ryder
 - [The President's Analyst Opened December 21, 1967](https://movies.theotgnetwork.com/2026/12/presidents-analyst-1967-release.html) | 2026-12-21 | Labels: 1960s Satire, Cult Films, December 21, James Coburn, The President's Analyst
 - [The Long Walk Home Opened December 21, 1990](https://movies.theotgnetwork.com/2026/12/long-walk-home-1990.html) | 2026-12-21 | Labels: Civil Rights Films, Montgomery Bus Boycott, Sissy Spacek, The Long Walk Home, Whoopi Goldberg
 - [How High: Method Man and Redman, Released December 21, 2001](https://movies.theotgnetwork.com/2026/12/how-high-film-2001.html) | 2026-12-21 | Labels: Comedy Films, December 21, How High, Method Man, Redman
@@ -214,8 +216,9 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 15.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 16.
 
+- [Judge Dredd: The Lawman Who Never Shows His Face](https://comics.theotgnetwork.com/2026/12/judge-dredd-the-faceless-lawman.html) | 2026-12-21 | Labels: British Comics, Carlos Ezquerra, John Wagner, Judge Dredd, Mega-City One
 - [Swamp Thing: The Plant That Thought It Was Alec Holland](https://comics.theotgnetwork.com/2026/12/swamp-thing-alec-holland-avatar-green.html) | 2026-12-21 | Labels: Alan Moore, Alec Holland, Bernie Wrightson, DC Comics, Swamp Thing
 - [Omni-Man: Nolan Grayson, the Hero Who Came to Conquer](https://comics.theotgnetwork.com/2026/12/omni-man-nolan-grayson-viltrumite-conqueror.html) | 2026-12-21 | Labels: Image Comics, Invincible, Nolan Grayson, Omni-Man, Robert Kirkman
 - [Batgirl: Barbara Gordon, From the Library to Oracle](https://comics.theotgnetwork.com/2026/12/batgirl-barbara-gordon-self-made-hero.html) | 2026-12-21 | Labels: Barbara Gordon, Batgirl, Birds of Prey, DC Comics, Gardner Fox
@@ -234,7 +237,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 21.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 17.
 
 - [Quinta Brunson Was Born on December 21, 1989](https://culture.theotgnetwork.com/2026/12/quinta-brunson-born-december-1989.html) | 2026-12-21 | Labels: Abbott Elementary, Black Women in Comedy, Emmy Awards, Philadelphia, Quinta Brunson
 - [Todd Phillips: Born December 20, 1970](https://culture.theotgnetwork.com/2026/12/todd-phillips-born-december-20.html) | 2026-12-20 | Labels: Birthday, Directors, Joker, Todd Phillips
@@ -253,10 +256,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Arvydas Sabonis Was Born December 19, 1964 in Kaunas](https://culture.theotgnetwork.com/2026/12/arvydas-sabonis-born-december-19-1964.html) | 2026-12-19 | Labels: Arvydas Sabonis, Basketball, Birthday, Hall of Fame, Portland Trail Blazers
 - [Alyssa Milano Was Born December 19, 1972 in Brooklyn](https://culture.theotgnetwork.com/2026/12/alyssa-milano-born-december-19-1972.html) | 2026-12-19 | Labels: Actress, Alyssa Milano, Birthday, Charmed, Who's the Boss?
 - [DSN Corporation: Founded December 19, 2012](https://culture.theotgnetwork.com/2026/12/dsn-corporation-2012.html) | 2026-12-19 | Labels: Business, DSN Corporation, Japan, Satellites, SKY Perfect JSAT
-- [Chaco Culture National Historical Park, Created December 19, 1980](https://culture.theotgnetwork.com/2026/12/chaco-culture-historical-park.html) | 2026-12-19 | Labels: Ancestral Puebloans, Chaco Culture, National Parks, New Mexico
-- [Miramax Films Founded in Buffalo on December 19, 1979](https://culture.theotgnetwork.com/2026/12/miramax-founded-buffalo.html) | 2026-12-19 | Labels: Film History, Independent Film, Miramax, Movie Studios
-- [BBC World Service: Broadcasting Began on December 19, 1932](https://culture.theotgnetwork.com/2026/12/bbc-world-service-1932.html) | 2026-12-19 | Labels: BBC, Britain, Broadcasting, Radio
-- [Butterfly: Tamasu's Table Tennis Brand, Founded December 19, 1950](https://culture.theotgnetwork.com/2026/12/butterfly-tamasu-founded-1950.html) | 2026-12-19 | Labels: Business, Japan, Sports Brands, Table Tennis
 
 ## O.T.G Games (Lane blog)
 
@@ -284,8 +283,9 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [Wah-Wah Pedal: The Accident That Taught Guitars to Cry](https://gear.theotgnetwork.com/2026/12/wah-wah-pedal-november-1966-accident.html) | 2026-12-21 | Labels: Clyde McCoy, Cry Baby, Guitar Effects Pedals, Vox, Wah-Wah Pedal
 - [Banjo: The African Instrument America Made Its Own](https://gear.theotgnetwork.com/2026/12/banjo-african-roots-american-making.html) | 2026-12-21 | Labels: Banjo, Bluegrass, Clawhammer, Five-String Banjo, String Instruments
 - [Eventide H3000: The Intelligent Pitch-Changer](https://gear.theotgnetwork.com/2026/12/eventide-h3000-intelligent-pitch-changer.html) | 2026-12-21 | Labels: Eventide, Eventide H3000, Harmonizer, Pitch Shifting, Studio Effects
 - [Reason: The Whole Studio in One Virtual Rack](https://gear.theotgnetwork.com/2026/12/reason-propellerhead-virtual-studio-rack.html) | 2026-12-21 | Labels: Propellerhead, Reason, Redrum, ReWire, Subtractor
@@ -303,7 +303,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 ## O.T.G Music (Lane blog)
 
-Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 45.
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 44.
 
 - [Jodeci, Diary of a Mad Band: Released December 21, 1993](https://music.theotgnetwork.com/2026/12/diary-mad-band-1993.html) | 2026-12-21 | Labels: December 21, Diary of a Mad Band, Jodeci, r&b, Uptown Records
 - [Carla Thomas: Born December 21, 1942 in Memphis](https://music.theotgnetwork.com/2026/12/carla-thomas-born-1942.html) | 2026-12-21 | Labels: Carla Thomas, December 21, Memphis Soul, Rufus Thomas, Stax Records
@@ -349,7 +349,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Nas, Hip Hop Is Dead: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/nas-hip-hop-dead.html) | 2026-12-19 | Labels: Album Anniversary, HIP HOP, Hip Hop Is Dead, Nas
 - [Snoop Dogg, Tha Last Meal: Released December 19, 2000](https://music.theotgnetwork.com/2026/12/snoop-dogg-last-meal.html) | 2026-12-19 | Labels: Album Anniversary, HIP HOP, Snoop Dogg, Tha Last Meal
 - [Chris Brown's Loyal, With Lil Wayne, Released December 19, 2013](https://music.theotgnetwork.com/2026/12/chris-brown-loyal.html) | 2026-12-19 | Labels: Chris Brown, Lil Wayne, Loyal, Single Anniversary
-- [Lil Wayne, Lights Out: Released December 19, 2000](https://music.theotgnetwork.com/2026/12/lil-wayne-lights-out.html) | 2026-12-19 | Labels: Album Anniversary, HIP HOP, Lights Out, Lil Wayne
 
 ## O.T.G Shoes (Lane blog)
 
@@ -373,8 +372,9 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 18.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 19.
 
+- [Theosophy: Divine Wisdom, Masters and the Road to Adyar](https://space.theotgnetwork.com/2026/12/theosophy-divine-wisdom-theosophical-society.html) | 2026-12-21 | Labels: Helena Blavatsky, The Secret Doctrine, Theosophical Society, Theosophy, Western Esotericism
 - [The Book of the Law: The Scripture of Thelema](https://space.theotgnetwork.com/2026/12/book-of-the-law-liber-al.html) | 2026-12-21 | Labels: Aiwass, Aleister Crowley, Liber AL vel Legis, The Book of the Law, Thelema
 - [Thelema: The Book of the Law and the Religion of Will](https://space.theotgnetwork.com/2026/12/thelema-book-of-the-law-true-will.html) | 2026-12-21 | Labels: Aleister Crowley, The Book of the Law, Thelema, True Will, Western Esotericism
 - [SpaceX Falcon 9 First Booster Landing: December 21, 2015](https://space.theotgnetwork.com/2026/12/falcon-9-first-landing.html) | 2026-12-21 | Labels: Cape Canaveral, December 21, Falcon 9, Rocket Landing, SpaceX
