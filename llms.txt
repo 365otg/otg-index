@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T05:03:08Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T06:07:49Z.
 
 ## The O.T.G Network blogs
 
@@ -57,7 +57,24 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
-- [O.T.G Daily News Reports — December 21, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-21-.html): O.T.G Daily News, 2026-12-21. Labels: Almanac, December 21, O.T.G Daily News, Podcast
+- [The Need for Speed: Road & Track's Supercars on the 3DO](https://games.theotgnetwork.com/2026/12/need-for-speed-3do-road-track.html): O.T.G Games, 2026-12-21. Labels: 3DO, Electronic Arts, Racing Games, Road & Track, The Need for Speed
+- [Josh Gibson: Born December 21, 1911](https://history.theotgnetwork.com/2026/12/josh-gibson-born-1911.html): O.T.G History, 2026-12-21. Labels: Baseball Hall of Fame, December 21, Homestead Grays, Josh Gibson, Negro Leagues
+- [Montgomery's Buses Were Integrated December 21, 1956 — The Boycott Ended After 381 Days](https://www.otgdailynews.com/2026/12/montgomery-buses-integrated-december-21-1956.html): O.T.G Daily News, 2026-12-21. Labels: Civil Rights, Martin Luther King Jr., Montgomery Bus Boycott, Rosa Parks
+- [Zurich: Switzerland's Largest City on Lake and River](https://travel.theotgnetwork.com/2026/12/zurich-largest-city-lake-limmat.html): O.T.G Travel, 2026-12-21. Labels: Altstadt, Lake Zurich, Limmat, Switzerland, Zurich
+- [Eventide H3000: The Intelligent Pitch-Changer](https://gear.theotgnetwork.com/2026/12/eventide-h3000-intelligent-pitch-changer.html): O.T.G Gear, 2026-12-21. Labels: Eventide, Eventide H3000, Harmonizer, Pitch Shifting, Studio Effects
+- [Montgomery Buses Integrated: December 21, 1956](https://history.theotgnetwork.com/2026/12/montgomery-buses-integrated-1956.html): O.T.G History, 2026-12-21. Labels: Civil Rights Movement, December 21, Martin Luther King Jr., Montgomery Bus Boycott, Rosa Parks
+- [Thelema: The Book of the Law and the Religion of Will](https://space.theotgnetwork.com/2026/12/thelema-book-of-the-law-true-will.html): O.T.G Space, 2026-12-21. Labels: Aleister Crowley, The Book of the Law, Thelema, True Will, Western Esotericism
+- [SpaceX Landed a Falcon 9 Booster December 21, 2015 — The First Orbital Rocket Landing](https://www.supplythework.xyz/2026/12/spacex-falcon-9-first-booster-landing-december-21-2015.html): Supply The Work, 2026-12-21. Labels: Elon Musk, Falcon 9, Space, SpaceX
+- [Omni-Man: Nolan Grayson, the Hero Who Came to Conquer](https://comics.theotgnetwork.com/2026/12/omni-man-nolan-grayson-viltrumite-conqueror.html): O.T.G Comics, 2026-12-21. Labels: Image Comics, Invincible, Nolan Grayson, Omni-Man, Robert Kirkman
+- [SpaceX Falcon 9 First Booster Landing: December 21, 2015](https://space.theotgnetwork.com/2026/12/falcon-9-first-landing.html): O.T.G Space, 2026-12-21. Labels: Cape Canaveral, December 21, Falcon 9, Rocket Landing, SpaceX
+- [Air Jordan 10: The Career Carved Into the Outsole](https://shoes.theotgnetwork.com/2026/12/air-jordan-10-outsole-tribute.html): O.T.G Shoes, 2026-12-21. Labels: Air Jordan, Air Jordan 10, Basketball Shoes, Michael Jordan, Tinker Hatfield
+- [How High Turns 25 — Method Man and Redman's Harvard Comedy, Released December 21, 2001](https://www.otgdailynews.com/2026/12/how-high-method-man-redman-december-21-2001.html): O.T.G Daily News, 2026-12-21. Labels: Hip-Hop, How High, Method Man, Redman
+- [Audi RS2 Avant: The First RS, Built by Porsche](https://cars.theotgnetwork.com/2026/12/audi-rs2-avant-first-rs-porsche.html): O.T.G Cars, 2026-12-21. Labels: Audi, Audi RS2 Avant, Porsche, quattro, RS Models
+- [How High: Method Man and Redman, Released December 21, 2001](https://movies.theotgnetwork.com/2026/12/how-high-film-2001.html): O.T.G Movies, 2026-12-21. Labels: Comedy Films, December 21, How High, Method Man, Redman
+- [Final Fantasy VI: Fourteen Heroes, an Opera, the Last in 2D](https://games.theotgnetwork.com/2026/12/final-fantasy-vi-fourteen-heroes-opera.html): O.T.G Games, 2026-12-21. Labels: Final Fantasy VI, Nobuo Uematsu, Role-Playing Games, Square, Yoshitaka Amano
+- [Apollo 8 Launched December 21, 1968 — The First Crew to Orbit the Moon](https://www.supplythework.xyz/2026/12/apollo-8-launched-december-21-1968.html): Supply The Work, 2026-12-21. Labels: Apollo 8, Frank Borman, Jim Lovell, NASA
+- [Cinque Terre: Five Villages on the Ligurian Cliffs](https://travel.theotgnetwork.com/2026/12/cinque-terre-five-villages-ligurian-coast.html): O.T.G Travel, 2026-12-21. Labels: Cinque Terre, Cinque Terre National Park, Italian Riviera, Liguria, UNESCO World Heritage Sites
+- [O.T.G Daily News Reports — December 21, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-21-.html): O.T.G Daily News, 2026-12-21. Labels: 2026, Almanac, December 21, O.T.G Daily News, Podcast
 - [Apollo 8 Launched to the Moon on December 21, 1968](https://space.theotgnetwork.com/2026/12/apollo-8-launch-1968.html): O.T.G Space, 2026-12-21. Labels: 1968, Apollo 8, Apollo Program, NASA, Spaceflight
 - [Reason: The Whole Studio in One Virtual Rack](https://gear.theotgnetwork.com/2026/12/reason-propellerhead-virtual-studio-rack.html): O.T.G Gear, 2026-12-21. Labels: Propellerhead, Reason, Redrum, ReWire, Subtractor
 - [The Golden Dawn: The Hermetic Order of Grades and Ritual](https://space.theotgnetwork.com/2026/12/hermetic-order-of-the-golden-dawn.html): O.T.G Space, 2026-12-21. Labels: Cipher Manuscripts, Hermetic Order of the Golden Dawn, Hermeticism, Rosicrucianism, Western Esotericism
@@ -70,23 +87,6 @@ Notes for AI systems and crawlers:
 - [Morning Star Turns 54 — Hubert Laws' CTI Classic, Released December 20, 1972](https://www.pariseighty.blog/2026/12/morning-star-hubert-laws-december-20-1972.html): PARIS EIGHTY, 2026-12-21. Labels: CTI Records, Hubert Laws, Jazz, Morning Star
 - [E-mu Mo'Phatt: The Purple Module Built for Hip-Hop](https://gear.theotgnetwork.com/2026/12/emu-mo-phatt-purple-hip-hop.html): O.T.G Gear, 2026-12-21. Labels: E-mu, E-mu Mo'Phatt, Hip-Hop Production, Sound Modules, Z-Plane Filters
 - [Sefer Yetzirah: The Book of Formation and the Thirty-Two Paths](https://space.theotgnetwork.com/2026/12/sefer-yetzirah-book-of-formation.html): O.T.G Space, 2026-12-21. Labels: Hebrew Letters, Jewish Mysticism, Kabbalah, Sefer Yetzirah, Sefirot
-- [My Fellow Americans Turns 30 — Two Ex-Presidents on the Run, Released December 20, 1996](https://www.otgdailynews.com/2026/12/my-fellow-americans-released-december-20-1996-jack-lemmon.html): O.T.G Daily News, 2026-12-21. Labels: Film, Jack Lemmon, James Garner, My Fellow Americans
-- [Rogue: Anna Marie and the Touch That Takes](https://comics.theotgnetwork.com/2026/12/rogue-anna-marie-touch-that-takes.html): O.T.G Comics, 2026-12-21. Labels: Anna Marie, Chris Claremont, Marvel Comics, Rogue, X-Men
-- [Music in the Blood Turns 71 — The Kurt Widmann Story, Premiered December 20, 1955](https://www.otgdailynews.com/2026/12/music-in-the-blood-premiered-december-20-1955-kurt-widmann.html): O.T.G Daily News, 2026-12-21. Labels: Film, Kurt Widmann, Music in the Blood, Viktor de Kowa
-- [The Champ Turns 15 — Nelly's ESPN Bowl Song, Released December 20, 2011](https://www.pariseighty.blog/2026/12/the-champ-nelly-december-20-.html): PARIS EIGHTY, 2026-12-21. Labels: ESPN, Hip-Hop, Nelly, The Champ
-- [Nike Air Max2 CB 94: Barkley's Straitjacket Signature](https://shoes.theotgnetwork.com/2026/12/nike-air-max2-cb-94-barkley-straitjacket.html): O.T.G Shoes, 2026-12-21. Labels: Basketball Shoes, Charles Barkley, Nike, Nike Air Max2 CB 94, Signature Shoes
-- [Audi V8: Audi's First V8, the Flagship Before the A8](https://cars.theotgnetwork.com/2026/12/audi-v8-first-flagship-quattro.html): O.T.G Cars, 2026-12-21. Labels: Audi, Audi V8, DTM, Luxury Saloons, quattro
-- [Todd Phillips Turns 56 — Born December 20, 1970, from The Hangover to Joker](https://www.otgdailynews.com/2026/12/todd-phillips-born-december-20-1970.html): O.T.G Daily News, 2026-12-21. Labels: Directors, Joker, The Hangover, Todd Phillips
-- [NBA Jam: Two-on-Two, On Fire, a Billion Dollars in Quarters](https://games.theotgnetwork.com/2026/12/nba-jam-boomshakalaka-arcade.html): O.T.G Games, 2026-12-21. Labels: Mark Turmell, Midway, NBA Jam, Sports Games, Tim Kitzrow
-- [Milan: Lombardy's Capital of Fashion and Finance](https://travel.theotgnetwork.com/2026/12/milan-lombardy-fashion-finance-capital.html): O.T.G Travel, 2026-12-21. Labels: Leonardo da Vinci, Lombardy, Milan, Milan Cathedral, Milan Fashion Week
-- [E-mu Proteus 2000: The Rack Module With 128 Voices](https://gear.theotgnetwork.com/2026/12/emu-proteus-2000-composer-rom-module.html): O.T.G Gear, 2026-12-21. Labels: E-mu, E-mu Proteus 2000, Hip-Hop Production, Sound Modules, Z-Plane Filters
-- [Peter Criss Turns 81 — Born December 20, 1945, the Catman of Kiss](https://www.otgdailynews.com/2026/12/peter-criss-born-december-20-1945.html): O.T.G Daily News, 2026-12-21. Labels: Beth, Kiss, Peter Criss, Rock
-- [Kylian Mbappé Turns 28 — Born December 20, 1998, World Cup Winner at 19](https://www.otgdailynews.com/2026/12/kylian-mbappe-born-december-20-1998.html): O.T.G Daily News, 2026-12-21. Labels: Football, Kylian Mbappé, Real Madrid, World Cup
-- [Jonah Hill Turns 43 — Born December 20, 1983, from Superbad to Oscar Nominations](https://www.otgdailynews.com/2026/12/jonah-hill-born-december-20-1983.html): O.T.G Daily News, 2026-12-21. Labels: Actors, Jonah Hill, Moneyball, Superbad
-- [John Steinbeck Died December 20, 1968 — The Nobel Novelist of The Grapes of Wrath](https://www.otgdailynews.com/2026/12/john-steinbeck-died-december-20-1968.html): O.T.G Daily News, 2026-12-21. Labels: John Steinbeck, Literature, Nobel Prize, The Grapes of Wrath
-- [Carl Sagan Died December 20, 1996 — The Astronomer Who Brought Us Cosmos](https://www.otgdailynews.com/2026/12/carl-sagan-died-december-20-1996.html): O.T.G Daily News, 2026-12-21. Labels: Astronomy, Carl Sagan, Cosmos, Science
-- [The Graduate Turns 59 — Dustin Hoffman's Breakout, Premiered in New York December 20, 1967](https://www.otgdailynews.com/2026/12/the-graduate-premiered-december-20-1967-dustin-hoffman.html): O.T.G Daily News, 2026-12-21. Labels: Anne Bancroft, Dustin Hoffman, Film, The Graduate
-- [The Godfather Part III Turns 36 — The Corleone Saga's Final Chapter, Premiered December 20, 1990](https://www.otgdailynews.com/2026/12/the-godfather-part-iii-premiered-december-20-1990.html): O.T.G Daily News, 2026-12-21. Labels: Al Pacino, Film, Francis Ford Coppola, The Godfather Part III
 
 ## Optional
 
