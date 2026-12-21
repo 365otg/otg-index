@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T08:50:26Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T09:05:32Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Walk Hard Turns 19 — The Dewey Cox Story, Released December 21, 2007](https://www.otgdailynews.com/2026/12/walk-hard-dewey-cox-story-december-21-2007.html): O.T.G Daily News, 2026-12-21. Labels: Comedy, Film, John C. Reilly, Walk Hard: The Dewey Cox Story
+- [Mega Shark Versus Crocosaurus Hit DVD December 21, 2010](https://movies.theotgnetwork.com/2026/12/mega-shark-versus-crocosaurus-2010.html): O.T.G Movies, 2026-12-21. Labels: Creature Features, December 21, Jaleel White, Mega Shark Versus Crocosaurus, The Asylum
 - [Wah-Wah Pedal: The Accident That Taught Guitars to Cry](https://gear.theotgnetwork.com/2026/12/wah-wah-pedal-november-1966-accident.html): O.T.G Gear, 2026-12-21. Labels: Clyde McCoy, Cry Baby, Guitar Effects Pedals, Vox, Wah-Wah Pedal
 - [Girl, Interrupted Turns 27 — Winona Ryder and Angelina Jolie, Released December 21, 1999](https://www.otgdailynews.com/2026/12/girl-interrupted-december-21-1999.html): O.T.G Daily News, 2026-12-21. Labels: Angelina Jolie, Film, Girl, Interrupted, Winona Ryder
 - [The Bonfire of the Vanities Opened December 21, 1990](https://movies.theotgnetwork.com/2026/12/bonfire-of-the-vanities-1990.html): O.T.G Movies, 2026-12-21. Labels: Brian De Palma, December 21, The Bonfire of the Vanities, Tom Hanks, Tom Wolfe
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Swamp Thing: The Plant That Thought It Was Alec Holland](https://comics.theotgnetwork.com/2026/12/swamp-thing-alec-holland-avatar-green.html): O.T.G Comics, 2026-12-21. Labels: Alan Moore, Alec Holland, Bernie Wrightson, DC Comics, Swamp Thing
 - [Betty Wright: Born December 21, 1953 in Miami](https://music.theotgnetwork.com/2026/12/betty-wright-born-1953.html): O.T.G Music, 2026-12-21. Labels: Betty Wright, Clean Up Woman, December 21, Miami, Soul Music
 - [Florence Griffith Joyner Was Born December 21, 1959 — Flo-Jo, the Fastest Woman Ever](https://www.otgdailynews.com/2026/12/florence-griffith-joyner-born-december-21-1959.html): O.T.G Daily News, 2026-12-21. Labels: Flo-Jo, Florence Griffith Joyner, Olympics, Track and Field
-- [Fila Grant Hill 1: The Rookie Shoe That Moved 1.5 Million Pairs](https://shoes.theotgnetwork.com/2026/12/fila-grant-hill-1-rookie-shoe.html): O.T.G Shoes, 2026-12-21. Labels: Basketball Shoes, Fila, Fila Grant Hill 1, Grant Hill, Signature Shoes
-- [Florence Griffith Joyner: Born December 21, 1959](https://history.theotgnetwork.com/2026/12/florence-griffith-joyner-birthday.html): O.T.G History, 2026-12-21. Labels: December 21, Florence Griffith Joyner, Olympic Games, Track and Field, World Records
 
 ## Optional
 

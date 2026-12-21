@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-21T08:50:26Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-21T09:05:32Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -11,8 +11,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 ## O.T.G Daily News (House blog)
 
-News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 41.
+News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 42.
 
+- [Walk Hard Turns 19 — The Dewey Cox Story, Released December 21, 2007](https://www.otgdailynews.com/2026/12/walk-hard-dewey-cox-story-december-21-2007.html) | 2026-12-21 | Labels: Comedy, Film, John C. Reilly, Walk Hard: The Dewey Cox Story
 - [Girl, Interrupted Turns 27 — Winona Ryder and Angelina Jolie, Released December 21, 1999](https://www.otgdailynews.com/2026/12/girl-interrupted-december-21-1999.html) | 2026-12-21 | Labels: Angelina Jolie, Film, Girl, Interrupted, Winona Ryder
 - [The President's Analyst Turns 59 — James Coburn's Cold War Satire, Released December 21, 1967](https://www.otgdailynews.com/2026/12/the-presidents-analyst-december-21-1967.html) | 2026-12-21 | Labels: 1967, Film, James Coburn, The President's Analyst
 - [The Long Walk Home Arrived December 21, 1990 — The Montgomery Boycott on Film](https://www.otgdailynews.com/2026/12/the-long-walk-home-december-21-1990.html) | 2026-12-21 | Labels: Film, Sissy Spacek, The Long Walk Home, Whoopi Goldberg
@@ -180,8 +181,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
+- [Mega Shark Versus Crocosaurus Hit DVD December 21, 2010](https://movies.theotgnetwork.com/2026/12/mega-shark-versus-crocosaurus-2010.html) | 2026-12-21 | Labels: Creature Features, December 21, Jaleel White, Mega Shark Versus Crocosaurus, The Asylum
 - [The Bonfire of the Vanities Opened December 21, 1990](https://movies.theotgnetwork.com/2026/12/bonfire-of-the-vanities-1990.html) | 2026-12-21 | Labels: Brian De Palma, December 21, The Bonfire of the Vanities, Tom Hanks, Tom Wolfe
 - [Walk Hard: The Dewey Cox Story Opened December 21, 2007](https://movies.theotgnetwork.com/2026/12/walk-hard-dewey-cox-2007.html) | 2026-12-21 | Labels: Comedy Films, John C. Reilly, Judd Apatow, Music Biopic Parody, Walk Hard
 - [Girl, Interrupted Opened in Theaters December 21, 1999](https://movies.theotgnetwork.com/2026/12/girl-interrupted-1999-release.html) | 2026-12-21 | Labels: 1990s Drama, Angelina Jolie, December 21, Girl Interrupted, Winona Ryder
@@ -303,7 +305,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 ## O.T.G Music (Lane blog)
 
-Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 44.
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 42.
 
 - [Jodeci, Diary of a Mad Band: Released December 21, 1993](https://music.theotgnetwork.com/2026/12/diary-mad-band-1993.html) | 2026-12-21 | Labels: December 21, Diary of a Mad Band, Jodeci, r&b, Uptown Records
 - [Carla Thomas: Born December 21, 1942 in Memphis](https://music.theotgnetwork.com/2026/12/carla-thomas-born-1942.html) | 2026-12-21 | Labels: Carla Thomas, December 21, Memphis Soul, Rufus Thomas, Stax Records
@@ -347,8 +349,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Styles P, Time Is Money: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/time-is-money.html) | 2026-12-19 | Labels: Albums, Ruff Ryders, Styles P, The LOX, Time Is Money
 - [Rick Ross, The Devil Is a Lie: Released December 19, 2013](https://music.theotgnetwork.com/2026/12/the-devil-is-a-lie.html) | 2026-12-19 | Labels: Jay-Z, Mastermind, Rick Ross, Singles, The Devil Is a Lie
 - [Nas, Hip Hop Is Dead: Released December 19, 2006](https://music.theotgnetwork.com/2026/12/nas-hip-hop-dead.html) | 2026-12-19 | Labels: Album Anniversary, HIP HOP, Hip Hop Is Dead, Nas
-- [Snoop Dogg, Tha Last Meal: Released December 19, 2000](https://music.theotgnetwork.com/2026/12/snoop-dogg-last-meal.html) | 2026-12-19 | Labels: Album Anniversary, HIP HOP, Snoop Dogg, Tha Last Meal
-- [Chris Brown's Loyal, With Lil Wayne, Released December 19, 2013](https://music.theotgnetwork.com/2026/12/chris-brown-loyal.html) | 2026-12-19 | Labels: Chris Brown, Lil Wayne, Loyal, Single Anniversary
 
 ## O.T.G Shoes (Lane blog)
 
