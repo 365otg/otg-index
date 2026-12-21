@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T00:58:23Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T02:00:24Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [John Steinbeck Died December 20, 1968 — The Nobel Novelist of The Grapes of Wrath](https://www.otgdailynews.com/2026/12/john-steinbeck-died-december-20-1968.html): O.T.G Daily News, 2026-12-21. Labels: John Steinbeck, Literature, Nobel Prize, The Grapes of Wrath
+- [Carl Sagan Died December 20, 1996 — The Astronomer Who Brought Us Cosmos](https://www.otgdailynews.com/2026/12/carl-sagan-died-december-20-1996.html): O.T.G Daily News, 2026-12-21. Labels: Astronomy, Carl Sagan, Cosmos, Science
+- [The Graduate Turns 59 — Dustin Hoffman's Breakout, Premiered in New York December 20, 1967](https://www.otgdailynews.com/2026/12/the-graduate-premiered-december-20-1967-dustin-hoffman.html): O.T.G Daily News, 2026-12-21. Labels: Anne Bancroft, Dustin Hoffman, Film, The Graduate
+- [The Godfather Part III Turns 36 — The Corleone Saga's Final Chapter, Premiered December 20, 1990](https://www.otgdailynews.com/2026/12/the-godfather-part-iii-premiered-december-20-1990.html): O.T.G Daily News, 2026-12-21. Labels: Al Pacino, Film, Francis Ford Coppola, The Godfather Part III
 - [Once Upon a Time in the West Turns 58 — Sergio Leone's Epic, Premiered in Rome December 20, 1968](https://www.otgdailynews.com/2026/12/once-upon-a-time-in-the-west-premiered-december-20-1968.html): O.T.G Daily News, 2026-12-21. Labels: Film, Henry Fonda, Once Upon a Time in the West, Sergio Leone
 - [It's a Wonderful Life Turns 80 — Frank Capra's Christmas Classic, Premiered December 20, 1946](https://www.otgdailynews.com/2026/12/its-a-wonderful-life-premiered-december-20-1946.html): O.T.G Daily News, 2026-12-21. Labels: Film, Frank Capra, It's a Wonderful Life, James Stewart
 - [Gangs of New York Turns 24 — Scorsese's Five Points Epic, Released December 20, 2002](https://www.otgdailynews.com/2026/12/gangs-of-new-york-released-december-20-2002-scorsese.html): O.T.G Daily News, 2026-12-21. Labels: Film, Gangs of New York, Leonardo DiCaprio, Martin Scorsese
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Ethel Barrymore Theatre Turns 98 — Broadway's House Opens December 20, 1928](https://www.pariseighty.blog/2026/12/ethel-barrymore-theatre-december-20-1928.html): PARIS EIGHTY, 2026-12-20. Labels: Broadway, Ethel Barrymore Theatre, New York, Theatre
 - [Nike Air Diamond Turf II: Deion Sanders's Second Signature](https://shoes.theotgnetwork.com/2026/12/nike-air-diamond-turf-ii-second-signature.html): O.T.G Shoes, 2026-12-20. Labels: Cross Training Shoes, Deion Sanders, Nike, Nike Air Diamond Turf II, Signature Shoes
 - [Finding Forrester Turns 26 — Sean Connery's Bronx Mentor, Released December 20, 2000](https://www.otgdailynews.com/2026/12/finding-forrester-december-20-2000-sean-connery.html): O.T.G Daily News, 2026-12-20. Labels: Film, Finding Forrester, Gus Van Sant, Sean Connery
-- [Audi Sport Quattro: The Short Car Built for Group B](https://cars.theotgnetwork.com/2026/12/audi-sport-quattro-group-b-homologation.html): O.T.G Cars, 2026-12-20. Labels: Audi, Audi Sport Quattro, Group B Rally, Homologation Specials, Walter Röhrl
-- [Home of the Brave Turns 20 — Samuel L. Jackson's Iraq War Drama, Released December 20, 2006](https://www.otgdailynews.com/2026/12/home-of-the-brave-december-20-2006-samuel-l-jackson.html): O.T.G Daily News, 2026-12-20. Labels: 50 Cent, Film, Home of the Brave, Samuel L. Jackson
-- [The Legend of Zelda: A Link to the Past: Two Worlds, One Hyrule](https://games.theotgnetwork.com/2026/12/a-link-to-the-past-two-worlds.html): O.T.G Games, 2026-12-20. Labels: Action-Adventure Games, Koji Kondo, Nintendo, Takashi Tezuka, The Legend of Zelda: A Link to the Past
-- [Music in the Blood: Released December 20, 1955](https://movies.theotgnetwork.com/2026/12/music-in-the-blood-1955.html): O.T.G Movies, 2026-12-20. Labels: Erik Ode, German Cinema, Music in the Blood, Viktor de Kowa
 
 ## Optional
 
