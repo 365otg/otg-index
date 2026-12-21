@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T10:58:09Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T13:06:29Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,24 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [The Marathon Turns 16 — Nipsey Hussle's First All Money In Mixtape, Released December 21, 2010](https://www.pariseighty.blog/2026/12/the-marathon-nipsey-hussle-december-21-2010.html): PARIS EIGHTY, 2026-12-21. Labels: All Money In, Hip-Hop, Nipsey Hussle, The Marathon
+- [The Weeknd, Echoes of Silence: Released December 21, 2011](https://music.theotgnetwork.com/2026/12/weeknd-echoes-of-silence.html): O.T.G Music, 2026-12-21. Labels: Alternative R&B, December 21, Mixtape, The Weeknd, Toronto
+- [Nike Air Max CB 34: Barkley's Godzilla Signature of 1995](https://shoes.theotgnetwork.com/2026/12/nike-air-max-cb-34-godzilla-signature.html): O.T.G Shoes, 2026-12-21. Labels: Basketball Shoes, Charles Barkley, Nike, Nike Air Max CB 34, Signature Shoes
+- [Dionne Warwick, Here I Am: Released December 21, 1965](https://music.theotgnetwork.com/2026/12/dionne-warwick-here-i-am.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, December 21, Dionne Warwick, Scepter Records, Soul
+- [...And Then There Was X Turns 27 — DMX's Third Straight No. 1 Album, Released December 21, 1999](https://www.pariseighty.blog/2026/12/and-then-there-was-x-dmx-december-21-1999.html): PARIS EIGHTY, 2026-12-21. Labels: ... And Then There Was X, DMX, Hip-Hop, Ruff Ryders
+- [Marvin Gaye, You: Released December 21, 1967](https://music.theotgnetwork.com/2026/12/marvin-gaye-you-single.html): O.T.G Music, 2026-12-21. Labels: December 21, Marvin Gaye, Motown, Tamla, You
+- [Audi Q7: The First Audi SUV, Previewed by Pikes Peak](https://cars.theotgnetwork.com/2026/12/audi-q7-first-audi-suv.html): O.T.G Cars, 2026-12-21. Labels: Audi, Audi Q7, Pikes Peak quattro, quattro, SUVs
+- [Apollo Kids Turns 16 — Ghostface Killah's Ninth Album, Released December 21, 2010](https://www.pariseighty.blog/2026/12/apollo-kids-ghostface-killah-december-21-2010.html): PARIS EIGHTY, 2026-12-21. Labels: Apollo Kids, Ghostface Killah, Hip-Hop, Wu-Tang Clan
+- [21 Savage, I Am > I Was: Released December 21, 2018](https://music.theotgnetwork.com/2026/12/21-savage-i-am-greater.html): O.T.G Music, 2026-12-21. Labels: 21 Savage, Album Anniversary, Atlanta, December 21, HIP HOP
+- [Night Trap: The Game That Built the Ratings Board](https://games.theotgnetwork.com/2026/12/night-trap-senate-hearings-ratings-board.html): O.T.G Games, 2026-12-21. Labels: Digital Pictures, ESRB, Full-Motion Video, Night Trap, Sega CD
+- [Nipsey Hussle, The Marathon: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/nipsey-hussle-the-marathon.html): O.T.G Music, 2026-12-21. Labels: December 21, HIP HOP, Los Angeles, Mixtape, Nipsey Hussle
+- [Disco Inferno Turns 22 — 50 Cent's Lead Single From The Massacre, Released December 21, 2004](https://www.pariseighty.blog/2026/12/disco-inferno-50-cent-december-21-2004.html): PARIS EIGHTY, 2026-12-21. Labels: 50 Cent, Disco Inferno, Hip-Hop, The Massacre
+- [DMX, ...And Then There Was X: Released December 21, 1999](https://music.theotgnetwork.com/2026/12/dmx-and-then-there-was-x.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, December 21, DMX, HIP HOP, Ruff Ryders
+- [Bruges: The Canal City That Kept Its Medieval Heart](https://travel.theotgnetwork.com/2026/12/bruges-canal-city-medieval-heart.html): O.T.G Travel, 2026-12-21. Labels: Belfry of Bruges, Bruges, Flanders, Hanseatic League, West Flanders
+- [Still I Rise Turns 27 — 2Pac and the Outlawz, Released December 21, 1999](https://www.pariseighty.blog/2026/12/still-i-rise-2pac-december-21-1999.html): PARIS EIGHTY, 2026-12-21. Labels: 2pac, Hip-Hop, Outlawz, Still I Rise
+- [Ghostface Killah, Apollo Kids: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/ghostface-killah-apollo-kids-album.html): O.T.G Music, 2026-12-21. Labels: Apollo Kids, December 21, Def Jam, Ghostface Killah, Wu-Tang Clan
+- [Jimi Hendrix Turns 53 — The 1973 Rock Documentary, Released December 21, 1973](https://www.otgdailynews.com/2026/12/jimi-hendrix-film-december-21-1973.html): O.T.G Daily News, 2026-12-21. Labels: Documentary, Film, Jimi Hendrix, Rock
+- [Albert King Died December 21, 1992 — The King of the Blues Guitar, Remembered](https://www.otgdailynews.com/2026/12/albert-king-died-december-21-1992.html): O.T.G Daily News, 2026-12-21. Labels: Albert King, Black History, Blues, Stax
 - [2Pac and Outlawz, Still I Rise: Released December 21, 1999](https://music.theotgnetwork.com/2026/12/2pac-outlawz-still-i-rise.html): O.T.G Music, 2026-12-21. Labels: 2Pac, December 21, Interscope Records, Outlawz, Still I Rise
 - [Cairo University Turns 118 — Egypt's National University, Founded December 21, 1908](https://www.otgdailynews.com/2026/12/cairo-university-december-21-1908.html): O.T.G Daily News, 2026-12-21. Labels: Black History, Cairo University, education, Egypt
 - [Vox Clyde McCoy Wah: The First Wah Ever Sold](https://gear.theotgnetwork.com/2026/12/vox-clyde-mccoy-first-wah.html): O.T.G Gear, 2026-12-21. Labels: Clyde McCoy, Guitar Effects Pedals, Signature Pedals, Vox, Vox Clyde McCoy
@@ -69,24 +87,6 @@ Notes for AI systems and crawlers:
 - [Up the Sandbox Turns 54 — Barbra Streisand's Fantasy, Released December 21, 1972](https://www.otgdailynews.com/2026/12/up-the-sandbox-december-21-1972.html): O.T.G Daily News, 2026-12-21. Labels: 1972, Barbra Streisand, Film, Up the Sandbox
 - [Jamie Foxx, Best Night of My Life: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/jamie-foxx-best-night-album.html): O.T.G Music, 2026-12-21. Labels: Best Night of My Life, December 21, J Records, Jamie Foxx, R&B Albums
 - [Nike Air Max 95: Sergio Lozano's Anatomy Lesson in Neon](https://shoes.theotgnetwork.com/2026/12/nike-air-max-95-anatomy-lesson-neon.html): O.T.G Shoes, 2026-12-21. Labels: Air Max, Nike, Nike Air Max 95, Running Shoes, Sergio Lozano
-- [Mega Shark Versus Crocosaurus Turns 16 — Jaleel White's Monster Battle, Released December 21, 2010](https://www.otgdailynews.com/2026/12/mega-shark-versus-crocosaurus-december-21-2010.html): O.T.G Daily News, 2026-12-21. Labels: Film, Jaleel White, Mega Shark Versus Crocosaurus, The Asylum
-- [Protocol: Released December 21, 1984](https://movies.theotgnetwork.com/2026/12/protocol-goldie-hawn-comedy.html): O.T.G Movies, 2026-12-21. Labels: Comedy Films, December 21, Goldie Hawn, Herbert Ross, Protocol
-- [Audi RS6 (C5): The Biturbo V8 That Stepped Up From the RS4](https://cars.theotgnetwork.com/2026/12/audi-rs6-c5-biturbo-v8-flagship.html): O.T.G Cars, 2026-12-21. Labels: Audi, Audi RS6 (C5), Cosworth, quattro, RS Models
-- [The Bonfire of the Vanities Turns 36 — Tom Hanks and Bruce Willis, Released December 21, 1990](https://www.otgdailynews.com/2026/12/bonfire-of-the-vanities-december-21-1990.html): O.T.G Daily News, 2026-12-21. Labels: Bruce Willis, Film, The Bonfire of the Vanities, Tom Hanks
-- [NBA Jam Tournament Edition: The Update That Went Three Deep](https://games.theotgnetwork.com/2026/12/nba-jam-tournament-edition-three-deep.html): O.T.G Games, 2026-12-21. Labels: Acclaim, Midway, NBA Jam Tournament Edition, Sega Genesis, Sports Games
-- [Up the Sandbox Premiered December 21, 1972](https://movies.theotgnetwork.com/2026/12/up-the-sandbox-1972-premiere.html): O.T.G Movies, 2026-12-21. Labels: 1970s Film, Barbra Streisand, December 21, Irvin Kershner, Up the Sandbox
-- [Zermatt: The Car-Free Village at the Foot of the Matterhorn](https://travel.theotgnetwork.com/2026/12/zermatt-car-free-village-matterhorn.html): O.T.G Travel, 2026-12-21. Labels: Matterhorn, Swiss Alps, Switzerland, Valais, Zermatt
-- [Walk Hard Turns 19 — The Dewey Cox Story, Released December 21, 2007](https://www.otgdailynews.com/2026/12/walk-hard-dewey-cox-story-december-21-2007.html): O.T.G Daily News, 2026-12-21. Labels: Comedy, Film, John C. Reilly, Walk Hard: The Dewey Cox Story
-- [Mega Shark Versus Crocosaurus Hit DVD December 21, 2010](https://movies.theotgnetwork.com/2026/12/mega-shark-versus-crocosaurus-2010.html): O.T.G Movies, 2026-12-21. Labels: Creature Features, December 21, Jaleel White, Mega Shark Versus Crocosaurus, The Asylum
-- [Wah-Wah Pedal: The Accident That Taught Guitars to Cry](https://gear.theotgnetwork.com/2026/12/wah-wah-pedal-november-1966-accident.html): O.T.G Gear, 2026-12-21. Labels: Clyde McCoy, Cry Baby, Guitar Effects Pedals, Vox, Wah-Wah Pedal
-- [Girl, Interrupted Turns 27 — Winona Ryder and Angelina Jolie, Released December 21, 1999](https://www.otgdailynews.com/2026/12/girl-interrupted-december-21-1999.html): O.T.G Daily News, 2026-12-21. Labels: Angelina Jolie, Film, Girl, Interrupted, Winona Ryder
-- [The Bonfire of the Vanities Opened December 21, 1990](https://movies.theotgnetwork.com/2026/12/bonfire-of-the-vanities-1990.html): O.T.G Movies, 2026-12-21. Labels: Brian De Palma, December 21, The Bonfire of the Vanities, Tom Hanks, Tom Wolfe
-- [Theosophy: Divine Wisdom, Masters and the Road to Adyar](https://space.theotgnetwork.com/2026/12/theosophy-divine-wisdom-theosophical-society.html): O.T.G Space, 2026-12-21. Labels: Helena Blavatsky, The Secret Doctrine, Theosophical Society, Theosophy, Western Esotericism
-- [Walk Hard: The Dewey Cox Story Opened December 21, 2007](https://movies.theotgnetwork.com/2026/12/walk-hard-dewey-cox-2007.html): O.T.G Movies, 2026-12-21. Labels: Comedy Films, John C. Reilly, Judd Apatow, Music Biopic Parody, Walk Hard
-- [The President's Analyst Turns 59 — James Coburn's Cold War Satire, Released December 21, 1967](https://www.otgdailynews.com/2026/12/the-presidents-analyst-december-21-1967.html): O.T.G Daily News, 2026-12-21. Labels: 1967, Film, James Coburn, The President's Analyst
-- [Girl, Interrupted Opened in Theaters December 21, 1999](https://movies.theotgnetwork.com/2026/12/girl-interrupted-1999-release.html): O.T.G Movies, 2026-12-21. Labels: 1990s Drama, Angelina Jolie, December 21, Girl Interrupted, Winona Ryder
-- [Judge Dredd: The Lawman Who Never Shows His Face](https://comics.theotgnetwork.com/2026/12/judge-dredd-the-faceless-lawman.html): O.T.G Comics, 2026-12-21. Labels: British Comics, Carlos Ezquerra, John Wagner, Judge Dredd, Mega-City One
-- [The Long Walk Home Arrived December 21, 1990 — The Montgomery Boycott on Film](https://www.otgdailynews.com/2026/12/the-long-walk-home-december-21-1990.html): O.T.G Daily News, 2026-12-21. Labels: Film, Sissy Spacek, The Long Walk Home, Whoopi Goldberg
 
 ## Optional
 
