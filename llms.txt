@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T16:00:51Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-21T17:05:36Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Carsten Woll: Died December 21, 1962](https://music.theotgnetwork.com/2026/12/carsten-woll-norwegian-tenor.html): O.T.G Music, 2026-12-21. Labels: Brunswick Records, Carsten Woll, Norwegian-American, Recording History, Tenor
+- [World Party Turns 27 — Goodie Mob's Third Album, Released December 21, 1999](https://www.pariseighty.blog/2026/12/world-party-goodie-mob-december-21-1999.html): PARIS EIGHTY, 2026-12-21. Labels: CeeLo Green, Goodie Mob, Hip-Hop, World Party
+- [Huncho Jack, Jack Huncho: Released December 21, 2017](https://music.theotgnetwork.com/2026/12/huncho-jack-jack-huncho-album.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, HIP HOP, Huncho Jack, Quavo, Travis Scott
+- [Willie D, Controversy: Released December 21, 1989](https://music.theotgnetwork.com/2026/12/willie-d-controversy-album.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, Controversy, HIP HOP, Rap-A-Lot Records, Willie D
+- [Marca Turns 88 — Spain's Sports Daily, Founded December 21, 1938](https://www.supplythework.xyz/2026/12/marca-newspaper-founded-december-21-1938.html): Supply The Work, 2026-12-21. Labels: Football, Marca, Newspapers, Spain
+- [Young Money, We Are Young Money: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/we-are-young-money-album.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, HIP HOP, Lil Wayne, We Are Young Money, Young Money Entertainment
+- [Boone and Crockett Club Turns 139 — Theodore Roosevelt's Club, Founded December 21, 1887](https://www.otgdailynews.com/2026/12/boone-and-crockett-club-founded-december-21-1887.html): O.T.G Daily News, 2026-12-21. Labels: Boone and Crockett Club, Conservation, History, Theodore Roosevelt
 - [The Mind of Mannie Fresh: Released December 21, 2004](https://music.theotgnetwork.com/2026/12/mind-of-mannie-fresh-album.html): O.T.G Music, 2026-12-21. Labels: Cash Money Records, December 21, Mannie Fresh, Southern Rap, The Mind of Mannie Fresh
 - [American Colonization Society Turns 210 — Founded December 21, 1816, in Washington, D.C.](https://www.otgdailynews.com/2026/12/american-colonization-society-founded-december-21-1816.html): O.T.G Daily News, 2026-12-21. Labels: American Colonization Society, History, Liberia, Robert Finley
 - [808 State, Thermo Kings: Released December 21, 1996](https://music.theotgnetwork.com/2026/12/thermo-kings-remix-album.html): O.T.G Music, 2026-12-21. Labels: 808 State, December 21, Electronic Music, Remix Album, Thermo Kings
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [The Marathon Turns 16 — Nipsey Hussle's First All Money In Mixtape, Released December 21, 2010](https://www.pariseighty.blog/2026/12/the-marathon-nipsey-hussle-december-21-2010.html): PARIS EIGHTY, 2026-12-21. Labels: All Money In, Hip-Hop, Nipsey Hussle, The Marathon
 - [The Weeknd, Echoes of Silence: Released December 21, 2011](https://music.theotgnetwork.com/2026/12/weeknd-echoes-of-silence.html): O.T.G Music, 2026-12-21. Labels: Alternative R&B, December 21, Mixtape, The Weeknd, Toronto
 - [Nike Air Max CB 34: Barkley's Godzilla Signature of 1995](https://shoes.theotgnetwork.com/2026/12/nike-air-max-cb-34-godzilla-signature.html): O.T.G Shoes, 2026-12-21. Labels: Basketball Shoes, Charles Barkley, Nike, Nike Air Max CB 34, Signature Shoes
-- [Dionne Warwick, Here I Am: Released December 21, 1965](https://music.theotgnetwork.com/2026/12/dionne-warwick-here-i-am.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, December 21, Dionne Warwick, Scepter Records, Soul
-- [...And Then There Was X Turns 27 — DMX's Third Straight No. 1 Album, Released December 21, 1999](https://www.pariseighty.blog/2026/12/and-then-there-was-x-dmx-december-21-1999.html): PARIS EIGHTY, 2026-12-21. Labels: ... And Then There Was X, DMX, Hip-Hop, Ruff Ryders
-- [Marvin Gaye, You: Released December 21, 1967](https://music.theotgnetwork.com/2026/12/marvin-gaye-you-single.html): O.T.G Music, 2026-12-21. Labels: December 21, Marvin Gaye, Motown, Tamla, You
-- [Audi Q7: The First Audi SUV, Previewed by Pikes Peak](https://cars.theotgnetwork.com/2026/12/audi-q7-first-audi-suv.html): O.T.G Cars, 2026-12-21. Labels: Audi, Audi Q7, Pikes Peak quattro, quattro, SUVs
-- [Apollo Kids Turns 16 — Ghostface Killah's Ninth Album, Released December 21, 2010](https://www.pariseighty.blog/2026/12/apollo-kids-ghostface-killah-december-21-2010.html): PARIS EIGHTY, 2026-12-21. Labels: Apollo Kids, Ghostface Killah, Hip-Hop, Wu-Tang Clan
-- [21 Savage, I Am > I Was: Released December 21, 2018](https://music.theotgnetwork.com/2026/12/21-savage-i-am-greater.html): O.T.G Music, 2026-12-21. Labels: 21 Savage, Album Anniversary, Atlanta, December 21, HIP HOP
-- [Night Trap: The Game That Built the Ratings Board](https://games.theotgnetwork.com/2026/12/night-trap-senate-hearings-ratings-board.html): O.T.G Games, 2026-12-21. Labels: Digital Pictures, ESRB, Full-Motion Video, Night Trap, Sega CD
 
 ## Optional
 
