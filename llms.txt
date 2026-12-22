@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T12:00:15Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T13:05:28Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Joshua Bassett Turns 26 — The High School Musical Star Born December 22, 2000](https://www.pariseighty.blog/2026/12/joshua-bassett-born-december-22-2000.html): PARIS EIGHTY, 2026-12-22. Labels: Disney, High School Musical, Joshua Bassett, Pop
+- [Clyde Sowell, Elite Giants Pitcher at 16: Born December 22, 1931](https://sports.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G Sports, 2026-12-22. Labels: Baltimore Elite Giants, Clyde Sowell, December 22, Negro Leagues, Pitcher
+- [Jordin Sparks, Youngest American Idol Winner: Born December 22, 1989](https://music.theotgnetwork.com/2026/12/blog-post_129.html): O.T.G Music, 2026-12-22. Labels: American Idol, Birthday, December 22, Jordin Sparks, No Air
+- [Meghan Trainor of All About That Bass: Born December 22, 1993](https://music.theotgnetwork.com/2026/12/blog-post_543.html): O.T.G Music, 2026-12-22. Labels: All About That Bass, Birthday, December 22, Meghan Trainor, Pop Music
+- [Ray Pennington Was Born December 22, 1933 — The Songwriter Behind I'm a Ramblin' Man](https://www.pariseighty.blog/2026/12/ray-pennington-born-december-22-1933.html): PARIS EIGHTY, 2026-12-22. Labels: Country Music, Ray Pennington, Songwriter, Waylon Jennings
+- [Big Scarr, Memphis Rapper of 1017 Records: Died December 22, 2022](https://music.theotgnetwork.com/2026/12/blog-post_513.html): O.T.G Music, 2026-12-22. Labels: 1017 Records, Big Grim Reaper, Big Scarr, December 22, Memphis Rap
+- [Marva Whitney Died December 22, 2012 — Soul Sister #1 of the James Brown Revue, Remembered](https://www.pariseighty.blog/2026/12/marva-whitney-died-december-22-2012.html): PARIS EIGHTY, 2026-12-22. Labels: Funk, James Brown, Marva Whitney, Soul
 - [Joshua Bassett of High School Musical: Born December 22, 2000](https://music.theotgnetwork.com/2026/12/joshua-bassett-born-december-.html): O.T.G Music, 2026-12-22. Labels: Birthday, December 22, High School Musical, Joshua Bassett, Pop Music
 - [Hawkshaw Hawkins Was Born December 22, 1921 — Eleven Yards of Personality](https://www.pariseighty.blog/2026/12/hawkshaw-hawkins-born-december-22-1921.html): PARIS EIGHTY, 2026-12-22. Labels: Country Music, Grand Ole Opry, Hawkshaw Hawkins, Patsy Cline
 - [Ruth Wallis, Queen of the Double Entendre: Died December 22, 2007](https://music.theotgnetwork.com/2026/12/blog-post_990.html): O.T.G Music, 2026-12-22. Labels: Boobs! The Musical, Cabaret, December 22, Novelty Songs, Ruth Wallis
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [James W. Ford Was Born December 22, 1893 — The First Black American on a Presidential Ticket](https://www.otgdailynews.com/2026/12/james-w-ford-born-december-.html): O.T.G Daily News, 2026-12-22. Labels: Black History, Fisk University, James W. Ford, POLITICS
 - [DMX, Flesh of My Flesh: Released December 22, 1998](https://music.theotgnetwork.com/2026/12/blog-post_69.html): O.T.G Music, 2026-12-22. Labels: 1998, Def Jam, DMX, Flesh of My Flesh Blood of My Blood, Ruff Ryders
 - [Ma Rainey Died December 22, 1939 — The Mother of the Blues, Remembered](https://www.otgdailynews.com/2026/12/ma-rainey-died-december-22-1939.html): O.T.G Daily News, 2026-12-22. Labels: Blues, Ma Rainey, Mother of the Blues, Paramount Records
-- [Boyz II Men, Covered: Winter: Released December 22, 2010](https://music.theotgnetwork.com/2026/12/blog-post_639.html): O.T.G Music, 2026-12-22. Labels: 2010, Boyz II Men, Covered Winter, r&b, Rhythm Zone
-- [James W. Ford: Born December 22, 1893](https://history.theotgnetwork.com/2026/12/james-w.html): O.T.G History, 2026-12-22. Labels: 1893, Communist Party USA, Harlem, James W. Ford, Presidential History
-- [South Point Hotel, Casino & Spa Turns 21 — Opened December 22, 2005, as the South Coast](https://www.otgdailynews.com/2026/12/south-point-hotel-casino-and-spa-december-22-2005.html): O.T.G Daily News, 2026-12-22. Labels: Casinos, Hotels, Las Vegas, South Point
-- [Ma Rainey, Mother of the Blues, Died December 22, 1939](https://history.theotgnetwork.com/2026/12/blog-post_541.html): O.T.G History, 2026-12-22. Labels: 1939, Blues, Columbus Georgia, Ma Rainey, Mother of the Blues
-- [Encore Las Vegas Turns 18 — The $2.3 Billion Resort Opened December 22, 2008](https://www.otgdailynews.com/2026/12/encore-las-vegas-opened-december-22-2008.html): O.T.G Daily News, 2026-12-22. Labels: Casinos, Encore Las Vegas, Las Vegas, Wynn Las Vegas
-- [South Point Opened as the South Coast on December 22, 2005](https://history.theotgnetwork.com/2026/12/blog-post_514.html): O.T.G History, 2026-12-22. Labels: 2005, Coast Casinos, Las Vegas, Michael Gaughan, South Point
-- [KPIX-TV Turns 78 — San Francisco's First TV Station, Signed On December 22, 1948](https://www.otgdailynews.com/2026/12/kpix-tv-first-signed-on-december-22-1948.html): O.T.G Daily News, 2026-12-22. Labels: CBS, KPIX-TV, San Francisco, Television
 
 ## Optional
 

@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T12:00:15Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T13:05:28Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -68,6 +68,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 49.
 
+- [Joshua Bassett Turns 26 — The High School Musical Star Born December 22, 2000](https://www.pariseighty.blog/2026/12/joshua-bassett-born-december-22-2000.html) | 2026-12-22 | Labels: Disney, High School Musical, Joshua Bassett, Pop
+- [Ray Pennington Was Born December 22, 1933 — The Songwriter Behind I'm a Ramblin' Man](https://www.pariseighty.blog/2026/12/ray-pennington-born-december-22-1933.html) | 2026-12-22 | Labels: Country Music, Ray Pennington, Songwriter, Waylon Jennings
+- [Marva Whitney Died December 22, 2012 — Soul Sister #1 of the James Brown Revue, Remembered](https://www.pariseighty.blog/2026/12/marva-whitney-died-december-22-2012.html) | 2026-12-22 | Labels: Funk, James Brown, Marva Whitney, Soul
 - [Hawkshaw Hawkins Was Born December 22, 1921 — Eleven Yards of Personality](https://www.pariseighty.blog/2026/12/hawkshaw-hawkins-born-december-22-1921.html) | 2026-12-22 | Labels: Country Music, Grand Ole Opry, Hawkshaw Hawkins, Patsy Cline
 - [Bartier Cardi Turns 9 — Cardi B and 21 Savage's Second Single, Released December 22, 2017](https://www.pariseighty.blog/2026/12/bartier-cardi-cardi-b-december-22-2017.html) | 2026-12-22 | Labels: 21 Savage, Bartier Cardi, Cardi B, Hip-Hop
 - [La Modelo Turns 9 — Ozuna and Cardi B's Bilingual Hit, Released December 22, 2017](https://www.pariseighty.blog/2026/12/la-modelo-ozuna-cardi-b-december-22-2017.html) | 2026-12-22 | Labels: Cardi B, La Modelo, Ozuna, Reggaeton
@@ -114,9 +117,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Martians vs. Goblins Turns 15 — The Game's Video With Tyler, the Creator, Released December 20, 2011](https://www.pariseighty.blog/2026/12/martians-vs-goblins-the-game-december-20-2011.html) | 2026-12-20 | Labels: Hip-Hop, Martians vs. Goblins, The Game, Tyler the Creator
 - [If My Homie Calls Turns 35 — 2Pac's Third Single, Released December 20, 1991](https://www.pariseighty.blog/2026/12/if-my-homie-calls-2pac-december-20-1991.html) | 2026-12-20 | Labels: 2pac, Hip-Hop, If My Homie Calls, Tupac Shakur
 - [Unpredictable Turns 21 — Jamie Foxx's No. 1 Album, Released December 20, 2005](https://www.pariseighty.blog/2026/12/unpredictable-jamie-foxx-december-20-2005.html) | 2026-12-20 | Labels: albums, Jamie Foxx, r&b, Unpredictable
-- [The Breakthrough Turns 21 — Mary J. Blige's No. 1 Album, Released December 20, 2005](https://www.pariseighty.blog/2026/12/the-breakthrough-mary-j-blige-december-20-2005.html) | 2026-12-20 | Labels: albums, Mary J. Blige, r&b, The Breakthrough
-- [Kim Weston Turns 87 — The Motown Singer Born December 20, 1939](https://www.pariseighty.blog/2026/12/kim-weston-born-december-20-1939.html) | 2026-12-20 | Labels: Kim Weston, Marvin Gaye, Motown, Soul
-- [Lord Infamous Died December 20, 2013 — The Three 6 Mafia Co-Founder, Remembered](https://www.pariseighty.blog/2026/12/lord-infamous-died-december-20-2013.html) | 2026-12-20 | Labels: DJ Paul, Hip-Hop, Lord Infamous, Three 6 Mafia
 
 ## Supply The Work (House blog)
 
@@ -163,8 +163,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 10.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 9.
 
+- [Clyde Sowell, Elite Giants Pitcher at 16: Born December 22, 1931](https://sports.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: Baltimore Elite Giants, Clyde Sowell, December 22, Negro Leagues, Pitcher
 - [Chris Evert Was Born on December 21, 1954, in Florida](https://sports.theotgnetwork.com/2026/12/chris-evert-born-december-1954.html) | 2026-12-21 | Labels: Chris Evert, December 21, Grand Slam, O.T.G Sports, Tennis History
 - [Sherley Moore, Louisville Pitcher, Died December 21, 1971](https://sports.theotgnetwork.com/2026/12/sherley-moore-louisville-pitcher.html) | 2026-12-21 | Labels: Baseball History, December 21, Louisville White Sox, Negro Leagues, Sherley Moore
 - [Mickey Taborn, Monarchs Catcher, Died December 21, 1996](https://sports.theotgnetwork.com/2026/12/mickey-taborn-monarchs-catcher.html) | 2026-12-21 | Labels: Baseball History, December 21, Kansas City Monarchs, Mickey Taborn, Negro Leagues
@@ -173,8 +174,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Howard Ross: Died December 21, 1963](https://sports.theotgnetwork.com/2026/12/howard-ross-negro-league-pitcher.html) | 2026-12-21 | Labels: Baseball History, Cleveland Hornets, December 21, Howard Ross, Negro Leagues
 - [Jimmy Reese: Born December 21, 1912](https://sports.theotgnetwork.com/2026/12/jimmy-reese-negro-league-pitcher.html) | 2026-12-21 | Labels: Atlanta Black Crackers, Baltimore Elite Giants, Baseball History, Jimmy Reese, Negro Leagues
 - [Carlos Manuel Santiago: Died December 21, 2008](https://sports.theotgnetwork.com/2026/12/carlos-santiago-negro-leagues.html) | 2026-12-21 | Labels: Baseball History, Carlos Manuel Santiago, Negro Leagues, New York Cubans, Puerto Rico
-- [Jimmy Johnson: Born December 20, 1918](https://sports.theotgnetwork.com/2026/12/jimmy-johnson-born-december-20.html) | 2026-12-20 | Labels: Baseball History, Indianapolis Crawfords, Jimmy Johnson, Negro Leagues
-- [Mahlon Duckett: Born December 20, 1922](https://sports.theotgnetwork.com/2026/12/mahlon-duckett-born-december-20.html) | 2026-12-20 | Labels: Baseball History, Mahlon Duckett, Negro Leagues, Philadelphia Stars
 
 ## O.T.G Travel (Lane blog)
 
@@ -266,7 +265,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 17.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 16.
 
 - [KPIX-TV Signed On in San Francisco December 22, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_794.html) | 2026-12-22 | Labels: 1948, CBS, KPIX-TV, San Francisco, Television History
 - [Jeris Lee Poindexter: Born December 22, 1950](https://culture.theotgnetwork.com/2026/12/blog-post_922.html) | 2026-12-22 | Labels: Actor, Comedy, December 22, Everybody Hates Chris, Jeris Lee Poindexter
@@ -284,7 +283,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [John Steinbeck: Died December 20, 1968](https://culture.theotgnetwork.com/2026/12/john-steinbeck-died-1968.html) | 2026-12-20 | Labels: American Literature, John Steinbeck, Nobel Prize, The Grapes of Wrath
 - [Carl Sagan: Died December 20, 1996](https://culture.theotgnetwork.com/2026/12/carl-sagan-died-1996.html) | 2026-12-20 | Labels: Astronomy, Carl Sagan, Cosmos, Science
 - [Budweiser's Whassup? Commercial: First Aired December 20, 1999](https://culture.theotgnetwork.com/2026/12/budweiser-whassup-commercial-debut.html) | 2026-12-20 | Labels: Advertising, Budweiser, Charles Stone III, Super Bowl Commercials, Whassup?
-- [ALI of Soul Artists: Born December 20, 1956](https://culture.theotgnetwork.com/2026/12/ali-graffiti-born-december-20.html) | 2026-12-20 | Labels: ALI, Culture History, Graffiti, Hip Hop, Zoo York
 
 ## O.T.G Games (Lane blog)
 
@@ -320,8 +318,11 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 ## O.T.G Music (Lane blog)
 
-Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 37.
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 40.
 
+- [Jordin Sparks, Youngest American Idol Winner: Born December 22, 1989](https://music.theotgnetwork.com/2026/12/blog-post_129.html) | 2026-12-22 | Labels: American Idol, Birthday, December 22, Jordin Sparks, No Air
+- [Meghan Trainor of All About That Bass: Born December 22, 1993](https://music.theotgnetwork.com/2026/12/blog-post_543.html) | 2026-12-22 | Labels: All About That Bass, Birthday, December 22, Meghan Trainor, Pop Music
+- [Big Scarr, Memphis Rapper of 1017 Records: Died December 22, 2022](https://music.theotgnetwork.com/2026/12/blog-post_513.html) | 2026-12-22 | Labels: 1017 Records, Big Grim Reaper, Big Scarr, December 22, Memphis Rap
 - [Joshua Bassett of High School Musical: Born December 22, 2000](https://music.theotgnetwork.com/2026/12/joshua-bassett-born-december-.html) | 2026-12-22 | Labels: Birthday, December 22, High School Musical, Joshua Bassett, Pop Music
 - [Ruth Wallis, Queen of the Double Entendre: Died December 22, 2007](https://music.theotgnetwork.com/2026/12/blog-post_990.html) | 2026-12-22 | Labels: Boobs! The Musical, Cabaret, December 22, Novelty Songs, Ruth Wallis
 - [Ray Pennington, Born December 22, 1933 in Clay County, Kentucky](https://music.theotgnetwork.com/2026/12/blog-post_338.html) | 2026-12-22 | Labels: 1933, Country music, Music History, Songwriters, Step One Records
@@ -377,7 +378,7 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 13.
 
 - [I Ching: The Book of Changes and Its Sixty-Four Hexagrams](https://space.theotgnetwork.com/2026/12/i-ching-book-of-changes-hexagrams.html) | 2026-12-21 | Labels: Book of Changes, Chinese Classics, Hexagrams, I Ching, Ten Wings
 - [Tarot: Triumphs, Trumps and the Book of Thoth](https://space.theotgnetwork.com/2026/12/tarot-game-to-book-of-thoth.html) | 2026-12-21 | Labels: Court de Gébelin, Hermetic Order of the Golden Dawn, Major Arcana, Tarot, Tarot de Marseille
@@ -392,4 +393,3 @@ Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/
 - [Freemasonry: The Craft of the Square and Compasses](https://space.theotgnetwork.com/2026/12/freemasonry-square-and-compasses-craft.html) | 2026-12-20 | Labels: Freemasonry, Grand Lodge, Prince Hall Freemasonry, Speculative Masonry, Square and Compasses
 - [Rosicrucianism: The Invisible Brotherhood of the Rose Cross](https://space.theotgnetwork.com/2026/12/rosicrucianism-invisible-brotherhood-rose-cross.html) | 2026-12-20 | Labels: Christian Rosenkreuz, Fama Fraternitatis, Johann Valentin Andreae, Rose Cross, Rosicrucianism
 - [Theurgy: God-Work, the Rite of Ascent](https://space.theotgnetwork.com/2026/12/theurgy-god-work-rite-of-ascent.html) | 2026-12-20 | Labels: Chaldean Oracles, Henosis, Iamblichus, Neoplatonism, Theurgy
-- [Total Lunar Eclipse: December 20, 2029](https://space.theotgnetwork.com/2026/12/december-2029-lunar-eclipse.html) | 2026-12-20 | Labels: Astronomy, December 2029, Lunar Eclipse, Moon
