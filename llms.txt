@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T07:04:08Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T07:28:13Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Waiting to Exhale Turns 31 — Whitney Houston's Phoenix Story, Released December 22, 1995](https://www.otgdailynews.com/2026/12/waiting-to-exhale-december-22-1995.html): O.T.G Daily News, 2026-12-22. Labels: Angela Bassett, Film, Waiting to Exhale, Whitney Houston
+- [Meet the Fockers: Released December 22, 2004](https://movies.theotgnetwork.com/2026/12/blog-post_50.html): O.T.G Movies, 2026-12-22. Labels: Ben Stiller, Comedy Films, Jay Roach, Meet the Fockers, Robert De Niro
 - [Little Fockers Turns 16 — The Focker Family Grew Up, Released December 22, 2010](https://www.otgdailynews.com/2026/12/little-fockers-december-22-2010.html): O.T.G Daily News, 2026-12-22. Labels: Ben Stiller, Film, Little Fockers, Robert De Niro
 - [Waiting to Exhale: Released December 22, 1995](https://movies.theotgnetwork.com/2026/12/blog-post_489.html): O.T.G Movies, 2026-12-22. Labels: Angela Bassett, Forest Whitaker, Terry McMillan, Waiting to Exhale, Whitney Houston
 - [Little Fockers: Released December 22, 2010](https://movies.theotgnetwork.com/2026/12/blog-post_199.html): O.T.G Movies, 2026-12-22. Labels: Ben Stiller, Comedy, December 22, Little Fockers, Robert De Niro
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Frank Zappa Was Born December 21, 1940 — The Composer, Guitarist and Satirist, Remembered](https://www.pariseighty.blog/2026/12/frank-zappa-born-december-21-1940.html): PARIS EIGHTY, 2026-12-21. Labels: Composers, Frank Zappa, Mothers of Invention, Rock
 - [Flying Down to Rio: Premiered December 21, 1933](https://movies.theotgnetwork.com/2026/12/blog-post_294.html): O.T.G Movies, 2026-12-21. Labels: December 21, Flying Down to Rio, Fred Astaire, Ginger Rogers, Musical Film
 - [Alvin Ailey's Ariette Oubliée Turns 68 — The December 21, 1958 Premiere](https://www.otgdailynews.com/2026/12/alvin-ailey-ariette-oubliee-december-21-1958.html): O.T.G Daily News, 2026-12-21. Labels: Alvin Ailey, Ariette Oubliée, Black History, Dance
-- [Monster Trucks: First Released December 21, 2016](https://movies.theotgnetwork.com/2026/12/blog-post_773.html): O.T.G Movies, 2026-12-21. Labels: Chris Wedge, December 21, Family Film, Monster Trucks, Paramount Pictures
-- [St Trinian's: Released December 21, 2007](https://movies.theotgnetwork.com/2026/12/blog-post_944.html): O.T.G Movies, 2026-12-21. Labels: British Film, Comedy Film, December 21, Rupert Everett, St Trinian's
 
 ## Optional
 
