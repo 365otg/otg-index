@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T13:05:28Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T14:05:28Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Louis Gatewood: Born December 22, 1886](https://sports.theotgnetwork.com/2026/12/louis-gatewood-born-december-188.html): O.T.G Sports, 2026-12-22. Labels: Baseball History, December 22, Indianapolis ABCs, Louis Gatewood, Negro Leagues
+- [Jordin Sparks Turns 37 — The American Idol Winner Born December 22, 1989](https://www.pariseighty.blog/2026/12/jordin-sparks-born-december-22-1989.html): PARIS EIGHTY, 2026-12-22. Labels: American Idol, Jordin Sparks, No Air, r&b
+- [William Ross, Pitcher Called Nacogdoches: Died December 22, 1964](https://sports.theotgnetwork.com/2026/12/blog-post_717.html): O.T.G Sports, 2026-12-22. Labels: December 22, Homestead Grays, Negro Leagues, Pitcher, William Ross
+- [Meghan Trainor Turns 33 — The Nantucket Singer Born December 22, 1993](https://www.pariseighty.blog/2026/12/meghan-trainor-born-december-22-1993.html): PARIS EIGHTY, 2026-12-22. Labels: All About That Bass, Birthdays, Meghan Trainor, Pop
+- [Andy Sarvis, Negro League Pitcher Called Smoky: Born December 22, 1907](https://sports.theotgnetwork.com/2026/12/blog-post_881.html): O.T.G Sports, 2026-12-22. Labels: Andy Sarvis, December 22, Jacksonville Red Caps, Negro Leagues, Pitcher
+- [Big Scarr Died December 22, 2022 — The Memphis Rapper, Remembered at 22](https://www.pariseighty.blog/2026/12/big-scarr-died-december-22-2022.html): PARIS EIGHTY, 2026-12-22. Labels: Big Scarr, Gucci Mane, Hip-Hop, Memphis
+- [Johnny Juran, Birmingham Black Barons Pitcher: Died December 22, 1972](https://sports.theotgnetwork.com/2026/12/blog-post_258.html): O.T.G Sports, 2026-12-22. Labels: Birmingham Black Barons, December 22, Johnny Juran, Negro Leagues, Pitcher
 - [Joshua Bassett Turns 26 — The High School Musical Star Born December 22, 2000](https://www.pariseighty.blog/2026/12/joshua-bassett-born-december-22-2000.html): PARIS EIGHTY, 2026-12-22. Labels: Disney, High School Musical, Joshua Bassett, Pop
 - [Clyde Sowell, Elite Giants Pitcher at 16: Born December 22, 1931](https://sports.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G Sports, 2026-12-22. Labels: Baltimore Elite Giants, Clyde Sowell, December 22, Negro Leagues, Pitcher
 - [Jordin Sparks, Youngest American Idol Winner: Born December 22, 1989](https://music.theotgnetwork.com/2026/12/blog-post_129.html): O.T.G Music, 2026-12-22. Labels: American Idol, Birthday, December 22, Jordin Sparks, No Air
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [Mabel Houze Hubbard, Born December 22, 1936 in Detroit](https://history.theotgnetwork.com/2026/12/blog-post_101.html): O.T.G History, 2026-12-22. Labels: 1936, Baltimore, Black History, Judges, Maryland
 - [El Gato: The Human Glacier Turns 9 — Gucci Mane's Third Project of 2017, Released December 22](https://www.pariseighty.blog/2026/12/el-gato-the-human-glacier-gucci-mane-december-22-2017.html): PARIS EIGHTY, 2026-12-22. Labels: El Gato: The Human Glacier, Gucci Mane, Hip-Hop, Mixtapes
 - [Bartier Cardi: Cardi B and 21 Savage, Released December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_97.html): O.T.G Music, 2026-12-22. Labels: 2017, 21 Savage, Cardi B, HIP HOP, Music History
-- [Flesh of My Flesh, Blood of My Blood Turns 28 — DMX's Second No. 1 Album of 1998](https://www.pariseighty.blog/2026/12/flesh-of-my-flesh-blood-of-my-blood-.html): PARIS EIGHTY, 2026-12-22. Labels: albums, Blood of My Blood, DMX, Flesh of My Flesh, Hip-Hop
-- [La Modelo by Ozuna and Cardi B, Released December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_354.html): O.T.G Music, 2026-12-22. Labels: 2017, Cardi B, Music History, Ozuna, Reggaeton
-- [Covered: Winter Turns 16 — Boyz II Men's Japan-Only Album, Released December 22, 2010](https://www.pariseighty.blog/2026/12/covered-winter-boyz-ii-men-.html): PARIS EIGHTY, 2026-12-22. Labels: albums, Boyz II Men, Covered: Winter, r&b
-- [Gucci Mane, El Gato: The Human Glacier: Out December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_140.html): O.T.G Music, 2026-12-22. Labels: 2017, Atlantic Records, El Gato The Human Glacier, Gucci Mane, Southside
-- [James W. Ford Was Born December 22, 1893 — The First Black American on a Presidential Ticket](https://www.otgdailynews.com/2026/12/james-w-ford-born-december-.html): O.T.G Daily News, 2026-12-22. Labels: Black History, Fisk University, James W. Ford, POLITICS
-- [DMX, Flesh of My Flesh: Released December 22, 1998](https://music.theotgnetwork.com/2026/12/blog-post_69.html): O.T.G Music, 2026-12-22. Labels: 1998, Def Jam, DMX, Flesh of My Flesh Blood of My Blood, Ruff Ryders
-- [Ma Rainey Died December 22, 1939 — The Mother of the Blues, Remembered](https://www.otgdailynews.com/2026/12/ma-rainey-died-december-22-1939.html): O.T.G Daily News, 2026-12-22. Labels: Blues, Ma Rainey, Mother of the Blues, Paramount Records
 
 ## Optional
 

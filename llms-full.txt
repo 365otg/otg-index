@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T13:05:28Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T14:05:28Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,11 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 49.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Jordin Sparks Turns 37 — The American Idol Winner Born December 22, 1989](https://www.pariseighty.blog/2026/12/jordin-sparks-born-december-22-1989.html) | 2026-12-22 | Labels: American Idol, Jordin Sparks, No Air, r&b
+- [Meghan Trainor Turns 33 — The Nantucket Singer Born December 22, 1993](https://www.pariseighty.blog/2026/12/meghan-trainor-born-december-22-1993.html) | 2026-12-22 | Labels: All About That Bass, Birthdays, Meghan Trainor, Pop
+- [Big Scarr Died December 22, 2022 — The Memphis Rapper, Remembered at 22](https://www.pariseighty.blog/2026/12/big-scarr-died-december-22-2022.html) | 2026-12-22 | Labels: Big Scarr, Gucci Mane, Hip-Hop, Memphis
 - [Joshua Bassett Turns 26 — The High School Musical Star Born December 22, 2000](https://www.pariseighty.blog/2026/12/joshua-bassett-born-december-22-2000.html) | 2026-12-22 | Labels: Disney, High School Musical, Joshua Bassett, Pop
 - [Ray Pennington Was Born December 22, 1933 — The Songwriter Behind I'm a Ramblin' Man](https://www.pariseighty.blog/2026/12/ray-pennington-born-december-22-1933.html) | 2026-12-22 | Labels: Country Music, Ray Pennington, Songwriter, Waylon Jennings
 - [Marva Whitney Died December 22, 2012 — Soul Sister #1 of the James Brown Revue, Remembered](https://www.pariseighty.blog/2026/12/marva-whitney-died-december-22-2012.html) | 2026-12-22 | Labels: Funk, James Brown, Marva Whitney, Soul
@@ -115,8 +118,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [East Atlanta Santa 3 Turns 7 — Gucci Mane's Christmas Mixtape, Released December 20, 2019](https://www.pariseighty.blog/2026/12/east-atlanta-santa-3-gucci-mane-december-20-2019.html) | 2026-12-20 | Labels: Christmas, East Atlanta Santa 3, Gucci Mane, Hip-Hop
 - [Stupid Hoe Turns 15 — Nicki Minaj's Promo Single, Released December 20, 2011](https://www.pariseighty.blog/2026/12/stupid-hoe-nicki-minaj-december-20-2011.html) | 2026-12-20 | Labels: Hip-Hop, Nicki Minaj, Singles, Stupid Hoe
 - [Martians vs. Goblins Turns 15 — The Game's Video With Tyler, the Creator, Released December 20, 2011](https://www.pariseighty.blog/2026/12/martians-vs-goblins-the-game-december-20-2011.html) | 2026-12-20 | Labels: Hip-Hop, Martians vs. Goblins, The Game, Tyler the Creator
-- [If My Homie Calls Turns 35 — 2Pac's Third Single, Released December 20, 1991](https://www.pariseighty.blog/2026/12/if-my-homie-calls-2pac-december-20-1991.html) | 2026-12-20 | Labels: 2pac, Hip-Hop, If My Homie Calls, Tupac Shakur
-- [Unpredictable Turns 21 — Jamie Foxx's No. 1 Album, Released December 20, 2005](https://www.pariseighty.blog/2026/12/unpredictable-jamie-foxx-december-20-2005.html) | 2026-12-20 | Labels: albums, Jamie Foxx, r&b, Unpredictable
 
 ## Supply The Work (House blog)
 
@@ -163,8 +164,12 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 9.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 13.
 
+- [Louis Gatewood: Born December 22, 1886](https://sports.theotgnetwork.com/2026/12/louis-gatewood-born-december-188.html) | 2026-12-22 | Labels: Baseball History, December 22, Indianapolis ABCs, Louis Gatewood, Negro Leagues
+- [William Ross, Pitcher Called Nacogdoches: Died December 22, 1964](https://sports.theotgnetwork.com/2026/12/blog-post_717.html) | 2026-12-22 | Labels: December 22, Homestead Grays, Negro Leagues, Pitcher, William Ross
+- [Andy Sarvis, Negro League Pitcher Called Smoky: Born December 22, 1907](https://sports.theotgnetwork.com/2026/12/blog-post_881.html) | 2026-12-22 | Labels: Andy Sarvis, December 22, Jacksonville Red Caps, Negro Leagues, Pitcher
+- [Johnny Juran, Birmingham Black Barons Pitcher: Died December 22, 1972](https://sports.theotgnetwork.com/2026/12/blog-post_258.html) | 2026-12-22 | Labels: Birmingham Black Barons, December 22, Johnny Juran, Negro Leagues, Pitcher
 - [Clyde Sowell, Elite Giants Pitcher at 16: Born December 22, 1931](https://sports.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: Baltimore Elite Giants, Clyde Sowell, December 22, Negro Leagues, Pitcher
 - [Chris Evert Was Born on December 21, 1954, in Florida](https://sports.theotgnetwork.com/2026/12/chris-evert-born-december-1954.html) | 2026-12-21 | Labels: Chris Evert, December 21, Grand Slam, O.T.G Sports, Tennis History
 - [Sherley Moore, Louisville Pitcher, Died December 21, 1971](https://sports.theotgnetwork.com/2026/12/sherley-moore-louisville-pitcher.html) | 2026-12-21 | Labels: Baseball History, December 21, Louisville White Sox, Negro Leagues, Sherley Moore
@@ -193,7 +198,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 13.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 12.
 
 - [The F-14 Tomcat First Flew on December 21, 1970](https://cars.theotgnetwork.com/2026/12/f-14-tomcat-first-flight.html) | 2026-12-21 | Labels: December 21, F-14 Tomcat, Grumman, Naval Aviation, O.T.G Cars
 - [Antonov An-225 Mriya First Flew on December 21, 1988](https://cars.theotgnetwork.com/2026/12/antonov-an-225-mriya-first-flight.html) | 2026-12-21 | Labels: Antonov An-225, Aviation History, Cargo Aircraft, December 21, O.T.G Cars
@@ -207,11 +212,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Audi Sport Quattro: The Short Car Built for Group B](https://cars.theotgnetwork.com/2026/12/audi-sport-quattro-group-b-homologation.html) | 2026-12-20 | Labels: Audi, Audi Sport Quattro, Group B Rally, Homologation Specials, Walter Röhrl
 - [Audi Quattro: The Car That Put Drive on All Four Wheels](https://cars.theotgnetwork.com/2026/12/audi-quattro-four-wheel-drive-first.html) | 2026-12-20 | Labels: All-Wheel Drive, Audi, Audi Quattro, Group B Rally, Jörg Bensinger
 - [Aston Martin Valhalla: The Son of Valkyrie](https://cars.theotgnetwork.com/2026/12/aston-martin-valhalla-son-of-valkyrie.html) | 2026-12-20 | Labels: Adrian Newey, Aston Martin, Aston Martin Valhalla, British Hypercars, Red Bull Racing
-- [Boeing 707: First Flight December 20, 1957](https://cars.theotgnetwork.com/2026/12/boeing-707-first-flight.html) | 2026-12-20 | Labels: Aviation History, Boeing 707, Jet Age, Pan Am
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 29.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
 - [Meet the Fockers: Released December 22, 2004](https://movies.theotgnetwork.com/2026/12/blog-post_50.html) | 2026-12-22 | Labels: Ben Stiller, Comedy Films, Jay Roach, Meet the Fockers, Robert De Niro
 - [Waiting to Exhale: Released December 22, 1995](https://movies.theotgnetwork.com/2026/12/blog-post_489.html) | 2026-12-22 | Labels: Angela Bassett, Forest Whitaker, Terry McMillan, Waiting to Exhale, Whitney Houston
@@ -239,9 +243,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Graduate: Premiered December 20, 1967](https://movies.theotgnetwork.com/2026/12/the-graduate-premiere-1967.html) | 2026-12-20 | Labels: Dustin Hoffman, Film Anniversary, Mike Nichols, The Graduate
 - [The Godfather Part III: Premiered December 20, 1990](https://movies.theotgnetwork.com/2026/12/godfather-part-iii-premiere.html) | 2026-12-20 | Labels: Al Pacino, Film Anniversary, Francis Ford Coppola, The Godfather Part III
 - [Once Upon a Time in the West: Premiered December 20, 1968](https://movies.theotgnetwork.com/2026/12/once-upon-time-west-premiere.html) | 2026-12-20 | Labels: Ennio Morricone, Film Anniversary, Once Upon a Time in the West, Sergio Leone, Westerns
-- [It's a Wonderful Life: Premiered December 20, 1946](https://movies.theotgnetwork.com/2026/12/its-a-wonderful-life-premiere.html) | 2026-12-20 | Labels: Christmas Films, Film Anniversary, Frank Capra, It's a Wonderful Life, James Stewart
-- [Gangs of New York: Released December 20, 2002](https://movies.theotgnetwork.com/2026/12/gangs-of-new-york-2002.html) | 2026-12-20 | Labels: Daniel Day-Lewis, Film Anniversary, Gangs of New York, Leonardo DiCaprio, Martin Scorsese
-- [Life Is Beautiful: Released December 20, 1997](https://movies.theotgnetwork.com/2026/12/life-is-beautiful-released-december-20.html) | 2026-12-20 | Labels: Academy Awards, Film Anniversary, Italian Cinema, Life Is Beautiful, Roberto Benigni
 
 ## The Journeyman Guild (Lane blog)
 
@@ -265,7 +266,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
 - [KPIX-TV Signed On in San Francisco December 22, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_794.html) | 2026-12-22 | Labels: 1948, CBS, KPIX-TV, San Francisco, Television History
 - [Jeris Lee Poindexter: Born December 22, 1950](https://culture.theotgnetwork.com/2026/12/blog-post_922.html) | 2026-12-22 | Labels: Actor, Comedy, December 22, Everybody Hates Chris, Jeris Lee Poindexter
@@ -282,7 +283,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Jonah Hill: Born December 20, 1983](https://culture.theotgnetwork.com/2026/12/jonah-hill-born-1983.html) | 2026-12-20 | Labels: Birthday, Comedy, Jonah Hill, Superbad
 - [John Steinbeck: Died December 20, 1968](https://culture.theotgnetwork.com/2026/12/john-steinbeck-died-1968.html) | 2026-12-20 | Labels: American Literature, John Steinbeck, Nobel Prize, The Grapes of Wrath
 - [Carl Sagan: Died December 20, 1996](https://culture.theotgnetwork.com/2026/12/carl-sagan-died-1996.html) | 2026-12-20 | Labels: Astronomy, Carl Sagan, Cosmos, Science
-- [Budweiser's Whassup? Commercial: First Aired December 20, 1999](https://culture.theotgnetwork.com/2026/12/budweiser-whassup-commercial-debut.html) | 2026-12-20 | Labels: Advertising, Budweiser, Charles Stone III, Super Bowl Commercials, Whassup?
 
 ## O.T.G Games (Lane blog)
 
