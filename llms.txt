@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T09:01:35Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T09:58:26Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [El Gato: The Human Glacier Turns 9 — Gucci Mane's Third Project of 2017, Released December 22](https://www.pariseighty.blog/2026/12/el-gato-the-human-glacier-gucci-mane-december-22-2017.html): PARIS EIGHTY, 2026-12-22. Labels: El Gato: The Human Glacier, Gucci Mane, Hip-Hop, Mixtapes
+- [Bartier Cardi: Cardi B and 21 Savage, Released December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_97.html): O.T.G Music, 2026-12-22. Labels: 2017, 21 Savage, Cardi B, HIP HOP, Music History
+- [Flesh of My Flesh, Blood of My Blood Turns 28 — DMX's Second No. 1 Album of 1998](https://www.pariseighty.blog/2026/12/flesh-of-my-flesh-blood-of-my-blood-.html): PARIS EIGHTY, 2026-12-22. Labels: albums, Blood of My Blood, DMX, Flesh of My Flesh, Hip-Hop
+- [La Modelo by Ozuna and Cardi B, Released December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_354.html): O.T.G Music, 2026-12-22. Labels: 2017, Cardi B, Music History, Ozuna, Reggaeton
+- [Covered: Winter Turns 16 — Boyz II Men's Japan-Only Album, Released December 22, 2010](https://www.pariseighty.blog/2026/12/covered-winter-boyz-ii-men-.html): PARIS EIGHTY, 2026-12-22. Labels: albums, Boyz II Men, Covered: Winter, r&b
+- [Gucci Mane, El Gato: The Human Glacier: Out December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_140.html): O.T.G Music, 2026-12-22. Labels: 2017, Atlantic Records, El Gato The Human Glacier, Gucci Mane, Southside
+- [James W. Ford Was Born December 22, 1893 — The First Black American on a Presidential Ticket](https://www.otgdailynews.com/2026/12/james-w-ford-born-december-.html): O.T.G Daily News, 2026-12-22. Labels: Black History, Fisk University, James W. Ford, POLITICS
 - [DMX, Flesh of My Flesh: Released December 22, 1998](https://music.theotgnetwork.com/2026/12/blog-post_69.html): O.T.G Music, 2026-12-22. Labels: 1998, Def Jam, DMX, Flesh of My Flesh Blood of My Blood, Ruff Ryders
 - [Ma Rainey Died December 22, 1939 — The Mother of the Blues, Remembered](https://www.otgdailynews.com/2026/12/ma-rainey-died-december-22-1939.html): O.T.G Daily News, 2026-12-22. Labels: Blues, Ma Rainey, Mother of the Blues, Paramount Records
 - [Boyz II Men, Covered: Winter: Released December 22, 2010](https://music.theotgnetwork.com/2026/12/blog-post_639.html): O.T.G Music, 2026-12-22. Labels: 2010, Boyz II Men, Covered Winter, r&b, Rhythm Zone
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [Jean-Michel Basquiat Was Born December 22, 1960 — The Brooklyn Kid Who Painted His Way to the Top](https://www.otgdailynews.com/2026/12/jean-michel-basquiat-born-december-22-1960.html): O.T.G Daily News, 2026-12-22. Labels: Art, Brooklyn, Jean-Michel Basquiat, Painting
 - [Jean-Michel Basquiat: Born December 22, 1960](https://history.theotgnetwork.com/2026/12/blog-post_792.html): O.T.G History, 2026-12-22. Labels: Art, Brooklyn, December 22, Jean-Michel Basquiat, Neo-expressionism
 - [Bill Russell Made His NBA Debut December 22, 1956 — 70 Years Ago, the Celtics Found Their Anchor](https://www.otgdailynews.com/2026/12/bill-russell-nba-debut-december-22-1956.html): O.T.G Daily News, 2026-12-22. Labels: Basketball, Bill Russell, Boston Celtics, nba
-- [Bill Russell's NBA Debut: December 22, 1956](https://history.theotgnetwork.com/2026/12/blog-post_294.html): O.T.G History, 2026-12-22. Labels: Basketball, Bill Russell, Boston Celtics, December 22, NBA
-- [St. Elmo Brady: Born December 22, 1884](https://history.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G History, 2026-12-22. Labels: Black History, Chemistry, December 22, Fisk University, St. Elmo Brady
-- [Any Given Sunday Turns 27 — Oliver Stone's Football Epic, Released December 22, 1999](https://www.otgdailynews.com/2026/12/any-given-sunday-december-22-1999.html): O.T.G Daily News, 2026-12-22. Labels: Al Pacino, Any Given Sunday, Film, Oliver Stone
-- [O.T.G Daily News Reports — December 22, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-22-2026.html): O.T.G Daily News, 2026-12-22. Labels: Almanac, December 22, O.T.G Daily News, Podcast
-- [Any Given Sunday: Released December 22, 1999](https://movies.theotgnetwork.com/2026/12/blog-post_868.html): O.T.G Movies, 2026-12-22. Labels: Al Pacino, Any Given Sunday, Jamie Foxx, Oliver Stone, Sports Drama
-- [Flying Down to Rio Turns 93 — The Astaire and Rogers First Pairing, Opened December 21, 1933](https://www.otgdailynews.com/2026/12/flying-down-to-rio-december-21-1933.html): O.T.G Daily News, 2026-12-22. Labels: Flying Down to Rio, Fred Astaire, Ginger Rogers, Musicals
-- [Monster Trucks Turns 10 — First Released December 21, 2016, in France](https://www.otgdailynews.com/2026/12/monster-trucks-december-21-2016.html): O.T.G Daily News, 2026-12-22. Labels: Family Film, Lucas Till, Monster Trucks, Paramount
 
 ## Optional
 

@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T09:01:35Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T09:58:26Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [James W. Ford Was Born December 22, 1893 — The First Black American on a Presidential Ticket](https://www.otgdailynews.com/2026/12/james-w-ford-born-december-.html) | 2026-12-22 | Labels: Black History, Fisk University, James W. Ford, POLITICS
 - [Ma Rainey Died December 22, 1939 — The Mother of the Blues, Remembered](https://www.otgdailynews.com/2026/12/ma-rainey-died-december-22-1939.html) | 2026-12-22 | Labels: Blues, Ma Rainey, Mother of the Blues, Paramount Records
 - [South Point Hotel, Casino & Spa Turns 21 — Opened December 22, 2005, as the South Coast](https://www.otgdailynews.com/2026/12/south-point-hotel-casino-and-spa-december-22-2005.html) | 2026-12-22 | Labels: Casinos, Hotels, Las Vegas, South Point
 - [Encore Las Vegas Turns 18 — The $2.3 Billion Resort Opened December 22, 2008](https://www.otgdailynews.com/2026/12/encore-las-vegas-opened-december-22-2008.html) | 2026-12-22 | Labels: Casinos, Encore Las Vegas, Las Vegas, Wynn Las Vegas
@@ -62,12 +63,14 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Kylian Mbappé Turns 28 — Born December 20, 1998, World Cup Winner at 19](https://www.otgdailynews.com/2026/12/kylian-mbappe-born-december-20-1998.html) | 2026-12-21 | Labels: Football, Kylian Mbappé, Real Madrid, World Cup
 - [Jonah Hill Turns 43 — Born December 20, 1983, from Superbad to Oscar Nominations](https://www.otgdailynews.com/2026/12/jonah-hill-born-december-20-1983.html) | 2026-12-21 | Labels: Actors, Jonah Hill, Moneyball, Superbad
 - [John Steinbeck Died December 20, 1968 — The Nobel Novelist of The Grapes of Wrath](https://www.otgdailynews.com/2026/12/john-steinbeck-died-december-20-1968.html) | 2026-12-21 | Labels: John Steinbeck, Literature, Nobel Prize, The Grapes of Wrath
-- [Carl Sagan Died December 20, 1996 — The Astronomer Who Brought Us Cosmos](https://www.otgdailynews.com/2026/12/carl-sagan-died-december-20-1996.html) | 2026-12-21 | Labels: Astronomy, Carl Sagan, Cosmos, Science
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 43.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 46.
 
+- [El Gato: The Human Glacier Turns 9 — Gucci Mane's Third Project of 2017, Released December 22](https://www.pariseighty.blog/2026/12/el-gato-the-human-glacier-gucci-mane-december-22-2017.html) | 2026-12-22 | Labels: El Gato: The Human Glacier, Gucci Mane, Hip-Hop, Mixtapes
+- [Flesh of My Flesh, Blood of My Blood Turns 28 — DMX's Second No. 1 Album of 1998](https://www.pariseighty.blog/2026/12/flesh-of-my-flesh-blood-of-my-blood-.html) | 2026-12-22 | Labels: albums, Blood of My Blood, DMX, Flesh of My Flesh, Hip-Hop
+- [Covered: Winter Turns 16 — Boyz II Men's Japan-Only Album, Released December 22, 2010](https://www.pariseighty.blog/2026/12/covered-winter-boyz-ii-men-.html) | 2026-12-22 | Labels: albums, Boyz II Men, Covered: Winter, r&b
 - [Party All Night (Sleep All Day) Turns 16 — Sean Kingston's Single, Released December 21, 2010](https://www.pariseighty.blog/2026/12/party-all-night-sleep-all-day-sean-kingston-december-21-2010.html) | 2026-12-22 | Labels: Party All Night (Sleep All Day), Pop, Sean Kingston, Singles
 - [Frank Zappa Was Born December 21, 1940 — The Composer, Guitarist and Satirist, Remembered](https://www.pariseighty.blog/2026/12/frank-zappa-born-december-21-1940.html) | 2026-12-21 | Labels: Composers, Frank Zappa, Mothers of Invention, Rock
 - [Carsten Woll Died December 21, 1962 — The Norwegian-American Singer, Remembered](https://www.pariseighty.blog/2026/12/carsten-woll-died-december-21-1962.html) | 2026-12-21 | Labels: Carsten Woll, Music, Norwegian-American Music
@@ -315,8 +318,11 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 ## O.T.G Music (Lane blog)
 
-Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 42.
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 39.
 
+- [Bartier Cardi: Cardi B and 21 Savage, Released December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_97.html) | 2026-12-22 | Labels: 2017, 21 Savage, Cardi B, HIP HOP, Music History
+- [La Modelo by Ozuna and Cardi B, Released December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_354.html) | 2026-12-22 | Labels: 2017, Cardi B, Music History, Ozuna, Reggaeton
+- [Gucci Mane, El Gato: The Human Glacier: Out December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_140.html) | 2026-12-22 | Labels: 2017, Atlantic Records, El Gato The Human Glacier, Gucci Mane, Southside
 - [DMX, Flesh of My Flesh: Released December 22, 1998](https://music.theotgnetwork.com/2026/12/blog-post_69.html) | 2026-12-22 | Labels: 1998, Def Jam, DMX, Flesh of My Flesh Blood of My Blood, Ruff Ryders
 - [Boyz II Men, Covered: Winter: Released December 22, 2010](https://music.theotgnetwork.com/2026/12/blog-post_639.html) | 2026-12-22 | Labels: 2010, Boyz II Men, Covered Winter, r&b, Rhythm Zone
 - [Thom Bell, Philadelphia Soul Architect: Died December 22, 2022](https://music.theotgnetwork.com/2026/12/blog-post_137.html) | 2026-12-22 | Labels: Philadelphia Soul, The Delfonics, The Spinners, The Stylistics, Thom Bell
@@ -353,12 +359,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Sugar Pie DeSanto: Died December 20, 2024 in Oakland](https://music.theotgnetwork.com/2026/12/sugar-pie-desanto-december-20.html) | 2026-12-20 | Labels: Blues, Chess Records, r&b, Sugar Pie DeSanto
 - [The Concert for Bangladesh: Released December 20, 1971](https://music.theotgnetwork.com/2026/12/blog-post_16.html) | 2026-12-20 | Labels: Album Anniversary, Apple Records, George Harrison, The Concert for Bangladesh
 - [NOISE, Adult Swim's Compilation: Released December 20, 2016](https://music.theotgnetwork.com/2026/12/noise-adult-swim-compilation.html) | 2026-12-20 | Labels: Adult Swim, Album Anniversary, NOISE, Noise Music
-- [Ethel Barrymore Theatre: Opened December 20, 1928](https://music.theotgnetwork.com/2026/12/ethel-barrymore-theatre-opened.html) | 2026-12-20 | Labels: Broadway, Ethel Barrymore Theatre, New York City, Theatre History
-- [SZA, Drive: Released December 20, 2024](https://music.theotgnetwork.com/2026/12/sza-drive-lana-single.html) | 2026-12-20 | Labels: Drive, r&b, Single Anniversary, SZA
-- [SZA, SOS Deluxe: Lana: Released December 20, 2024](https://music.theotgnetwork.com/2026/12/sza-sos-deluxe-lana.html) | 2026-12-20 | Labels: Album Anniversary, r&b, SOS, SZA
-- [Mary J. Blige, Ballads: Released December 20, 2000](https://music.theotgnetwork.com/2026/12/mary-j-blige-ballads-december-2000.html) | 2026-12-20 | Labels: Album Anniversary, Ballads, Mary J. Blige, r&b
-- [Jeezy, TM:103 Hustlerz Ambition: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/jeezy-tm103-hustlerz-ambition.html) | 2026-12-20 | Labels: Album Anniversary, HIP HOP, TM103, Young Jeezy
-- [Gucci Mane, East Atlanta Santa 3: Released December 20, 2019](https://music.theotgnetwork.com/2026/12/gucci-mane-east-atlanta-santa-3.html) | 2026-12-20 | Labels: Album Anniversary, East Atlanta Santa 3, Gucci Mane, HIP HOP
 
 ## O.T.G Shoes (Lane blog)
 
