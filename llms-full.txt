@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T09:58:26Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T11:03:32Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Butterfly McQueen Died December 22, 1995 — Prissy in Gone With the Wind, Remembered](https://www.otgdailynews.com/2026/12/butterfly-mcqueen-died-december-22-199.html) | 2026-12-22 | Labels: Butterfly McQueen, Classic Film, Gone with the Wind, Prissy
 - [James W. Ford Was Born December 22, 1893 — The First Black American on a Presidential Ticket](https://www.otgdailynews.com/2026/12/james-w-ford-born-december-.html) | 2026-12-22 | Labels: Black History, Fisk University, James W. Ford, POLITICS
 - [Ma Rainey Died December 22, 1939 — The Mother of the Blues, Remembered](https://www.otgdailynews.com/2026/12/ma-rainey-died-december-22-1939.html) | 2026-12-22 | Labels: Blues, Ma Rainey, Mother of the Blues, Paramount Records
 - [South Point Hotel, Casino & Spa Turns 21 — Opened December 22, 2005, as the South Coast](https://www.otgdailynews.com/2026/12/south-point-hotel-casino-and-spa-december-22-2005.html) | 2026-12-22 | Labels: Casinos, Hotels, Las Vegas, South Point
@@ -62,12 +63,13 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Peter Criss Turns 81 — Born December 20, 1945, the Catman of Kiss](https://www.otgdailynews.com/2026/12/peter-criss-born-december-20-1945.html) | 2026-12-21 | Labels: Beth, Kiss, Peter Criss, Rock
 - [Kylian Mbappé Turns 28 — Born December 20, 1998, World Cup Winner at 19](https://www.otgdailynews.com/2026/12/kylian-mbappe-born-december-20-1998.html) | 2026-12-21 | Labels: Football, Kylian Mbappé, Real Madrid, World Cup
 - [Jonah Hill Turns 43 — Born December 20, 1983, from Superbad to Oscar Nominations](https://www.otgdailynews.com/2026/12/jonah-hill-born-december-20-1983.html) | 2026-12-21 | Labels: Actors, Jonah Hill, Moneyball, Superbad
-- [John Steinbeck Died December 20, 1968 — The Nobel Novelist of The Grapes of Wrath](https://www.otgdailynews.com/2026/12/john-steinbeck-died-december-20-1968.html) | 2026-12-21 | Labels: John Steinbeck, Literature, Nobel Prize, The Grapes of Wrath
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 46.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 48.
 
+- [Bartier Cardi Turns 9 — Cardi B and 21 Savage's Second Single, Released December 22, 2017](https://www.pariseighty.blog/2026/12/bartier-cardi-cardi-b-december-22-2017.html) | 2026-12-22 | Labels: 21 Savage, Bartier Cardi, Cardi B, Hip-Hop
+- [La Modelo Turns 9 — Ozuna and Cardi B's Bilingual Hit, Released December 22, 2017](https://www.pariseighty.blog/2026/12/la-modelo-ozuna-cardi-b-december-22-2017.html) | 2026-12-22 | Labels: Cardi B, La Modelo, Ozuna, Reggaeton
 - [El Gato: The Human Glacier Turns 9 — Gucci Mane's Third Project of 2017, Released December 22](https://www.pariseighty.blog/2026/12/el-gato-the-human-glacier-gucci-mane-december-22-2017.html) | 2026-12-22 | Labels: El Gato: The Human Glacier, Gucci Mane, Hip-Hop, Mixtapes
 - [Flesh of My Flesh, Blood of My Blood Turns 28 — DMX's Second No. 1 Album of 1998](https://www.pariseighty.blog/2026/12/flesh-of-my-flesh-blood-of-my-blood-.html) | 2026-12-22 | Labels: albums, Blood of My Blood, DMX, Flesh of My Flesh, Hip-Hop
 - [Covered: Winter Turns 16 — Boyz II Men's Japan-Only Album, Released December 22, 2010](https://www.pariseighty.blog/2026/12/covered-winter-boyz-ii-men-.html) | 2026-12-22 | Labels: albums, Boyz II Men, Covered: Winter, r&b
@@ -137,8 +139,11 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 18.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 20.
 
+- [Arthur Wergs Mitchell, Born December 22, 1883 in Alabama](https://history.theotgnetwork.com/2026/12/blog-post_636.html) | 2026-12-22 | Labels: 1883, Black History, Chicago, Civil Rights, Congress
+- [Butterfly McQueen Died December 22, 1995 in Augusta, Georgia](https://history.theotgnetwork.com/2026/12/blog-post_839.html) | 2026-12-22 | Labels: 1995, Actresses, Black History, Film History, Gone with the Wind
+- [Mabel Houze Hubbard, Born December 22, 1936 in Detroit](https://history.theotgnetwork.com/2026/12/blog-post_101.html) | 2026-12-22 | Labels: 1936, Baltimore, Black History, Judges, Maryland
 - [James W. Ford: Born December 22, 1893](https://history.theotgnetwork.com/2026/12/james-w.html) | 2026-12-22 | Labels: 1893, Communist Party USA, Harlem, James W. Ford, Presidential History
 - [Ma Rainey, Mother of the Blues, Died December 22, 1939](https://history.theotgnetwork.com/2026/12/blog-post_541.html) | 2026-12-22 | Labels: 1939, Blues, Columbus Georgia, Ma Rainey, Mother of the Blues
 - [South Point Opened as the South Coast on December 22, 2005](https://history.theotgnetwork.com/2026/12/blog-post_514.html) | 2026-12-22 | Labels: 2005, Coast Casinos, Las Vegas, Michael Gaughan, South Point
@@ -156,7 +161,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Josh Gibson: Born December 21, 1911](https://history.theotgnetwork.com/2026/12/josh-gibson-born-1911.html) | 2026-12-21 | Labels: Baseball Hall of Fame, December 21, Homestead Grays, Josh Gibson, Negro Leagues
 - [Montgomery Buses Integrated: December 21, 1956](https://history.theotgnetwork.com/2026/12/montgomery-buses-integrated-1956.html) | 2026-12-21 | Labels: Civil Rights Movement, December 21, Martin Luther King Jr., Montgomery Bus Boycott, Rosa Parks
 - [Aliante Station: Announced December 20, 2005](https://history.theotgnetwork.com/2026/12/aliante-station-announced.html) | 2026-12-20 | Labels: Aliante, Boyd Gaming, Casinos, December 20, Las Vegas
-- [De'Aaron Fox: Born December 20, 1997 in New Orleans](https://history.theotgnetwork.com/2026/12/deaaron-fox-born-december-20.html) | 2026-12-20 | Labels: Birthday, De'Aaron Fox, Kentucky Wildcats, NBA
 
 ## O.T.G Sports (Lane blog)
 
@@ -318,8 +322,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 ## O.T.G Music (Lane blog)
 
-Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 39.
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 35.
 
+- [Hawkshaw Hawkins, Born December 22, 1921 in West Virginia](https://music.theotgnetwork.com/2026/12/blog-post_890.html) | 2026-12-22 | Labels: 1921, Country music, Grand Ole Opry, King Records, Music History
+- [Blue Funk: Heavy D & the Boyz Album Released December 22, 1992](https://music.theotgnetwork.com/2026/12/blog-post_620.html) | 2026-12-22 | Labels: 1992, Heavy D, HIP HOP, Music History, Uptown Records
 - [Bartier Cardi: Cardi B and 21 Savage, Released December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_97.html) | 2026-12-22 | Labels: 2017, 21 Savage, Cardi B, HIP HOP, Music History
 - [La Modelo by Ozuna and Cardi B, Released December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_354.html) | 2026-12-22 | Labels: 2017, Cardi B, Music History, Ozuna, Reggaeton
 - [Gucci Mane, El Gato: The Human Glacier: Out December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_140.html) | 2026-12-22 | Labels: 2017, Atlantic Records, El Gato The Human Glacier, Gucci Mane, Southside
@@ -353,12 +359,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Nelly, The Champ: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/nelly-the-champ-single.html) | 2026-12-20 | Labels: ESPN, HIP HOP, Nelly, The Champ
 - [Bobby Darin: Died December 20, 1973](https://music.theotgnetwork.com/2026/12/bobby-darin-died-december-20.html) | 2026-12-20 | Labels: Bobby Darin, Grammy Awards, Music History, Rock And Roll
 - [Don Law: Died December 20, 1982](https://music.theotgnetwork.com/2026/12/don-law-died-december-20.html) | 2026-12-20 | Labels: Columbia Records, Country music, Don Law, Music History, Robert Johnson
-- [Magnolia Shorty, Queen of Bounce: Died December 20, 2010](https://music.theotgnetwork.com/2026/12/magnolia-shorty-december-20.html) | 2026-12-20 | Labels: Bounce Music, Cash Money Records, Magnolia Shorty, New Orleans
-- [JoJo: Born December 20, 1990 in Brattleboro, Vermont](https://music.theotgnetwork.com/2026/12/jojo-born-december-20.html) | 2026-12-20 | Labels: Birthday, JoJo, Pop, r&b
-- [Jimmy McCracklin: Died December 20, 2012 in San Pablo](https://music.theotgnetwork.com/2026/12/jimmy-mccracklin-december-20.html) | 2026-12-20 | Labels: Blues, Checker Records, Jimmy McCracklin, r&b
-- [Sugar Pie DeSanto: Died December 20, 2024 in Oakland](https://music.theotgnetwork.com/2026/12/sugar-pie-desanto-december-20.html) | 2026-12-20 | Labels: Blues, Chess Records, r&b, Sugar Pie DeSanto
-- [The Concert for Bangladesh: Released December 20, 1971](https://music.theotgnetwork.com/2026/12/blog-post_16.html) | 2026-12-20 | Labels: Album Anniversary, Apple Records, George Harrison, The Concert for Bangladesh
-- [NOISE, Adult Swim's Compilation: Released December 20, 2016](https://music.theotgnetwork.com/2026/12/noise-adult-swim-compilation.html) | 2026-12-20 | Labels: Adult Swim, Album Anniversary, NOISE, Noise Music
 
 ## O.T.G Shoes (Lane blog)
 

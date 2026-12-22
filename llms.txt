@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T09:58:26Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T11:03:32Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Butterfly McQueen Died December 22, 1995 — Prissy in Gone With the Wind, Remembered](https://www.otgdailynews.com/2026/12/butterfly-mcqueen-died-december-22-199.html): O.T.G Daily News, 2026-12-22. Labels: Butterfly McQueen, Classic Film, Gone with the Wind, Prissy
+- [Hawkshaw Hawkins, Born December 22, 1921 in West Virginia](https://music.theotgnetwork.com/2026/12/blog-post_890.html): O.T.G Music, 2026-12-22. Labels: 1921, Country music, Grand Ole Opry, King Records, Music History
+- [Blue Funk: Heavy D & the Boyz Album Released December 22, 1992](https://music.theotgnetwork.com/2026/12/blog-post_620.html): O.T.G Music, 2026-12-22. Labels: 1992, Heavy D, HIP HOP, Music History, Uptown Records
+- [Arthur Wergs Mitchell, Born December 22, 1883 in Alabama](https://history.theotgnetwork.com/2026/12/blog-post_636.html): O.T.G History, 2026-12-22. Labels: 1883, Black History, Chicago, Civil Rights, Congress
+- [Bartier Cardi Turns 9 — Cardi B and 21 Savage's Second Single, Released December 22, 2017](https://www.pariseighty.blog/2026/12/bartier-cardi-cardi-b-december-22-2017.html): PARIS EIGHTY, 2026-12-22. Labels: 21 Savage, Bartier Cardi, Cardi B, Hip-Hop
+- [Butterfly McQueen Died December 22, 1995 in Augusta, Georgia](https://history.theotgnetwork.com/2026/12/blog-post_839.html): O.T.G History, 2026-12-22. Labels: 1995, Actresses, Black History, Film History, Gone with the Wind
+- [La Modelo Turns 9 — Ozuna and Cardi B's Bilingual Hit, Released December 22, 2017](https://www.pariseighty.blog/2026/12/la-modelo-ozuna-cardi-b-december-22-2017.html): PARIS EIGHTY, 2026-12-22. Labels: Cardi B, La Modelo, Ozuna, Reggaeton
+- [Mabel Houze Hubbard, Born December 22, 1936 in Detroit](https://history.theotgnetwork.com/2026/12/blog-post_101.html): O.T.G History, 2026-12-22. Labels: 1936, Baltimore, Black History, Judges, Maryland
 - [El Gato: The Human Glacier Turns 9 — Gucci Mane's Third Project of 2017, Released December 22](https://www.pariseighty.blog/2026/12/el-gato-the-human-glacier-gucci-mane-december-22-2017.html): PARIS EIGHTY, 2026-12-22. Labels: El Gato: The Human Glacier, Gucci Mane, Hip-Hop, Mixtapes
 - [Bartier Cardi: Cardi B and 21 Savage, Released December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_97.html): O.T.G Music, 2026-12-22. Labels: 2017, 21 Savage, Cardi B, HIP HOP, Music History
 - [Flesh of My Flesh, Blood of My Blood Turns 28 — DMX's Second No. 1 Album of 1998](https://www.pariseighty.blog/2026/12/flesh-of-my-flesh-blood-of-my-blood-.html): PARIS EIGHTY, 2026-12-22. Labels: albums, Blood of My Blood, DMX, Flesh of My Flesh, Hip-Hop
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Waiting to Exhale Turns 31 — Whitney Houston's Phoenix Story, Released December 22, 1995](https://www.otgdailynews.com/2026/12/waiting-to-exhale-december-22-1995.html): O.T.G Daily News, 2026-12-22. Labels: Angela Bassett, Film, Waiting to Exhale, Whitney Houston
 - [Meet the Fockers: Released December 22, 2004](https://movies.theotgnetwork.com/2026/12/blog-post_50.html): O.T.G Movies, 2026-12-22. Labels: Ben Stiller, Comedy Films, Jay Roach, Meet the Fockers, Robert De Niro
 - [Little Fockers Turns 16 — The Focker Family Grew Up, Released December 22, 2010](https://www.otgdailynews.com/2026/12/little-fockers-december-22-2010.html): O.T.G Daily News, 2026-12-22. Labels: Ben Stiller, Film, Little Fockers, Robert De Niro
-- [Waiting to Exhale: Released December 22, 1995](https://movies.theotgnetwork.com/2026/12/blog-post_489.html): O.T.G Movies, 2026-12-22. Labels: Angela Bassett, Forest Whitaker, Terry McMillan, Waiting to Exhale, Whitney Houston
-- [Little Fockers: Released December 22, 2010](https://movies.theotgnetwork.com/2026/12/blog-post_199.html): O.T.G Movies, 2026-12-22. Labels: Ben Stiller, Comedy, December 22, Little Fockers, Robert De Niro
-- [Jeris Lee Poindexter: Born December 22, 1950](https://culture.theotgnetwork.com/2026/12/blog-post_922.html): O.T.G Culture, 2026-12-22. Labels: Actor, Comedy, December 22, Everybody Hates Chris, Jeris Lee Poindexter
-- [Thom Bell, Philadelphia Soul Architect: Died December 22, 2022](https://music.theotgnetwork.com/2026/12/blog-post_137.html): O.T.G Music, 2026-12-22. Labels: Philadelphia Soul, The Delfonics, The Spinners, The Stylistics, Thom Bell
-- [Kuwasi Balagoon: Born December 22, 1946](https://history.theotgnetwork.com/2026/12/blog-post_600.html): O.T.G History, 2026-12-22. Labels: Black History, Black Liberation Army, Black Panther Party, December 22, Kuwasi Balagoon
-- [Jean-Michel Basquiat Was Born December 22, 1960 — The Brooklyn Kid Who Painted His Way to the Top](https://www.otgdailynews.com/2026/12/jean-michel-basquiat-born-december-22-1960.html): O.T.G Daily News, 2026-12-22. Labels: Art, Brooklyn, Jean-Michel Basquiat, Painting
-- [Jean-Michel Basquiat: Born December 22, 1960](https://history.theotgnetwork.com/2026/12/blog-post_792.html): O.T.G History, 2026-12-22. Labels: Art, Brooklyn, December 22, Jean-Michel Basquiat, Neo-expressionism
-- [Bill Russell Made His NBA Debut December 22, 1956 — 70 Years Ago, the Celtics Found Their Anchor](https://www.otgdailynews.com/2026/12/bill-russell-nba-debut-december-22-1956.html): O.T.G Daily News, 2026-12-22. Labels: Basketball, Bill Russell, Boston Celtics, nba
 
 ## Optional
 
