@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T18:03:21Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T19:05:11Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The Family Man Turns 26 — Nicolas Cage's Christmas What-If, Released December 22, 2000](https://www.otgdailynews.com/2026/12/the-family-man-december-22-.html) | 2026-12-22 | Labels: Film, Nicolas Cage, The Family Man, Téa Leoni
+- [Ralph Fiennes Turns 64 — The Actor Born December 22, 1962](https://www.otgdailynews.com/2026/12/ralph-fiennes-born-december-.html) | 2026-12-22 | Labels: Actors, Harry Potter, Ralph Fiennes, Schindler's List
 - [Giacomo Puccini Was Born December 22, 1858 — The Composer of La Bohème, Tosca and Madama Butterfly](https://www.otgdailynews.com/2026/12/giacomo-puccini-born-december-.html) | 2026-12-22 | Labels: Composers, Giacomo Puccini, La Bohème, Opera
 - [Diane Sawyer Turns 81 — The Broadcast Journalist Born December 22, 1945](https://www.otgdailynews.com/2026/12/diane-sawyer-born-december-.html) | 2026-12-22 | Labels: ABC News, Diane Sawyer, Journalism, Television
 - [George Spriggs Died December 22, 2020 — The Royals Outfielder Who Came Up Through the Negro Leagues, Remembered](https://www.otgdailynews.com/2026/12/george-spriggs-died-december-22-2020.html) | 2026-12-22 | Labels: Baseball, George Spriggs, Kansas City Royals, Pittsburgh Pirates
@@ -61,13 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Oaxaca Joined Mexico December 21, 1823 — The State Admitted on This Day](https://www.otgdailynews.com/2026/12/oaxaca-joined-mexico-december-21-1823.html) | 2026-12-21 | Labels: Mexico, Oaxaca, Oaxaca de Juárez, Travel
 - [Florence Griffith Joyner Was Born December 21, 1959 — Flo-Jo, the Fastest Woman Ever](https://www.otgdailynews.com/2026/12/florence-griffith-joyner-born-december-21-1959.html) | 2026-12-21 | Labels: Flo-Jo, Florence Griffith Joyner, Olympics, Track and Field
 - [Josh Gibson Was Born December 21, 1911 — The Black Babe Ruth of the Negro Leagues](https://www.otgdailynews.com/2026/12/josh-gibson-born-december-21-1911.html) | 2026-12-21 | Labels: Baseball, Homestead Grays, Josh Gibson, Negro Leagues
-- [Montgomery's Buses Were Integrated December 21, 1956 — The Boycott Ended After 381 Days](https://www.otgdailynews.com/2026/12/montgomery-buses-integrated-december-21-1956.html) | 2026-12-21 | Labels: Civil Rights, Martin Luther King Jr., Montgomery Bus Boycott, Rosa Parks
-- [How High Turns 25 — Method Man and Redman's Harvard Comedy, Released December 21, 2001](https://www.otgdailynews.com/2026/12/how-high-method-man-redman-december-21-2001.html) | 2026-12-21 | Labels: Hip-Hop, How High, Method Man, Redman
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 48.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 49.
 
+- [Joe Strummer Died December 22, 2002 — The Clash Frontman, Remembered](https://www.pariseighty.blog/2026/12/joe-strummer-died-december-.html) | 2026-12-22 | Labels: Joe Strummer, Music, Punk Rock, The Clash
 - [Jordin Sparks Turns 37 — The American Idol Winner Born December 22, 1989](https://www.pariseighty.blog/2026/12/jordin-sparks-born-december-22-1989.html) | 2026-12-22 | Labels: American Idol, Jordin Sparks, No Air, r&b
 - [Meghan Trainor Turns 33 — The Nantucket Singer Born December 22, 1993](https://www.pariseighty.blog/2026/12/meghan-trainor-born-december-22-1993.html) | 2026-12-22 | Labels: All About That Bass, Birthdays, Meghan Trainor, Pop
 - [Big Scarr Died December 22, 2022 — The Memphis Rapper, Remembered at 22](https://www.pariseighty.blog/2026/12/big-scarr-died-december-22-2022.html) | 2026-12-22 | Labels: Big Scarr, Gucci Mane, Hip-Hop, Memphis
@@ -379,7 +380,7 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 12.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 11.
 
 - [I Ching: The Book of Changes and Its Sixty-Four Hexagrams](https://space.theotgnetwork.com/2026/12/i-ching-book-of-changes-hexagrams.html) | 2026-12-21 | Labels: Book of Changes, Chinese Classics, Hexagrams, I Ching, Ten Wings
 - [Tarot: Triumphs, Trumps and the Book of Thoth](https://space.theotgnetwork.com/2026/12/tarot-game-to-book-of-thoth.html) | 2026-12-21 | Labels: Court de Gébelin, Hermetic Order of the Golden Dawn, Major Arcana, Tarot, Tarot de Marseille
@@ -392,4 +393,3 @@ Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/
 - [Sefer Yetzirah: The Book of Formation and the Thirty-Two Paths](https://space.theotgnetwork.com/2026/12/sefer-yetzirah-book-of-formation.html) | 2026-12-21 | Labels: Hebrew Letters, Jewish Mysticism, Kabbalah, Sefer Yetzirah, Sefirot
 - [The Zohar: The Book of Splendor at Kabbalah's Center](https://space.theotgnetwork.com/2026/12/the-zohar-book-of-splendor.html) | 2026-12-20 | Labels: Jewish Mysticism, Kabbalah, Moses de León, Shimon bar Yochai, The Zohar
 - [Freemasonry: The Craft of the Square and Compasses](https://space.theotgnetwork.com/2026/12/freemasonry-square-and-compasses-craft.html) | 2026-12-20 | Labels: Freemasonry, Grand Lodge, Prince Hall Freemasonry, Speculative Masonry, Square and Compasses
-- [Rosicrucianism: The Invisible Brotherhood of the Rose Cross](https://space.theotgnetwork.com/2026/12/rosicrucianism-invisible-brotherhood-rose-cross.html) | 2026-12-20 | Labels: Christian Rosenkreuz, Fama Fraternitatis, Johann Valentin Andreae, Rose Cross, Rosicrucianism
