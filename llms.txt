@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T15:15:08Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T16:07:34Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Kingdom Hearts II Turns 21 — The PlayStation 2 Classic, Released in Japan December 22, 2005](https://deals.theotgnetwork.com/2026/12/kingdom-hearts-ii-december-22-2005.html): O.T.G Deals, 2026-12-22. Labels: Games, Kingdom Hearts II, PlayStation 2, Square Enix
+- [Diane Sawyer: Born December 22, 1945](https://culture.theotgnetwork.com/2026/12/blog-post_133.html): O.T.G Culture, 2026-12-22. Labels: Birthday, Broadcast News, December 22, Diane Sawyer, Kentucky
+- [George Spriggs Died December 22, 2020 — The Royals Outfielder Who Came Up Through the Negro Leagues, Remembered](https://www.otgdailynews.com/2026/12/george-spriggs-died-december-22-2020.html): O.T.G Daily News, 2026-12-22. Labels: Baseball, George Spriggs, Kansas City Royals, Pittsburgh Pirates
+- [SR-71 Blackbird: First Flight on December 22, 1964](https://cars.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G Cars, 2026-12-22. Labels: First Flight, Lockheed, Mach 3, Palmdale, SR-71 Blackbird
+- [Clarence Lytle Was Born December 22, 1879 — The Chicago Union Giants Pitcher, Remembered](https://www.otgdailynews.com/2026/12/clarence-lytle-born-december-22-1879.html): O.T.G Daily News, 2026-12-22. Labels: Baseball, Chicago Union Giants, Clarence Lytle, Negro Leagues
+- [Sopwith Camel: First Flight December 22, 1916](https://cars.theotgnetwork.com/2026/12/blog-post.html): O.T.G Cars, 2026-12-22. Labels: Aviation History, December 22, Fighter Aircraft, Sopwith Camel, World War I
 - [Beechcraft Bonanza: First Flight December 22, 1945](https://cars.theotgnetwork.com/2026/12/beechcraft-bonanza-.html): O.T.G Cars, 2026-12-22. Labels: Aviation History, Beechcraft, Beechcraft Bonanza, December 22, V-Tail
 - [William Ross Died December 22, 1964 — The Negro Leagues Pitcher Called Nacogdoches, Remembered](https://www.otgdailynews.com/2026/12/william-ross-died-december-22-1964.html): O.T.G Daily News, 2026-12-22. Labels: Baseball, Homestead Grays, Negro Leagues, St. Louis Stars, William Ross
 - [Kingdom Hearts II: Released in Japan December 22, 2005](https://comics.theotgnetwork.com/2026/12/blog-post.html): O.T.G Comics, 2026-12-22. Labels: December 22, Kingdom Hearts II, PlayStation 2, Square Enix, Video Games
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Hawkshaw Hawkins Was Born December 22, 1921 — Eleven Yards of Personality](https://www.pariseighty.blog/2026/12/hawkshaw-hawkins-born-december-22-1921.html): PARIS EIGHTY, 2026-12-22. Labels: Country Music, Grand Ole Opry, Hawkshaw Hawkins, Patsy Cline
 - [Ruth Wallis, Queen of the Double Entendre: Died December 22, 2007](https://music.theotgnetwork.com/2026/12/blog-post_990.html): O.T.G Music, 2026-12-22. Labels: Boobs! The Musical, Cabaret, December 22, Novelty Songs, Ruth Wallis
 - [Ray Pennington, Born December 22, 1933 in Clay County, Kentucky](https://music.theotgnetwork.com/2026/12/blog-post_338.html): O.T.G Music, 2026-12-22. Labels: 1933, Country music, Music History, Songwriters, Step One Records
-- [Arthur Wergs Mitchell Was Born December 22, 1883 — The First Black Democrat Elected to Congress](https://www.otgdailynews.com/2026/12/arthur-wergs-mitchell-born-december-22-1883.html): O.T.G Daily News, 2026-12-22. Labels: Arthur Wergs Mitchell, Black History, Chicago, Congress
-- [Marva Whitney Died December 22, 2012 in Kansas City, Kansas](https://music.theotgnetwork.com/2026/12/blog-post_995.html): O.T.G Music, 2026-12-22. Labels: 2012, Funk, James Brown, Marva Whitney, Music History
-- [Butterfly McQueen Died December 22, 1995 — Prissy in Gone With the Wind, Remembered](https://www.otgdailynews.com/2026/12/butterfly-mcqueen-died-december-22-199.html): O.T.G Daily News, 2026-12-22. Labels: Butterfly McQueen, Classic Film, Gone with the Wind, Prissy
-- [Hawkshaw Hawkins, Born December 22, 1921 in West Virginia](https://music.theotgnetwork.com/2026/12/blog-post_890.html): O.T.G Music, 2026-12-22. Labels: 1921, Country music, Grand Ole Opry, King Records, Music History
-- [Blue Funk: Heavy D & the Boyz Album Released December 22, 1992](https://music.theotgnetwork.com/2026/12/blog-post_620.html): O.T.G Music, 2026-12-22. Labels: 1992, Heavy D, HIP HOP, Music History, Uptown Records
-- [Arthur Wergs Mitchell, Born December 22, 1883 in Alabama](https://history.theotgnetwork.com/2026/12/blog-post_636.html): O.T.G History, 2026-12-22. Labels: 1883, Black History, Chicago, Civil Rights, Congress
 
 ## Optional
 

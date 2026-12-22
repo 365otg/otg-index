@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T15:15:08Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T16:07:34Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [George Spriggs Died December 22, 2020 — The Royals Outfielder Who Came Up Through the Negro Leagues, Remembered](https://www.otgdailynews.com/2026/12/george-spriggs-died-december-22-2020.html) | 2026-12-22 | Labels: Baseball, George Spriggs, Kansas City Royals, Pittsburgh Pirates
+- [Clarence Lytle Was Born December 22, 1879 — The Chicago Union Giants Pitcher, Remembered](https://www.otgdailynews.com/2026/12/clarence-lytle-born-december-22-1879.html) | 2026-12-22 | Labels: Baseball, Chicago Union Giants, Clarence Lytle, Negro Leagues
 - [William Ross Died December 22, 1964 — The Negro Leagues Pitcher Called Nacogdoches, Remembered](https://www.otgdailynews.com/2026/12/william-ross-died-december-22-1964.html) | 2026-12-22 | Labels: Baseball, Homestead Grays, Negro Leagues, St. Louis Stars, William Ross
 - [Johnny Juran Died December 22, 1972 — The Birmingham Black Barons Pitcher, Remembered](https://www.otgdailynews.com/2026/12/johnny-juran-died-december-22-1972.html) | 2026-12-22 | Labels: Baseball, Birmingham Black Barons, Johnny Juran, Negro Leagues
 - [Arthur Wergs Mitchell Was Born December 22, 1883 — The First Black Democrat Elected to Congress](https://www.otgdailynews.com/2026/12/arthur-wergs-mitchell-born-december-22-1883.html) | 2026-12-22 | Labels: Arthur Wergs Mitchell, Black History, Chicago, Congress
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [How High Turns 25 — Method Man and Redman's Harvard Comedy, Released December 21, 2001](https://www.otgdailynews.com/2026/12/how-high-method-man-redman-december-21-2001.html) | 2026-12-21 | Labels: Hip-Hop, How High, Method Man, Redman
 - [O.T.G Daily News Reports — December 21, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-21-.html) | 2026-12-21 | Labels: 2026, Almanac, December 21, O.T.G Daily News, Podcast
 - [My Fellow Americans Turns 30 — Two Ex-Presidents on the Run, Released December 20, 1996](https://www.otgdailynews.com/2026/12/my-fellow-americans-released-december-20-1996-jack-lemmon.html) | 2026-12-21 | Labels: Film, Jack Lemmon, James Garner, My Fellow Americans
-- [Music in the Blood Turns 71 — The Kurt Widmann Story, Premiered December 20, 1955](https://www.otgdailynews.com/2026/12/music-in-the-blood-premiered-december-20-1955-kurt-widmann.html) | 2026-12-21 | Labels: Film, Kurt Widmann, Music in the Blood, Viktor de Kowa
-- [Todd Phillips Turns 56 — Born December 20, 1970, from The Hangover to Joker](https://www.otgdailynews.com/2026/12/todd-phillips-born-december-20-1970.html) | 2026-12-21 | Labels: Directors, Joker, The Hangover, Todd Phillips
 
 ## Paris Eighty (House blog)
 
@@ -134,8 +134,9 @@ The tech lane: gear, software and tools for working creators. Home: [https://www
 
 ## O.T.G Deals (House blog)
 
-Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](https://deals.theotgnetwork.com/). [sitemap.xml](https://deals.theotgnetwork.com/sitemap.xml) | [atom.xml](https://deals.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
+Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](https://deals.theotgnetwork.com/). [sitemap.xml](https://deals.theotgnetwork.com/sitemap.xml) | [atom.xml](https://deals.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
+- [Kingdom Hearts II Turns 21 — The PlayStation 2 Classic, Released in Japan December 22, 2005](https://deals.theotgnetwork.com/2026/12/kingdom-hearts-ii-december-22-2005.html) | 2026-12-22 | Labels: Games, Kingdom Hearts II, PlayStation 2, Square Enix
 
 ## O.T.G History (Lane blog)
 
@@ -184,7 +185,7 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 11.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 10.
 
 - [Bruges: The Canal City That Kept Its Medieval Heart](https://travel.theotgnetwork.com/2026/12/bruges-canal-city-medieval-heart.html) | 2026-12-21 | Labels: Belfry of Bruges, Bruges, Flanders, Hanseatic League, West Flanders
 - [Zermatt: The Car-Free Village at the Foot of the Matterhorn](https://travel.theotgnetwork.com/2026/12/zermatt-car-free-village-matterhorn.html) | 2026-12-21 | Labels: Matterhorn, Swiss Alps, Switzerland, Valais, Zermatt
@@ -196,12 +197,13 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [Milan: Lombardy's Capital of Fashion and Finance](https://travel.theotgnetwork.com/2026/12/milan-lombardy-fashion-finance-capital.html) | 2026-12-21 | Labels: Leonardo da Vinci, Lombardy, Milan, Milan Cathedral, Milan Fashion Week
 - [Amalfi Coast: The Divine Coast of Campania](https://travel.theotgnetwork.com/2026/12/amalfi-coast-divine-coast-campania.html) | 2026-12-20 | Labels: Amalfi, Amalfi Coast, Campania, Gulf of Salerno, UNESCO World Heritage
 - [Dubrovnik: The Pearl of the Adriatic](https://travel.theotgnetwork.com/2026/12/dubrovnik-pearl-of-the-adriatic.html) | 2026-12-20 | Labels: Adriatic Sea, Croatia, Dalmatia, Dubrovnik, Republic of Ragusa
-- [Kraków: Poland's Royal Capital on the Vistula](https://travel.theotgnetwork.com/2026/12/krakow-royal-capital-on-the-vistula.html) | 2026-12-20 | Labels: Jagiellonian University, Kraków, Poland, Vistula, Wawel Castle
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 13.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [SR-71 Blackbird: First Flight on December 22, 1964](https://cars.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: First Flight, Lockheed, Mach 3, Palmdale, SR-71 Blackbird
+- [Sopwith Camel: First Flight December 22, 1916](https://cars.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-22 | Labels: Aviation History, December 22, Fighter Aircraft, Sopwith Camel, World War I
 - [Beechcraft Bonanza: First Flight December 22, 1945](https://cars.theotgnetwork.com/2026/12/beechcraft-bonanza-.html) | 2026-12-22 | Labels: Aviation History, Beechcraft, Beechcraft Bonanza, December 22, V-Tail
 - [The F-14 Tomcat First Flew on December 21, 1970](https://cars.theotgnetwork.com/2026/12/f-14-tomcat-first-flight.html) | 2026-12-21 | Labels: December 21, F-14 Tomcat, Grumman, Naval Aviation, O.T.G Cars
 - [Antonov An-225 Mriya First Flew on December 21, 1988](https://cars.theotgnetwork.com/2026/12/antonov-an-225-mriya-first-flight.html) | 2026-12-21 | Labels: Antonov An-225, Aviation History, Cargo Aircraft, December 21, O.T.G Cars
@@ -269,6 +271,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [Diane Sawyer: Born December 22, 1945](https://culture.theotgnetwork.com/2026/12/blog-post_133.html) | 2026-12-22 | Labels: Birthday, Broadcast News, December 22, Diane Sawyer, Kentucky
 - [KPIX-TV Signed On in San Francisco December 22, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_794.html) | 2026-12-22 | Labels: 1948, CBS, KPIX-TV, San Francisco, Television History
 - [Jeris Lee Poindexter: Born December 22, 1950](https://culture.theotgnetwork.com/2026/12/blog-post_922.html) | 2026-12-22 | Labels: Actor, Comedy, December 22, Everybody Hates Chris, Jeris Lee Poindexter
 - [Samuel L. Jackson: Born December 21, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-21 | Labels: Actor, Birthday, December 21, Pulp Fiction, Samuel L. Jackson
@@ -283,11 +286,10 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Kylian Mbappé: Born December 20, 1998](https://culture.theotgnetwork.com/2026/12/kylian-mbappe-born-december-20.html) | 2026-12-20 | Labels: Birthday, Football, France, Kylian Mbappé, Real Madrid
 - [Jonah Hill: Born December 20, 1983](https://culture.theotgnetwork.com/2026/12/jonah-hill-born-1983.html) | 2026-12-20 | Labels: Birthday, Comedy, Jonah Hill, Superbad
 - [John Steinbeck: Died December 20, 1968](https://culture.theotgnetwork.com/2026/12/john-steinbeck-died-1968.html) | 2026-12-20 | Labels: American Literature, John Steinbeck, Nobel Prize, The Grapes of Wrath
-- [Carl Sagan: Died December 20, 1996](https://culture.theotgnetwork.com/2026/12/carl-sagan-died-1996.html) | 2026-12-20 | Labels: Astronomy, Carl Sagan, Cosmos, Science
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 11.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 10.
 
 - [Night Trap: The Game That Built the Ratings Board](https://games.theotgnetwork.com/2026/12/night-trap-senate-hearings-ratings-board.html) | 2026-12-21 | Labels: Digital Pictures, ESRB, Full-Motion Video, Night Trap, Sega CD
 - [NBA Jam Tournament Edition: The Update That Went Three Deep](https://games.theotgnetwork.com/2026/12/nba-jam-tournament-edition-three-deep.html) | 2026-12-21 | Labels: Acclaim, Midway, NBA Jam Tournament Edition, Sega Genesis, Sports Games
@@ -299,11 +301,10 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 - [NBA Jam: Two-on-Two, On Fire, a Billion Dollars in Quarters](https://games.theotgnetwork.com/2026/12/nba-jam-boomshakalaka-arcade.html) | 2026-12-21 | Labels: Mark Turmell, Midway, NBA Jam, Sports Games, Tim Kitzrow
 - [The Legend of Zelda: A Link to the Past: Two Worlds, One Hyrule](https://games.theotgnetwork.com/2026/12/a-link-to-the-past-two-worlds.html) | 2026-12-20 | Labels: Action-Adventure Games, Koji Kondo, Nintendo, Takashi Tezuka, The Legend of Zelda: A Link to the Past
 - [Streets of Rage: Three Ex-Cops Against Mr. X](https://games.theotgnetwork.com/2026/12/streets-of-rage-three-ex-cops.html) | 2026-12-20 | Labels: Beat 'Em Up Games, Sega, Sega Genesis, Streets of Rage, Yuzo Koshiro
-- [Sonic the Hedgehog: Sega's Answer, Built for Speed](https://games.theotgnetwork.com/2026/12/sonic-the-hedgehog-sega-answer-speed.html) | 2026-12-20 | Labels: Platform Games, Sega Genesis, Sonic Team, Sonic the Hedgehog, Yuji Naka
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 11.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 10.
 
 - [Djembe: The Goblet Drum of the Mande World](https://gear.theotgnetwork.com/2026/12/djembe-goblet-drum-mande-world.html) | 2026-12-21 | Labels: Djembe, Goblet Drum, Hand Drums, Percussion Instruments, West African Music
 - [Vox Clyde McCoy Wah: The First Wah Ever Sold](https://gear.theotgnetwork.com/2026/12/vox-clyde-mccoy-first-wah.html) | 2026-12-21 | Labels: Clyde McCoy, Guitar Effects Pedals, Signature Pedals, Vox, Vox Clyde McCoy
@@ -315,7 +316,6 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 - [E-mu Proteus 2000: The Rack Module With 128 Voices](https://gear.theotgnetwork.com/2026/12/emu-proteus-2000-composer-rom-module.html) | 2026-12-21 | Labels: E-mu, E-mu Proteus 2000, Hip-Hop Production, Sound Modules, Z-Plane Filters
 - [Roland SC-55: The First General MIDI Module](https://gear.theotgnetwork.com/2026/12/roland-sc-55-first-general-midi.html) | 2026-12-20 | Labels: General MIDI, Roland GS, Roland SC-55, Sound Canvas, Sound Modules
 - [MIDI: The Standard That Let Every Instrument Talk](https://gear.theotgnetwork.com/2026/12/midi-specification-august-1983.html) | 2026-12-20 | Labels: Dave Smith, Hip-Hop Production, Ikutaro Kakehashi, MIDI, Sequential Circuits
-- [Fender Stratocaster: The Contour Body of 1954](https://gear.theotgnetwork.com/2026/12/fender-stratocaster-contour-body-1954.html) | 2026-12-20 | Labels: Electric Guitar, Fender, Fender Stratocaster, Hip-Hop Production, Leo Fender
 
 ## O.T.G Music (Lane blog)
 
