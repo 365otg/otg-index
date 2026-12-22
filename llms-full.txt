@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T05:01:56Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T06:00:13Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Jean-Michel Basquiat Was Born December 22, 1960 — The Brooklyn Kid Who Painted His Way to the Top](https://www.otgdailynews.com/2026/12/jean-michel-basquiat-born-december-22-1960.html) | 2026-12-22 | Labels: Art, Brooklyn, Jean-Michel Basquiat, Painting
+- [Bill Russell Made His NBA Debut December 22, 1956 — 70 Years Ago, the Celtics Found Their Anchor](https://www.otgdailynews.com/2026/12/bill-russell-nba-debut-december-22-1956.html) | 2026-12-22 | Labels: Basketball, Bill Russell, Boston Celtics, nba
+- [Any Given Sunday Turns 27 — Oliver Stone's Football Epic, Released December 22, 1999](https://www.otgdailynews.com/2026/12/any-given-sunday-december-22-1999.html) | 2026-12-22 | Labels: Al Pacino, Any Given Sunday, Film, Oliver Stone
 - [O.T.G Daily News Reports — December 22, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-22-2026.html) | 2026-12-22 | Labels: Almanac, December 22, O.T.G Daily News, Podcast
 - [Flying Down to Rio Turns 93 — The Astaire and Rogers First Pairing, Opened December 21, 1933](https://www.otgdailynews.com/2026/12/flying-down-to-rio-december-21-1933.html) | 2026-12-22 | Labels: Flying Down to Rio, Fred Astaire, Ginger Rogers, Musicals
 - [Monster Trucks Turns 10 — First Released December 21, 2016, in France](https://www.otgdailynews.com/2026/12/monster-trucks-december-21-2016.html) | 2026-12-22 | Labels: Family Film, Lucas Till, Monster Trucks, Paramount
@@ -60,9 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Gangs of New York Turns 24 — Scorsese's Five Points Epic, Released December 20, 2002](https://www.otgdailynews.com/2026/12/gangs-of-new-york-released-december-20-2002-scorsese.html) | 2026-12-21 | Labels: Film, Gangs of New York, Leonardo DiCaprio, Martin Scorsese
 - [Budweiser Whassup Commercial First Aired December 20, 1999 — The Call That Became a Catchphrase](https://www.otgdailynews.com/2026/12/budweiser-whassup-commercial-december-20-1999.html) | 2026-12-21 | Labels: Advertising, Budweiser, Commercials, Whassup
 - [Life Is Beautiful Turns 29 — Roberto Benigni's Oscar-Winning Tale, Released December 20, 1997](https://www.otgdailynews.com/2026/12/life-is-beautiful-released-december-20-1997-roberto-benigni.html) | 2026-12-20 | Labels: Film, Life Is Beautiful, Nicoletta Braschi, Roberto Benigni
-- [Ali Born December 20, 1956 — The Graffiti Artist Who Named New York Zoo York](https://www.otgdailynews.com/2026/12/ali-graffiti-artist-born-december-20-1956.html) | 2026-12-20 | Labels: Ali, Graffiti, Soul Artists, Zoo York
-- [Jimmy Johnson Born December 20, 1918 — The Negro Leagues Pitcher Known as Slim](https://www.otgdailynews.com/2026/12/jimmy-johnson-born-december-20-1918.html) | 2026-12-20 | Labels: Baseball, Crawfords, Jimmy Johnson, Negro Leagues
-- [Mahlon Duckett Born December 20, 1922 — The Philadelphia Stars Second Baseman](https://www.otgdailynews.com/2026/12/mahlon-duckett-born-december-20-1922.html) | 2026-12-20 | Labels: Baseball, Mahlon Duckett, Negro Leagues, Philadelphia Stars
 
 ## Paris Eighty (House blog)
 
@@ -134,8 +134,12 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 13.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 16.
 
+- [Kuwasi Balagoon: Born December 22, 1946](https://history.theotgnetwork.com/2026/12/blog-post_600.html) | 2026-12-22 | Labels: Black History, Black Liberation Army, Black Panther Party, December 22, Kuwasi Balagoon
+- [Jean-Michel Basquiat: Born December 22, 1960](https://history.theotgnetwork.com/2026/12/blog-post_792.html) | 2026-12-22 | Labels: Art, Brooklyn, December 22, Jean-Michel Basquiat, Neo-expressionism
+- [Bill Russell's NBA Debut: December 22, 1956](https://history.theotgnetwork.com/2026/12/blog-post_294.html) | 2026-12-22 | Labels: Basketball, Bill Russell, Boston Celtics, December 22, NBA
+- [St. Elmo Brady: Born December 22, 1884](https://history.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: Black History, Chemistry, December 22, Fisk University, St. Elmo Brady
 - [Alvin Ailey's Ariette Oubliée Premiered December 21, 1958](https://history.theotgnetwork.com/2026/12/alvin-ailey-ariette-oubliee-1958.html) | 2026-12-21 | Labels: Alvin Ailey, Black History, Dance Theater, December 21, Modern Dance
 - [Florynce Kennedy: Died December 21, 2000](https://history.theotgnetwork.com/2026/12/florynce-kennedy-death-2000.html) | 2026-12-21 | Labels: Black History, Civil Rights, December 21, Feminism, Florynce Kennedy
 - [American Colonization Society: Founded December 21, 1816](https://history.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-21 | Labels: American Colonization Society, Black History, December 21, Liberia, Robert Finley
@@ -148,7 +152,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [De'Aaron Fox: Born December 20, 1997 in New Orleans](https://history.theotgnetwork.com/2026/12/deaaron-fox-born-december-20.html) | 2026-12-20 | Labels: Birthday, De'Aaron Fox, Kentucky Wildcats, NBA
 - [Blue Lives Matter: Formed December 20, 2014](https://history.theotgnetwork.com/2026/12/blue-lives-matter-formed.html) | 2026-12-20 | Labels: 2014, American Movements, Blue Lives Matter, New York City
 - [Ames Research Center: Founded December 20, 1939](https://history.theotgnetwork.com/2026/12/ames-research-center-founded.html) | 2026-12-20 | Labels: 1939, Ames Research Center, California History, NASA
-- [Rickey Henderson: Died December 20, 2024](https://history.theotgnetwork.com/2026/12/rickey-henderson-man-of-steal.html) | 2026-12-20 | Labels: Baseball Hall of Fame, Oakland Athletics, Rickey Henderson, Stolen Bases
 
 ## O.T.G Sports (Lane blog)
 
@@ -202,7 +205,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 27.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
 - [Any Given Sunday: Released December 22, 1999](https://movies.theotgnetwork.com/2026/12/blog-post_868.html) | 2026-12-22 | Labels: Al Pacino, Any Given Sunday, Jamie Foxx, Oliver Stone, Sports Drama
 - [Music for Millions Was Released December 21, 1944](https://movies.theotgnetwork.com/2026/12/music-for-millions-released-december-1944.html) | 2026-12-21 | Labels: December 21, Film Anniversary, Jimmy Durante, Margaret O'Brien, Music for Millions
@@ -230,7 +233,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [It's a Wonderful Life: Premiered December 20, 1946](https://movies.theotgnetwork.com/2026/12/its-a-wonderful-life-premiere.html) | 2026-12-20 | Labels: Christmas Films, Film Anniversary, Frank Capra, It's a Wonderful Life, James Stewart
 - [Gangs of New York: Released December 20, 2002](https://movies.theotgnetwork.com/2026/12/gangs-of-new-york-2002.html) | 2026-12-20 | Labels: Daniel Day-Lewis, Film Anniversary, Gangs of New York, Leonardo DiCaprio, Martin Scorsese
 - [Life Is Beautiful: Released December 20, 1997](https://movies.theotgnetwork.com/2026/12/life-is-beautiful-released-december-20.html) | 2026-12-20 | Labels: Academy Awards, Film Anniversary, Italian Cinema, Life Is Beautiful, Roberto Benigni
-- [The Godfather Part II: Released December 20, 1974](https://movies.theotgnetwork.com/2026/12/godfather-part-ii-1974.html) | 2026-12-20 | Labels: Al Pacino, Crime Film, Francis Ford Coppola, The Godfather Part II
 
 ## The Journeyman Guild (Lane blog)
 
@@ -277,7 +279,7 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 12.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 11.
 
 - [Night Trap: The Game That Built the Ratings Board](https://games.theotgnetwork.com/2026/12/night-trap-senate-hearings-ratings-board.html) | 2026-12-21 | Labels: Digital Pictures, ESRB, Full-Motion Video, Night Trap, Sega CD
 - [NBA Jam Tournament Edition: The Update That Went Three Deep](https://games.theotgnetwork.com/2026/12/nba-jam-tournament-edition-three-deep.html) | 2026-12-21 | Labels: Acclaim, Midway, NBA Jam Tournament Edition, Sega Genesis, Sports Games
@@ -290,7 +292,6 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 - [The Legend of Zelda: A Link to the Past: Two Worlds, One Hyrule](https://games.theotgnetwork.com/2026/12/a-link-to-the-past-two-worlds.html) | 2026-12-20 | Labels: Action-Adventure Games, Koji Kondo, Nintendo, Takashi Tezuka, The Legend of Zelda: A Link to the Past
 - [Streets of Rage: Three Ex-Cops Against Mr. X](https://games.theotgnetwork.com/2026/12/streets-of-rage-three-ex-cops.html) | 2026-12-20 | Labels: Beat 'Em Up Games, Sega, Sega Genesis, Streets of Rage, Yuzo Koshiro
 - [Sonic the Hedgehog: Sega's Answer, Built for Speed](https://games.theotgnetwork.com/2026/12/sonic-the-hedgehog-sega-answer-speed.html) | 2026-12-20 | Labels: Platform Games, Sega Genesis, Sonic Team, Sonic the Hedgehog, Yuji Naka
-- [Streets of Rage 2: Released December 20, 1992](https://games.theotgnetwork.com/2026/12/streets-of-rage-2.html) | 2026-12-20 | Labels: Beat 'Em Up, December 20, Sega Genesis, Streets of Rage 2, Video Game Anniversary
 
 ## O.T.G Gear (Lane blog)
 
@@ -310,7 +311,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 ## O.T.G Music (Lane blog)
 
-Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 47.
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 46.
 
 - [Stronger with Each Tear: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/stronger-with-each-tear-release.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Mary J. Blige, Matriarch Records, r&b
 - [Hurricane Chris, Unleashed: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/hurricane-chris-unleashed-december-2009.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Hip Hop, Hurricane Chris, Polo Grounds Music
@@ -358,7 +359,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Jamie Foxx, Unpredictable: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/jamie-foxx-unpredictable.html) | 2026-12-20 | Labels: Album Anniversary, Jamie Foxx, r&b, Unpredictable
 - [Mary J. Blige, The Breakthrough: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/mary-j-blige-the-breakthrough.html) | 2026-12-20 | Labels: Album Anniversary, Mary J. Blige, r&b, The Breakthrough
 - [Kim Weston: Born December 20, 1939](https://music.theotgnetwork.com/2026/12/kim-weston-motown-singer.html) | 2026-12-20 | Labels: Kim Weston, Marvin Gaye, Motown, Soul Music
-- [Lord Infamous: Died December 20, 2013](https://music.theotgnetwork.com/2026/12/lord-infamous-three-6-mafia.html) | 2026-12-20 | Labels: HIP HOP, Lord Infamous, Memphis Rap, Three 6 Mafia
 
 ## O.T.G Shoes (Lane blog)
 

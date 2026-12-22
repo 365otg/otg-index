@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T05:01:56Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T06:00:13Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Kuwasi Balagoon: Born December 22, 1946](https://history.theotgnetwork.com/2026/12/blog-post_600.html): O.T.G History, 2026-12-22. Labels: Black History, Black Liberation Army, Black Panther Party, December 22, Kuwasi Balagoon
+- [Jean-Michel Basquiat Was Born December 22, 1960 — The Brooklyn Kid Who Painted His Way to the Top](https://www.otgdailynews.com/2026/12/jean-michel-basquiat-born-december-22-1960.html): O.T.G Daily News, 2026-12-22. Labels: Art, Brooklyn, Jean-Michel Basquiat, Painting
+- [Jean-Michel Basquiat: Born December 22, 1960](https://history.theotgnetwork.com/2026/12/blog-post_792.html): O.T.G History, 2026-12-22. Labels: Art, Brooklyn, December 22, Jean-Michel Basquiat, Neo-expressionism
+- [Bill Russell Made His NBA Debut December 22, 1956 — 70 Years Ago, the Celtics Found Their Anchor](https://www.otgdailynews.com/2026/12/bill-russell-nba-debut-december-22-1956.html): O.T.G Daily News, 2026-12-22. Labels: Basketball, Bill Russell, Boston Celtics, nba
+- [Bill Russell's NBA Debut: December 22, 1956](https://history.theotgnetwork.com/2026/12/blog-post_294.html): O.T.G History, 2026-12-22. Labels: Basketball, Bill Russell, Boston Celtics, December 22, NBA
+- [St. Elmo Brady: Born December 22, 1884](https://history.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G History, 2026-12-22. Labels: Black History, Chemistry, December 22, Fisk University, St. Elmo Brady
+- [Any Given Sunday Turns 27 — Oliver Stone's Football Epic, Released December 22, 1999](https://www.otgdailynews.com/2026/12/any-given-sunday-december-22-1999.html): O.T.G Daily News, 2026-12-22. Labels: Al Pacino, Any Given Sunday, Film, Oliver Stone
 - [O.T.G Daily News Reports — December 22, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-22-2026.html): O.T.G Daily News, 2026-12-22. Labels: Almanac, December 22, O.T.G Daily News, Podcast
 - [Any Given Sunday: Released December 22, 1999](https://movies.theotgnetwork.com/2026/12/blog-post_868.html): O.T.G Movies, 2026-12-22. Labels: Al Pacino, Any Given Sunday, Jamie Foxx, Oliver Stone, Sports Drama
 - [Flying Down to Rio Turns 93 — The Astaire and Rogers First Pairing, Opened December 21, 1933](https://www.otgdailynews.com/2026/12/flying-down-to-rio-december-21-1933.html): O.T.G Daily News, 2026-12-22. Labels: Flying Down to Rio, Fred Astaire, Ginger Rogers, Musicals
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [Chris Evert Turns 72 — The Tennis Great Born December 21, 1954](https://www.otgdailynews.com/2026/12/chris-evert-born-december-21-1954.html): O.T.G Daily News, 2026-12-21. Labels: Chris Evert, Grand Slam, Sports, Tennis
 - [Party All Night (Sleep All Day): Released December 21, 2010](https://music.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G Music, 2026-12-21. Labels: December 21, Party All Night (Sleep All Day), Pop Music, Sean Kingston, Single
 - [Battleship Potemkin Premiered December 21, 1925 — Eisenstein's Silent Masterpiece Turns 101](https://www.otgdailynews.com/2026/12/battleship-potemkin-premiered-december-21-1925.html): O.T.G Daily News, 2026-12-21. Labels: Battleship Potemkin, Film, Sergei Eisenstein
-- [Samuel L. Jackson: Born December 21, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G Culture, 2026-12-21. Labels: Actor, Birthday, December 21, Pulp Fiction, Samuel L. Jackson
-- [Ray Romano: Born December 21, 1957](https://culture.theotgnetwork.com/2026/12/ray-romano-born-1957.html): O.T.G Culture, 2026-12-21. Labels: Birthday, Comedy, December 21, Everybody Loves Raymond, Ray Romano
-- [Antonov An-225 Mriya First Flew December 21, 1988 — The Largest Plane Ever Built](https://www.supplythework.xyz/2026/12/antonov-an-225-mriya-first-flight-december-21-1988.html): Supply The Work, 2026-12-21. Labels: An-225, Antonov An-225 Mriya, Aviation
-- [Jane Fonda: Born December 21, 1937](https://culture.theotgnetwork.com/2026/12/jane-fonda-born-1937.html): O.T.G Culture, 2026-12-21. Labels: Academy Awards, Actress, Birthday, December 21, Jane Fonda
-- [Frank Zappa: Born December 21, 1940](https://culture.theotgnetwork.com/2026/12/frank-zappa-born-1940.html): O.T.G Culture, 2026-12-21. Labels: Baltimore, Birthday, December 21, Frank Zappa, Rock Music
-- [Alvin Ailey's Ariette Oubliée Premiered December 21, 1958](https://history.theotgnetwork.com/2026/12/alvin-ailey-ariette-oubliee-1958.html): O.T.G History, 2026-12-21. Labels: Alvin Ailey, Black History, Dance Theater, December 21, Modern Dance
-- [The F-14 Tomcat First Flew on December 21, 1970](https://cars.theotgnetwork.com/2026/12/f-14-tomcat-first-flight.html): O.T.G Cars, 2026-12-21. Labels: December 21, F-14 Tomcat, Grumman, Naval Aviation, O.T.G Cars
 
 ## Optional
 
