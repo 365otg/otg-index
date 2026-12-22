@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T01:06:26Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T02:02:17Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Flying Down to Rio Turns 93 — The Astaire and Rogers First Pairing, Opened December 21, 1933](https://www.otgdailynews.com/2026/12/flying-down-to-rio-december-21-1933.html) | 2026-12-22 | Labels: Flying Down to Rio, Fred Astaire, Ginger Rogers, Musicals
+- [Monster Trucks Turns 10 — First Released December 21, 2016, in France](https://www.otgdailynews.com/2026/12/monster-trucks-december-21-2016.html) | 2026-12-22 | Labels: Family Film, Lucas Till, Monster Trucks, Paramount
 - [St Trinian's Turns 19 — The School Comedy, Released December 21, 2007](https://www.otgdailynews.com/2026/12/st-trinians-december-21-2007.html) | 2026-12-22 | Labels: British Comedy, Colin Firth, Rupert Everett, St Trinian's
 - [China Strike Force Turns 26 — The Hong Kong Action Film, Released December 21, 2000](https://www.otgdailynews.com/2026/12/china-strike-force-december-21-2000.html) | 2026-12-22 | Labels: Aaron Kwok, Action, China Strike Force, Hong Kong Film
 - [Samuel L. Jackson Turns 78 — The Actor Born December 21, 1948](https://www.otgdailynews.com/2026/12/samuel-l-jackson-born-december-21-1948.html) | 2026-12-22 | Labels: Actors, Film, Pulp Fiction, Samuel L. Jackson
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Jimmy Johnson Born December 20, 1918 — The Negro Leagues Pitcher Known as Slim](https://www.otgdailynews.com/2026/12/jimmy-johnson-born-december-20-1918.html) | 2026-12-20 | Labels: Baseball, Crawfords, Jimmy Johnson, Negro Leagues
 - [Mahlon Duckett Born December 20, 1922 — The Philadelphia Stars Second Baseman](https://www.otgdailynews.com/2026/12/mahlon-duckett-born-december-20-1922.html) | 2026-12-20 | Labels: Baseball, Mahlon Duckett, Negro Leagues, Philadelphia Stars
 - [Marlin Carter Died December 20, 1993 — The Negro Leagues Infielder, Remembered](https://www.otgdailynews.com/2026/12/marlin-carter-died-december-20-1993.html) | 2026-12-20 | Labels: Baseball, Marlin Carter, Memphis Red Sox, Negro Leagues
-- [De'Aaron Fox Turns 29 — The Spurs Guard Born December 20, 1997](https://www.otgdailynews.com/2026/12/de-aaron-fox-born-december-20-1997.html) | 2026-12-20 | Labels: De'Aaron Fox, nba, Sacramento Kings, San Antonio Spurs
-- [Finding Forrester Turns 26 — Sean Connery's Bronx Mentor, Released December 20, 2000](https://www.otgdailynews.com/2026/12/finding-forrester-december-20-2000-sean-connery.html) | 2026-12-20 | Labels: Film, Finding Forrester, Gus Van Sant, Sean Connery
 
 ## Paris Eighty (House blog)
 
