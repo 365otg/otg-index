@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T16:07:34Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T17:05:26Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [The Family Man: Released December 22, 2000](https://movies.theotgnetwork.com/2026/12/blog-post_525.html): O.T.G Movies, 2026-12-22. Labels: Brett Ratner, December 22, Nicolas Cage, Romantic Fantasy, The Family Man
+- [The Sopwith Camel Took Flight December 22, 1916 — The Great War's Deadliest Allied Fighter](https://www.supplythework.xyz/2026/12/sopwith-camel-first-flight-december-22-1916.html): Supply The Work, 2026-12-22. Labels: Aviation, Fighter Aircraft, First World War, Sopwith Camel
+- [Ralph Fiennes: Born December 22, 1962](https://culture.theotgnetwork.com/2026/12/blog-post_895.html): O.T.G Culture, 2026-12-22. Labels: Birthday, December 22, Harry Potter, Ralph Fiennes, Schindler's List
+- [The Beechcraft Bonanza Took Flight December 22, 1945 — The V-Tail That Never Stopped Flying](https://www.supplythework.xyz/2026/12/beechcraft-bonanza-first-flight-december-22-1945.html): Supply The Work, 2026-12-22. Labels: Aviation, Beechcraft Bonanza, First Flight, V-Tail
+- [Joe Strummer: Died December 22, 2002](https://culture.theotgnetwork.com/2026/12/blog-post_565.html): O.T.G Culture, 2026-12-22. Labels: December 22, Joe Strummer, London Calling, Punk Rock, The Clash
+- [Giacomo Puccini: Born December 22, 1858](https://culture.theotgnetwork.com/2026/12/giacomo-puccini-born-1.html): O.T.G Culture, 2026-12-22. Labels: Birthday, Giacomo Puccini, Italian Composers, Lucca, Opera
 - [Kingdom Hearts II Turns 21 — The PlayStation 2 Classic, Released in Japan December 22, 2005](https://deals.theotgnetwork.com/2026/12/kingdom-hearts-ii-december-22-2005.html): O.T.G Deals, 2026-12-22. Labels: Games, Kingdom Hearts II, PlayStation 2, Square Enix
 - [Diane Sawyer: Born December 22, 1945](https://culture.theotgnetwork.com/2026/12/blog-post_133.html): O.T.G Culture, 2026-12-22. Labels: Birthday, Broadcast News, December 22, Diane Sawyer, Kentucky
 - [George Spriggs Died December 22, 2020 — The Royals Outfielder Who Came Up Through the Negro Leagues, Remembered](https://www.otgdailynews.com/2026/12/george-spriggs-died-december-22-2020.html): O.T.G Daily News, 2026-12-22. Labels: Baseball, George Spriggs, Kansas City Royals, Pittsburgh Pirates
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Jordin Sparks, Youngest American Idol Winner: Born December 22, 1989](https://music.theotgnetwork.com/2026/12/blog-post_129.html): O.T.G Music, 2026-12-22. Labels: American Idol, Birthday, December 22, Jordin Sparks, No Air
 - [Meghan Trainor of All About That Bass: Born December 22, 1993](https://music.theotgnetwork.com/2026/12/blog-post_543.html): O.T.G Music, 2026-12-22. Labels: All About That Bass, Birthday, December 22, Meghan Trainor, Pop Music
 - [Ray Pennington Was Born December 22, 1933 — The Songwriter Behind I'm a Ramblin' Man](https://www.pariseighty.blog/2026/12/ray-pennington-born-december-22-1933.html): PARIS EIGHTY, 2026-12-22. Labels: Country Music, Ray Pennington, Songwriter, Waylon Jennings
-- [Big Scarr, Memphis Rapper of 1017 Records: Died December 22, 2022](https://music.theotgnetwork.com/2026/12/blog-post_513.html): O.T.G Music, 2026-12-22. Labels: 1017 Records, Big Grim Reaper, Big Scarr, December 22, Memphis Rap
-- [Marva Whitney Died December 22, 2012 — Soul Sister #1 of the James Brown Revue, Remembered](https://www.pariseighty.blog/2026/12/marva-whitney-died-december-22-2012.html): PARIS EIGHTY, 2026-12-22. Labels: Funk, James Brown, Marva Whitney, Soul
-- [Joshua Bassett of High School Musical: Born December 22, 2000](https://music.theotgnetwork.com/2026/12/joshua-bassett-born-december-.html): O.T.G Music, 2026-12-22. Labels: Birthday, December 22, High School Musical, Joshua Bassett, Pop Music
-- [Hawkshaw Hawkins Was Born December 22, 1921 — Eleven Yards of Personality](https://www.pariseighty.blog/2026/12/hawkshaw-hawkins-born-december-22-1921.html): PARIS EIGHTY, 2026-12-22. Labels: Country Music, Grand Ole Opry, Hawkshaw Hawkins, Patsy Cline
-- [Ruth Wallis, Queen of the Double Entendre: Died December 22, 2007](https://music.theotgnetwork.com/2026/12/blog-post_990.html): O.T.G Music, 2026-12-22. Labels: Boobs! The Musical, Cabaret, December 22, Novelty Songs, Ruth Wallis
-- [Ray Pennington, Born December 22, 1933 in Clay County, Kentucky](https://music.theotgnetwork.com/2026/12/blog-post_338.html): O.T.G Music, 2026-12-22. Labels: 1933, Country music, Music History, Songwriters, Step One Records
 
 ## Optional
 
