@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T14:05:28Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T15:02:50Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [William Ross Died December 22, 1964 — The Negro Leagues Pitcher Called Nacogdoches, Remembered](https://www.otgdailynews.com/2026/12/william-ross-died-december-22-1964.html) | 2026-12-22 | Labels: Baseball, Homestead Grays, Negro Leagues, St. Louis Stars, William Ross
+- [Johnny Juran Died December 22, 1972 — The Birmingham Black Barons Pitcher, Remembered](https://www.otgdailynews.com/2026/12/johnny-juran-died-december-22-1972.html) | 2026-12-22 | Labels: Baseball, Birmingham Black Barons, Johnny Juran, Negro Leagues
 - [Arthur Wergs Mitchell Was Born December 22, 1883 — The First Black Democrat Elected to Congress](https://www.otgdailynews.com/2026/12/arthur-wergs-mitchell-born-december-22-1883.html) | 2026-12-22 | Labels: Arthur Wergs Mitchell, Black History, Chicago, Congress
 - [Butterfly McQueen Died December 22, 1995 — Prissy in Gone With the Wind, Remembered](https://www.otgdailynews.com/2026/12/butterfly-mcqueen-died-december-22-199.html) | 2026-12-22 | Labels: Butterfly McQueen, Classic Film, Gone with the Wind, Prissy
 - [James W. Ford Was Born December 22, 1893 — The First Black American on a Presidential Ticket](https://www.otgdailynews.com/2026/12/james-w-ford-born-december-.html) | 2026-12-22 | Labels: Black History, Fisk University, James W. Ford, POLITICS
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [My Fellow Americans Turns 30 — Two Ex-Presidents on the Run, Released December 20, 1996](https://www.otgdailynews.com/2026/12/my-fellow-americans-released-december-20-1996-jack-lemmon.html) | 2026-12-21 | Labels: Film, Jack Lemmon, James Garner, My Fellow Americans
 - [Music in the Blood Turns 71 — The Kurt Widmann Story, Premiered December 20, 1955](https://www.otgdailynews.com/2026/12/music-in-the-blood-premiered-december-20-1955-kurt-widmann.html) | 2026-12-21 | Labels: Film, Kurt Widmann, Music in the Blood, Viktor de Kowa
 - [Todd Phillips Turns 56 — Born December 20, 1970, from The Hangover to Joker](https://www.otgdailynews.com/2026/12/todd-phillips-born-december-20-1970.html) | 2026-12-21 | Labels: Directors, Joker, The Hangover, Todd Phillips
-- [Peter Criss Turns 81 — Born December 20, 1945, the Catman of Kiss](https://www.otgdailynews.com/2026/12/peter-criss-born-december-20-1945.html) | 2026-12-21 | Labels: Beth, Kiss, Peter Criss, Rock
-- [Kylian Mbappé Turns 28 — Born December 20, 1998, World Cup Winner at 19](https://www.otgdailynews.com/2026/12/kylian-mbappe-born-december-20-1998.html) | 2026-12-21 | Labels: Football, Kylian Mbappé, Real Madrid, World Cup
 
 ## Paris Eighty (House blog)
 
@@ -164,8 +164,10 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 13.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [George Spriggs: Died December 22, 2020](https://sports.theotgnetwork.com/2026/12/blog-post_105.html) | 2026-12-22 | Labels: December 22, George Spriggs, Kansas City Royals, Negro Leagues, Pittsburgh Pirates
+- [Clarence Lytle: Born December 22, 1879](https://sports.theotgnetwork.com/2026/12/clarence-lytle-born-december-1879.html) | 2026-12-22 | Labels: Baseball History, Chicago Union Giants, Clarence Lytle, December 22, Negro Leagues
 - [Louis Gatewood: Born December 22, 1886](https://sports.theotgnetwork.com/2026/12/louis-gatewood-born-december-188.html) | 2026-12-22 | Labels: Baseball History, December 22, Indianapolis ABCs, Louis Gatewood, Negro Leagues
 - [William Ross, Pitcher Called Nacogdoches: Died December 22, 1964](https://sports.theotgnetwork.com/2026/12/blog-post_717.html) | 2026-12-22 | Labels: December 22, Homestead Grays, Negro Leagues, Pitcher, William Ross
 - [Andy Sarvis, Negro League Pitcher Called Smoky: Born December 22, 1907](https://sports.theotgnetwork.com/2026/12/blog-post_881.html) | 2026-12-22 | Labels: Andy Sarvis, December 22, Jacksonville Red Caps, Negro Leagues, Pitcher
@@ -215,7 +217,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
 - [Meet the Fockers: Released December 22, 2004](https://movies.theotgnetwork.com/2026/12/blog-post_50.html) | 2026-12-22 | Labels: Ben Stiller, Comedy Films, Jay Roach, Meet the Fockers, Robert De Niro
 - [Waiting to Exhale: Released December 22, 1995](https://movies.theotgnetwork.com/2026/12/blog-post_489.html) | 2026-12-22 | Labels: Angela Bassett, Forest Whitaker, Terry McMillan, Waiting to Exhale, Whitney Houston
@@ -241,8 +243,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [My Fellow Americans: Released December 20, 1996](https://movies.theotgnetwork.com/2026/12/my-fellow-americans-1996.html) | 2026-12-20 | Labels: Comedy, December 20, Jack Lemmon, James Garner, My Fellow Americans
 - [Music in the Blood: Released December 20, 1955](https://movies.theotgnetwork.com/2026/12/music-in-the-blood-1955.html) | 2026-12-20 | Labels: Erik Ode, German Cinema, Music in the Blood, Viktor de Kowa
 - [The Graduate: Premiered December 20, 1967](https://movies.theotgnetwork.com/2026/12/the-graduate-premiere-1967.html) | 2026-12-20 | Labels: Dustin Hoffman, Film Anniversary, Mike Nichols, The Graduate
-- [The Godfather Part III: Premiered December 20, 1990](https://movies.theotgnetwork.com/2026/12/godfather-part-iii-premiere.html) | 2026-12-20 | Labels: Al Pacino, Film Anniversary, Francis Ford Coppola, The Godfather Part III
-- [Once Upon a Time in the West: Premiered December 20, 1968](https://movies.theotgnetwork.com/2026/12/once-upon-time-west-premiere.html) | 2026-12-20 | Labels: Ennio Morricone, Film Anniversary, Once Upon a Time in the West, Sergio Leone, Westerns
 
 ## The Journeyman Guild (Lane blog)
 
@@ -251,8 +251,9 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 10.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 11.
 
+- [Kingdom Hearts II: Released in Japan December 22, 2005](https://comics.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-22 | Labels: December 22, Kingdom Hearts II, PlayStation 2, Square Enix, Video Games
 - [Moon Knight: Marc Spector, the Fist of Khonshu](https://comics.theotgnetwork.com/2026/12/moon-knight-marc-spector-fist-khonshu.html) | 2026-12-21 | Labels: Doug Moench, Khonshu, Marc Spector, Marvel Comics, Moon Knight
 - [Green Goblin: Norman Osborn, Spider-Man's Greatest Enemy](https://comics.theotgnetwork.com/2026/12/green-goblin-norman-osborn-greatest-enemy.html) | 2026-12-21 | Labels: Green Goblin, Norman Osborn, Spider-Man, Stan Lee, Steve Ditko
 - [Judge Dredd: The Lawman Who Never Shows His Face](https://comics.theotgnetwork.com/2026/12/judge-dredd-the-faceless-lawman.html) | 2026-12-21 | Labels: British Comics, Carlos Ezquerra, John Wagner, Judge Dredd, Mega-City One
@@ -378,7 +379,7 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 13.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 12.
 
 - [I Ching: The Book of Changes and Its Sixty-Four Hexagrams](https://space.theotgnetwork.com/2026/12/i-ching-book-of-changes-hexagrams.html) | 2026-12-21 | Labels: Book of Changes, Chinese Classics, Hexagrams, I Ching, Ten Wings
 - [Tarot: Triumphs, Trumps and the Book of Thoth](https://space.theotgnetwork.com/2026/12/tarot-game-to-book-of-thoth.html) | 2026-12-21 | Labels: Court de Gébelin, Hermetic Order of the Golden Dawn, Major Arcana, Tarot, Tarot de Marseille
@@ -392,4 +393,3 @@ Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/
 - [The Zohar: The Book of Splendor at Kabbalah's Center](https://space.theotgnetwork.com/2026/12/the-zohar-book-of-splendor.html) | 2026-12-20 | Labels: Jewish Mysticism, Kabbalah, Moses de León, Shimon bar Yochai, The Zohar
 - [Freemasonry: The Craft of the Square and Compasses](https://space.theotgnetwork.com/2026/12/freemasonry-square-and-compasses-craft.html) | 2026-12-20 | Labels: Freemasonry, Grand Lodge, Prince Hall Freemasonry, Speculative Masonry, Square and Compasses
 - [Rosicrucianism: The Invisible Brotherhood of the Rose Cross](https://space.theotgnetwork.com/2026/12/rosicrucianism-invisible-brotherhood-rose-cross.html) | 2026-12-20 | Labels: Christian Rosenkreuz, Fama Fraternitatis, Johann Valentin Andreae, Rose Cross, Rosicrucianism
-- [Theurgy: God-Work, the Rite of Ascent](https://space.theotgnetwork.com/2026/12/theurgy-god-work-rite-of-ascent.html) | 2026-12-20 | Labels: Chaldean Oracles, Henosis, Iamblichus, Neoplatonism, Theurgy

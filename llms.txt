@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T14:05:28Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T15:02:50Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [William Ross Died December 22, 1964 — The Negro Leagues Pitcher Called Nacogdoches, Remembered](https://www.otgdailynews.com/2026/12/william-ross-died-december-22-1964.html): O.T.G Daily News, 2026-12-22. Labels: Baseball, Homestead Grays, Negro Leagues, St. Louis Stars, William Ross
+- [Kingdom Hearts II: Released in Japan December 22, 2005](https://comics.theotgnetwork.com/2026/12/blog-post.html): O.T.G Comics, 2026-12-22. Labels: December 22, Kingdom Hearts II, PlayStation 2, Square Enix, Video Games
+- [George Spriggs: Died December 22, 2020](https://sports.theotgnetwork.com/2026/12/blog-post_105.html): O.T.G Sports, 2026-12-22. Labels: December 22, George Spriggs, Kansas City Royals, Negro Leagues, Pittsburgh Pirates
+- [Johnny Juran Died December 22, 1972 — The Birmingham Black Barons Pitcher, Remembered](https://www.otgdailynews.com/2026/12/johnny-juran-died-december-22-1972.html): O.T.G Daily News, 2026-12-22. Labels: Baseball, Birmingham Black Barons, Johnny Juran, Negro Leagues
+- [Clarence Lytle: Born December 22, 1879](https://sports.theotgnetwork.com/2026/12/clarence-lytle-born-december-1879.html): O.T.G Sports, 2026-12-22. Labels: Baseball History, Chicago Union Giants, Clarence Lytle, December 22, Negro Leagues
 - [Louis Gatewood: Born December 22, 1886](https://sports.theotgnetwork.com/2026/12/louis-gatewood-born-december-188.html): O.T.G Sports, 2026-12-22. Labels: Baseball History, December 22, Indianapolis ABCs, Louis Gatewood, Negro Leagues
 - [Jordin Sparks Turns 37 — The American Idol Winner Born December 22, 1989](https://www.pariseighty.blog/2026/12/jordin-sparks-born-december-22-1989.html): PARIS EIGHTY, 2026-12-22. Labels: American Idol, Jordin Sparks, No Air, r&b
 - [William Ross, Pitcher Called Nacogdoches: Died December 22, 1964](https://sports.theotgnetwork.com/2026/12/blog-post_717.html): O.T.G Sports, 2026-12-22. Labels: December 22, Homestead Grays, Negro Leagues, Pitcher, William Ross
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Blue Funk: Heavy D & the Boyz Album Released December 22, 1992](https://music.theotgnetwork.com/2026/12/blog-post_620.html): O.T.G Music, 2026-12-22. Labels: 1992, Heavy D, HIP HOP, Music History, Uptown Records
 - [Arthur Wergs Mitchell, Born December 22, 1883 in Alabama](https://history.theotgnetwork.com/2026/12/blog-post_636.html): O.T.G History, 2026-12-22. Labels: 1883, Black History, Chicago, Civil Rights, Congress
 - [Bartier Cardi Turns 9 — Cardi B and 21 Savage's Second Single, Released December 22, 2017](https://www.pariseighty.blog/2026/12/bartier-cardi-cardi-b-december-22-2017.html): PARIS EIGHTY, 2026-12-22. Labels: 21 Savage, Bartier Cardi, Cardi B, Hip-Hop
-- [Butterfly McQueen Died December 22, 1995 in Augusta, Georgia](https://history.theotgnetwork.com/2026/12/blog-post_839.html): O.T.G History, 2026-12-22. Labels: 1995, Actresses, Black History, Film History, Gone with the Wind
-- [La Modelo Turns 9 — Ozuna and Cardi B's Bilingual Hit, Released December 22, 2017](https://www.pariseighty.blog/2026/12/la-modelo-ozuna-cardi-b-december-22-2017.html): PARIS EIGHTY, 2026-12-22. Labels: Cardi B, La Modelo, Ozuna, Reggaeton
-- [Mabel Houze Hubbard, Born December 22, 1936 in Detroit](https://history.theotgnetwork.com/2026/12/blog-post_101.html): O.T.G History, 2026-12-22. Labels: 1936, Baltimore, Black History, Judges, Maryland
-- [El Gato: The Human Glacier Turns 9 — Gucci Mane's Third Project of 2017, Released December 22](https://www.pariseighty.blog/2026/12/el-gato-the-human-glacier-gucci-mane-december-22-2017.html): PARIS EIGHTY, 2026-12-22. Labels: El Gato: The Human Glacier, Gucci Mane, Hip-Hop, Mixtapes
-- [Bartier Cardi: Cardi B and 21 Savage, Released December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_97.html): O.T.G Music, 2026-12-22. Labels: 2017, 21 Savage, Cardi B, HIP HOP, Music History
 
 ## Optional
 
