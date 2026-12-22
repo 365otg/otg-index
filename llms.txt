@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T00:01:55Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T01:00:02Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [St Trinian's Turns 19 — The School Comedy, Released December 21, 2007](https://www.otgdailynews.com/2026/12/st-trinians-december-21-2007.html): O.T.G Daily News, 2026-12-22. Labels: British Comedy, Colin Firth, Rupert Everett, St Trinian's
+- [China Strike Force Turns 26 — The Hong Kong Action Film, Released December 21, 2000](https://www.otgdailynews.com/2026/12/china-strike-force-december-21-2000.html): O.T.G Daily News, 2026-12-22. Labels: Aaron Kwok, Action, China Strike Force, Hong Kong Film
+- [Party All Night (Sleep All Day) Turns 16 — Sean Kingston's Single, Released December 21, 2010](https://www.pariseighty.blog/2026/12/party-all-night-sleep-all-day-sean-kingston-december-21-2010.html): PARIS EIGHTY, 2026-12-22. Labels: Party All Night (Sleep All Day), Pop, Sean Kingston, Singles
+- [Samuel L. Jackson Turns 78 — The Actor Born December 21, 1948](https://www.otgdailynews.com/2026/12/samuel-l-jackson-born-december-21-1948.html): O.T.G Daily News, 2026-12-22. Labels: Actors, Film, Pulp Fiction, Samuel L. Jackson
 - [Ray Romano Turns 69 — The Comedian Born December 21, 1957](https://www.otgdailynews.com/2026/12/ray-romano-born-december-21-1957.html): O.T.G Daily News, 2026-12-21. Labels: Comedy, Everybody Loves Raymond, Ray Romano, Television
 - [Stronger with Each Tear: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/stronger-with-each-tear-release.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, December 21, Mary J. Blige, Matriarch Records, r&b
 - [Jane Fonda Turns 89 — The Actress Born December 21, 1937](https://www.otgdailynews.com/2026/12/jane-fonda-born-december-21-1937.html): O.T.G Daily News, 2026-12-21. Labels: Academy Awards, Actresses, Film, Jane Fonda
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Battleship Potemkin First Screened December 21, 1925](https://movies.theotgnetwork.com/2026/12/battleship-potemkin-first-screening-1925.html): O.T.G Movies, 2026-12-21. Labels: Battleship Potemkin, December 21, Film History, Sergei Eisenstein, Silent Film
 - [Antonov An-225 Mriya First Flew on December 21, 1988](https://cars.theotgnetwork.com/2026/12/antonov-an-225-mriya-first-flight.html): O.T.G Cars, 2026-12-21. Labels: Antonov An-225, Aviation History, Cargo Aircraft, December 21, O.T.G Cars
 - [Ali Siddiq's Mondays Special Premiered December 21, 2025](https://culture.theotgnetwork.com/2026/12/ali-siddiq-mondays-special-premiere.html): O.T.G Culture, 2026-12-21. Labels: Ali Siddiq, Comedy Specials, December 21, O.T.G Culture, Stand-Up Comedy
-- [Sherley Moore, Louisville Pitcher, Died December 21, 1971](https://sports.theotgnetwork.com/2026/12/sherley-moore-louisville-pitcher.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, December 21, Louisville White Sox, Negro Leagues, Sherley Moore
-- [Carsten Woll Died December 21, 1962 — The Norwegian-American Singer, Remembered](https://www.pariseighty.blog/2026/12/carsten-woll-died-december-21-1962.html): PARIS EIGHTY, 2026-12-21. Labels: Carsten Woll, Music, Norwegian-American Music
-- [Mickey Taborn, Monarchs Catcher, Died December 21, 1996](https://sports.theotgnetwork.com/2026/12/mickey-taborn-monarchs-catcher.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, December 21, Kansas City Monarchs, Mickey Taborn, Negro Leagues
-- [Huncho Jack, Jack Huncho Turns 9 — Travis Scott and Quavo's Album, Released December 21, 2017](https://www.pariseighty.blog/2026/12/huncho-jack-jack-huncho-december-21-2017.html): PARIS EIGHTY, 2026-12-21. Labels: Hip-Hop, Huncho Jack, Jack Huncho, Quavo, Travis Scott
 
 ## Optional
 

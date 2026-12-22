@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T00:01:55Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T01:00:02Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [St Trinian's Turns 19 — The School Comedy, Released December 21, 2007](https://www.otgdailynews.com/2026/12/st-trinians-december-21-2007.html) | 2026-12-22 | Labels: British Comedy, Colin Firth, Rupert Everett, St Trinian's
+- [China Strike Force Turns 26 — The Hong Kong Action Film, Released December 21, 2000](https://www.otgdailynews.com/2026/12/china-strike-force-december-21-2000.html) | 2026-12-22 | Labels: Aaron Kwok, Action, China Strike Force, Hong Kong Film
+- [Samuel L. Jackson Turns 78 — The Actor Born December 21, 1948](https://www.otgdailynews.com/2026/12/samuel-l-jackson-born-december-21-1948.html) | 2026-12-22 | Labels: Actors, Film, Pulp Fiction, Samuel L. Jackson
 - [Ray Romano Turns 69 — The Comedian Born December 21, 1957](https://www.otgdailynews.com/2026/12/ray-romano-born-december-21-1957.html) | 2026-12-21 | Labels: Comedy, Everybody Loves Raymond, Ray Romano, Television
 - [Jane Fonda Turns 89 — The Actress Born December 21, 1937](https://www.otgdailynews.com/2026/12/jane-fonda-born-december-21-1937.html) | 2026-12-21 | Labels: Academy Awards, Actresses, Film, Jane Fonda
 - [Alvin Ailey's Ariette Oubliée Turns 68 — The December 21, 1958 Premiere](https://www.otgdailynews.com/2026/12/alvin-ailey-ariette-oubliee-december-21-1958.html) | 2026-12-21 | Labels: Alvin Ailey, Ariette Oubliée, Black History, Dance
@@ -60,14 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Marlin Carter Died December 20, 1993 — The Negro Leagues Infielder, Remembered](https://www.otgdailynews.com/2026/12/marlin-carter-died-december-20-1993.html) | 2026-12-20 | Labels: Baseball, Marlin Carter, Memphis Red Sox, Negro Leagues
 - [De'Aaron Fox Turns 29 — The Spurs Guard Born December 20, 1997](https://www.otgdailynews.com/2026/12/de-aaron-fox-born-december-20-1997.html) | 2026-12-20 | Labels: De'Aaron Fox, nba, Sacramento Kings, San Antonio Spurs
 - [Finding Forrester Turns 26 — Sean Connery's Bronx Mentor, Released December 20, 2000](https://www.otgdailynews.com/2026/12/finding-forrester-december-20-2000-sean-connery.html) | 2026-12-20 | Labels: Film, Finding Forrester, Gus Van Sant, Sean Connery
-- [Home of the Brave Turns 20 — Samuel L. Jackson's Iraq War Drama, Released December 20, 2006](https://www.otgdailynews.com/2026/12/home-of-the-brave-december-20-2006-samuel-l-jackson.html) | 2026-12-20 | Labels: 50 Cent, Film, Home of the Brave, Samuel L. Jackson
-- [Aliante Station Announced December 20, 2005 — North Las Vegas Casino-to-Be](https://www.otgdailynews.com/2026/12/aliante-station-announced-december-20-.html) | 2026-12-20 | Labels: Aliante Casino and Hotel, Casinos, North Las Vegas, Station Casinos
-- [Novartis Turns 30 — The Swiss Drug Giant Formed December 20, 1996](https://www.otgdailynews.com/2026/12/novartis-december-20-1996.html) | 2026-12-20 | Labels: Basel, Ciba-Geigy, Novartis, Sandoz
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 42.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 43.
 
+- [Party All Night (Sleep All Day) Turns 16 — Sean Kingston's Single, Released December 21, 2010](https://www.pariseighty.blog/2026/12/party-all-night-sleep-all-day-sean-kingston-december-21-2010.html) | 2026-12-22 | Labels: Party All Night (Sleep All Day), Pop, Sean Kingston, Singles
 - [Frank Zappa Was Born December 21, 1940 — The Composer, Guitarist and Satirist, Remembered](https://www.pariseighty.blog/2026/12/frank-zappa-born-december-21-1940.html) | 2026-12-21 | Labels: Composers, Frank Zappa, Mothers of Invention, Rock
 - [Carsten Woll Died December 21, 1962 — The Norwegian-American Singer, Remembered](https://www.pariseighty.blog/2026/12/carsten-woll-died-december-21-1962.html) | 2026-12-21 | Labels: Carsten Woll, Music, Norwegian-American Music
 - [Huncho Jack, Jack Huncho Turns 9 — Travis Scott and Quavo's Album, Released December 21, 2017](https://www.pariseighty.blog/2026/12/huncho-jack-jack-huncho-december-21-2017.html) | 2026-12-21 | Labels: Hip-Hop, Huncho Jack, Jack Huncho, Quavo, Travis Scott
@@ -237,7 +238,7 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 12.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 11.
 
 - [Moon Knight: Marc Spector, the Fist of Khonshu](https://comics.theotgnetwork.com/2026/12/moon-knight-marc-spector-fist-khonshu.html) | 2026-12-21 | Labels: Doug Moench, Khonshu, Marc Spector, Marvel Comics, Moon Knight
 - [Green Goblin: Norman Osborn, Spider-Man's Greatest Enemy](https://comics.theotgnetwork.com/2026/12/green-goblin-norman-osborn-greatest-enemy.html) | 2026-12-21 | Labels: Green Goblin, Norman Osborn, Spider-Man, Stan Lee, Steve Ditko
@@ -250,7 +251,6 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 - [Doctor Strange: The Surgeon Who Became Sorcerer Supreme](https://comics.theotgnetwork.com/2026/12/doctor-strange-sorcerer-supreme.html) | 2026-12-20 | Labels: Doctor Strange, Marvel Comics, Sorcerer Supreme, Stephen Strange, Steve Ditko
 - [John Constantine: The Working-Class Warlock](https://comics.theotgnetwork.com/2026/12/john-constantine-working-class-warlock.html) | 2026-12-20 | Labels: Alan Moore, DC Comics, Hellblazer, John Constantine, Vertigo
 - [Captain America Comics #1: On Sale December 20, 1940](https://comics.theotgnetwork.com/2026/12/captain-america-comics-debut.html) | 2026-12-20 | Labels: Captain America, Captain America Comics, Golden Age Comics, Marvel Comics
-- [Silver Surfer: The Herald Who Turned on Galactus](https://comics.theotgnetwork.com/2026/12/silver-surfer-herald-who-turned.html) | 2026-12-20 | Labels: Galactus, Marvel Comics, Norrin Radd, Power Cosmic, Silver Surfer
 
 ## O.T.G Culture (Lane blog)
 
