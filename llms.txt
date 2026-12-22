@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T06:00:13Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T07:04:08Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Little Fockers Turns 16 — The Focker Family Grew Up, Released December 22, 2010](https://www.otgdailynews.com/2026/12/little-fockers-december-22-2010.html): O.T.G Daily News, 2026-12-22. Labels: Ben Stiller, Film, Little Fockers, Robert De Niro
+- [Waiting to Exhale: Released December 22, 1995](https://movies.theotgnetwork.com/2026/12/blog-post_489.html): O.T.G Movies, 2026-12-22. Labels: Angela Bassett, Forest Whitaker, Terry McMillan, Waiting to Exhale, Whitney Houston
+- [Little Fockers: Released December 22, 2010](https://movies.theotgnetwork.com/2026/12/blog-post_199.html): O.T.G Movies, 2026-12-22. Labels: Ben Stiller, Comedy, December 22, Little Fockers, Robert De Niro
+- [Jeris Lee Poindexter: Born December 22, 1950](https://culture.theotgnetwork.com/2026/12/blog-post_922.html): O.T.G Culture, 2026-12-22. Labels: Actor, Comedy, December 22, Everybody Hates Chris, Jeris Lee Poindexter
+- [Thom Bell, Philadelphia Soul Architect: Died December 22, 2022](https://music.theotgnetwork.com/2026/12/blog-post_137.html): O.T.G Music, 2026-12-22. Labels: Philadelphia Soul, The Delfonics, The Spinners, The Stylistics, Thom Bell
 - [Kuwasi Balagoon: Born December 22, 1946](https://history.theotgnetwork.com/2026/12/blog-post_600.html): O.T.G History, 2026-12-22. Labels: Black History, Black Liberation Army, Black Panther Party, December 22, Kuwasi Balagoon
 - [Jean-Michel Basquiat Was Born December 22, 1960 — The Brooklyn Kid Who Painted His Way to the Top](https://www.otgdailynews.com/2026/12/jean-michel-basquiat-born-december-22-1960.html): O.T.G Daily News, 2026-12-22. Labels: Art, Brooklyn, Jean-Michel Basquiat, Painting
 - [Jean-Michel Basquiat: Born December 22, 1960](https://history.theotgnetwork.com/2026/12/blog-post_792.html): O.T.G History, 2026-12-22. Labels: Art, Brooklyn, December 22, Jean-Michel Basquiat, Neo-expressionism
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Alvin Ailey's Ariette Oubliée Turns 68 — The December 21, 1958 Premiere](https://www.otgdailynews.com/2026/12/alvin-ailey-ariette-oubliee-december-21-1958.html): O.T.G Daily News, 2026-12-21. Labels: Alvin Ailey, Ariette Oubliée, Black History, Dance
 - [Monster Trucks: First Released December 21, 2016](https://movies.theotgnetwork.com/2026/12/blog-post_773.html): O.T.G Movies, 2026-12-21. Labels: Chris Wedge, December 21, Family Film, Monster Trucks, Paramount Pictures
 - [St Trinian's: Released December 21, 2007](https://movies.theotgnetwork.com/2026/12/blog-post_944.html): O.T.G Movies, 2026-12-21. Labels: British Film, Comedy Film, December 21, Rupert Everett, St Trinian's
-- [The F-14 Tomcat Turns 56 — First Flight December 21, 1970](https://www.supplythework.xyz/2026/12/f-14-tomcat-first-flight-december-21-1970.html): Supply The Work, 2026-12-21. Labels: Aircraft, F-14 Tomcat, Grumman, U.S. Navy
-- [China Strike Force: Released December 21, 2000](https://movies.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G Movies, 2026-12-21. Labels: Aaron Kwok, Action Film, China Strike Force, December 21, Hong Kong Cinema
-- [Chris Evert Turns 72 — The Tennis Great Born December 21, 1954](https://www.otgdailynews.com/2026/12/chris-evert-born-december-21-1954.html): O.T.G Daily News, 2026-12-21. Labels: Chris Evert, Grand Slam, Sports, Tennis
-- [Party All Night (Sleep All Day): Released December 21, 2010](https://music.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G Music, 2026-12-21. Labels: December 21, Party All Night (Sleep All Day), Pop Music, Sean Kingston, Single
-- [Battleship Potemkin Premiered December 21, 1925 — Eisenstein's Silent Masterpiece Turns 101](https://www.otgdailynews.com/2026/12/battleship-potemkin-premiered-december-21-1925.html): O.T.G Daily News, 2026-12-21. Labels: Battleship Potemkin, Film, Sergei Eisenstein
 
 ## Optional
 

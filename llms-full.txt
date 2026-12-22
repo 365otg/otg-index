@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T06:00:13Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T07:04:08Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Little Fockers Turns 16 — The Focker Family Grew Up, Released December 22, 2010](https://www.otgdailynews.com/2026/12/little-fockers-december-22-2010.html) | 2026-12-22 | Labels: Ben Stiller, Film, Little Fockers, Robert De Niro
 - [Jean-Michel Basquiat Was Born December 22, 1960 — The Brooklyn Kid Who Painted His Way to the Top](https://www.otgdailynews.com/2026/12/jean-michel-basquiat-born-december-22-1960.html) | 2026-12-22 | Labels: Art, Brooklyn, Jean-Michel Basquiat, Painting
 - [Bill Russell Made His NBA Debut December 22, 1956 — 70 Years Ago, the Celtics Found Their Anchor](https://www.otgdailynews.com/2026/12/bill-russell-nba-debut-december-22-1956.html) | 2026-12-22 | Labels: Basketball, Bill Russell, Boston Celtics, nba
 - [Any Given Sunday Turns 27 — Oliver Stone's Football Epic, Released December 22, 1999](https://www.otgdailynews.com/2026/12/any-given-sunday-december-22-1999.html) | 2026-12-22 | Labels: Al Pacino, Any Given Sunday, Film, Oliver Stone
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [It's a Wonderful Life Turns 80 — Frank Capra's Christmas Classic, Premiered December 20, 1946](https://www.otgdailynews.com/2026/12/its-a-wonderful-life-premiered-december-20-1946.html) | 2026-12-21 | Labels: Film, Frank Capra, It's a Wonderful Life, James Stewart
 - [Gangs of New York Turns 24 — Scorsese's Five Points Epic, Released December 20, 2002](https://www.otgdailynews.com/2026/12/gangs-of-new-york-released-december-20-2002-scorsese.html) | 2026-12-21 | Labels: Film, Gangs of New York, Leonardo DiCaprio, Martin Scorsese
 - [Budweiser Whassup Commercial First Aired December 20, 1999 — The Call That Became a Catchphrase](https://www.otgdailynews.com/2026/12/budweiser-whassup-commercial-december-20-1999.html) | 2026-12-21 | Labels: Advertising, Budweiser, Commercials, Whassup
-- [Life Is Beautiful Turns 29 — Roberto Benigni's Oscar-Winning Tale, Released December 20, 1997](https://www.otgdailynews.com/2026/12/life-is-beautiful-released-december-20-1997-roberto-benigni.html) | 2026-12-20 | Labels: Film, Life Is Beautiful, Nicoletta Braschi, Roberto Benigni
 
 ## Paris Eighty (House blog)
 
@@ -205,8 +205,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 28.
 
+- [Waiting to Exhale: Released December 22, 1995](https://movies.theotgnetwork.com/2026/12/blog-post_489.html) | 2026-12-22 | Labels: Angela Bassett, Forest Whitaker, Terry McMillan, Waiting to Exhale, Whitney Houston
+- [Little Fockers: Released December 22, 2010](https://movies.theotgnetwork.com/2026/12/blog-post_199.html) | 2026-12-22 | Labels: Ben Stiller, Comedy, December 22, Little Fockers, Robert De Niro
 - [Any Given Sunday: Released December 22, 1999](https://movies.theotgnetwork.com/2026/12/blog-post_868.html) | 2026-12-22 | Labels: Al Pacino, Any Given Sunday, Jamie Foxx, Oliver Stone, Sports Drama
 - [Music for Millions Was Released December 21, 1944](https://movies.theotgnetwork.com/2026/12/music-for-millions-released-december-1944.html) | 2026-12-21 | Labels: December 21, Film Anniversary, Jimmy Durante, Margaret O'Brien, Music for Millions
 - [Flying Down to Rio: Premiered December 21, 1933](https://movies.theotgnetwork.com/2026/12/blog-post_294.html) | 2026-12-21 | Labels: December 21, Flying Down to Rio, Fred Astaire, Ginger Rogers, Musical Film
@@ -256,8 +258,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 18.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 17.
 
+- [Jeris Lee Poindexter: Born December 22, 1950](https://culture.theotgnetwork.com/2026/12/blog-post_922.html) | 2026-12-22 | Labels: Actor, Comedy, December 22, Everybody Hates Chris, Jeris Lee Poindexter
 - [Samuel L. Jackson: Born December 21, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-21 | Labels: Actor, Birthday, December 21, Pulp Fiction, Samuel L. Jackson
 - [Ray Romano: Born December 21, 1957](https://culture.theotgnetwork.com/2026/12/ray-romano-born-1957.html) | 2026-12-21 | Labels: Birthday, Comedy, December 21, Everybody Loves Raymond, Ray Romano
 - [Jane Fonda: Born December 21, 1937](https://culture.theotgnetwork.com/2026/12/jane-fonda-born-1937.html) | 2026-12-21 | Labels: Academy Awards, Actress, Birthday, December 21, Jane Fonda
@@ -274,8 +277,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Budweiser's Whassup? Commercial: First Aired December 20, 1999](https://culture.theotgnetwork.com/2026/12/budweiser-whassup-commercial-debut.html) | 2026-12-20 | Labels: Advertising, Budweiser, Charles Stone III, Super Bowl Commercials, Whassup?
 - [ALI of Soul Artists: Born December 20, 1956](https://culture.theotgnetwork.com/2026/12/ali-graffiti-born-december-20.html) | 2026-12-20 | Labels: ALI, Culture History, Graffiti, Hip Hop, Zoo York
 - [Novartis Began Operations on December 20, 1996](https://culture.theotgnetwork.com/2026/12/novartis-began-operations-1996.html) | 2026-12-20 | Labels: Business, Mergers, Novartis, Switzerland
-- [Sunshine Sammy Morrison: Born December 20, 1912](https://culture.theotgnetwork.com/2026/12/sunshine-sammy-morrison-our-gang.html) | 2026-12-20 | Labels: Black Film History, Child Actors, Our Gang, Sunshine Sammy Morrison
-- [Whassup?: The Catchphrase Arrived December 20, 1999](https://culture.theotgnetwork.com/2026/12/whassup-budweiser-catchphrase.html) | 2026-12-20 | Labels: Advertising, Budweiser, Pop Culture, Whassup
 
 ## O.T.G Games (Lane blog)
 
@@ -311,8 +312,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 ## O.T.G Music (Lane blog)
 
-Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 46.
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 45.
 
+- [Thom Bell, Philadelphia Soul Architect: Died December 22, 2022](https://music.theotgnetwork.com/2026/12/blog-post_137.html) | 2026-12-22 | Labels: Philadelphia Soul, The Delfonics, The Spinners, The Stylistics, Thom Bell
 - [Stronger with Each Tear: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/stronger-with-each-tear-release.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Mary J. Blige, Matriarch Records, r&b
 - [Hurricane Chris, Unleashed: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/hurricane-chris-unleashed-december-2009.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Hip Hop, Hurricane Chris, Polo Grounds Music
 - [Party All Night (Sleep All Day): Released December 21, 2010](https://music.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-21 | Labels: December 21, Party All Night (Sleep All Day), Pop Music, Sean Kingston, Single
@@ -357,8 +359,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [2Pac, If My Homie Calls: Released December 20, 1991](https://music.theotgnetwork.com/2026/12/2pac-if-my-homie-calls.html) | 2026-12-20 | Labels: 2Pac, HIP HOP, If My Homie Calls, Single
 - [Duets: The Final Chapter: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/duets-the-final-chapter.html) | 2026-12-20 | Labels: Album Anniversary, Duets The Final Chapter, HIP HOP, The Notorious B.I.G.
 - [Jamie Foxx, Unpredictable: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/jamie-foxx-unpredictable.html) | 2026-12-20 | Labels: Album Anniversary, Jamie Foxx, r&b, Unpredictable
-- [Mary J. Blige, The Breakthrough: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/mary-j-blige-the-breakthrough.html) | 2026-12-20 | Labels: Album Anniversary, Mary J. Blige, r&b, The Breakthrough
-- [Kim Weston: Born December 20, 1939](https://music.theotgnetwork.com/2026/12/kim-weston-motown-singer.html) | 2026-12-20 | Labels: Kim Weston, Marvin Gaye, Motown, Soul Music
 
 ## O.T.G Shoes (Lane blog)
 
