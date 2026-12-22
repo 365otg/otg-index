@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T02:02:17Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T05:01:56Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [O.T.G Daily News Reports — December 22, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-22-2026.html): O.T.G Daily News, 2026-12-22. Labels: Almanac, December 22, O.T.G Daily News, Podcast
+- [Any Given Sunday: Released December 22, 1999](https://movies.theotgnetwork.com/2026/12/blog-post_868.html): O.T.G Movies, 2026-12-22. Labels: Al Pacino, Any Given Sunday, Jamie Foxx, Oliver Stone, Sports Drama
 - [Flying Down to Rio Turns 93 — The Astaire and Rogers First Pairing, Opened December 21, 1933](https://www.otgdailynews.com/2026/12/flying-down-to-rio-december-21-1933.html): O.T.G Daily News, 2026-12-22. Labels: Flying Down to Rio, Fred Astaire, Ginger Rogers, Musicals
 - [Monster Trucks Turns 10 — First Released December 21, 2016, in France](https://www.otgdailynews.com/2026/12/monster-trucks-december-21-2016.html): O.T.G Daily News, 2026-12-22. Labels: Family Film, Lucas Till, Monster Trucks, Paramount
 - [St Trinian's Turns 19 — The School Comedy, Released December 21, 2007](https://www.otgdailynews.com/2026/12/st-trinians-december-21-2007.html): O.T.G Daily News, 2026-12-22. Labels: British Comedy, Colin Firth, Rupert Everett, St Trinian's
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Frank Zappa: Born December 21, 1940](https://culture.theotgnetwork.com/2026/12/frank-zappa-born-1940.html): O.T.G Culture, 2026-12-21. Labels: Baltimore, Birthday, December 21, Frank Zappa, Rock Music
 - [Alvin Ailey's Ariette Oubliée Premiered December 21, 1958](https://history.theotgnetwork.com/2026/12/alvin-ailey-ariette-oubliee-1958.html): O.T.G History, 2026-12-21. Labels: Alvin Ailey, Black History, Dance Theater, December 21, Modern Dance
 - [The F-14 Tomcat First Flew on December 21, 1970](https://cars.theotgnetwork.com/2026/12/f-14-tomcat-first-flight.html): O.T.G Cars, 2026-12-21. Labels: December 21, F-14 Tomcat, Grumman, Naval Aviation, O.T.G Cars
-- [Chris Evert Was Born on December 21, 1954, in Florida](https://sports.theotgnetwork.com/2026/12/chris-evert-born-december-1954.html): O.T.G Sports, 2026-12-21. Labels: Chris Evert, December 21, Grand Slam, O.T.G Sports, Tennis History
-- [Battleship Potemkin First Screened December 21, 1925](https://movies.theotgnetwork.com/2026/12/battleship-potemkin-first-screening-1925.html): O.T.G Movies, 2026-12-21. Labels: Battleship Potemkin, December 21, Film History, Sergei Eisenstein, Silent Film
 
 ## Optional
 
