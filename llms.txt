@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-21T23:04:42Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T00:01:55Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Ray Romano Turns 69 — The Comedian Born December 21, 1957](https://www.otgdailynews.com/2026/12/ray-romano-born-december-21-1957.html): O.T.G Daily News, 2026-12-21. Labels: Comedy, Everybody Loves Raymond, Ray Romano, Television
+- [Stronger with Each Tear: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/stronger-with-each-tear-release.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, December 21, Mary J. Blige, Matriarch Records, r&b
+- [Jane Fonda Turns 89 — The Actress Born December 21, 1937](https://www.otgdailynews.com/2026/12/jane-fonda-born-december-21-1937.html): O.T.G Daily News, 2026-12-21. Labels: Academy Awards, Actresses, Film, Jane Fonda
+- [Music for Millions Was Released December 21, 1944](https://movies.theotgnetwork.com/2026/12/music-for-millions-released-december-1944.html): O.T.G Movies, 2026-12-21. Labels: December 21, Film Anniversary, Jimmy Durante, Margaret O'Brien, Music for Millions
+- [Hurricane Chris, Unleashed: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/hurricane-chris-unleashed-december-2009.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, December 21, Hip Hop, Hurricane Chris, Polo Grounds Music
+- [Frank Zappa Was Born December 21, 1940 — The Composer, Guitarist and Satirist, Remembered](https://www.pariseighty.blog/2026/12/frank-zappa-born-december-21-1940.html): PARIS EIGHTY, 2026-12-21. Labels: Composers, Frank Zappa, Mothers of Invention, Rock
 - [Flying Down to Rio: Premiered December 21, 1933](https://movies.theotgnetwork.com/2026/12/blog-post_294.html): O.T.G Movies, 2026-12-21. Labels: December 21, Flying Down to Rio, Fred Astaire, Ginger Rogers, Musical Film
 - [Alvin Ailey's Ariette Oubliée Turns 68 — The December 21, 1958 Premiere](https://www.otgdailynews.com/2026/12/alvin-ailey-ariette-oubliee-december-21-1958.html): O.T.G Daily News, 2026-12-21. Labels: Alvin Ailey, Ariette Oubliée, Black History, Dance
 - [Monster Trucks: First Released December 21, 2016](https://movies.theotgnetwork.com/2026/12/blog-post_773.html): O.T.G Movies, 2026-12-21. Labels: Chris Wedge, December 21, Family Film, Monster Trucks, Paramount Pictures
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Carsten Woll Died December 21, 1962 — The Norwegian-American Singer, Remembered](https://www.pariseighty.blog/2026/12/carsten-woll-died-december-21-1962.html): PARIS EIGHTY, 2026-12-21. Labels: Carsten Woll, Music, Norwegian-American Music
 - [Mickey Taborn, Monarchs Catcher, Died December 21, 1996](https://sports.theotgnetwork.com/2026/12/mickey-taborn-monarchs-catcher.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, December 21, Kansas City Monarchs, Mickey Taborn, Negro Leagues
 - [Huncho Jack, Jack Huncho Turns 9 — Travis Scott and Quavo's Album, Released December 21, 2017](https://www.pariseighty.blog/2026/12/huncho-jack-jack-huncho-december-21-2017.html): PARIS EIGHTY, 2026-12-21. Labels: Hip-Hop, Huncho Jack, Jack Huncho, Quavo, Travis Scott
-- [Laudie Walker: Died December 21, 1962](https://sports.theotgnetwork.com/2026/12/laudie-walker-homestead-grays.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, December 21, Homestead Grays, Laudie Walker, Negro Leagues
-- [Lionel Decuir: Born December 21, 1914](https://sports.theotgnetwork.com/2026/12/lionel-decuir-negro-league-catcher.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, December 21, Kansas City Monarchs, Lionel Decuir, Negro Leagues
-- [We Are Young Money Turns 17 — The Label's First Compilation, Released December 21, 2009](https://www.pariseighty.blog/2026/12/we-are-young-money-december-21-2009.html): PARIS EIGHTY, 2026-12-21. Labels: Hip-Hop, Lil Wayne, We Are Young Money, Young Money
-- [Howard Ross: Died December 21, 1963](https://sports.theotgnetwork.com/2026/12/howard-ross-negro-league-pitcher.html): O.T.G Sports, 2026-12-21. Labels: Baseball History, Cleveland Hornets, December 21, Howard Ross, Negro Leagues
-- [The Mind of Mannie Fresh Turns 22 — The Cash Money Producer's Solo Debut, Released December 21, 2004](https://www.pariseighty.blog/2026/12/the-mind-of-mannie-fresh-december-21-2004.html): PARIS EIGHTY, 2026-12-21. Labels: Cash Money Records, Hip-Hop, Mannie Fresh, The Mind of Mannie Fresh
-- [Jimmy Reese: Born December 21, 1912](https://sports.theotgnetwork.com/2026/12/jimmy-reese-negro-league-pitcher.html): O.T.G Sports, 2026-12-21. Labels: Atlanta Black Crackers, Baltimore Elite Giants, Baseball History, Jimmy Reese, Negro Leagues
 
 ## Optional
 
