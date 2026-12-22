@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T07:59:41Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-22T09:01:35Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [DMX, Flesh of My Flesh: Released December 22, 1998](https://music.theotgnetwork.com/2026/12/blog-post_69.html): O.T.G Music, 2026-12-22. Labels: 1998, Def Jam, DMX, Flesh of My Flesh Blood of My Blood, Ruff Ryders
+- [Ma Rainey Died December 22, 1939 — The Mother of the Blues, Remembered](https://www.otgdailynews.com/2026/12/ma-rainey-died-december-22-1939.html): O.T.G Daily News, 2026-12-22. Labels: Blues, Ma Rainey, Mother of the Blues, Paramount Records
+- [Boyz II Men, Covered: Winter: Released December 22, 2010](https://music.theotgnetwork.com/2026/12/blog-post_639.html): O.T.G Music, 2026-12-22. Labels: 2010, Boyz II Men, Covered Winter, r&b, Rhythm Zone
+- [James W. Ford: Born December 22, 1893](https://history.theotgnetwork.com/2026/12/james-w.html): O.T.G History, 2026-12-22. Labels: 1893, Communist Party USA, Harlem, James W. Ford, Presidential History
+- [South Point Hotel, Casino & Spa Turns 21 — Opened December 22, 2005, as the South Coast](https://www.otgdailynews.com/2026/12/south-point-hotel-casino-and-spa-december-22-2005.html): O.T.G Daily News, 2026-12-22. Labels: Casinos, Hotels, Las Vegas, South Point
+- [Ma Rainey, Mother of the Blues, Died December 22, 1939](https://history.theotgnetwork.com/2026/12/blog-post_541.html): O.T.G History, 2026-12-22. Labels: 1939, Blues, Columbus Georgia, Ma Rainey, Mother of the Blues
+- [Encore Las Vegas Turns 18 — The $2.3 Billion Resort Opened December 22, 2008](https://www.otgdailynews.com/2026/12/encore-las-vegas-opened-december-22-2008.html): O.T.G Daily News, 2026-12-22. Labels: Casinos, Encore Las Vegas, Las Vegas, Wynn Las Vegas
+- [South Point Opened as the South Coast on December 22, 2005](https://history.theotgnetwork.com/2026/12/blog-post_514.html): O.T.G History, 2026-12-22. Labels: 2005, Coast Casinos, Las Vegas, Michael Gaughan, South Point
 - [KPIX-TV Turns 78 — San Francisco's First TV Station, Signed On December 22, 1948](https://www.otgdailynews.com/2026/12/kpix-tv-first-signed-on-december-22-1948.html): O.T.G Daily News, 2026-12-22. Labels: CBS, KPIX-TV, San Francisco, Television
 - [Encore Las Vegas Opened on December 22, 2008](https://history.theotgnetwork.com/2026/12/blog-post_221.html): O.T.G History, 2026-12-22. Labels: 2008, Encore Las Vegas, Las Vegas Strip, Steve Wynn, Wynn Resorts
 - [Meet the Fockers Turns 22 — The Byrnes Meet the Fockers, Released December 22, 2004](https://www.otgdailynews.com/2026/12/meet-the-fockers-december-22-2004.html): O.T.G Daily News, 2026-12-22. Labels: Ben Stiller, Film, Meet the Fockers, Robert De Niro
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Any Given Sunday: Released December 22, 1999](https://movies.theotgnetwork.com/2026/12/blog-post_868.html): O.T.G Movies, 2026-12-22. Labels: Al Pacino, Any Given Sunday, Jamie Foxx, Oliver Stone, Sports Drama
 - [Flying Down to Rio Turns 93 — The Astaire and Rogers First Pairing, Opened December 21, 1933](https://www.otgdailynews.com/2026/12/flying-down-to-rio-december-21-1933.html): O.T.G Daily News, 2026-12-22. Labels: Flying Down to Rio, Fred Astaire, Ginger Rogers, Musicals
 - [Monster Trucks Turns 10 — First Released December 21, 2016, in France](https://www.otgdailynews.com/2026/12/monster-trucks-december-21-2016.html): O.T.G Daily News, 2026-12-22. Labels: Family Film, Lucas Till, Monster Trucks, Paramount
-- [St Trinian's Turns 19 — The School Comedy, Released December 21, 2007](https://www.otgdailynews.com/2026/12/st-trinians-december-21-2007.html): O.T.G Daily News, 2026-12-22. Labels: British Comedy, Colin Firth, Rupert Everett, St Trinian's
-- [China Strike Force Turns 26 — The Hong Kong Action Film, Released December 21, 2000](https://www.otgdailynews.com/2026/12/china-strike-force-december-21-2000.html): O.T.G Daily News, 2026-12-22. Labels: Aaron Kwok, Action, China Strike Force, Hong Kong Film
-- [Party All Night (Sleep All Day) Turns 16 — Sean Kingston's Single, Released December 21, 2010](https://www.pariseighty.blog/2026/12/party-all-night-sleep-all-day-sean-kingston-december-21-2010.html): PARIS EIGHTY, 2026-12-22. Labels: Party All Night (Sleep All Day), Pop, Sean Kingston, Singles
-- [Samuel L. Jackson Turns 78 — The Actor Born December 21, 1948](https://www.otgdailynews.com/2026/12/samuel-l-jackson-born-december-21-1948.html): O.T.G Daily News, 2026-12-22. Labels: Actors, Film, Pulp Fiction, Samuel L. Jackson
-- [Ray Romano Turns 69 — The Comedian Born December 21, 1957](https://www.otgdailynews.com/2026/12/ray-romano-born-december-21-1957.html): O.T.G Daily News, 2026-12-21. Labels: Comedy, Everybody Loves Raymond, Ray Romano, Television
-- [Stronger with Each Tear: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/stronger-with-each-tear-release.html): O.T.G Music, 2026-12-21. Labels: Album Anniversary, December 21, Mary J. Blige, Matriarch Records, r&b
-- [Jane Fonda Turns 89 — The Actress Born December 21, 1937](https://www.otgdailynews.com/2026/12/jane-fonda-born-december-21-1937.html): O.T.G Daily News, 2026-12-21. Labels: Academy Awards, Actresses, Film, Jane Fonda
-- [Music for Millions Was Released December 21, 1944](https://movies.theotgnetwork.com/2026/12/music-for-millions-released-december-1944.html): O.T.G Movies, 2026-12-21. Labels: December 21, Film Anniversary, Jimmy Durante, Margaret O'Brien, Music for Millions
 
 ## Optional
 

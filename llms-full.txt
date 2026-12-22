@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T07:59:41Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T09:01:35Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Ma Rainey Died December 22, 1939 — The Mother of the Blues, Remembered](https://www.otgdailynews.com/2026/12/ma-rainey-died-december-22-1939.html) | 2026-12-22 | Labels: Blues, Ma Rainey, Mother of the Blues, Paramount Records
+- [South Point Hotel, Casino & Spa Turns 21 — Opened December 22, 2005, as the South Coast](https://www.otgdailynews.com/2026/12/south-point-hotel-casino-and-spa-december-22-2005.html) | 2026-12-22 | Labels: Casinos, Hotels, Las Vegas, South Point
+- [Encore Las Vegas Turns 18 — The $2.3 Billion Resort Opened December 22, 2008](https://www.otgdailynews.com/2026/12/encore-las-vegas-opened-december-22-2008.html) | 2026-12-22 | Labels: Casinos, Encore Las Vegas, Las Vegas, Wynn Las Vegas
 - [KPIX-TV Turns 78 — San Francisco's First TV Station, Signed On December 22, 1948](https://www.otgdailynews.com/2026/12/kpix-tv-first-signed-on-december-22-1948.html) | 2026-12-22 | Labels: CBS, KPIX-TV, San Francisco, Television
 - [Meet the Fockers Turns 22 — The Byrnes Meet the Fockers, Released December 22, 2004](https://www.otgdailynews.com/2026/12/meet-the-fockers-december-22-2004.html) | 2026-12-22 | Labels: Ben Stiller, Film, Meet the Fockers, Robert De Niro
 - [Waiting to Exhale Turns 31 — Whitney Houston's Phoenix Story, Released December 22, 1995](https://www.otgdailynews.com/2026/12/waiting-to-exhale-december-22-1995.html) | 2026-12-22 | Labels: Angela Bassett, Film, Waiting to Exhale, Whitney Houston
@@ -60,9 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Jonah Hill Turns 43 — Born December 20, 1983, from Superbad to Oscar Nominations](https://www.otgdailynews.com/2026/12/jonah-hill-born-december-20-1983.html) | 2026-12-21 | Labels: Actors, Jonah Hill, Moneyball, Superbad
 - [John Steinbeck Died December 20, 1968 — The Nobel Novelist of The Grapes of Wrath](https://www.otgdailynews.com/2026/12/john-steinbeck-died-december-20-1968.html) | 2026-12-21 | Labels: John Steinbeck, Literature, Nobel Prize, The Grapes of Wrath
 - [Carl Sagan Died December 20, 1996 — The Astronomer Who Brought Us Cosmos](https://www.otgdailynews.com/2026/12/carl-sagan-died-december-20-1996.html) | 2026-12-21 | Labels: Astronomy, Carl Sagan, Cosmos, Science
-- [The Graduate Turns 59 — Dustin Hoffman's Breakout, Premiered in New York December 20, 1967](https://www.otgdailynews.com/2026/12/the-graduate-premiered-december-20-1967-dustin-hoffman.html) | 2026-12-21 | Labels: Anne Bancroft, Dustin Hoffman, Film, The Graduate
-- [The Godfather Part III Turns 36 — The Corleone Saga's Final Chapter, Premiered December 20, 1990](https://www.otgdailynews.com/2026/12/the-godfather-part-iii-premiered-december-20-1990.html) | 2026-12-21 | Labels: Al Pacino, Film, Francis Ford Coppola, The Godfather Part III
-- [Once Upon a Time in the West Turns 58 — Sergio Leone's Epic, Premiered in Rome December 20, 1968](https://www.otgdailynews.com/2026/12/once-upon-a-time-in-the-west-premiered-december-20-1968.html) | 2026-12-21 | Labels: Film, Henry Fonda, Once Upon a Time in the West, Sergio Leone
 
 ## Paris Eighty (House blog)
 
@@ -134,8 +134,11 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 15.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 18.
 
+- [James W. Ford: Born December 22, 1893](https://history.theotgnetwork.com/2026/12/james-w.html) | 2026-12-22 | Labels: 1893, Communist Party USA, Harlem, James W. Ford, Presidential History
+- [Ma Rainey, Mother of the Blues, Died December 22, 1939](https://history.theotgnetwork.com/2026/12/blog-post_541.html) | 2026-12-22 | Labels: 1939, Blues, Columbus Georgia, Ma Rainey, Mother of the Blues
+- [South Point Opened as the South Coast on December 22, 2005](https://history.theotgnetwork.com/2026/12/blog-post_514.html) | 2026-12-22 | Labels: 2005, Coast Casinos, Las Vegas, Michael Gaughan, South Point
 - [Encore Las Vegas Opened on December 22, 2008](https://history.theotgnetwork.com/2026/12/blog-post_221.html) | 2026-12-22 | Labels: 2008, Encore Las Vegas, Las Vegas Strip, Steve Wynn, Wynn Resorts
 - [Kuwasi Balagoon: Born December 22, 1946](https://history.theotgnetwork.com/2026/12/blog-post_600.html) | 2026-12-22 | Labels: Black History, Black Liberation Army, Black Panther Party, December 22, Kuwasi Balagoon
 - [Jean-Michel Basquiat: Born December 22, 1960](https://history.theotgnetwork.com/2026/12/blog-post_792.html) | 2026-12-22 | Labels: Art, Brooklyn, December 22, Jean-Michel Basquiat, Neo-expressionism
@@ -258,7 +261,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 18.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 17.
 
 - [KPIX-TV Signed On in San Francisco December 22, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_794.html) | 2026-12-22 | Labels: 1948, CBS, KPIX-TV, San Francisco, Television History
 - [Jeris Lee Poindexter: Born December 22, 1950](https://culture.theotgnetwork.com/2026/12/blog-post_922.html) | 2026-12-22 | Labels: Actor, Comedy, December 22, Everybody Hates Chris, Jeris Lee Poindexter
@@ -277,7 +280,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Carl Sagan: Died December 20, 1996](https://culture.theotgnetwork.com/2026/12/carl-sagan-died-1996.html) | 2026-12-20 | Labels: Astronomy, Carl Sagan, Cosmos, Science
 - [Budweiser's Whassup? Commercial: First Aired December 20, 1999](https://culture.theotgnetwork.com/2026/12/budweiser-whassup-commercial-debut.html) | 2026-12-20 | Labels: Advertising, Budweiser, Charles Stone III, Super Bowl Commercials, Whassup?
 - [ALI of Soul Artists: Born December 20, 1956](https://culture.theotgnetwork.com/2026/12/ali-graffiti-born-december-20.html) | 2026-12-20 | Labels: ALI, Culture History, Graffiti, Hip Hop, Zoo York
-- [Novartis Began Operations on December 20, 1996](https://culture.theotgnetwork.com/2026/12/novartis-began-operations-1996.html) | 2026-12-20 | Labels: Business, Mergers, Novartis, Switzerland
 
 ## O.T.G Games (Lane blog)
 
@@ -313,8 +315,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 ## O.T.G Music (Lane blog)
 
-Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 44.
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 42.
 
+- [DMX, Flesh of My Flesh: Released December 22, 1998](https://music.theotgnetwork.com/2026/12/blog-post_69.html) | 2026-12-22 | Labels: 1998, Def Jam, DMX, Flesh of My Flesh Blood of My Blood, Ruff Ryders
+- [Boyz II Men, Covered: Winter: Released December 22, 2010](https://music.theotgnetwork.com/2026/12/blog-post_639.html) | 2026-12-22 | Labels: 2010, Boyz II Men, Covered Winter, r&b, Rhythm Zone
 - [Thom Bell, Philadelphia Soul Architect: Died December 22, 2022](https://music.theotgnetwork.com/2026/12/blog-post_137.html) | 2026-12-22 | Labels: Philadelphia Soul, The Delfonics, The Spinners, The Stylistics, Thom Bell
 - [Stronger with Each Tear: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/stronger-with-each-tear-release.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Mary J. Blige, Matriarch Records, r&b
 - [Hurricane Chris, Unleashed: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/hurricane-chris-unleashed-december-2009.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Hip Hop, Hurricane Chris, Polo Grounds Music
@@ -355,10 +359,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Mary J. Blige, Ballads: Released December 20, 2000](https://music.theotgnetwork.com/2026/12/mary-j-blige-ballads-december-2000.html) | 2026-12-20 | Labels: Album Anniversary, Ballads, Mary J. Blige, r&b
 - [Jeezy, TM:103 Hustlerz Ambition: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/jeezy-tm103-hustlerz-ambition.html) | 2026-12-20 | Labels: Album Anniversary, HIP HOP, TM103, Young Jeezy
 - [Gucci Mane, East Atlanta Santa 3: Released December 20, 2019](https://music.theotgnetwork.com/2026/12/gucci-mane-east-atlanta-santa-3.html) | 2026-12-20 | Labels: Album Anniversary, East Atlanta Santa 3, Gucci Mane, HIP HOP
-- [Nicki Minaj, Stupid Hoe: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/nicki-minaj-stupid-hoe.html) | 2026-12-20 | Labels: HIP HOP, Nicki Minaj, Single Anniversary, Stupid Hoe
-- [Game, Martians vs. Goblins: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/martians-vs-goblins.html) | 2026-12-20 | Labels: Game, HIP HOP, Martians vs. Goblins, Single
-- [2Pac, If My Homie Calls: Released December 20, 1991](https://music.theotgnetwork.com/2026/12/2pac-if-my-homie-calls.html) | 2026-12-20 | Labels: 2Pac, HIP HOP, If My Homie Calls, Single
-- [Duets: The Final Chapter: Released December 20, 2005](https://music.theotgnetwork.com/2026/12/duets-the-final-chapter.html) | 2026-12-20 | Labels: Album Anniversary, Duets The Final Chapter, HIP HOP, The Notorious B.I.G.
 
 ## O.T.G Shoes (Lane blog)
 
