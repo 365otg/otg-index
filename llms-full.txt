@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T11:03:32Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T12:00:15Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Arthur Wergs Mitchell Was Born December 22, 1883 — The First Black Democrat Elected to Congress](https://www.otgdailynews.com/2026/12/arthur-wergs-mitchell-born-december-22-1883.html) | 2026-12-22 | Labels: Arthur Wergs Mitchell, Black History, Chicago, Congress
 - [Butterfly McQueen Died December 22, 1995 — Prissy in Gone With the Wind, Remembered](https://www.otgdailynews.com/2026/12/butterfly-mcqueen-died-december-22-199.html) | 2026-12-22 | Labels: Butterfly McQueen, Classic Film, Gone with the Wind, Prissy
 - [James W. Ford Was Born December 22, 1893 — The First Black American on a Presidential Ticket](https://www.otgdailynews.com/2026/12/james-w-ford-born-december-.html) | 2026-12-22 | Labels: Black History, Fisk University, James W. Ford, POLITICS
 - [Ma Rainey Died December 22, 1939 — The Mother of the Blues, Remembered](https://www.otgdailynews.com/2026/12/ma-rainey-died-december-22-1939.html) | 2026-12-22 | Labels: Blues, Ma Rainey, Mother of the Blues, Paramount Records
@@ -62,12 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Todd Phillips Turns 56 — Born December 20, 1970, from The Hangover to Joker](https://www.otgdailynews.com/2026/12/todd-phillips-born-december-20-1970.html) | 2026-12-21 | Labels: Directors, Joker, The Hangover, Todd Phillips
 - [Peter Criss Turns 81 — Born December 20, 1945, the Catman of Kiss](https://www.otgdailynews.com/2026/12/peter-criss-born-december-20-1945.html) | 2026-12-21 | Labels: Beth, Kiss, Peter Criss, Rock
 - [Kylian Mbappé Turns 28 — Born December 20, 1998, World Cup Winner at 19](https://www.otgdailynews.com/2026/12/kylian-mbappe-born-december-20-1998.html) | 2026-12-21 | Labels: Football, Kylian Mbappé, Real Madrid, World Cup
-- [Jonah Hill Turns 43 — Born December 20, 1983, from Superbad to Oscar Nominations](https://www.otgdailynews.com/2026/12/jonah-hill-born-december-20-1983.html) | 2026-12-21 | Labels: Actors, Jonah Hill, Moneyball, Superbad
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 48.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 49.
 
+- [Hawkshaw Hawkins Was Born December 22, 1921 — Eleven Yards of Personality](https://www.pariseighty.blog/2026/12/hawkshaw-hawkins-born-december-22-1921.html) | 2026-12-22 | Labels: Country Music, Grand Ole Opry, Hawkshaw Hawkins, Patsy Cline
 - [Bartier Cardi Turns 9 — Cardi B and 21 Savage's Second Single, Released December 22, 2017](https://www.pariseighty.blog/2026/12/bartier-cardi-cardi-b-december-22-2017.html) | 2026-12-22 | Labels: 21 Savage, Bartier Cardi, Cardi B, Hip-Hop
 - [La Modelo Turns 9 — Ozuna and Cardi B's Bilingual Hit, Released December 22, 2017](https://www.pariseighty.blog/2026/12/la-modelo-ozuna-cardi-b-december-22-2017.html) | 2026-12-22 | Labels: Cardi B, La Modelo, Ozuna, Reggaeton
 - [El Gato: The Human Glacier Turns 9 — Gucci Mane's Third Project of 2017, Released December 22](https://www.pariseighty.blog/2026/12/el-gato-the-human-glacier-gucci-mane-december-22-2017.html) | 2026-12-22 | Labels: El Gato: The Human Glacier, Gucci Mane, Hip-Hop, Mixtapes
@@ -119,7 +120,7 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 9.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 8.
 
 - [The F-14 Tomcat Turns 56 — First Flight December 21, 1970](https://www.supplythework.xyz/2026/12/f-14-tomcat-first-flight-december-21-1970.html) | 2026-12-21 | Labels: Aircraft, F-14 Tomcat, Grumman, U.S. Navy
 - [Antonov An-225 Mriya First Flew December 21, 1988 — The Largest Plane Ever Built](https://www.supplythework.xyz/2026/12/antonov-an-225-mriya-first-flight-december-21-1988.html) | 2026-12-21 | Labels: An-225, Antonov An-225 Mriya, Aviation
@@ -129,13 +130,11 @@ The tech lane: gear, software and tools for working creators. Home: [https://www
 - [SpaceX Landed a Falcon 9 Booster December 21, 2015 — The First Orbital Rocket Landing](https://www.supplythework.xyz/2026/12/spacex-falcon-9-first-booster-landing-december-21-2015.html) | 2026-12-21 | Labels: Elon Musk, Falcon 9, Space, SpaceX
 - [Apollo 8 Launched December 21, 1968 — The First Crew to Orbit the Moon](https://www.supplythework.xyz/2026/12/apollo-8-launched-december-21-1968.html) | 2026-12-21 | Labels: Apollo 8, Frank Borman, Jim Lovell, NASA
 - [Boeing 707 First Flight December 20, 1957 — The Jet That Opened the Jet Age](https://www.supplythework.xyz/2026/12/boeing-707-first-flight-december-20-1957.html) | 2026-12-20 | Labels: Aviation, Boeing 707, Jet Age, Pan Am
-- [Captain America Turns 86 — The First Appearance, On Sale December 20, 1940](https://www.supplythework.xyz/2026/12/captain-america-first-appearance-december-20-1940.html) | 2026-12-20 | Labels: Captain America, Comics, Jack Kirby, Joe Simon, Timely Comics
 
 ## O.T.G Deals (House blog)
 
-Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](https://deals.theotgnetwork.com/). [sitemap.xml](https://deals.theotgnetwork.com/sitemap.xml) | [atom.xml](https://deals.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](https://deals.theotgnetwork.com/). [sitemap.xml](https://deals.theotgnetwork.com/sitemap.xml) | [atom.xml](https://deals.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
 
-- [Streets of Rage 2 Turns 34 — Sega's Beat-'Em-Up Classic, Released December 20, 1992](https://deals.theotgnetwork.com/2026/12/streets-of-rage-2-december-20-1992.html) | 2026-12-20 | Labels: Games, Mega Drive, Sega, Streets of Rage 2
 
 ## O.T.G History (Lane blog)
 
@@ -164,7 +163,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 11.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 10.
 
 - [Chris Evert Was Born on December 21, 1954, in Florida](https://sports.theotgnetwork.com/2026/12/chris-evert-born-december-1954.html) | 2026-12-21 | Labels: Chris Evert, December 21, Grand Slam, O.T.G Sports, Tennis History
 - [Sherley Moore, Louisville Pitcher, Died December 21, 1971](https://sports.theotgnetwork.com/2026/12/sherley-moore-louisville-pitcher.html) | 2026-12-21 | Labels: Baseball History, December 21, Louisville White Sox, Negro Leagues, Sherley Moore
@@ -176,7 +175,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Carlos Manuel Santiago: Died December 21, 2008](https://sports.theotgnetwork.com/2026/12/carlos-santiago-negro-leagues.html) | 2026-12-21 | Labels: Baseball History, Carlos Manuel Santiago, Negro Leagues, New York Cubans, Puerto Rico
 - [Jimmy Johnson: Born December 20, 1918](https://sports.theotgnetwork.com/2026/12/jimmy-johnson-born-december-20.html) | 2026-12-20 | Labels: Baseball History, Indianapolis Crawfords, Jimmy Johnson, Negro Leagues
 - [Mahlon Duckett: Born December 20, 1922](https://sports.theotgnetwork.com/2026/12/mahlon-duckett-born-december-20.html) | 2026-12-20 | Labels: Baseball History, Mahlon Duckett, Negro Leagues, Philadelphia Stars
-- [Marlin Carter: Died December 20, 1993](https://sports.theotgnetwork.com/2026/12/marlin-carter-died-december-20.html) | 2026-12-20 | Labels: Baseball History, Marlin Carter, Memphis Red Sox, Negro Leagues
 
 ## O.T.G Travel (Lane blog)
 
@@ -322,8 +320,12 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 ## O.T.G Music (Lane blog)
 
-Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 35.
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
+- [Joshua Bassett of High School Musical: Born December 22, 2000](https://music.theotgnetwork.com/2026/12/joshua-bassett-born-december-.html) | 2026-12-22 | Labels: Birthday, December 22, High School Musical, Joshua Bassett, Pop Music
+- [Ruth Wallis, Queen of the Double Entendre: Died December 22, 2007](https://music.theotgnetwork.com/2026/12/blog-post_990.html) | 2026-12-22 | Labels: Boobs! The Musical, Cabaret, December 22, Novelty Songs, Ruth Wallis
+- [Ray Pennington, Born December 22, 1933 in Clay County, Kentucky](https://music.theotgnetwork.com/2026/12/blog-post_338.html) | 2026-12-22 | Labels: 1933, Country music, Music History, Songwriters, Step One Records
+- [Marva Whitney Died December 22, 2012 in Kansas City, Kansas](https://music.theotgnetwork.com/2026/12/blog-post_995.html) | 2026-12-22 | Labels: 2012, Funk, James Brown, Marva Whitney, Music History
 - [Hawkshaw Hawkins, Born December 22, 1921 in West Virginia](https://music.theotgnetwork.com/2026/12/blog-post_890.html) | 2026-12-22 | Labels: 1921, Country music, Grand Ole Opry, King Records, Music History
 - [Blue Funk: Heavy D & the Boyz Album Released December 22, 1992](https://music.theotgnetwork.com/2026/12/blog-post_620.html) | 2026-12-22 | Labels: 1992, Heavy D, HIP HOP, Music History, Uptown Records
 - [Bartier Cardi: Cardi B and 21 Savage, Released December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_97.html) | 2026-12-22 | Labels: 2017, 21 Savage, Cardi B, HIP HOP, Music History
@@ -357,8 +359,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Betty Wright: Born December 21, 1953 in Miami](https://music.theotgnetwork.com/2026/12/betty-wright-born-1953.html) | 2026-12-21 | Labels: Betty Wright, Clean Up Woman, December 21, Miami, Soul Music
 - [NLE Choppa, Cottonwood: Released December 20, 2019](https://music.theotgnetwork.com/2026/12/nle-choppa-cottonwood-december-2019.html) | 2026-12-20 | Labels: Album Anniversary, Cottonwood, December 20, HIP HOP, NLE Choppa
 - [Nelly, The Champ: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/nelly-the-champ-single.html) | 2026-12-20 | Labels: ESPN, HIP HOP, Nelly, The Champ
-- [Bobby Darin: Died December 20, 1973](https://music.theotgnetwork.com/2026/12/bobby-darin-died-december-20.html) | 2026-12-20 | Labels: Bobby Darin, Grammy Awards, Music History, Rock And Roll
-- [Don Law: Died December 20, 1982](https://music.theotgnetwork.com/2026/12/don-law-died-december-20.html) | 2026-12-20 | Labels: Columbia Records, Country music, Don Law, Music History, Robert Johnson
 
 ## O.T.G Shoes (Lane blog)
 
