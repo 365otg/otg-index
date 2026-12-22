@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T07:28:13Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T07:59:41Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [KPIX-TV Turns 78 — San Francisco's First TV Station, Signed On December 22, 1948](https://www.otgdailynews.com/2026/12/kpix-tv-first-signed-on-december-22-1948.html) | 2026-12-22 | Labels: CBS, KPIX-TV, San Francisco, Television
+- [Meet the Fockers Turns 22 — The Byrnes Meet the Fockers, Released December 22, 2004](https://www.otgdailynews.com/2026/12/meet-the-fockers-december-22-2004.html) | 2026-12-22 | Labels: Ben Stiller, Film, Meet the Fockers, Robert De Niro
 - [Waiting to Exhale Turns 31 — Whitney Houston's Phoenix Story, Released December 22, 1995](https://www.otgdailynews.com/2026/12/waiting-to-exhale-december-22-1995.html) | 2026-12-22 | Labels: Angela Bassett, Film, Waiting to Exhale, Whitney Houston
 - [Little Fockers Turns 16 — The Focker Family Grew Up, Released December 22, 2010](https://www.otgdailynews.com/2026/12/little-fockers-december-22-2010.html) | 2026-12-22 | Labels: Ben Stiller, Film, Little Fockers, Robert De Niro
 - [Jean-Michel Basquiat Was Born December 22, 1960 — The Brooklyn Kid Who Painted His Way to the Top](https://www.otgdailynews.com/2026/12/jean-michel-basquiat-born-december-22-1960.html) | 2026-12-22 | Labels: Art, Brooklyn, Jean-Michel Basquiat, Painting
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Graduate Turns 59 — Dustin Hoffman's Breakout, Premiered in New York December 20, 1967](https://www.otgdailynews.com/2026/12/the-graduate-premiered-december-20-1967-dustin-hoffman.html) | 2026-12-21 | Labels: Anne Bancroft, Dustin Hoffman, Film, The Graduate
 - [The Godfather Part III Turns 36 — The Corleone Saga's Final Chapter, Premiered December 20, 1990](https://www.otgdailynews.com/2026/12/the-godfather-part-iii-premiered-december-20-1990.html) | 2026-12-21 | Labels: Al Pacino, Film, Francis Ford Coppola, The Godfather Part III
 - [Once Upon a Time in the West Turns 58 — Sergio Leone's Epic, Premiered in Rome December 20, 1968](https://www.otgdailynews.com/2026/12/once-upon-a-time-in-the-west-premiered-december-20-1968.html) | 2026-12-21 | Labels: Film, Henry Fonda, Once Upon a Time in the West, Sergio Leone
-- [It's a Wonderful Life Turns 80 — Frank Capra's Christmas Classic, Premiered December 20, 1946](https://www.otgdailynews.com/2026/12/its-a-wonderful-life-premiered-december-20-1946.html) | 2026-12-21 | Labels: Film, Frank Capra, It's a Wonderful Life, James Stewart
-- [Gangs of New York Turns 24 — Scorsese's Five Points Epic, Released December 20, 2002](https://www.otgdailynews.com/2026/12/gangs-of-new-york-released-december-20-2002-scorsese.html) | 2026-12-21 | Labels: Film, Gangs of New York, Leonardo DiCaprio, Martin Scorsese
 
 ## Paris Eighty (House blog)
 
@@ -134,8 +134,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 16.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [Encore Las Vegas Opened on December 22, 2008](https://history.theotgnetwork.com/2026/12/blog-post_221.html) | 2026-12-22 | Labels: 2008, Encore Las Vegas, Las Vegas Strip, Steve Wynn, Wynn Resorts
 - [Kuwasi Balagoon: Born December 22, 1946](https://history.theotgnetwork.com/2026/12/blog-post_600.html) | 2026-12-22 | Labels: Black History, Black Liberation Army, Black Panther Party, December 22, Kuwasi Balagoon
 - [Jean-Michel Basquiat: Born December 22, 1960](https://history.theotgnetwork.com/2026/12/blog-post_792.html) | 2026-12-22 | Labels: Art, Brooklyn, December 22, Jean-Michel Basquiat, Neo-expressionism
 - [Bill Russell's NBA Debut: December 22, 1956](https://history.theotgnetwork.com/2026/12/blog-post_294.html) | 2026-12-22 | Labels: Basketball, Bill Russell, Boston Celtics, December 22, NBA
@@ -150,8 +151,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Montgomery Buses Integrated: December 21, 1956](https://history.theotgnetwork.com/2026/12/montgomery-buses-integrated-1956.html) | 2026-12-21 | Labels: Civil Rights Movement, December 21, Martin Luther King Jr., Montgomery Bus Boycott, Rosa Parks
 - [Aliante Station: Announced December 20, 2005](https://history.theotgnetwork.com/2026/12/aliante-station-announced.html) | 2026-12-20 | Labels: Aliante, Boyd Gaming, Casinos, December 20, Las Vegas
 - [De'Aaron Fox: Born December 20, 1997 in New Orleans](https://history.theotgnetwork.com/2026/12/deaaron-fox-born-december-20.html) | 2026-12-20 | Labels: Birthday, De'Aaron Fox, Kentucky Wildcats, NBA
-- [Blue Lives Matter: Formed December 20, 2014](https://history.theotgnetwork.com/2026/12/blue-lives-matter-formed.html) | 2026-12-20 | Labels: 2014, American Movements, Blue Lives Matter, New York City
-- [Ames Research Center: Founded December 20, 1939](https://history.theotgnetwork.com/2026/12/ames-research-center-founded.html) | 2026-12-20 | Labels: 1939, Ames Research Center, California History, NASA
 
 ## O.T.G Sports (Lane blog)
 
@@ -259,8 +258,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 17.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 18.
 
+- [KPIX-TV Signed On in San Francisco December 22, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_794.html) | 2026-12-22 | Labels: 1948, CBS, KPIX-TV, San Francisco, Television History
 - [Jeris Lee Poindexter: Born December 22, 1950](https://culture.theotgnetwork.com/2026/12/blog-post_922.html) | 2026-12-22 | Labels: Actor, Comedy, December 22, Everybody Hates Chris, Jeris Lee Poindexter
 - [Samuel L. Jackson: Born December 21, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-21 | Labels: Actor, Birthday, December 21, Pulp Fiction, Samuel L. Jackson
 - [Ray Romano: Born December 21, 1957](https://culture.theotgnetwork.com/2026/12/ray-romano-born-1957.html) | 2026-12-21 | Labels: Birthday, Comedy, December 21, Everybody Loves Raymond, Ray Romano
