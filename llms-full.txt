@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T19:06:48Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T20:12:38Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -322,6 +322,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [B Boy Baby — Mutya Buena featuring Amy Winehouse (December 23, 2007)](https://music.theotgnetwork.com/2026/12/b-boy-baby-mutya-buena-featuring-amy.html) | 2026-12-23 | Labels: 2007-12-23, B Boy Baby, Music
 - [Lyrics of a Pimp — 8Ball &amp; MJG (December 23, 1997)](https://music.theotgnetwork.com/2026/12/lyrics-of-pimp-8ball-mjg-december-23.html) | 2026-12-23 | Labels: 1997-12-23, Lyrics of a Pimp, Music
 - [Crashin’ a Party — Lumidee featuring N.O.R.E. (December 23, 2003)](https://music.theotgnetwork.com/2026/12/crashin-party-lumidee-featuring-nore.html) | 2026-12-23 | Labels: 2003-12-23, Crashin' a Party, Music
 - [The Natch'l Blues: Released December 23, 1968](https://music.theotgnetwork.com/2026/12/the-natchl-blues-1968.html) | 2026-12-23 | Labels: Blues, Columbia Records, She Caught the Katy, Taj Mahal, The Natch'l Blues
@@ -371,7 +372,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [DMX, ...And Then There Was X: Released December 21, 1999](https://music.theotgnetwork.com/2026/12/dmx-and-then-there-was-x.html) | 2026-12-21 | Labels: Album Anniversary, December 21, DMX, HIP HOP, Ruff Ryders
 - [Ghostface Killah, Apollo Kids: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/ghostface-killah-apollo-kids-album.html) | 2026-12-21 | Labels: Apollo Kids, December 21, Def Jam, Ghostface Killah, Wu-Tang Clan
 - [2Pac and Outlawz, Still I Rise: Released December 21, 1999](https://music.theotgnetwork.com/2026/12/2pac-outlawz-still-i-rise.html) | 2026-12-21 | Labels: 2Pac, December 21, Interscope Records, Outlawz, Still I Rise
-- [Jamie Foxx, Best Night of My Life: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/jamie-foxx-best-night-album.html) | 2026-12-21 | Labels: Best Night of My Life, December 21, J Records, Jamie Foxx, R&B Albums
 
 ## O.T.G Shoes (Lane blog)
 
