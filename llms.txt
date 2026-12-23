@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-23T17:08:23Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-23T18:00:27Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Brian Babylon, Born December 23, 1975](https://culture.theotgnetwork.com/2026/12/brian-babylon-born-december-23-1975.html): O.T.G Culture, 2026-12-23. Labels: Brian Babylon, Chicago, Comedy, Culture, December 23
+- [Crashin’ a Party — Lumidee featuring N.O.R.E. (December 23, 2003)](https://music.theotgnetwork.com/2026/12/crashin-party-lumidee-featuring-nore.html): O.T.G Music, 2026-12-23. Labels: 2003-12-23, Crashin' a Party, Music
+- [Quincy Jones III Turns 58 — The Producer Born December 23, 1968](https://www.pariseighty.blog/2026/12/quincy-jones-iii-born-december-23-1968.html): PARIS EIGHTY, 2026-12-23. Labels: Hip-Hop, producers, QDIII, Quincy Jones III
+- [Jabbo Andrews: Born December 23, 1907 in Burnsville](https://sports.theotgnetwork.com/2026/12/jabbo-andrews-born-1907.html): O.T.G Sports, 2026-12-23. Labels: Birmingham Black Barons, Indianapolis ABCs, Jabbo Andrews, Negro Leagues, Negro National League
 - [The Natch'l Blues: Released December 23, 1968](https://music.theotgnetwork.com/2026/12/the-natchl-blues-1968.html): O.T.G Music, 2026-12-23. Labels: Blues, Columbia Records, She Caught the Katy, Taj Mahal, The Natch'l Blues
 - [T.J. Oshie: Born December 23, 1986 in Mount Vernon](https://culture.theotgnetwork.com/2026/12/tj-oshie-born-1986.html): O.T.G Culture, 2026-12-23. Labels: NHL, St. Louis Blues, Stanley Cup, T.J. Oshie, Washington Capitals
 - [Eddie Vedder Turns 62 — The Pearl Jam Singer Born December 23, 1964](https://www.pariseighty.blog/2026/12/eddie-vedder-born-december-23-1964.html): PARIS EIGHTY, 2026-12-23. Labels: Birthdays, Eddie Vedder, Pearl Jam, Rock
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Earned It Turns 12 — The Weeknd's Fifty Shades Single, Released December 23, 2014](https://www.pariseighty.blog/2026/12/earned-it-the-weeknd-december-23-2014.html): PARIS EIGHTY, 2026-12-23. Labels: Earned It, Fifty Shades of Grey, r&b, The Weeknd
 - [Dee Williams: Died December 23, 1911](https://sports.theotgnetwork.com/2026/12/dee-williams-died-1911.html): O.T.G Sports, 2026-12-23. Labels: December 23, Dee Williams, Kansas City Giants, Negro Leagues, Outfielder
 - [Thomas Albright: Born December 23, 1909](https://sports.theotgnetwork.com/2026/12/thomas-albright-born-1909.html): O.T.G Sports, 2026-12-23. Labels: Bacharach Giants, Negro Leagues, New York Cubans, Pitcher, Thomas Albright
-- [Lost Files Turns 4 — YoungBoy Never Broke Again's Compilation, Released December 23, 2022](https://www.pariseighty.blog/2026/12/lost-files-youngboy-never-broke-again-december-23-2022.html): PARIS EIGHTY, 2026-12-23. Labels: Hip-Hop, Lost Files, NBA YoungBoy, YoungBoy Never Broke Again
-- [Bill Simms: Born December 23, 1908](https://sports.theotgnetwork.com/2026/12/bill-simms-born-1908.html): O.T.G Sports, 2026-12-23. Labels: Bill Simms, December 23, Kansas City Monarchs, Negro Leagues, Outfielder
-- [Marvin Williams: Died December 23, 2000](https://sports.theotgnetwork.com/2026/12/marvin-williams-died-2000.html): O.T.G Sports, 2026-12-23. Labels: December 23, Marvin Williams, Negro Leagues, Philadelphia Stars, Second Baseman
-- [Mic Check Turns 22 — Juelz Santana's Lead Single, Released December 23, 2004](https://www.pariseighty.blog/2026/12/mic-check-juelz-santana-december-23-2004.html): PARIS EIGHTY, 2026-12-23. Labels: Dipset, Hip-Hop, Juelz Santana, Mic Check
 
 ## Optional
 
