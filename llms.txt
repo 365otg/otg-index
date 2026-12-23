@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-23T10:02:53Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-23T11:07:01Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Eddie Vedder Born in Evanston on December 23, 1964](https://music.theotgnetwork.com/2026/12/eddie-vedder-born-december-1964.html): O.T.G Music, 2026-12-23. Labels: Birthdays, December 23, Eddie Vedder, Pearl Jam, Rock Music
+- [Ghostly Swim 2 Released as a Free Download on December 23, 2014](https://music.theotgnetwork.com/2026/12/ghostly-swim-2-free-download-2014.html): O.T.G Music, 2026-12-23. Labels: Adult Swim, Compilations, Electronic Music, Ghostly International, Ghostly Swim 2
+- [Bad Season Turns 16 — Tech N9ne's First Mixtape, Released December 23, 2010](https://www.pariseighty.blog/2026/12/bad-season-tech-n9ne-december-23-2010.html): PARIS EIGHTY, 2026-12-23. Labels: Bad Season, Mixtapes, Strange Music, Tech N9ne
+- [Juve the Great: Juvenile's Album Released December 23, 2003](https://music.theotgnetwork.com/2026/12/juve-the-great-juvenile-december-2003.html): O.T.G Music, 2026-12-23. Labels: Cash Money Records, Hip Hop Albums, Juve the Great, Juvenile, Slow Motion
+- [Bravehearted: The Bravehearts Debut Album of December 23, 2003](https://music.theotgnetwork.com/2026/12/bravehearted-bravehearts-debut-album-2003.html): O.T.G Music, 2026-12-23. Labels: Bravehearted, Bravehearts, Hip Hop Albums, Ill Will Records, Nas
+- [Smoke the Weed Turns 13 — Snoop Lion and Collie Buddz, Released December 23, 2013](https://www.pariseighty.blog/2026/12/smoke-the-weed-snoop-lion-december-23-2013.html): PARIS EIGHTY, 2026-12-23. Labels: Collie Buddz, Reggae, Smoke the Weed, Snoop Dogg, Snoop Lion
 - [Fredi Washington Born in Savannah on December 23, 1903](https://history.theotgnetwork.com/2026/12/fredi-washington-born-december-1903.html): O.T.G History, 2026-12-23. Labels: Black History, Fredi Washington, Harlem Renaissance, Imitation of Life, Negro Actors Guild
 - [The Slender Thread Opened in New York on December 23, 1965](https://movies.theotgnetwork.com/2026/12/slender-thread-new-york-opening-1965.html): O.T.G Movies, 2026-12-23. Labels: Anne Bancroft, Film History, Sidney Poitier, Sydney Pollack, The Slender Thread
 - [Extended Family Turns 3 — The NBC Sitcom That Premiered December 23, 2023](https://www.otgdailynews.com/2026/12/extended-family-premiered-december-23-2023.html): O.T.G Daily News, 2026-12-23. Labels: Donald Faison, Extended Family, Jon Cryer, NBC, Sitcoms
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [The Immaculate Reception Turns 54 — Franco Harris's Miracle Catch, December 23, 1972](https://www.otgdailynews.com/2026/12/immaculate-reception-december-23-1972.html): O.T.G Daily News, 2026-12-23. Labels: Franco Harris, NFL, Pittsburgh Steelers, The Immaculate Reception
 - [O.T.G Daily News Reports — December 23, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-23-2026.html): O.T.G Daily News, 2026-12-23. Labels: Almanac, December 23, O.T.G Daily News, Podcast
 - [The Immaculate Reception: December 23, 1972](https://sports.theotgnetwork.com/2026/12/blog-post_392.html): O.T.G Sports, 2026-12-23. Labels: Franco Harris, NFL Playoffs, Oakland Raiders, Pittsburgh Steelers, The Immaculate Reception
-- [The Family Man Turns 26 — Nicolas Cage's Christmas What-If, Released December 22, 2000](https://www.otgdailynews.com/2026/12/the-family-man-december-22-.html): O.T.G Daily News, 2026-12-22. Labels: Film, Nicolas Cage, The Family Man, Téa Leoni
-- [Ralph Fiennes Turns 64 — The Actor Born December 22, 1962](https://www.otgdailynews.com/2026/12/ralph-fiennes-born-december-.html): O.T.G Daily News, 2026-12-22. Labels: Actors, Harry Potter, Ralph Fiennes, Schindler's List
-- [Joe Strummer Died December 22, 2002 — The Clash Frontman, Remembered](https://www.pariseighty.blog/2026/12/joe-strummer-died-december-.html): PARIS EIGHTY, 2026-12-22. Labels: Joe Strummer, Music, Punk Rock, The Clash
-- [Giacomo Puccini Was Born December 22, 1858 — The Composer of La Bohème, Tosca and Madama Butterfly](https://www.otgdailynews.com/2026/12/giacomo-puccini-born-december-.html): O.T.G Daily News, 2026-12-22. Labels: Composers, Giacomo Puccini, La Bohème, Opera
-- [Diane Sawyer Turns 81 — The Broadcast Journalist Born December 22, 1945](https://www.otgdailynews.com/2026/12/diane-sawyer-born-december-.html): O.T.G Daily News, 2026-12-22. Labels: ABC News, Diane Sawyer, Journalism, Television
-- [The SR-71 Blackbird Took Flight December 22, 1964 — Mach 3 at 85,000 Feet](https://www.supplythework.xyz/2026/12/sr-71-blackbird-first-flight-december-22-1964.html): Supply The Work, 2026-12-22. Labels: Aviation, Lockheed, Spy Plane, SR-71 Blackbird
 
 ## Optional
 
