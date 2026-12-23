@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-23T15:03:45Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-23T16:04:59Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Finn Wolfhard: Born December 23, 2002](https://culture.theotgnetwork.com/2026/12/finn-wolfhard-born-december-2002.html): O.T.G Culture, 2026-12-23. Labels: Actor Birthday, Canadian Actors, December 23, Finn Wolfhard, Stranger Things
+- [Ghostly Swim 2 Turns 12 — Adult Swim and Ghostly International's Free Compilation, Released December 23, 2014](https://www.pariseighty.blog/2026/12/ghostly-swim-2-december-23-2014.html): PARIS EIGHTY, 2026-12-23. Labels: Adult Swim, Electronic, Ghostly International, Ghostly Swim 2
+- [Chet Baker: Born December 23, 1929](https://culture.theotgnetwork.com/2026/12/chet-baker-born-december-1929.html): O.T.G Culture, 2026-12-23. Labels: Chet Baker, Cool Jazz, December 23, Jazz, Trumpet
+- [The Good, the Bad and the Ugly: Released December 23, 1966](https://movies.theotgnetwork.com/2026/12/good-bad-ugly-released-1966.html): O.T.G Movies, 2026-12-23. Labels: Clint Eastwood, December 23, Sergio Leone, Spaghetti Western, the Bad and the Ugly
+- [Juve the Great Turns 23 — Juvenile's Platinum Album, Released December 23, 2003](https://www.pariseighty.blog/2026/12/juve-the-great-juvenile-december-23-2003.html): PARIS EIGHTY, 2026-12-23. Labels: albums, Hip-Hop, Juve the Great, Juvenile
+- [Sikorsky S-92: First Flight December 23, 1998](https://cars.theotgnetwork.com/2026/12/sikorsky-first-flight-december-1998.html): O.T.G Cars, 2026-12-23. Labels: December 23, First Flight, Helicopter, Sikorsky, Sikorsky S-92
 - [Nigo: Born December 23, 1970](https://culture.theotgnetwork.com/2026/12/nigo-born-december-1970.html): O.T.G Culture, 2026-12-23. Labels: BAPE, December 23, Japanese Fashion, Nigo, Streetwear
 - [Bravehearted Turns 23 — The Bravehearts' Debut Album, Released December 23, 2003](https://www.pariseighty.blog/2026/12/bravehearted-bravehearts-december-23-2003.html): PARIS EIGHTY, 2026-12-23. Labels: Bravehearted, Bravehearts, Hip-Hop, Nas
 - [Wilmer Harris: Died December 23, 2004](https://sports.theotgnetwork.com/2026/12/wilmer-harris-died-december-2004.html): O.T.G Sports, 2026-12-23. Labels: Baseball History, December 23, Negro Leagues, Philadelphia Stars, Wilmer Harris
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Quincy Jones III: Born December 23, 1968](https://music.theotgnetwork.com/2026/12/quincy-jones-iii-born-1968.html): O.T.G Music, 2026-12-23. Labels: Beef Documentary, Hip Hop Producer, QD3, Quincy Jones III, Qwest Records
 - [Eugene Record Born in Chicago on December 23, 1940](https://music.theotgnetwork.com/2026/12/eugene-record-born-december-1940.html): O.T.G Music, 2026-12-23. Labels: Chicago Soul, December 23, Eugene Record, Soul Music, The Chi-Lites
 - [Eddie Vedder Born in Evanston on December 23, 1964](https://music.theotgnetwork.com/2026/12/eddie-vedder-born-december-1964.html): O.T.G Music, 2026-12-23. Labels: Birthdays, December 23, Eddie Vedder, Pearl Jam, Rock Music
-- [Ghostly Swim 2 Released as a Free Download on December 23, 2014](https://music.theotgnetwork.com/2026/12/ghostly-swim-2-free-download-2014.html): O.T.G Music, 2026-12-23. Labels: Adult Swim, Compilations, Electronic Music, Ghostly International, Ghostly Swim 2
-- [Bad Season Turns 16 — Tech N9ne's First Mixtape, Released December 23, 2010](https://www.pariseighty.blog/2026/12/bad-season-tech-n9ne-december-23-2010.html): PARIS EIGHTY, 2026-12-23. Labels: Bad Season, Mixtapes, Strange Music, Tech N9ne
-- [Juve the Great: Juvenile's Album Released December 23, 2003](https://music.theotgnetwork.com/2026/12/juve-the-great-juvenile-december-2003.html): O.T.G Music, 2026-12-23. Labels: Cash Money Records, Hip Hop Albums, Juve the Great, Juvenile, Slow Motion
-- [Bravehearted: The Bravehearts Debut Album of December 23, 2003](https://music.theotgnetwork.com/2026/12/bravehearted-bravehearts-debut-album-2003.html): O.T.G Music, 2026-12-23. Labels: Bravehearted, Bravehearts, Hip Hop Albums, Ill Will Records, Nas
-- [Smoke the Weed Turns 13 — Snoop Lion and Collie Buddz, Released December 23, 2013](https://www.pariseighty.blog/2026/12/smoke-the-weed-snoop-lion-december-23-2013.html): PARIS EIGHTY, 2026-12-23. Labels: Collie Buddz, Reggae, Smoke the Weed, Snoop Dogg, Snoop Lion
-- [Fredi Washington Born in Savannah on December 23, 1903](https://history.theotgnetwork.com/2026/12/fredi-washington-born-december-1903.html): O.T.G History, 2026-12-23. Labels: Black History, Fredi Washington, Harlem Renaissance, Imitation of Life, Negro Actors Guild
 
 ## Optional
 
