@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-23T07:00:27Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-23T08:01:59Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Bad Season: Tech N9ne Mixtape Released December 23, 2010](https://music.theotgnetwork.com/2026/12/bad-season-tech-n9ne-mixtape-2010.html): O.T.G Music, 2026-12-23. Labels: Bad Season, DJ Whoo Kid, Strange Music, Tech N9ne, XXL
+- [Brian Babylon Turns 51 — The Chicago Comic Born December 23, 1975](https://www.supplythework.xyz/2026/12/brian-babylon-born-december-23-1975.html): Supply The Work, 2026-12-23. Labels: Brian Babylon, chicago, Comedy, Radio
+- [Smoke the Weed: Snoop Lion Released December 23, 2013](https://music.theotgnetwork.com/2026/12/blog-post_502.html): O.T.G Music, 2026-12-23. Labels: Collie Buddz, Reincarnated, Smoke the Weed, Snoop Dogg, Snoop Lion
+- [Extended Family: NBC Sitcom Premiered December 23, 2023](https://movies.theotgnetwork.com/2026/12/blog-post_656.html): O.T.G Movies, 2026-12-23. Labels: Abigail Spencer, Donald Faison, Extended Family, Jon Cryer, NBC Sitcoms
+- [Alice H. Parker Won Her Heating Patent on December 23, 1919 — The Inventor Who Warmed the Home](https://www.otgdailynews.com/2026/12/alice-h-parker-heating-patent-december-23-1919.html): O.T.G Daily News, 2026-12-23. Labels: Alice H. Parker, Black History, Inventors, Patents
+- [Street Fighter: The 1994 Film Released December 23](https://movies.theotgnetwork.com/2026/12/street-fighter-film-released-.html): O.T.G Movies, 2026-12-23. Labels: Capcom, Jean-Claude Van Damme, Raul Julia, Street Fighter, Video Game Movies
 - [Ben Crump Stood With Valentina's Family After December 23, 2021](https://www.otgdailynews.com/2026/12/ben-crump-valentina-orellana-peralta-december-23-2021.html): O.T.G Daily News, 2026-12-23. Labels: Ben Crump, Civil Rights, Los Angeles, Valentina Orellana-Peralta
 - [Brandon Montrell: Died December 23, 2022](https://culture.theotgnetwork.com/2026/12/blog-post_518.html): O.T.G Culture, 2026-12-23. Labels: Boogie B, Brandon Montrell, Comedian, Hood History, New Orleans
 - [Henry Highland Garnet Was Born December 23, 1815 — The Abolitionist Who Called for Resistance](https://www.otgdailynews.com/2026/12/henry-highland-garnet-born-december-23-1815.html): O.T.G Daily News, 2026-12-23. Labels: Abolitionists, Black History, Henry Highland Garnet, Slavery
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Joe Strummer: Died December 22, 2002](https://culture.theotgnetwork.com/2026/12/blog-post_565.html): O.T.G Culture, 2026-12-22. Labels: December 22, Joe Strummer, London Calling, Punk Rock, The Clash
 - [Giacomo Puccini: Born December 22, 1858](https://culture.theotgnetwork.com/2026/12/giacomo-puccini-born-1.html): O.T.G Culture, 2026-12-22. Labels: Birthday, Giacomo Puccini, Italian Composers, Lucca, Opera
 - [Kingdom Hearts II Turns 21 — The PlayStation 2 Classic, Released in Japan December 22, 2005](https://deals.theotgnetwork.com/2026/12/kingdom-hearts-ii-december-22-2005.html): O.T.G Deals, 2026-12-22. Labels: Games, Kingdom Hearts II, PlayStation 2, Square Enix
-- [Diane Sawyer: Born December 22, 1945](https://culture.theotgnetwork.com/2026/12/blog-post_133.html): O.T.G Culture, 2026-12-22. Labels: Birthday, Broadcast News, December 22, Diane Sawyer, Kentucky
-- [George Spriggs Died December 22, 2020 — The Royals Outfielder Who Came Up Through the Negro Leagues, Remembered](https://www.otgdailynews.com/2026/12/george-spriggs-died-december-22-2020.html): O.T.G Daily News, 2026-12-22. Labels: Baseball, George Spriggs, Kansas City Royals, Pittsburgh Pirates
-- [SR-71 Blackbird: First Flight on December 22, 1964](https://cars.theotgnetwork.com/2026/12/blog-post_18.html): O.T.G Cars, 2026-12-22. Labels: First Flight, Lockheed, Mach 3, Palmdale, SR-71 Blackbird
-- [Clarence Lytle Was Born December 22, 1879 — The Chicago Union Giants Pitcher, Remembered](https://www.otgdailynews.com/2026/12/clarence-lytle-born-december-22-1879.html): O.T.G Daily News, 2026-12-22. Labels: Baseball, Chicago Union Giants, Clarence Lytle, Negro Leagues
-- [Sopwith Camel: First Flight December 22, 1916](https://cars.theotgnetwork.com/2026/12/blog-post.html): O.T.G Cars, 2026-12-22. Labels: Aviation History, December 22, Fighter Aircraft, Sopwith Camel, World War I
-- [Beechcraft Bonanza: First Flight December 22, 1945](https://cars.theotgnetwork.com/2026/12/beechcraft-bonanza-.html): O.T.G Cars, 2026-12-22. Labels: Aviation History, Beechcraft, Beechcraft Bonanza, December 22, V-Tail
 
 ## Optional
 
