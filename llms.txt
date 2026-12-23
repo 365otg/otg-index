@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-23T13:05:25Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-23T14:08:17Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Victoriano Sosa: Born December 23, 1918](https://sports.theotgnetwork.com/2026/12/victoriano-sosa-born-december-1918.html): O.T.G Sports, 2026-12-23. Labels: Baseball History, December 23, Homestead Grays, Negro Leagues, Victoriano Sosa
+- [The Slender Thread Turns 61 — Sidney Poitier and Anne Bancroft, Released December 23, 1965](https://www.otgdailynews.com/2026/12/the-slender-thread-december-23-1965.html): O.T.G Daily News, 2026-12-23. Labels: Anne Bancroft, Films, Sidney Poitier, Sydney Pollack, The Slender Thread
+- [Dan Wilson: Died December 23, 1986](https://sports.theotgnetwork.com/2026/12/dan-wilson-died-1986.html): O.T.G Sports, 2026-12-23. Labels: Dan Wilson, December 23, Negro Leagues, Outfielder, Pittsburgh Crawfords
+- [Bienvenido Jiménez: Died December 23, 1951](https://sports.theotgnetwork.com/2026/12/bienvenido-jimenez-died-1951.html): O.T.G Sports, 2026-12-23. Labels: Bienvenido Jiménez, Cuba, Cuban Stars, Negro Leagues, Second Baseman
+- [B Boy Baby Turns 19 — Mutya Buena and Amy Winehouse, Released December 23, 2007](https://www.pariseighty.blog/2026/12/b-boy-baby-mutya-buena-december-23-2007.html): PARIS EIGHTY, 2026-12-23. Labels: Amy Winehouse, B Boy Baby, Mutya Buena, r&b
+- [Bruce Petway: Born December 23, 1885](https://sports.theotgnetwork.com/2026/12/bruce-petway-born-1885.html): O.T.G Sports, 2026-12-23. Labels: Bruce Petway, Catcher, Chicago American Giants, Detroit Stars, Negro Leagues
 - [Earned It Turns 12 — The Weeknd's Fifty Shades Single, Released December 23, 2014](https://www.pariseighty.blog/2026/12/earned-it-the-weeknd-december-23-2014.html): PARIS EIGHTY, 2026-12-23. Labels: Earned It, Fifty Shades of Grey, r&b, The Weeknd
 - [Dee Williams: Died December 23, 1911](https://sports.theotgnetwork.com/2026/12/dee-williams-died-1911.html): O.T.G Sports, 2026-12-23. Labels: December 23, Dee Williams, Kansas City Giants, Negro Leagues, Outfielder
 - [Thomas Albright: Born December 23, 1909](https://sports.theotgnetwork.com/2026/12/thomas-albright-born-1909.html): O.T.G Sports, 2026-12-23. Labels: Bacharach Giants, Negro Leagues, New York Cubans, Pitcher, Thomas Albright
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Lost Files: YoungBoy Compilation Released December 23, 2022](https://music.theotgnetwork.com/2026/12/lost-files-youngboy-album-2022.html): O.T.G Music, 2026-12-23. Labels: Atlantic Records, December 23, Lost Files, Never Broke Again, YoungBoy Never Broke Again
 - [Mic Check: Juelz Santana Released December 23, 2004](https://music.theotgnetwork.com/2026/12/mic-check-juelz-santana-single-2004.html): O.T.G Music, 2026-12-23. Labels: Def Jam, Diplomats, Juelz Santana, Mic Check, What the Game's Been Missing
 - [Bad Season: Tech N9ne Mixtape Released December 23, 2010](https://music.theotgnetwork.com/2026/12/bad-season-tech-n9ne-mixtape-2010.html): O.T.G Music, 2026-12-23. Labels: Bad Season, DJ Whoo Kid, Strange Music, Tech N9ne, XXL
-- [Brian Babylon Turns 51 — The Chicago Comic Born December 23, 1975](https://www.supplythework.xyz/2026/12/brian-babylon-born-december-23-1975.html): Supply The Work, 2026-12-23. Labels: Brian Babylon, chicago, Comedy, Radio
-- [Smoke the Weed: Snoop Lion Released December 23, 2013](https://music.theotgnetwork.com/2026/12/blog-post_502.html): O.T.G Music, 2026-12-23. Labels: Collie Buddz, Reincarnated, Smoke the Weed, Snoop Dogg, Snoop Lion
-- [Extended Family: NBC Sitcom Premiered December 23, 2023](https://movies.theotgnetwork.com/2026/12/blog-post_656.html): O.T.G Movies, 2026-12-23. Labels: Abigail Spencer, Donald Faison, Extended Family, Jon Cryer, NBC Sitcoms
-- [Alice H. Parker Won Her Heating Patent on December 23, 1919 — The Inventor Who Warmed the Home](https://www.otgdailynews.com/2026/12/alice-h-parker-heating-patent-december-23-1919.html): O.T.G Daily News, 2026-12-23. Labels: Alice H. Parker, Black History, Inventors, Patents
-- [Street Fighter: The 1994 Film Released December 23](https://movies.theotgnetwork.com/2026/12/street-fighter-film-released-.html): O.T.G Movies, 2026-12-23. Labels: Capcom, Jean-Claude Van Damme, Raul Julia, Street Fighter, Video Game Movies
-- [Ben Crump Stood With Valentina's Family After December 23, 2021](https://www.otgdailynews.com/2026/12/ben-crump-valentina-orellana-peralta-december-23-2021.html): O.T.G Daily News, 2026-12-23. Labels: Ben Crump, Civil Rights, Los Angeles, Valentina Orellana-Peralta
 
 ## Optional
 

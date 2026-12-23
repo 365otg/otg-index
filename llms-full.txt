@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T13:05:25Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T14:08:17Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The Slender Thread Turns 61 — Sidney Poitier and Anne Bancroft, Released December 23, 1965](https://www.otgdailynews.com/2026/12/the-slender-thread-december-23-1965.html) | 2026-12-23 | Labels: Anne Bancroft, Films, Sidney Poitier, Sydney Pollack, The Slender Thread
 - [Extended Family Turns 3 — The NBC Sitcom That Premiered December 23, 2023](https://www.otgdailynews.com/2026/12/extended-family-premiered-december-23-2023.html) | 2026-12-23 | Labels: Donald Faison, Extended Family, Jon Cryer, NBC, Sitcoms
 - [Street Fighter Turns 32 — The Van Damme Film That Hit Theaters December 23, 1994](https://www.otgdailynews.com/2026/12/street-fighter-film-december-23-1994.html) | 2026-12-23 | Labels: Film, Jean-Claude Van Damme, Raul Julia, Street Fighter
 - [Alice H. Parker Won Her Heating Patent on December 23, 1919 — The Inventor Who Warmed the Home](https://www.otgdailynews.com/2026/12/alice-h-parker-heating-patent-december-23-1919.html) | 2026-12-23 | Labels: Alice H. Parker, Black History, Inventors, Patents
@@ -62,12 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Cairo University Turns 118 — Egypt's National University, Founded December 21, 1908](https://www.otgdailynews.com/2026/12/cairo-university-december-21-1908.html) | 2026-12-21 | Labels: Black History, Cairo University, education, Egypt
 - [Protocol Turns 42 — Goldie Hawn Goes to Washington, Released December 21, 1984](https://www.otgdailynews.com/2026/12/protocol-december-21-1984.html) | 2026-12-21 | Labels: Comedy, Film, Goldie Hawn, Protocol
 - [Up the Sandbox Turns 54 — Barbra Streisand's Fantasy, Released December 21, 1972](https://www.otgdailynews.com/2026/12/up-the-sandbox-december-21-1972.html) | 2026-12-21 | Labels: 1972, Barbra Streisand, Film, Up the Sandbox
-- [Mega Shark Versus Crocosaurus Turns 16 — Jaleel White's Monster Battle, Released December 21, 2010](https://www.otgdailynews.com/2026/12/mega-shark-versus-crocosaurus-december-21-2010.html) | 2026-12-21 | Labels: Film, Jaleel White, Mega Shark Versus Crocosaurus, The Asylum
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 44.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 42.
 
+- [B Boy Baby Turns 19 — Mutya Buena and Amy Winehouse, Released December 23, 2007](https://www.pariseighty.blog/2026/12/b-boy-baby-mutya-buena-december-23-2007.html) | 2026-12-23 | Labels: Amy Winehouse, B Boy Baby, Mutya Buena, r&b
 - [Earned It Turns 12 — The Weeknd's Fifty Shades Single, Released December 23, 2014](https://www.pariseighty.blog/2026/12/earned-it-the-weeknd-december-23-2014.html) | 2026-12-23 | Labels: Earned It, Fifty Shades of Grey, r&b, The Weeknd
 - [Lost Files Turns 4 — YoungBoy Never Broke Again's Compilation, Released December 23, 2022](https://www.pariseighty.blog/2026/12/lost-files-youngboy-never-broke-again-december-23-2022.html) | 2026-12-23 | Labels: Hip-Hop, Lost Files, NBA YoungBoy, YoungBoy Never Broke Again
 - [Mic Check Turns 22 — Juelz Santana's Lead Single, Released December 23, 2004](https://www.pariseighty.blog/2026/12/mic-check-juelz-santana-december-23-2004.html) | 2026-12-23 | Labels: Dipset, Hip-Hop, Juelz Santana, Mic Check
@@ -109,13 +110,10 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Betty Wright Was Born December 21, 1953 — Miami's Clean Up Woman](https://www.pariseighty.blog/2026/12/betty-wright-born-december-21-1953.html) | 2026-12-21 | Labels: Betty Wright, Clean Up Woman, Miami, Soul
 - [Morning Star Turns 54 — Hubert Laws' CTI Classic, Released December 20, 1972](https://www.pariseighty.blog/2026/12/morning-star-hubert-laws-december-20-1972.html) | 2026-12-21 | Labels: CTI Records, Hubert Laws, Jazz, Morning Star
 - [The Champ Turns 15 — Nelly's ESPN Bowl Song, Released December 20, 2011](https://www.pariseighty.blog/2026/12/the-champ-nelly-december-20-.html) | 2026-12-21 | Labels: ESPN, Hip-Hop, Nelly, The Champ
-- [Bobby Darin Remembered — Mack the Knife's Restless Star Died December 20, 1973](https://www.pariseighty.blog/2026/12/bobby-darin-died-december-20-1973-mack-.html) | 2026-12-20 | Labels: Beyond the Sea, Bobby Darin, Mack the Knife, Pop
-- [Don Law Remembered — The Producer Behind Robert Johnson and Johnny Cash Died December 20, 1982](https://www.pariseighty.blog/2026/12/don-law-died-december-20-1982-robert-.html) | 2026-12-20 | Labels: Country, Don Law, Johnny Cash, Robert Johnson
-- [JoJo Turns 36 — Born December 20, 1990, the Teen Star Who Took Back Her Voice](https://www.pariseighty.blog/2026/12/jojo-turns-36-born-december-.html) | 2026-12-20 | Labels: JoJo, Leave (Get Out), Pop, r&b
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 12.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 11.
 
 - [Brian Babylon Turns 51 — The Chicago Comic Born December 23, 1975](https://www.supplythework.xyz/2026/12/brian-babylon-born-december-23-1975.html) | 2026-12-23 | Labels: Brian Babylon, chicago, Comedy, Radio
 - [The SR-71 Blackbird Took Flight December 22, 1964 — Mach 3 at 85,000 Feet](https://www.supplythework.xyz/2026/12/sr-71-blackbird-first-flight-december-22-1964.html) | 2026-12-22 | Labels: Aviation, Lockheed, Spy Plane, SR-71 Blackbird
@@ -128,7 +126,6 @@ The tech lane: gear, software and tools for working creators. Home: [https://www
 - [Quinta Brunson Was Born December 21, 1989 — The Creator of Abbott Elementary](https://www.supplythework.xyz/2026/12/quinta-brunson-born-december-21-1989.html) | 2026-12-21 | Labels: Abbott Elementary, Comedy, Quinta Brunson, Television
 - [SpaceX Landed a Falcon 9 Booster December 21, 2015 — The First Orbital Rocket Landing](https://www.supplythework.xyz/2026/12/spacex-falcon-9-first-booster-landing-december-21-2015.html) | 2026-12-21 | Labels: Elon Musk, Falcon 9, Space, SpaceX
 - [Apollo 8 Launched December 21, 1968 — The First Crew to Orbit the Moon](https://www.supplythework.xyz/2026/12/apollo-8-launched-december-21-1968.html) | 2026-12-21 | Labels: Apollo 8, Frank Borman, Jim Lovell, NASA
-- [Boeing 707 First Flight December 20, 1957 — The Jet That Opened the Jet Age](https://www.supplythework.xyz/2026/12/boeing-707-first-flight-december-20-1957.html) | 2026-12-20 | Labels: Aviation, Boeing 707, Jet Age, Pan Am
 
 ## O.T.G Deals (House blog)
 
@@ -167,8 +164,12 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 20.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
+- [Victoriano Sosa: Born December 23, 1918](https://sports.theotgnetwork.com/2026/12/victoriano-sosa-born-december-1918.html) | 2026-12-23 | Labels: Baseball History, December 23, Homestead Grays, Negro Leagues, Victoriano Sosa
+- [Dan Wilson: Died December 23, 1986](https://sports.theotgnetwork.com/2026/12/dan-wilson-died-1986.html) | 2026-12-23 | Labels: Dan Wilson, December 23, Negro Leagues, Outfielder, Pittsburgh Crawfords
+- [Bienvenido Jiménez: Died December 23, 1951](https://sports.theotgnetwork.com/2026/12/bienvenido-jimenez-died-1951.html) | 2026-12-23 | Labels: Bienvenido Jiménez, Cuba, Cuban Stars, Negro Leagues, Second Baseman
+- [Bruce Petway: Born December 23, 1885](https://sports.theotgnetwork.com/2026/12/bruce-petway-born-1885.html) | 2026-12-23 | Labels: Bruce Petway, Catcher, Chicago American Giants, Detroit Stars, Negro Leagues
 - [Dee Williams: Died December 23, 1911](https://sports.theotgnetwork.com/2026/12/dee-williams-died-1911.html) | 2026-12-23 | Labels: December 23, Dee Williams, Kansas City Giants, Negro Leagues, Outfielder
 - [Thomas Albright: Born December 23, 1909](https://sports.theotgnetwork.com/2026/12/thomas-albright-born-1909.html) | 2026-12-23 | Labels: Bacharach Giants, Negro Leagues, New York Cubans, Pitcher, Thomas Albright
 - [Bill Simms: Born December 23, 1908](https://sports.theotgnetwork.com/2026/12/bill-simms-born-1908.html) | 2026-12-23 | Labels: Bill Simms, December 23, Kansas City Monarchs, Negro Leagues, Outfielder
@@ -302,7 +303,7 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 8.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 7.
 
 - [Djembe: The Goblet Drum of the Mande World](https://gear.theotgnetwork.com/2026/12/djembe-goblet-drum-mande-world.html) | 2026-12-21 | Labels: Djembe, Goblet Drum, Hand Drums, Percussion Instruments, West African Music
 - [Vox Clyde McCoy Wah: The First Wah Ever Sold](https://gear.theotgnetwork.com/2026/12/vox-clyde-mccoy-first-wah.html) | 2026-12-21 | Labels: Clyde McCoy, Guitar Effects Pedals, Signature Pedals, Vox, Vox Clyde McCoy
@@ -311,7 +312,6 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 - [Eventide H3000: The Intelligent Pitch-Changer](https://gear.theotgnetwork.com/2026/12/eventide-h3000-intelligent-pitch-changer.html) | 2026-12-21 | Labels: Eventide, Eventide H3000, Harmonizer, Pitch Shifting, Studio Effects
 - [Reason: The Whole Studio in One Virtual Rack](https://gear.theotgnetwork.com/2026/12/reason-propellerhead-virtual-studio-rack.html) | 2026-12-21 | Labels: Propellerhead, Reason, Redrum, ReWire, Subtractor
 - [E-mu Mo'Phatt: The Purple Module Built for Hip-Hop](https://gear.theotgnetwork.com/2026/12/emu-mo-phatt-purple-hip-hop.html) | 2026-12-21 | Labels: E-mu, E-mu Mo'Phatt, Hip-Hop Production, Sound Modules, Z-Plane Filters
-- [E-mu Proteus 2000: The Rack Module With 128 Voices](https://gear.theotgnetwork.com/2026/12/emu-proteus-2000-composer-rom-module.html) | 2026-12-21 | Labels: E-mu, E-mu Proteus 2000, Hip-Hop Production, Sound Modules, Z-Plane Filters
 
 ## O.T.G Music (Lane blog)
 
