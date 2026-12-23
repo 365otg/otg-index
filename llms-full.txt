@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T21:07:13Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T22:03:26Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Dan Wilson Died December 23, 1986 — The Negro Leagues Outfielder, Remembered](https://www.otgdailynews.com/2026/12/dan-wilson-died-december-23-1986.html) | 2026-12-23 | Labels: Baseball, Dan Wilson, Homestead Grays, Negro Leagues
 - [Bienvenido Jiménez Died December 23, 1951 — The Cuban Second Baseman, Remembered](https://www.otgdailynews.com/2026/12/bienvenido-jimenez-died-december-23-1951.html) | 2026-12-23 | Labels: Baseball, Bienvenido Jiménez, Cuban League, Negro Leagues
 - [Bruce Petway Turns 141 — The Negro Leagues Catcher With the Rifle Arm, Born December 23, 1885](https://www.otgdailynews.com/2026/12/bruce-petway-born-december-23-1885.html) | 2026-12-23 | Labels: Baseball, Bruce Petway, Detroit Stars, Negro Leagues
 - [Clint Eastwood Dies at 96](https://www.otgdailynews.com/2026/12/clint-eastwood-dies-at-96.html) | 2026-12-23 | Labels: Breaking News, Clint Eastwood, Film, Hollywood, Obituary
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [American Colonization Society Turns 210 — Founded December 21, 1816, in Washington, D.C.](https://www.otgdailynews.com/2026/12/american-colonization-society-founded-december-21-1816.html) | 2026-12-21 | Labels: American Colonization Society, History, Liberia, Robert Finley
 - [Welcome to Marwen Turns 8 — Steve Carell's Film About Healing, Released December 21, 2018](https://www.otgdailynews.com/2026/12/welcome-to-marwen-turns-8-december-21-2018.html) | 2026-12-21 | Labels: Film, Robert Zemeckis, Steve Carell, Welcome to Marwen
 - [Dark Blue Turns 24 — Kurt Russell's Dirty-Cop Thriller, Premiered December 21, 2002](https://www.otgdailynews.com/2026/12/dark-blue-kurt-russell-december-21-2002.html) | 2026-12-21 | Labels: Dark Blue, Film, Kurt Russell, Ron Shelton
-- [Jimi Hendrix Turns 53 — The 1973 Rock Documentary, Released December 21, 1973](https://www.otgdailynews.com/2026/12/jimi-hendrix-film-december-21-1973.html) | 2026-12-21 | Labels: Documentary, Film, Jimi Hendrix, Rock
 
 ## Paris Eighty (House blog)
 
@@ -322,6 +322,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Cottonwood: Expanded Edition December 23, 2019](https://music.theotgnetwork.com/2026/12/cottonwood-expanded-edition-december-23.html) | 2026-12-23 | Labels: 2019-12-23, Cottonwood, Music
 - [Capital Steez — Died December 23, 2012, Aged 19](https://music.theotgnetwork.com/2026/12/capital-steez-died-december-23-2012.html) | 2026-12-23 | Labels: 2012-12-23, Brooklyn, Capital Steez, Music, Pro Era
 - [B Boy Baby — Mutya Buena featuring Amy Winehouse (December 23, 2007)](https://music.theotgnetwork.com/2026/12/b-boy-baby-mutya-buena-featuring-amy.html) | 2026-12-23 | Labels: 2007-12-23, B Boy Baby, Music
 - [Lyrics of a Pimp — 8Ball &amp; MJG (December 23, 1997)](https://music.theotgnetwork.com/2026/12/lyrics-of-pimp-8ball-mjg-december-23.html) | 2026-12-23 | Labels: 1997-12-23, Lyrics of a Pimp, Music
@@ -371,7 +372,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [21 Savage, I Am > I Was: Released December 21, 2018](https://music.theotgnetwork.com/2026/12/21-savage-i-am-greater.html) | 2026-12-21 | Labels: 21 Savage, Album Anniversary, Atlanta, December 21, HIP HOP
 - [Nipsey Hussle, The Marathon: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/nipsey-hussle-the-marathon.html) | 2026-12-21 | Labels: December 21, HIP HOP, Los Angeles, Mixtape, Nipsey Hussle
 - [DMX, ...And Then There Was X: Released December 21, 1999](https://music.theotgnetwork.com/2026/12/dmx-and-then-there-was-x.html) | 2026-12-21 | Labels: Album Anniversary, December 21, DMX, HIP HOP, Ruff Ryders
-- [Ghostface Killah, Apollo Kids: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/ghostface-killah-apollo-kids-album.html) | 2026-12-21 | Labels: Apollo Kids, December 21, Def Jam, Ghostface Killah, Wu-Tang Clan
 
 ## O.T.G Shoes (Lane blog)
 
