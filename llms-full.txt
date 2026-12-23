@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T12:05:47Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T13:05:25Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 46.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 44.
 
+- [Earned It Turns 12 — The Weeknd's Fifty Shades Single, Released December 23, 2014](https://www.pariseighty.blog/2026/12/earned-it-the-weeknd-december-23-2014.html) | 2026-12-23 | Labels: Earned It, Fifty Shades of Grey, r&b, The Weeknd
+- [Lost Files Turns 4 — YoungBoy Never Broke Again's Compilation, Released December 23, 2022](https://www.pariseighty.blog/2026/12/lost-files-youngboy-never-broke-again-december-23-2022.html) | 2026-12-23 | Labels: Hip-Hop, Lost Files, NBA YoungBoy, YoungBoy Never Broke Again
 - [Mic Check Turns 22 — Juelz Santana's Lead Single, Released December 23, 2004](https://www.pariseighty.blog/2026/12/mic-check-juelz-santana-december-23-2004.html) | 2026-12-23 | Labels: Dipset, Hip-Hop, Juelz Santana, Mic Check
 - [Bad Season Turns 16 — Tech N9ne's First Mixtape, Released December 23, 2010](https://www.pariseighty.blog/2026/12/bad-season-tech-n9ne-december-23-2010.html) | 2026-12-23 | Labels: Bad Season, Mixtapes, Strange Music, Tech N9ne
 - [Smoke the Weed Turns 13 — Snoop Lion and Collie Buddz, Released December 23, 2013](https://www.pariseighty.blog/2026/12/smoke-the-weed-snoop-lion-december-23-2013.html) | 2026-12-23 | Labels: Collie Buddz, Reggae, Smoke the Weed, Snoop Dogg, Snoop Lion
@@ -110,10 +112,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Bobby Darin Remembered — Mack the Knife's Restless Star Died December 20, 1973](https://www.pariseighty.blog/2026/12/bobby-darin-died-december-20-1973-mack-.html) | 2026-12-20 | Labels: Beyond the Sea, Bobby Darin, Mack the Knife, Pop
 - [Don Law Remembered — The Producer Behind Robert Johnson and Johnny Cash Died December 20, 1982](https://www.pariseighty.blog/2026/12/don-law-died-december-20-1982-robert-.html) | 2026-12-20 | Labels: Country, Don Law, Johnny Cash, Robert Johnson
 - [JoJo Turns 36 — Born December 20, 1990, the Teen Star Who Took Back Her Voice](https://www.pariseighty.blog/2026/12/jojo-turns-36-born-december-.html) | 2026-12-20 | Labels: JoJo, Leave (Get Out), Pop, r&b
-- [Jimmy McCracklin, Remembered — The Bluesman Died December 20, 2012](https://www.pariseighty.blog/2026/12/jimmy-mccracklin-died-december-20-.html) | 2026-12-20 | Labels: Blues, Jimmy McCracklin, r&b, Remembered
-- [Sugar Pie DeSanto, Remembered — The R&B Singer Died December 20, 2024](https://www.pariseighty.blog/2026/12/sugar-pie-desanto-died-december-.html) | 2026-12-20 | Labels: Blues, r&b, Remembered, Sugar Pie DeSanto
-- [The Concert for Bangladesh Turns 55 — George Harrison's Benefit Album, Released December 20, 1971](https://www.pariseighty.blog/2026/12/the-concert-for-bangladesh-december-20-1971.html) | 2026-12-20 | Labels: Benefit, George Harrison, Live Albums, The Concert for Bangladesh
-- [NOISE Turns 10 — Adult Swim's Free Noise Compilation, Released December 20, 2016](https://www.pariseighty.blog/2026/12/noise-adult-swim-compilation-december-20-2016.html) | 2026-12-20 | Labels: Adult Swim, Compilation, NOISE
 
 ## Supply The Work (House blog)
 
@@ -140,7 +138,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 25.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
 - [Fredi Washington Born in Savannah on December 23, 1903](https://history.theotgnetwork.com/2026/12/fredi-washington-born-december-1903.html) | 2026-12-23 | Labels: Black History, Fredi Washington, Harlem Renaissance, Imitation of Life, Negro Actors Guild
 - [Alice H. Parker: Furnace Patent Granted December 23, 1919](https://history.theotgnetwork.com/2026/12/alice-parke.html) | 2026-12-23 | Labels: Alice H. Parker, Black History, Inventor, Morristown, Patent
@@ -166,12 +164,15 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Florence Griffith Joyner: Born December 21, 1959](https://history.theotgnetwork.com/2026/12/florence-griffith-joyner-birthday.html) | 2026-12-21 | Labels: December 21, Florence Griffith Joyner, Olympic Games, Track and Field, World Records
 - [Josh Gibson: Born December 21, 1911](https://history.theotgnetwork.com/2026/12/josh-gibson-born-1911.html) | 2026-12-21 | Labels: Baseball Hall of Fame, December 21, Homestead Grays, Josh Gibson, Negro Leagues
 - [Montgomery Buses Integrated: December 21, 1956](https://history.theotgnetwork.com/2026/12/montgomery-buses-integrated-1956.html) | 2026-12-21 | Labels: Civil Rights Movement, December 21, Martin Luther King Jr., Montgomery Bus Boycott, Rosa Parks
-- [Aliante Station: Announced December 20, 2005](https://history.theotgnetwork.com/2026/12/aliante-station-announced.html) | 2026-12-20 | Labels: Aliante, Boyd Gaming, Casinos, December 20, Las Vegas
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 20.
 
+- [Dee Williams: Died December 23, 1911](https://sports.theotgnetwork.com/2026/12/dee-williams-died-1911.html) | 2026-12-23 | Labels: December 23, Dee Williams, Kansas City Giants, Negro Leagues, Outfielder
+- [Thomas Albright: Born December 23, 1909](https://sports.theotgnetwork.com/2026/12/thomas-albright-born-1909.html) | 2026-12-23 | Labels: Bacharach Giants, Negro Leagues, New York Cubans, Pitcher, Thomas Albright
+- [Bill Simms: Born December 23, 1908](https://sports.theotgnetwork.com/2026/12/bill-simms-born-1908.html) | 2026-12-23 | Labels: Bill Simms, December 23, Kansas City Monarchs, Negro Leagues, Outfielder
+- [Marvin Williams: Died December 23, 2000](https://sports.theotgnetwork.com/2026/12/marvin-williams-died-2000.html) | 2026-12-23 | Labels: December 23, Marvin Williams, Negro Leagues, Philadelphia Stars, Second Baseman
 - [The Immaculate Reception: December 23, 1972](https://sports.theotgnetwork.com/2026/12/blog-post_392.html) | 2026-12-23 | Labels: Franco Harris, NFL Playoffs, Oakland Raiders, Pittsburgh Steelers, The Immaculate Reception
 - [George Spriggs: Died December 22, 2020](https://sports.theotgnetwork.com/2026/12/blog-post_105.html) | 2026-12-22 | Labels: December 22, George Spriggs, Kansas City Royals, Negro Leagues, Pittsburgh Pirates
 - [Clarence Lytle: Born December 22, 1879](https://sports.theotgnetwork.com/2026/12/clarence-lytle-born-december-1879.html) | 2026-12-22 | Labels: Baseball History, Chicago Union Giants, Clarence Lytle, December 22, Negro Leagues
@@ -221,7 +222,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
 - [The Slender Thread Opened in New York on December 23, 1965](https://movies.theotgnetwork.com/2026/12/slender-thread-new-york-opening-1965.html) | 2026-12-23 | Labels: Anne Bancroft, Film History, Sidney Poitier, Sydney Pollack, The Slender Thread
 - [Extended Family: NBC Sitcom Premiered December 23, 2023](https://movies.theotgnetwork.com/2026/12/blog-post_656.html) | 2026-12-23 | Labels: Abigail Spencer, Donald Faison, Extended Family, Jon Cryer, NBC Sitcoms
@@ -248,7 +249,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The President's Analyst Opened December 21, 1967](https://movies.theotgnetwork.com/2026/12/presidents-analyst-1967-release.html) | 2026-12-21 | Labels: 1960s Satire, Cult Films, December 21, James Coburn, The President's Analyst
 - [The Long Walk Home Opened December 21, 1990](https://movies.theotgnetwork.com/2026/12/long-walk-home-1990.html) | 2026-12-21 | Labels: Civil Rights Films, Montgomery Bus Boycott, Sissy Spacek, The Long Walk Home, Whoopi Goldberg
 - [How High: Method Man and Redman, Released December 21, 2001](https://movies.theotgnetwork.com/2026/12/how-high-film-2001.html) | 2026-12-21 | Labels: Comedy Films, December 21, How High, Method Man, Redman
-- [My Fellow Americans: Released December 20, 1996](https://movies.theotgnetwork.com/2026/12/my-fellow-americans-1996.html) | 2026-12-20 | Labels: Comedy, December 20, Jack Lemmon, James Garner, My Fellow Americans
 
 ## The Journeyman Guild (Lane blog)
 
