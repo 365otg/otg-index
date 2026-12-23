@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T08:01:59Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T08:59:07Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -258,7 +258,7 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 10.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 9.
 
 - [Kingdom Hearts II: Released in Japan December 22, 2005](https://comics.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-22 | Labels: December 22, Kingdom Hearts II, PlayStation 2, Square Enix, Video Games
 - [Moon Knight: Marc Spector, the Fist of Khonshu](https://comics.theotgnetwork.com/2026/12/moon-knight-marc-spector-fist-khonshu.html) | 2026-12-21 | Labels: Doug Moench, Khonshu, Marc Spector, Marvel Comics, Moon Knight
@@ -269,7 +269,6 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 - [Batgirl: Barbara Gordon, From the Library to Oracle](https://comics.theotgnetwork.com/2026/12/batgirl-barbara-gordon-self-made-hero.html) | 2026-12-21 | Labels: Barbara Gordon, Batgirl, Birds of Prey, DC Comics, Gardner Fox
 - [Rogue: Anna Marie and the Touch That Takes](https://comics.theotgnetwork.com/2026/12/rogue-anna-marie-touch-that-takes.html) | 2026-12-21 | Labels: Anna Marie, Chris Claremont, Marvel Comics, Rogue, X-Men
 - [The Thing: The Ever-Lovin' Heart of the Fantastic Four](https://comics.theotgnetwork.com/2026/12/the-thing-heart-of-the-four.html) | 2026-12-20 | Labels: Ben Grimm, Fantastic Four, Jack Kirby, Marvel Comics, The Thing
-- [Doctor Strange: The Surgeon Who Became Sorcerer Supreme](https://comics.theotgnetwork.com/2026/12/doctor-strange-sorcerer-supreme.html) | 2026-12-20 | Labels: Doctor Strange, Marvel Comics, Sorcerer Supreme, Stephen Strange, Steve Ditko
 
 ## O.T.G Culture (Lane blog)
 
@@ -320,8 +319,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 ## O.T.G Music (Lane blog)
 
-Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 42.
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 43.
 
+- [Mic Check: Juelz Santana Released December 23, 2004](https://music.theotgnetwork.com/2026/12/mic-check-juelz-santana-single-2004.html) | 2026-12-23 | Labels: Def Jam, Diplomats, Juelz Santana, Mic Check, What the Game's Been Missing
 - [Bad Season: Tech N9ne Mixtape Released December 23, 2010](https://music.theotgnetwork.com/2026/12/bad-season-tech-n9ne-mixtape-2010.html) | 2026-12-23 | Labels: Bad Season, DJ Whoo Kid, Strange Music, Tech N9ne, XXL
 - [Smoke the Weed: Snoop Lion Released December 23, 2013](https://music.theotgnetwork.com/2026/12/blog-post_502.html) | 2026-12-23 | Labels: Collie Buddz, Reincarnated, Smoke the Weed, Snoop Dogg, Snoop Lion
 - [Jordin Sparks, Youngest American Idol Winner: Born December 22, 1989](https://music.theotgnetwork.com/2026/12/blog-post_129.html) | 2026-12-22 | Labels: American Idol, Birthday, December 22, Jordin Sparks, No Air

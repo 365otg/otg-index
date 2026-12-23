@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-23T08:01:59Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-23T08:59:07Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Mic Check: Juelz Santana Released December 23, 2004](https://music.theotgnetwork.com/2026/12/mic-check-juelz-santana-single-2004.html): O.T.G Music, 2026-12-23. Labels: Def Jam, Diplomats, Juelz Santana, Mic Check, What the Game's Been Missing
 - [Bad Season: Tech N9ne Mixtape Released December 23, 2010](https://music.theotgnetwork.com/2026/12/bad-season-tech-n9ne-mixtape-2010.html): O.T.G Music, 2026-12-23. Labels: Bad Season, DJ Whoo Kid, Strange Music, Tech N9ne, XXL
 - [Brian Babylon Turns 51 — The Chicago Comic Born December 23, 1975](https://www.supplythework.xyz/2026/12/brian-babylon-born-december-23-1975.html): Supply The Work, 2026-12-23. Labels: Brian Babylon, chicago, Comedy, Radio
 - [Smoke the Weed: Snoop Lion Released December 23, 2013](https://music.theotgnetwork.com/2026/12/blog-post_502.html): O.T.G Music, 2026-12-23. Labels: Collie Buddz, Reincarnated, Smoke the Weed, Snoop Dogg, Snoop Lion
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [The Beechcraft Bonanza Took Flight December 22, 1945 — The V-Tail That Never Stopped Flying](https://www.supplythework.xyz/2026/12/beechcraft-bonanza-first-flight-december-22-1945.html): Supply The Work, 2026-12-22. Labels: Aviation, Beechcraft Bonanza, First Flight, V-Tail
 - [Joe Strummer: Died December 22, 2002](https://culture.theotgnetwork.com/2026/12/blog-post_565.html): O.T.G Culture, 2026-12-22. Labels: December 22, Joe Strummer, London Calling, Punk Rock, The Clash
 - [Giacomo Puccini: Born December 22, 1858](https://culture.theotgnetwork.com/2026/12/giacomo-puccini-born-1.html): O.T.G Culture, 2026-12-22. Labels: Birthday, Giacomo Puccini, Italian Composers, Lucca, Opera
-- [Kingdom Hearts II Turns 21 — The PlayStation 2 Classic, Released in Japan December 22, 2005](https://deals.theotgnetwork.com/2026/12/kingdom-hearts-ii-december-22-2005.html): O.T.G Deals, 2026-12-22. Labels: Games, Kingdom Hearts II, PlayStation 2, Square Enix
 
 ## Optional
 
