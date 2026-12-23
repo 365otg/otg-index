@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T18:00:27Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T19:06:48Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -274,8 +274,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 20.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 21.
 
+- [Michelle Thomas, Died December 23, 1998](https://culture.theotgnetwork.com/2026/12/michelle-thomas-died-december-23-1998.html) | 2026-12-23 | Labels: Culture, December 23, Family Matters, Michelle Thomas, Television
 - [Brian Babylon, Born December 23, 1975](https://culture.theotgnetwork.com/2026/12/brian-babylon-born-december-23-1975.html) | 2026-12-23 | Labels: Brian Babylon, Chicago, Comedy, Culture, December 23
 - [T.J. Oshie: Born December 23, 1986 in Mount Vernon](https://culture.theotgnetwork.com/2026/12/tj-oshie-born-1986.html) | 2026-12-23 | Labels: NHL, St. Louis Blues, Stanley Cup, T.J. Oshie, Washington Capitals
 - [Susan Lucci: Born December 23, 1946 in Scarsdale](https://culture.theotgnetwork.com/2026/12/susan-lucci-born-1946.html) | 2026-12-23 | Labels: All My Children, Daytime Emmy Awards, Erica Kane, Soap Opera, Susan Lucci
@@ -321,6 +322,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Lyrics of a Pimp — 8Ball &amp; MJG (December 23, 1997)](https://music.theotgnetwork.com/2026/12/lyrics-of-pimp-8ball-mjg-december-23.html) | 2026-12-23 | Labels: 1997-12-23, Lyrics of a Pimp, Music
 - [Crashin’ a Party — Lumidee featuring N.O.R.E. (December 23, 2003)](https://music.theotgnetwork.com/2026/12/crashin-party-lumidee-featuring-nore.html) | 2026-12-23 | Labels: 2003-12-23, Crashin' a Party, Music
 - [The Natch'l Blues: Released December 23, 1968](https://music.theotgnetwork.com/2026/12/the-natchl-blues-1968.html) | 2026-12-23 | Labels: Blues, Columbia Records, She Caught the Katy, Taj Mahal, The Natch'l Blues
 - [Tim Whitsett: Born December 23, 1943](https://music.theotgnetwork.com/2026/12/tim-whitsett-born-1943.html) | 2026-12-23 | Labels: Imperial Show Band, Jackson Mississippi, Music Publishing, Stax Records, Tim Whitsett
@@ -370,7 +372,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Ghostface Killah, Apollo Kids: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/ghostface-killah-apollo-kids-album.html) | 2026-12-21 | Labels: Apollo Kids, December 21, Def Jam, Ghostface Killah, Wu-Tang Clan
 - [2Pac and Outlawz, Still I Rise: Released December 21, 1999](https://music.theotgnetwork.com/2026/12/2pac-outlawz-still-i-rise.html) | 2026-12-21 | Labels: 2Pac, December 21, Interscope Records, Outlawz, Still I Rise
 - [Jamie Foxx, Best Night of My Life: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/jamie-foxx-best-night-album.html) | 2026-12-21 | Labels: Best Night of My Life, December 21, J Records, Jamie Foxx, R&B Albums
-- [Jodeci, Diary of a Mad Band: Released December 21, 1993](https://music.theotgnetwork.com/2026/12/diary-mad-band-1993.html) | 2026-12-21 | Labels: December 21, Diary of a Mad Band, Jodeci, r&b, Uptown Records
 
 ## O.T.G Shoes (Lane blog)
 
@@ -384,7 +385,7 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 7.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 6.
 
 - [I Ching: The Book of Changes and Its Sixty-Four Hexagrams](https://space.theotgnetwork.com/2026/12/i-ching-book-of-changes-hexagrams.html) | 2026-12-21 | Labels: Book of Changes, Chinese Classics, Hexagrams, I Ching, Ten Wings
 - [Tarot: Triumphs, Trumps and the Book of Thoth](https://space.theotgnetwork.com/2026/12/tarot-game-to-book-of-thoth.html) | 2026-12-21 | Labels: Court de Gébelin, Hermetic Order of the Golden Dawn, Major Arcana, Tarot, Tarot de Marseille
@@ -392,4 +393,3 @@ Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/
 - [The Book of the Law: The Scripture of Thelema](https://space.theotgnetwork.com/2026/12/book-of-the-law-liber-al.html) | 2026-12-21 | Labels: Aiwass, Aleister Crowley, Liber AL vel Legis, The Book of the Law, Thelema
 - [Thelema: The Book of the Law and the Religion of Will](https://space.theotgnetwork.com/2026/12/thelema-book-of-the-law-true-will.html) | 2026-12-21 | Labels: Aleister Crowley, The Book of the Law, Thelema, True Will, Western Esotericism
 - [SpaceX Falcon 9 First Booster Landing: December 21, 2015](https://space.theotgnetwork.com/2026/12/falcon-9-first-landing.html) | 2026-12-21 | Labels: Cape Canaveral, December 21, Falcon 9, Rocket Landing, SpaceX
-- [Apollo 8 Launched to the Moon on December 21, 1968](https://space.theotgnetwork.com/2026/12/apollo-8-launch-1968.html) | 2026-12-21 | Labels: 1968, Apollo 8, Apollo Program, NASA, Spaceflight
