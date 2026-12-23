@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-23T14:08:17Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-23T14:39:12Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Lincoln Williams: Born December 23, 1917](https://sports.theotgnetwork.com/2026/12/lincoln-williams-born-december-1917.html): O.T.G Sports, 2026-12-23. Labels: Baseball History, December 23, Lincoln Williams, Negro Leagues, New York Cubans
+- [Fredi Washington Was Born December 23, 1903 — The Imitation of Life Actress, Remembered](https://www.otgdailynews.com/2026/12/fredi-washington-born-december-23-1903.html): O.T.G Daily News, 2026-12-23. Labels: Actresses, Black History, Fredi Washington, Imitation of Life
+- [Vet Barnes: Born December 23, 1911](https://sports.theotgnetwork.com/2026/12/vet-barnes-born-december-1911.html): O.T.G Sports, 2026-12-23. Labels: Baseball History, December 23, Kansas City Monarchs, Negro Leagues, Vet Barnes
 - [Victoriano Sosa: Born December 23, 1918](https://sports.theotgnetwork.com/2026/12/victoriano-sosa-born-december-1918.html): O.T.G Sports, 2026-12-23. Labels: Baseball History, December 23, Homestead Grays, Negro Leagues, Victoriano Sosa
 - [The Slender Thread Turns 61 — Sidney Poitier and Anne Bancroft, Released December 23, 1965](https://www.otgdailynews.com/2026/12/the-slender-thread-december-23-1965.html): O.T.G Daily News, 2026-12-23. Labels: Anne Bancroft, Films, Sidney Poitier, Sydney Pollack, The Slender Thread
 - [Dan Wilson: Died December 23, 1986](https://sports.theotgnetwork.com/2026/12/dan-wilson-died-1986.html): O.T.G Sports, 2026-12-23. Labels: Dan Wilson, December 23, Negro Leagues, Outfielder, Pittsburgh Crawfords
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Extended Family Turns 3 — The NBC Sitcom That Premiered December 23, 2023](https://www.otgdailynews.com/2026/12/extended-family-premiered-december-23-2023.html): O.T.G Daily News, 2026-12-23. Labels: Donald Faison, Extended Family, Jon Cryer, NBC, Sitcoms
 - [Street Fighter Turns 32 — The Van Damme Film That Hit Theaters December 23, 1994](https://www.otgdailynews.com/2026/12/street-fighter-film-december-23-1994.html): O.T.G Daily News, 2026-12-23. Labels: Film, Jean-Claude Van Damme, Raul Julia, Street Fighter
 - [Earned It: The Weeknd Released December 23, 2014](https://music.theotgnetwork.com/2026/12/earned-it-weeknd-single-2014.html): O.T.G Music, 2026-12-23. Labels: December 23, Earned It, Fifty Shades of Grey, Republic Records, The Weeknd
-- [Lost Files: YoungBoy Compilation Released December 23, 2022](https://music.theotgnetwork.com/2026/12/lost-files-youngboy-album-2022.html): O.T.G Music, 2026-12-23. Labels: Atlantic Records, December 23, Lost Files, Never Broke Again, YoungBoy Never Broke Again
-- [Mic Check: Juelz Santana Released December 23, 2004](https://music.theotgnetwork.com/2026/12/mic-check-juelz-santana-single-2004.html): O.T.G Music, 2026-12-23. Labels: Def Jam, Diplomats, Juelz Santana, Mic Check, What the Game's Been Missing
-- [Bad Season: Tech N9ne Mixtape Released December 23, 2010](https://music.theotgnetwork.com/2026/12/bad-season-tech-n9ne-mixtape-2010.html): O.T.G Music, 2026-12-23. Labels: Bad Season, DJ Whoo Kid, Strange Music, Tech N9ne, XXL
 
 ## Optional
 

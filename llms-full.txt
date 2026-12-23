@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T14:08:17Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T14:39:12Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Fredi Washington Was Born December 23, 1903 — The Imitation of Life Actress, Remembered](https://www.otgdailynews.com/2026/12/fredi-washington-born-december-23-1903.html) | 2026-12-23 | Labels: Actresses, Black History, Fredi Washington, Imitation of Life
 - [The Slender Thread Turns 61 — Sidney Poitier and Anne Bancroft, Released December 23, 1965](https://www.otgdailynews.com/2026/12/the-slender-thread-december-23-1965.html) | 2026-12-23 | Labels: Anne Bancroft, Films, Sidney Poitier, Sydney Pollack, The Slender Thread
 - [Extended Family Turns 3 — The NBC Sitcom That Premiered December 23, 2023](https://www.otgdailynews.com/2026/12/extended-family-premiered-december-23-2023.html) | 2026-12-23 | Labels: Donald Faison, Extended Family, Jon Cryer, NBC, Sitcoms
 - [Street Fighter Turns 32 — The Van Damme Film That Hit Theaters December 23, 1994](https://www.otgdailynews.com/2026/12/street-fighter-film-december-23-1994.html) | 2026-12-23 | Labels: Film, Jean-Claude Van Damme, Raul Julia, Street Fighter
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Albert King Died December 21, 1992 — The King of the Blues Guitar, Remembered](https://www.otgdailynews.com/2026/12/albert-king-died-december-21-1992.html) | 2026-12-21 | Labels: Albert King, Black History, Blues, Stax
 - [Cairo University Turns 118 — Egypt's National University, Founded December 21, 1908](https://www.otgdailynews.com/2026/12/cairo-university-december-21-1908.html) | 2026-12-21 | Labels: Black History, Cairo University, education, Egypt
 - [Protocol Turns 42 — Goldie Hawn Goes to Washington, Released December 21, 1984](https://www.otgdailynews.com/2026/12/protocol-december-21-1984.html) | 2026-12-21 | Labels: Comedy, Film, Goldie Hawn, Protocol
-- [Up the Sandbox Turns 54 — Barbra Streisand's Fantasy, Released December 21, 1972](https://www.otgdailynews.com/2026/12/up-the-sandbox-december-21-1972.html) | 2026-12-21 | Labels: 1972, Barbra Streisand, Film, Up the Sandbox
 
 ## Paris Eighty (House blog)
 
@@ -164,8 +164,10 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 24.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 26.
 
+- [Lincoln Williams: Born December 23, 1917](https://sports.theotgnetwork.com/2026/12/lincoln-williams-born-december-1917.html) | 2026-12-23 | Labels: Baseball History, December 23, Lincoln Williams, Negro Leagues, New York Cubans
+- [Vet Barnes: Born December 23, 1911](https://sports.theotgnetwork.com/2026/12/vet-barnes-born-december-1911.html) | 2026-12-23 | Labels: Baseball History, December 23, Kansas City Monarchs, Negro Leagues, Vet Barnes
 - [Victoriano Sosa: Born December 23, 1918](https://sports.theotgnetwork.com/2026/12/victoriano-sosa-born-december-1918.html) | 2026-12-23 | Labels: Baseball History, December 23, Homestead Grays, Negro Leagues, Victoriano Sosa
 - [Dan Wilson: Died December 23, 1986](https://sports.theotgnetwork.com/2026/12/dan-wilson-died-1986.html) | 2026-12-23 | Labels: Dan Wilson, December 23, Negro Leagues, Outfielder, Pittsburgh Crawfords
 - [Bienvenido Jiménez: Died December 23, 1951](https://sports.theotgnetwork.com/2026/12/bienvenido-jimenez-died-1951.html) | 2026-12-23 | Labels: Bienvenido Jiménez, Cuba, Cuban Stars, Negro Leagues, Second Baseman
@@ -193,7 +195,7 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 8.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 7.
 
 - [Bruges: The Canal City That Kept Its Medieval Heart](https://travel.theotgnetwork.com/2026/12/bruges-canal-city-medieval-heart.html) | 2026-12-21 | Labels: Belfry of Bruges, Bruges, Flanders, Hanseatic League, West Flanders
 - [Zermatt: The Car-Free Village at the Foot of the Matterhorn](https://travel.theotgnetwork.com/2026/12/zermatt-car-free-village-matterhorn.html) | 2026-12-21 | Labels: Matterhorn, Swiss Alps, Switzerland, Valais, Zermatt
@@ -202,7 +204,6 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [Zurich: Switzerland's Largest City on Lake and River](https://travel.theotgnetwork.com/2026/12/zurich-largest-city-lake-limmat.html) | 2026-12-21 | Labels: Altstadt, Lake Zurich, Limmat, Switzerland, Zurich
 - [Cinque Terre: Five Villages on the Ligurian Cliffs](https://travel.theotgnetwork.com/2026/12/cinque-terre-five-villages-ligurian-coast.html) | 2026-12-21 | Labels: Cinque Terre, Cinque Terre National Park, Italian Riviera, Liguria, UNESCO World Heritage Sites
 - [Naples: Greek Neapolis Beneath Vesuvius on Its Bay](https://travel.theotgnetwork.com/2026/12/naples-city-beneath-vesuvius-bay.html) | 2026-12-21 | Labels: Bay of Naples, Campania, Magna Graecia, Mount Vesuvius, Naples
-- [Milan: Lombardy's Capital of Fashion and Finance](https://travel.theotgnetwork.com/2026/12/milan-lombardy-fashion-finance-capital.html) | 2026-12-21 | Labels: Leonardo da Vinci, Lombardy, Milan, Milan Cathedral, Milan Fashion Week
 
 ## O.T.G Cars (Lane blog)
 
@@ -290,7 +291,7 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 8.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 7.
 
 - [Night Trap: The Game That Built the Ratings Board](https://games.theotgnetwork.com/2026/12/night-trap-senate-hearings-ratings-board.html) | 2026-12-21 | Labels: Digital Pictures, ESRB, Full-Motion Video, Night Trap, Sega CD
 - [NBA Jam Tournament Edition: The Update That Went Three Deep](https://games.theotgnetwork.com/2026/12/nba-jam-tournament-edition-three-deep.html) | 2026-12-21 | Labels: Acclaim, Midway, NBA Jam Tournament Edition, Sega Genesis, Sports Games
@@ -299,7 +300,6 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 - [Final Fantasy VI: Fourteen Heroes, an Opera, the Last in 2D](https://games.theotgnetwork.com/2026/12/final-fantasy-vi-fourteen-heroes-opera.html) | 2026-12-21 | Labels: Final Fantasy VI, Nobuo Uematsu, Role-Playing Games, Square, Yoshitaka Amano
 - [Super Street Fighter II: Four New Challengers, First on CPS II](https://games.theotgnetwork.com/2026/12/super-street-fighter-ii-new-challengers.html) | 2026-12-21 | Labels: Cammy, Capcom, Fighting Games, Super Street Fighter II, Yoshiki Okamoto
 - [Sonic CD: Time Travel, Two Soundtracks, and Metal Sonic](https://games.theotgnetwork.com/2026/12/sonic-cd-time-travel-metal-sonic.html) | 2026-12-21 | Labels: Metal Sonic, Naoto Ohshima, Platform Games, Sega CD, Sonic CD
-- [NBA Jam: Two-on-Two, On Fire, a Billion Dollars in Quarters](https://games.theotgnetwork.com/2026/12/nba-jam-boomshakalaka-arcade.html) | 2026-12-21 | Labels: Mark Turmell, Midway, NBA Jam, Sports Games, Tim Kitzrow
 
 ## O.T.G Gear (Lane blog)
 
