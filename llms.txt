@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-22T19:05:11Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-23T06:01:08Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Ben Crump: Daunte Wright Verdict, December 23, 2021](https://history.theotgnetwork.com/2026/12/blog-post_700.html): O.T.G History, 2026-12-23. Labels: Ben Crump, Civil Rights, Daunte Wright, Kim Potter, Minnesota
+- [Henry Highland Garnet: Born December 23, 1815](https://history.theotgnetwork.com/2026/12/henry-highland-garnet-born-.html): O.T.G History, 2026-12-23. Labels: Abolitionist, Birthday, Black History, Henry Highland Garnet, Kent County
+- [Madam C.J. Walker Was Born December 23, 1867 — From Washerwoman to Millionaire](https://www.otgdailynews.com/2026/12/madam-cj-walker-born-december-23-1867.html): O.T.G Daily News, 2026-12-23. Labels: Black History, Entrepreneurs, Madam C.J. Walker, Sarah Breedlove
+- [Madam C.J. Walker: Born December 23, 1867](https://history.theotgnetwork.com/2026/12/blog-post_612.html): O.T.G History, 2026-12-23. Labels: Beauty Industry, Birthday, Black History, Louisiana, Madam C.J. Walker
+- [The Immaculate Reception Turns 54 — Franco Harris's Miracle Catch, December 23, 1972](https://www.otgdailynews.com/2026/12/immaculate-reception-december-23-1972.html): O.T.G Daily News, 2026-12-23. Labels: Franco Harris, NFL, Pittsburgh Steelers, The Immaculate Reception
+- [O.T.G Daily News Reports — December 23, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-23-2026.html): O.T.G Daily News, 2026-12-23. Labels: Almanac, December 23, O.T.G Daily News, Podcast
+- [The Immaculate Reception: December 23, 1972](https://sports.theotgnetwork.com/2026/12/blog-post_392.html): O.T.G Sports, 2026-12-23. Labels: Franco Harris, NFL Playoffs, Oakland Raiders, Pittsburgh Steelers, The Immaculate Reception
 - [The Family Man Turns 26 — Nicolas Cage's Christmas What-If, Released December 22, 2000](https://www.otgdailynews.com/2026/12/the-family-man-december-22-.html): O.T.G Daily News, 2026-12-22. Labels: Film, Nicolas Cage, The Family Man, Téa Leoni
 - [Ralph Fiennes Turns 64 — The Actor Born December 22, 1962](https://www.otgdailynews.com/2026/12/ralph-fiennes-born-december-.html): O.T.G Daily News, 2026-12-22. Labels: Actors, Harry Potter, Ralph Fiennes, Schindler's List
 - [Joe Strummer Died December 22, 2002 — The Clash Frontman, Remembered](https://www.pariseighty.blog/2026/12/joe-strummer-died-december-.html): PARIS EIGHTY, 2026-12-22. Labels: Joe Strummer, Music, Punk Rock, The Clash
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [Kingdom Hearts II: Released in Japan December 22, 2005](https://comics.theotgnetwork.com/2026/12/blog-post.html): O.T.G Comics, 2026-12-22. Labels: December 22, Kingdom Hearts II, PlayStation 2, Square Enix, Video Games
 - [George Spriggs: Died December 22, 2020](https://sports.theotgnetwork.com/2026/12/blog-post_105.html): O.T.G Sports, 2026-12-22. Labels: December 22, George Spriggs, Kansas City Royals, Negro Leagues, Pittsburgh Pirates
 - [Johnny Juran Died December 22, 1972 — The Birmingham Black Barons Pitcher, Remembered](https://www.otgdailynews.com/2026/12/johnny-juran-died-december-22-1972.html): O.T.G Daily News, 2026-12-22. Labels: Baseball, Birmingham Black Barons, Johnny Juran, Negro Leagues
-- [Clarence Lytle: Born December 22, 1879](https://sports.theotgnetwork.com/2026/12/clarence-lytle-born-december-1879.html): O.T.G Sports, 2026-12-22. Labels: Baseball History, Chicago Union Giants, Clarence Lytle, December 22, Negro Leagues
-- [Louis Gatewood: Born December 22, 1886](https://sports.theotgnetwork.com/2026/12/louis-gatewood-born-december-188.html): O.T.G Sports, 2026-12-22. Labels: Baseball History, December 22, Indianapolis ABCs, Louis Gatewood, Negro Leagues
-- [Jordin Sparks Turns 37 — The American Idol Winner Born December 22, 1989](https://www.pariseighty.blog/2026/12/jordin-sparks-born-december-22-1989.html): PARIS EIGHTY, 2026-12-22. Labels: American Idol, Jordin Sparks, No Air, r&b
-- [William Ross, Pitcher Called Nacogdoches: Died December 22, 1964](https://sports.theotgnetwork.com/2026/12/blog-post_717.html): O.T.G Sports, 2026-12-22. Labels: December 22, Homestead Grays, Negro Leagues, Pitcher, William Ross
-- [Meghan Trainor Turns 33 — The Nantucket Singer Born December 22, 1993](https://www.pariseighty.blog/2026/12/meghan-trainor-born-december-22-1993.html): PARIS EIGHTY, 2026-12-22. Labels: All About That Bass, Birthdays, Meghan Trainor, Pop
-- [Andy Sarvis, Negro League Pitcher Called Smoky: Born December 22, 1907](https://sports.theotgnetwork.com/2026/12/blog-post_881.html): O.T.G Sports, 2026-12-22. Labels: Andy Sarvis, December 22, Jacksonville Red Caps, Negro Leagues, Pitcher
-- [Big Scarr Died December 22, 2022 — The Memphis Rapper, Remembered at 22](https://www.pariseighty.blog/2026/12/big-scarr-died-december-22-2022.html): PARIS EIGHTY, 2026-12-22. Labels: Big Scarr, Gucci Mane, Hip-Hop, Memphis
 
 ## Optional
 

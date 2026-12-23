@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-22T19:05:11Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T06:01:08Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Madam C.J. Walker Was Born December 23, 1867 — From Washerwoman to Millionaire](https://www.otgdailynews.com/2026/12/madam-cj-walker-born-december-23-1867.html) | 2026-12-23 | Labels: Black History, Entrepreneurs, Madam C.J. Walker, Sarah Breedlove
+- [The Immaculate Reception Turns 54 — Franco Harris's Miracle Catch, December 23, 1972](https://www.otgdailynews.com/2026/12/immaculate-reception-december-23-1972.html) | 2026-12-23 | Labels: Franco Harris, NFL, Pittsburgh Steelers, The Immaculate Reception
+- [O.T.G Daily News Reports — December 23, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-23-2026.html) | 2026-12-23 | Labels: Almanac, December 23, O.T.G Daily News, Podcast
 - [The Family Man Turns 26 — Nicolas Cage's Christmas What-If, Released December 22, 2000](https://www.otgdailynews.com/2026/12/the-family-man-december-22-.html) | 2026-12-22 | Labels: Film, Nicolas Cage, The Family Man, Téa Leoni
 - [Ralph Fiennes Turns 64 — The Actor Born December 22, 1962](https://www.otgdailynews.com/2026/12/ralph-fiennes-born-december-.html) | 2026-12-22 | Labels: Actors, Harry Potter, Ralph Fiennes, Schindler's List
 - [Giacomo Puccini Was Born December 22, 1858 — The Composer of La Bohème, Tosca and Madama Butterfly](https://www.otgdailynews.com/2026/12/giacomo-puccini-born-december-.html) | 2026-12-22 | Labels: Composers, Giacomo Puccini, La Bohème, Opera
@@ -60,13 +63,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Girl, Interrupted Turns 27 — Winona Ryder and Angelina Jolie, Released December 21, 1999](https://www.otgdailynews.com/2026/12/girl-interrupted-december-21-1999.html) | 2026-12-21 | Labels: Angelina Jolie, Film, Girl, Interrupted, Winona Ryder
 - [The President's Analyst Turns 59 — James Coburn's Cold War Satire, Released December 21, 1967](https://www.otgdailynews.com/2026/12/the-presidents-analyst-december-21-1967.html) | 2026-12-21 | Labels: 1967, Film, James Coburn, The President's Analyst
 - [The Long Walk Home Arrived December 21, 1990 — The Montgomery Boycott on Film](https://www.otgdailynews.com/2026/12/the-long-walk-home-december-21-1990.html) | 2026-12-21 | Labels: Film, Sissy Spacek, The Long Walk Home, Whoopi Goldberg
-- [Oaxaca Joined Mexico December 21, 1823 — The State Admitted on This Day](https://www.otgdailynews.com/2026/12/oaxaca-joined-mexico-december-21-1823.html) | 2026-12-21 | Labels: Mexico, Oaxaca, Oaxaca de Juárez, Travel
-- [Florence Griffith Joyner Was Born December 21, 1959 — Flo-Jo, the Fastest Woman Ever](https://www.otgdailynews.com/2026/12/florence-griffith-joyner-born-december-21-1959.html) | 2026-12-21 | Labels: Flo-Jo, Florence Griffith Joyner, Olympics, Track and Field
-- [Josh Gibson Was Born December 21, 1911 — The Black Babe Ruth of the Negro Leagues](https://www.otgdailynews.com/2026/12/josh-gibson-born-december-21-1911.html) | 2026-12-21 | Labels: Baseball, Homestead Grays, Josh Gibson, Negro Leagues
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 49.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 48.
 
 - [Joe Strummer Died December 22, 2002 — The Clash Frontman, Remembered](https://www.pariseighty.blog/2026/12/joe-strummer-died-december-.html) | 2026-12-22 | Labels: Joe Strummer, Music, Punk Rock, The Clash
 - [Jordin Sparks Turns 37 — The American Idol Winner Born December 22, 1989](https://www.pariseighty.blog/2026/12/jordin-sparks-born-december-22-1989.html) | 2026-12-22 | Labels: American Idol, Jordin Sparks, No Air, r&b
@@ -116,7 +116,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [SOS Deluxe: Lana Turns 2 — SZA's Long-Awaited Deluxe, Released December 20, 2024](https://www.pariseighty.blog/2026/12/sos-deluxe-lana-sza-december-20-2024.html) | 2026-12-20 | Labels: albums, r&b, SOS Deluxe: Lana, SZA
 - [Have You Ever Loved Somebody Turns 40 — Freddie Jackson's No. 1, Released December 20, 1986](https://www.pariseighty.blog/2026/12/have-you-ever-loved-somebody-freddie-jackson-december-20-1986.html) | 2026-12-20 | Labels: 1980s, Freddie Jackson, Have You Ever Loved Somebody, r&b
 - [TM103 Hustlerz Ambition Turns 15 — Jeezy's Long-Delayed Album, Released December 20, 2011](https://www.pariseighty.blog/2026/12/tm103-hustlerz-ambition-jeezy-december-20-2011.html) | 2026-12-20 | Labels: albums, Hip-Hop, Jeezy, TM103 Hustlerz Ambition
-- [East Atlanta Santa 3 Turns 7 — Gucci Mane's Christmas Mixtape, Released December 20, 2019](https://www.pariseighty.blog/2026/12/east-atlanta-santa-3-gucci-mane-december-20-2019.html) | 2026-12-20 | Labels: Christmas, East Atlanta Santa 3, Gucci Mane, Hip-Hop
 
 ## Supply The Work (House blog)
 
@@ -142,8 +141,11 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 20.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 23.
 
+- [Ben Crump: Daunte Wright Verdict, December 23, 2021](https://history.theotgnetwork.com/2026/12/blog-post_700.html) | 2026-12-23 | Labels: Ben Crump, Civil Rights, Daunte Wright, Kim Potter, Minnesota
+- [Henry Highland Garnet: Born December 23, 1815](https://history.theotgnetwork.com/2026/12/henry-highland-garnet-born-.html) | 2026-12-23 | Labels: Abolitionist, Birthday, Black History, Henry Highland Garnet, Kent County
+- [Madam C.J. Walker: Born December 23, 1867](https://history.theotgnetwork.com/2026/12/blog-post_612.html) | 2026-12-23 | Labels: Beauty Industry, Birthday, Black History, Louisiana, Madam C.J. Walker
 - [Arthur Wergs Mitchell, Born December 22, 1883 in Alabama](https://history.theotgnetwork.com/2026/12/blog-post_636.html) | 2026-12-22 | Labels: 1883, Black History, Chicago, Civil Rights, Congress
 - [Butterfly McQueen Died December 22, 1995 in Augusta, Georgia](https://history.theotgnetwork.com/2026/12/blog-post_839.html) | 2026-12-22 | Labels: 1995, Actresses, Black History, Film History, Gone with the Wind
 - [Mabel Houze Hubbard, Born December 22, 1936 in Detroit](https://history.theotgnetwork.com/2026/12/blog-post_101.html) | 2026-12-22 | Labels: 1936, Baltimore, Black History, Judges, Maryland
@@ -167,8 +169,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 15.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 16.
 
+- [The Immaculate Reception: December 23, 1972](https://sports.theotgnetwork.com/2026/12/blog-post_392.html) | 2026-12-23 | Labels: Franco Harris, NFL Playoffs, Oakland Raiders, Pittsburgh Steelers, The Immaculate Reception
 - [George Spriggs: Died December 22, 2020](https://sports.theotgnetwork.com/2026/12/blog-post_105.html) | 2026-12-22 | Labels: December 22, George Spriggs, Kansas City Royals, Negro Leagues, Pittsburgh Pirates
 - [Clarence Lytle: Born December 22, 1879](https://sports.theotgnetwork.com/2026/12/clarence-lytle-born-december-1879.html) | 2026-12-22 | Labels: Baseball History, Chicago Union Giants, Clarence Lytle, December 22, Negro Leagues
 - [Louis Gatewood: Born December 22, 1886](https://sports.theotgnetwork.com/2026/12/louis-gatewood-born-december-188.html) | 2026-12-22 | Labels: Baseball History, December 22, Indianapolis ABCs, Louis Gatewood, Negro Leagues
@@ -187,7 +190,7 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 10.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 9.
 
 - [Bruges: The Canal City That Kept Its Medieval Heart](https://travel.theotgnetwork.com/2026/12/bruges-canal-city-medieval-heart.html) | 2026-12-21 | Labels: Belfry of Bruges, Bruges, Flanders, Hanseatic League, West Flanders
 - [Zermatt: The Car-Free Village at the Foot of the Matterhorn](https://travel.theotgnetwork.com/2026/12/zermatt-car-free-village-matterhorn.html) | 2026-12-21 | Labels: Matterhorn, Swiss Alps, Switzerland, Valais, Zermatt
@@ -198,7 +201,6 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 - [Naples: Greek Neapolis Beneath Vesuvius on Its Bay](https://travel.theotgnetwork.com/2026/12/naples-city-beneath-vesuvius-bay.html) | 2026-12-21 | Labels: Bay of Naples, Campania, Magna Graecia, Mount Vesuvius, Naples
 - [Milan: Lombardy's Capital of Fashion and Finance](https://travel.theotgnetwork.com/2026/12/milan-lombardy-fashion-finance-capital.html) | 2026-12-21 | Labels: Leonardo da Vinci, Lombardy, Milan, Milan Cathedral, Milan Fashion Week
 - [Amalfi Coast: The Divine Coast of Campania](https://travel.theotgnetwork.com/2026/12/amalfi-coast-divine-coast-campania.html) | 2026-12-20 | Labels: Amalfi, Amalfi Coast, Campania, Gulf of Salerno, UNESCO World Heritage
-- [Dubrovnik: The Pearl of the Adriatic](https://travel.theotgnetwork.com/2026/12/dubrovnik-pearl-of-the-adriatic.html) | 2026-12-20 | Labels: Adriatic Sea, Croatia, Dalmatia, Dubrovnik, Republic of Ragusa
 
 ## O.T.G Cars (Lane blog)
 
@@ -270,7 +272,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 16.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
 - [Ralph Fiennes: Born December 22, 1962](https://culture.theotgnetwork.com/2026/12/blog-post_895.html) | 2026-12-22 | Labels: Birthday, December 22, Harry Potter, Ralph Fiennes, Schindler's List
 - [Joe Strummer: Died December 22, 2002](https://culture.theotgnetwork.com/2026/12/blog-post_565.html) | 2026-12-22 | Labels: December 22, Joe Strummer, London Calling, Punk Rock, The Clash
@@ -287,7 +289,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Quinta Brunson Was Born on December 21, 1989](https://culture.theotgnetwork.com/2026/12/quinta-brunson-born-december-1989.html) | 2026-12-21 | Labels: Abbott Elementary, Black Women in Comedy, Emmy Awards, Philadelphia, Quinta Brunson
 - [Todd Phillips: Born December 20, 1970](https://culture.theotgnetwork.com/2026/12/todd-phillips-born-december-20.html) | 2026-12-20 | Labels: Birthday, Directors, Joker, Todd Phillips
 - [Peter Criss: Born December 20, 1945](https://culture.theotgnetwork.com/2026/12/peter-criss-born-december-20.html) | 2026-12-20 | Labels: Birthday, Kiss, Peter Criss, Rock
-- [Kylian Mbappé: Born December 20, 1998](https://culture.theotgnetwork.com/2026/12/kylian-mbappe-born-december-20.html) | 2026-12-20 | Labels: Birthday, Football, France, Kylian Mbappé, Real Madrid
 
 ## O.T.G Games (Lane blog)
 
@@ -306,7 +307,7 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 10.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 9.
 
 - [Djembe: The Goblet Drum of the Mande World](https://gear.theotgnetwork.com/2026/12/djembe-goblet-drum-mande-world.html) | 2026-12-21 | Labels: Djembe, Goblet Drum, Hand Drums, Percussion Instruments, West African Music
 - [Vox Clyde McCoy Wah: The First Wah Ever Sold](https://gear.theotgnetwork.com/2026/12/vox-clyde-mccoy-first-wah.html) | 2026-12-21 | Labels: Clyde McCoy, Guitar Effects Pedals, Signature Pedals, Vox, Vox Clyde McCoy
@@ -317,7 +318,6 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 - [E-mu Mo'Phatt: The Purple Module Built for Hip-Hop](https://gear.theotgnetwork.com/2026/12/emu-mo-phatt-purple-hip-hop.html) | 2026-12-21 | Labels: E-mu, E-mu Mo'Phatt, Hip-Hop Production, Sound Modules, Z-Plane Filters
 - [E-mu Proteus 2000: The Rack Module With 128 Voices](https://gear.theotgnetwork.com/2026/12/emu-proteus-2000-composer-rom-module.html) | 2026-12-21 | Labels: E-mu, E-mu Proteus 2000, Hip-Hop Production, Sound Modules, Z-Plane Filters
 - [Roland SC-55: The First General MIDI Module](https://gear.theotgnetwork.com/2026/12/roland-sc-55-first-general-midi.html) | 2026-12-20 | Labels: General MIDI, Roland GS, Roland SC-55, Sound Canvas, Sound Modules
-- [MIDI: The Standard That Let Every Instrument Talk](https://gear.theotgnetwork.com/2026/12/midi-specification-august-1983.html) | 2026-12-20 | Labels: Dave Smith, Hip-Hop Production, Ikutaro Kakehashi, MIDI, Sequential Circuits
 
 ## O.T.G Music (Lane blog)
 
