@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-23T11:07:01Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-23T12:05:47Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Mic Check Turns 22 — Juelz Santana's Lead Single, Released December 23, 2004](https://www.pariseighty.blog/2026/12/mic-check-juelz-santana-december-23-2004.html): PARIS EIGHTY, 2026-12-23. Labels: Dipset, Hip-Hop, Juelz Santana, Mic Check
+- [Tim Whitsett: Born December 23, 1943](https://music.theotgnetwork.com/2026/12/tim-whitsett-born-1943.html): O.T.G Music, 2026-12-23. Labels: Imperial Show Band, Jackson Mississippi, Music Publishing, Stax Records, Tim Whitsett
+- [Quincy Jones III: Born December 23, 1968](https://music.theotgnetwork.com/2026/12/quincy-jones-iii-born-1968.html): O.T.G Music, 2026-12-23. Labels: Beef Documentary, Hip Hop Producer, QD3, Quincy Jones III, Qwest Records
+- [Eugene Record Born in Chicago on December 23, 1940](https://music.theotgnetwork.com/2026/12/eugene-record-born-december-1940.html): O.T.G Music, 2026-12-23. Labels: Chicago Soul, December 23, Eugene Record, Soul Music, The Chi-Lites
 - [Eddie Vedder Born in Evanston on December 23, 1964](https://music.theotgnetwork.com/2026/12/eddie-vedder-born-december-1964.html): O.T.G Music, 2026-12-23. Labels: Birthdays, December 23, Eddie Vedder, Pearl Jam, Rock Music
 - [Ghostly Swim 2 Released as a Free Download on December 23, 2014](https://music.theotgnetwork.com/2026/12/ghostly-swim-2-free-download-2014.html): O.T.G Music, 2026-12-23. Labels: Adult Swim, Compilations, Electronic Music, Ghostly International, Ghostly Swim 2
 - [Bad Season Turns 16 — Tech N9ne's First Mixtape, Released December 23, 2010](https://www.pariseighty.blog/2026/12/bad-season-tech-n9ne-december-23-2010.html): PARIS EIGHTY, 2026-12-23. Labels: Bad Season, Mixtapes, Strange Music, Tech N9ne
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Ben Crump: Daunte Wright Verdict, December 23, 2021](https://history.theotgnetwork.com/2026/12/blog-post_700.html): O.T.G History, 2026-12-23. Labels: Ben Crump, Civil Rights, Daunte Wright, Kim Potter, Minnesota
 - [Henry Highland Garnet: Born December 23, 1815](https://history.theotgnetwork.com/2026/12/henry-highland-garnet-born-.html): O.T.G History, 2026-12-23. Labels: Abolitionist, Birthday, Black History, Henry Highland Garnet, Kent County
 - [Madam C.J. Walker Was Born December 23, 1867 — From Washerwoman to Millionaire](https://www.otgdailynews.com/2026/12/madam-cj-walker-born-december-23-1867.html): O.T.G Daily News, 2026-12-23. Labels: Black History, Entrepreneurs, Madam C.J. Walker, Sarah Breedlove
-- [Madam C.J. Walker: Born December 23, 1867](https://history.theotgnetwork.com/2026/12/blog-post_612.html): O.T.G History, 2026-12-23. Labels: Beauty Industry, Birthday, Black History, Louisiana, Madam C.J. Walker
-- [The Immaculate Reception Turns 54 — Franco Harris's Miracle Catch, December 23, 1972](https://www.otgdailynews.com/2026/12/immaculate-reception-december-23-1972.html): O.T.G Daily News, 2026-12-23. Labels: Franco Harris, NFL, Pittsburgh Steelers, The Immaculate Reception
-- [O.T.G Daily News Reports — December 23, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-23-2026.html): O.T.G Daily News, 2026-12-23. Labels: Almanac, December 23, O.T.G Daily News, Podcast
-- [The Immaculate Reception: December 23, 1972](https://sports.theotgnetwork.com/2026/12/blog-post_392.html): O.T.G Sports, 2026-12-23. Labels: Franco Harris, NFL Playoffs, Oakland Raiders, Pittsburgh Steelers, The Immaculate Reception
 
 ## Optional
 
