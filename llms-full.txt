@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T06:01:08Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T06:56:20Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Ben Crump Stood With Valentina's Family After December 23, 2021](https://www.otgdailynews.com/2026/12/ben-crump-valentina-orellana-peralta-december-23-2021.html) | 2026-12-23 | Labels: Ben Crump, Civil Rights, Los Angeles, Valentina Orellana-Peralta
+- [Henry Highland Garnet Was Born December 23, 1815 — The Abolitionist Who Called for Resistance](https://www.otgdailynews.com/2026/12/henry-highland-garnet-born-december-23-1815.html) | 2026-12-23 | Labels: Abolitionists, Black History, Henry Highland Garnet, Slavery
 - [Madam C.J. Walker Was Born December 23, 1867 — From Washerwoman to Millionaire](https://www.otgdailynews.com/2026/12/madam-cj-walker-born-december-23-1867.html) | 2026-12-23 | Labels: Black History, Entrepreneurs, Madam C.J. Walker, Sarah Breedlove
 - [The Immaculate Reception Turns 54 — Franco Harris's Miracle Catch, December 23, 1972](https://www.otgdailynews.com/2026/12/immaculate-reception-december-23-1972.html) | 2026-12-23 | Labels: Franco Harris, NFL, Pittsburgh Steelers, The Immaculate Reception
 - [O.T.G Daily News Reports — December 23, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-23-2026.html) | 2026-12-23 | Labels: Almanac, December 23, O.T.G Daily News, Podcast
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Bonfire of the Vanities Turns 36 — Tom Hanks and Bruce Willis, Released December 21, 1990](https://www.otgdailynews.com/2026/12/bonfire-of-the-vanities-december-21-1990.html) | 2026-12-21 | Labels: Bruce Willis, Film, The Bonfire of the Vanities, Tom Hanks
 - [Walk Hard Turns 19 — The Dewey Cox Story, Released December 21, 2007](https://www.otgdailynews.com/2026/12/walk-hard-dewey-cox-story-december-21-2007.html) | 2026-12-21 | Labels: Comedy, Film, John C. Reilly, Walk Hard: The Dewey Cox Story
 - [Girl, Interrupted Turns 27 — Winona Ryder and Angelina Jolie, Released December 21, 1999](https://www.otgdailynews.com/2026/12/girl-interrupted-december-21-1999.html) | 2026-12-21 | Labels: Angelina Jolie, Film, Girl, Interrupted, Winona Ryder
-- [The President's Analyst Turns 59 — James Coburn's Cold War Satire, Released December 21, 1967](https://www.otgdailynews.com/2026/12/the-presidents-analyst-december-21-1967.html) | 2026-12-21 | Labels: 1967, Film, James Coburn, The President's Analyst
-- [The Long Walk Home Arrived December 21, 1990 — The Montgomery Boycott on Film](https://www.otgdailynews.com/2026/12/the-long-walk-home-december-21-1990.html) | 2026-12-21 | Labels: Film, Sissy Spacek, The Long Walk Home, Whoopi Goldberg
 
 ## Paris Eighty (House blog)
 
@@ -141,8 +141,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 23.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
+- [Alice H. Parker: Furnace Patent Granted December 23, 1919](https://history.theotgnetwork.com/2026/12/alice-parke.html) | 2026-12-23 | Labels: Alice H. Parker, Black History, Inventor, Morristown, Patent
 - [Ben Crump: Daunte Wright Verdict, December 23, 2021](https://history.theotgnetwork.com/2026/12/blog-post_700.html) | 2026-12-23 | Labels: Ben Crump, Civil Rights, Daunte Wright, Kim Potter, Minnesota
 - [Henry Highland Garnet: Born December 23, 1815](https://history.theotgnetwork.com/2026/12/henry-highland-garnet-born-.html) | 2026-12-23 | Labels: Abolitionist, Birthday, Black History, Henry Highland Garnet, Kent County
 - [Madam C.J. Walker: Born December 23, 1867](https://history.theotgnetwork.com/2026/12/blog-post_612.html) | 2026-12-23 | Labels: Beauty Industry, Birthday, Black History, Louisiana, Madam C.J. Walker
@@ -274,6 +275,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [Brandon Montrell: Died December 23, 2022](https://culture.theotgnetwork.com/2026/12/blog-post_518.html) | 2026-12-23 | Labels: Boogie B, Brandon Montrell, Comedian, Hood History, New Orleans
 - [Ralph Fiennes: Born December 22, 1962](https://culture.theotgnetwork.com/2026/12/blog-post_895.html) | 2026-12-22 | Labels: Birthday, December 22, Harry Potter, Ralph Fiennes, Schindler's List
 - [Joe Strummer: Died December 22, 2002](https://culture.theotgnetwork.com/2026/12/blog-post_565.html) | 2026-12-22 | Labels: December 22, Joe Strummer, London Calling, Punk Rock, The Clash
 - [Giacomo Puccini: Born December 22, 1858](https://culture.theotgnetwork.com/2026/12/giacomo-puccini-born-1.html) | 2026-12-22 | Labels: Birthday, Giacomo Puccini, Italian Composers, Lucca, Opera
@@ -288,11 +290,10 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Marca: First Published December 21, 1938](https://culture.theotgnetwork.com/2026/12/marca-newspaper-first-issue.html) | 2026-12-21 | Labels: December 21, Madrid, Marca, Spain, Sports Newspaper
 - [Quinta Brunson Was Born on December 21, 1989](https://culture.theotgnetwork.com/2026/12/quinta-brunson-born-december-1989.html) | 2026-12-21 | Labels: Abbott Elementary, Black Women in Comedy, Emmy Awards, Philadelphia, Quinta Brunson
 - [Todd Phillips: Born December 20, 1970](https://culture.theotgnetwork.com/2026/12/todd-phillips-born-december-20.html) | 2026-12-20 | Labels: Birthday, Directors, Joker, Todd Phillips
-- [Peter Criss: Born December 20, 1945](https://culture.theotgnetwork.com/2026/12/peter-criss-born-december-20.html) | 2026-12-20 | Labels: Birthday, Kiss, Peter Criss, Rock
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 10.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 9.
 
 - [Night Trap: The Game That Built the Ratings Board](https://games.theotgnetwork.com/2026/12/night-trap-senate-hearings-ratings-board.html) | 2026-12-21 | Labels: Digital Pictures, ESRB, Full-Motion Video, Night Trap, Sega CD
 - [NBA Jam Tournament Edition: The Update That Went Three Deep](https://games.theotgnetwork.com/2026/12/nba-jam-tournament-edition-three-deep.html) | 2026-12-21 | Labels: Acclaim, Midway, NBA Jam Tournament Edition, Sega Genesis, Sports Games
@@ -303,7 +304,6 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 - [Sonic CD: Time Travel, Two Soundtracks, and Metal Sonic](https://games.theotgnetwork.com/2026/12/sonic-cd-time-travel-metal-sonic.html) | 2026-12-21 | Labels: Metal Sonic, Naoto Ohshima, Platform Games, Sega CD, Sonic CD
 - [NBA Jam: Two-on-Two, On Fire, a Billion Dollars in Quarters](https://games.theotgnetwork.com/2026/12/nba-jam-boomshakalaka-arcade.html) | 2026-12-21 | Labels: Mark Turmell, Midway, NBA Jam, Sports Games, Tim Kitzrow
 - [The Legend of Zelda: A Link to the Past: Two Worlds, One Hyrule](https://games.theotgnetwork.com/2026/12/a-link-to-the-past-two-worlds.html) | 2026-12-20 | Labels: Action-Adventure Games, Koji Kondo, Nintendo, Takashi Tezuka, The Legend of Zelda: A Link to the Past
-- [Streets of Rage: Three Ex-Cops Against Mr. X](https://games.theotgnetwork.com/2026/12/streets-of-rage-three-ex-cops.html) | 2026-12-20 | Labels: Beat 'Em Up Games, Sega, Sega Genesis, Streets of Rage, Yuzo Koshiro
 
 ## O.T.G Gear (Lane blog)
 
