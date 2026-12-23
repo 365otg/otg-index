@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T16:04:59Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T17:08:23Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 43.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 44.
 
+- [Eddie Vedder Turns 62 — The Pearl Jam Singer Born December 23, 1964](https://www.pariseighty.blog/2026/12/eddie-vedder-born-december-23-1964.html) | 2026-12-23 | Labels: Birthdays, Eddie Vedder, Pearl Jam, Rock
 - [Ghostly Swim 2 Turns 12 — Adult Swim and Ghostly International's Free Compilation, Released December 23, 2014](https://www.pariseighty.blog/2026/12/ghostly-swim-2-december-23-2014.html) | 2026-12-23 | Labels: Adult Swim, Electronic, Ghostly International, Ghostly Swim 2
 - [Juve the Great Turns 23 — Juvenile's Platinum Album, Released December 23, 2003](https://www.pariseighty.blog/2026/12/juve-the-great-juvenile-december-23-2003.html) | 2026-12-23 | Labels: albums, Hip-Hop, Juve the Great, Juvenile
 - [Bravehearted Turns 23 — The Bravehearts' Debut Album, Released December 23, 2003](https://www.pariseighty.blog/2026/12/bravehearted-bravehearts-december-23-2003.html) | 2026-12-23 | Labels: Bravehearted, Bravehearts, Hip-Hop, Nas
@@ -208,7 +209,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 12.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 11.
 
 - [Sikorsky S-92: First Flight December 23, 1998](https://cars.theotgnetwork.com/2026/12/sikorsky-first-flight-december-1998.html) | 2026-12-23 | Labels: December 23, First Flight, Helicopter, Sikorsky, Sikorsky S-92
 - [SR-71 Blackbird: First Flight on December 22, 1964](https://cars.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: First Flight, Lockheed, Mach 3, Palmdale, SR-71 Blackbird
@@ -221,7 +222,6 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Audi RS4 (B5): The Cosworth Wagon That Succeeded the RS2](https://cars.theotgnetwork.com/2026/12/audi-rs4-b5-cosworth-avant.html) | 2026-12-21 | Labels: Audi, Audi RS4 (B5), Cosworth, quattro, RS Models
 - [Audi TT (8N): The Design Icon Built Around the Circle](https://cars.theotgnetwork.com/2026/12/audi-tt-8n-design-icon-circle.html) | 2026-12-21 | Labels: Audi, Audi TT (8N), Freeman Thomas, quattro, Sports Cars
 - [Audi RS2 Avant: The First RS, Built by Porsche](https://cars.theotgnetwork.com/2026/12/audi-rs2-avant-first-rs-porsche.html) | 2026-12-21 | Labels: Audi, Audi RS2 Avant, Porsche, quattro, RS Models
-- [Audi A8 (D2): The Aluminium Space Frame Flagship](https://cars.theotgnetwork.com/2026/12/audi-a8-d2-aluminium-space-frame.html) | 2026-12-21 | Labels: Audi, Audi A8, Audi Space Frame, Luxury Saloons, quattro
 
 ## O.T.G Movies (Lane blog)
 
@@ -273,8 +273,10 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 17.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 19.
 
+- [T.J. Oshie: Born December 23, 1986 in Mount Vernon](https://culture.theotgnetwork.com/2026/12/tj-oshie-born-1986.html) | 2026-12-23 | Labels: NHL, St. Louis Blues, Stanley Cup, T.J. Oshie, Washington Capitals
+- [Susan Lucci: Born December 23, 1946 in Scarsdale](https://culture.theotgnetwork.com/2026/12/susan-lucci-born-1946.html) | 2026-12-23 | Labels: All My Children, Daytime Emmy Awards, Erica Kane, Soap Opera, Susan Lucci
 - [Finn Wolfhard: Born December 23, 2002](https://culture.theotgnetwork.com/2026/12/finn-wolfhard-born-december-2002.html) | 2026-12-23 | Labels: Actor Birthday, Canadian Actors, December 23, Finn Wolfhard, Stranger Things
 - [Chet Baker: Born December 23, 1929](https://culture.theotgnetwork.com/2026/12/chet-baker-born-december-1929.html) | 2026-12-23 | Labels: Chet Baker, Cool Jazz, December 23, Jazz, Trumpet
 - [Nigo: Born December 23, 1970](https://culture.theotgnetwork.com/2026/12/nigo-born-december-1970.html) | 2026-12-23 | Labels: BAPE, December 23, Japanese Fashion, Nigo, Streetwear
@@ -295,14 +297,13 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 6.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 5.
 
 - [Night Trap: The Game That Built the Ratings Board](https://games.theotgnetwork.com/2026/12/night-trap-senate-hearings-ratings-board.html) | 2026-12-21 | Labels: Digital Pictures, ESRB, Full-Motion Video, Night Trap, Sega CD
 - [NBA Jam Tournament Edition: The Update That Went Three Deep](https://games.theotgnetwork.com/2026/12/nba-jam-tournament-edition-three-deep.html) | 2026-12-21 | Labels: Acclaim, Midway, NBA Jam Tournament Edition, Sega Genesis, Sports Games
 - [Mortal Kombat 3: The Run Button and the Invasion of Earthrealm](https://games.theotgnetwork.com/2026/12/mortal-kombat-3-genesis-run-button.html) | 2026-12-21 | Labels: Fighting Games, Midway, Mortal Kombat, Mortal Kombat 3, Sega Genesis
 - [The Need for Speed: Road & Track's Supercars on the 3DO](https://games.theotgnetwork.com/2026/12/need-for-speed-3do-road-track.html) | 2026-12-21 | Labels: 3DO, Electronic Arts, Racing Games, Road & Track, The Need for Speed
 - [Final Fantasy VI: Fourteen Heroes, an Opera, the Last in 2D](https://games.theotgnetwork.com/2026/12/final-fantasy-vi-fourteen-heroes-opera.html) | 2026-12-21 | Labels: Final Fantasy VI, Nobuo Uematsu, Role-Playing Games, Square, Yoshitaka Amano
-- [Super Street Fighter II: Four New Challengers, First on CPS II](https://games.theotgnetwork.com/2026/12/super-street-fighter-ii-new-challengers.html) | 2026-12-21 | Labels: Cammy, Capcom, Fighting Games, Super Street Fighter II, Yoshiki Okamoto
 
 ## O.T.G Gear (Lane blog)
 
@@ -319,6 +320,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [The Natch'l Blues: Released December 23, 1968](https://music.theotgnetwork.com/2026/12/the-natchl-blues-1968.html) | 2026-12-23 | Labels: Blues, Columbia Records, She Caught the Katy, Taj Mahal, The Natch'l Blues
 - [Tim Whitsett: Born December 23, 1943](https://music.theotgnetwork.com/2026/12/tim-whitsett-born-1943.html) | 2026-12-23 | Labels: Imperial Show Band, Jackson Mississippi, Music Publishing, Stax Records, Tim Whitsett
 - [Quincy Jones III: Born December 23, 1968](https://music.theotgnetwork.com/2026/12/quincy-jones-iii-born-1968.html) | 2026-12-23 | Labels: Beef Documentary, Hip Hop Producer, QD3, Quincy Jones III, Qwest Records
 - [Eugene Record Born in Chicago on December 23, 1940](https://music.theotgnetwork.com/2026/12/eugene-record-born-december-1940.html) | 2026-12-23 | Labels: Chicago Soul, December 23, Eugene Record, Soul Music, The Chi-Lites
@@ -368,18 +370,16 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Jamie Foxx, Best Night of My Life: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/jamie-foxx-best-night-album.html) | 2026-12-21 | Labels: Best Night of My Life, December 21, J Records, Jamie Foxx, R&B Albums
 - [Jodeci, Diary of a Mad Band: Released December 21, 1993](https://music.theotgnetwork.com/2026/12/diary-mad-band-1993.html) | 2026-12-21 | Labels: December 21, Diary of a Mad Band, Jodeci, r&b, Uptown Records
 - [Carla Thomas: Born December 21, 1942 in Memphis](https://music.theotgnetwork.com/2026/12/carla-thomas-born-1942.html) | 2026-12-21 | Labels: Carla Thomas, December 21, Memphis Soul, Rufus Thomas, Stax Records
-- [Betty Wright: Born December 21, 1953 in Miami](https://music.theotgnetwork.com/2026/12/betty-wright-born-1953.html) | 2026-12-21 | Labels: Betty Wright, Clean Up Woman, December 21, Miami, Soul Music
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 6.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 5.
 
 - [Nike Air Max CB 34: Barkley's Godzilla Signature of 1995](https://shoes.theotgnetwork.com/2026/12/nike-air-max-cb-34-godzilla-signature.html) | 2026-12-21 | Labels: Basketball Shoes, Charles Barkley, Nike, Nike Air Max CB 34, Signature Shoes
 - [Nike Air Max 95: Sergio Lozano's Anatomy Lesson in Neon](https://shoes.theotgnetwork.com/2026/12/nike-air-max-95-anatomy-lesson-neon.html) | 2026-12-21 | Labels: Air Max, Nike, Nike Air Max 95, Running Shoes, Sergio Lozano
 - [Fila Stackhouse: The Rookie Shoe of the FILADELPHIA Campaign](https://shoes.theotgnetwork.com/2026/12/fila-stackhouse-rookie-spaghetti-shoe.html) | 2026-12-21 | Labels: Basketball Shoes, Fila, Fila Stackhouse, Jerry Stackhouse, Signature Shoes
 - [Fila Grant Hill 1: The Rookie Shoe That Moved 1.5 Million Pairs](https://shoes.theotgnetwork.com/2026/12/fila-grant-hill-1-rookie-shoe.html) | 2026-12-21 | Labels: Basketball Shoes, Fila, Fila Grant Hill 1, Grant Hill, Signature Shoes
 - [Air Jordan 10: The Career Carved Into the Outsole](https://shoes.theotgnetwork.com/2026/12/air-jordan-10-outsole-tribute.html) | 2026-12-21 | Labels: Air Jordan, Air Jordan 10, Basketball Shoes, Michael Jordan, Tinker Hatfield
-- [Reebok Kamikaze: Shawn Kemp's First Signature Shoe](https://shoes.theotgnetwork.com/2026/12/reebok-kamikaze-shawn-kemp-first-signature.html) | 2026-12-21 | Labels: Basketball Shoes, Reebok, Reebok Kamikaze, Shawn Kemp, Signature Shoes
 
 ## O.T.G Space (Lane blog)
 

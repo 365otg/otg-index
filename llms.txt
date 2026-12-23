@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-23T16:04:59Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-23T17:08:23Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [The Natch'l Blues: Released December 23, 1968](https://music.theotgnetwork.com/2026/12/the-natchl-blues-1968.html): O.T.G Music, 2026-12-23. Labels: Blues, Columbia Records, She Caught the Katy, Taj Mahal, The Natch'l Blues
+- [T.J. Oshie: Born December 23, 1986 in Mount Vernon](https://culture.theotgnetwork.com/2026/12/tj-oshie-born-1986.html): O.T.G Culture, 2026-12-23. Labels: NHL, St. Louis Blues, Stanley Cup, T.J. Oshie, Washington Capitals
+- [Eddie Vedder Turns 62 — The Pearl Jam Singer Born December 23, 1964](https://www.pariseighty.blog/2026/12/eddie-vedder-born-december-23-1964.html): PARIS EIGHTY, 2026-12-23. Labels: Birthdays, Eddie Vedder, Pearl Jam, Rock
+- [Susan Lucci: Born December 23, 1946 in Scarsdale](https://culture.theotgnetwork.com/2026/12/susan-lucci-born-1946.html): O.T.G Culture, 2026-12-23. Labels: All My Children, Daytime Emmy Awards, Erica Kane, Soap Opera, Susan Lucci
 - [Finn Wolfhard: Born December 23, 2002](https://culture.theotgnetwork.com/2026/12/finn-wolfhard-born-december-2002.html): O.T.G Culture, 2026-12-23. Labels: Actor Birthday, Canadian Actors, December 23, Finn Wolfhard, Stranger Things
 - [Ghostly Swim 2 Turns 12 — Adult Swim and Ghostly International's Free Compilation, Released December 23, 2014](https://www.pariseighty.blog/2026/12/ghostly-swim-2-december-23-2014.html): PARIS EIGHTY, 2026-12-23. Labels: Adult Swim, Electronic, Ghostly International, Ghostly Swim 2
 - [Chet Baker: Born December 23, 1929](https://culture.theotgnetwork.com/2026/12/chet-baker-born-december-1929.html): O.T.G Culture, 2026-12-23. Labels: Chet Baker, Cool Jazz, December 23, Jazz, Trumpet
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Bill Simms: Born December 23, 1908](https://sports.theotgnetwork.com/2026/12/bill-simms-born-1908.html): O.T.G Sports, 2026-12-23. Labels: Bill Simms, December 23, Kansas City Monarchs, Negro Leagues, Outfielder
 - [Marvin Williams: Died December 23, 2000](https://sports.theotgnetwork.com/2026/12/marvin-williams-died-2000.html): O.T.G Sports, 2026-12-23. Labels: December 23, Marvin Williams, Negro Leagues, Philadelphia Stars, Second Baseman
 - [Mic Check Turns 22 — Juelz Santana's Lead Single, Released December 23, 2004](https://www.pariseighty.blog/2026/12/mic-check-juelz-santana-december-23-2004.html): PARIS EIGHTY, 2026-12-23. Labels: Dipset, Hip-Hop, Juelz Santana, Mic Check
-- [Tim Whitsett: Born December 23, 1943](https://music.theotgnetwork.com/2026/12/tim-whitsett-born-1943.html): O.T.G Music, 2026-12-23. Labels: Imperial Show Band, Jackson Mississippi, Music Publishing, Stax Records, Tim Whitsett
-- [Quincy Jones III: Born December 23, 1968](https://music.theotgnetwork.com/2026/12/quincy-jones-iii-born-1968.html): O.T.G Music, 2026-12-23. Labels: Beef Documentary, Hip Hop Producer, QD3, Quincy Jones III, Qwest Records
-- [Eugene Record Born in Chicago on December 23, 1940](https://music.theotgnetwork.com/2026/12/eugene-record-born-december-1940.html): O.T.G Music, 2026-12-23. Labels: Chicago Soul, December 23, Eugene Record, Soul Music, The Chi-Lites
-- [Eddie Vedder Born in Evanston on December 23, 1964](https://music.theotgnetwork.com/2026/12/eddie-vedder-born-december-1964.html): O.T.G Music, 2026-12-23. Labels: Birthdays, December 23, Eddie Vedder, Pearl Jam, Rock Music
 
 ## Optional
 
