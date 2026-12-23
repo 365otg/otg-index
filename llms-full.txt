@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T14:39:12Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T15:03:45Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Clint Eastwood Dies at 96](https://www.otgdailynews.com/2026/12/clint-eastwood-dies-at-96.html) | 2026-12-23 | Labels: Breaking News, Clint Eastwood, Film, Hollywood, Obituary
 - [Fredi Washington Was Born December 23, 1903 — The Imitation of Life Actress, Remembered](https://www.otgdailynews.com/2026/12/fredi-washington-born-december-23-1903.html) | 2026-12-23 | Labels: Actresses, Black History, Fredi Washington, Imitation of Life
 - [The Slender Thread Turns 61 — Sidney Poitier and Anne Bancroft, Released December 23, 1965](https://www.otgdailynews.com/2026/12/the-slender-thread-december-23-1965.html) | 2026-12-23 | Labels: Anne Bancroft, Films, Sidney Poitier, Sydney Pollack, The Slender Thread
 - [Extended Family Turns 3 — The NBC Sitcom That Premiered December 23, 2023](https://www.otgdailynews.com/2026/12/extended-family-premiered-december-23-2023.html) | 2026-12-23 | Labels: Donald Faison, Extended Family, Jon Cryer, NBC, Sitcoms
@@ -62,12 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Jimi Hendrix Turns 53 — The 1973 Rock Documentary, Released December 21, 1973](https://www.otgdailynews.com/2026/12/jimi-hendrix-film-december-21-1973.html) | 2026-12-21 | Labels: Documentary, Film, Jimi Hendrix, Rock
 - [Albert King Died December 21, 1992 — The King of the Blues Guitar, Remembered](https://www.otgdailynews.com/2026/12/albert-king-died-december-21-1992.html) | 2026-12-21 | Labels: Albert King, Black History, Blues, Stax
 - [Cairo University Turns 118 — Egypt's National University, Founded December 21, 1908](https://www.otgdailynews.com/2026/12/cairo-university-december-21-1908.html) | 2026-12-21 | Labels: Black History, Cairo University, education, Egypt
-- [Protocol Turns 42 — Goldie Hawn Goes to Washington, Released December 21, 1984](https://www.otgdailynews.com/2026/12/protocol-december-21-1984.html) | 2026-12-21 | Labels: Comedy, Film, Goldie Hawn, Protocol
 
 ## Paris Eighty (House blog)
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 42.
 
+- [Bravehearted Turns 23 — The Bravehearts' Debut Album, Released December 23, 2003](https://www.pariseighty.blog/2026/12/bravehearted-bravehearts-december-23-2003.html) | 2026-12-23 | Labels: Bravehearted, Bravehearts, Hip-Hop, Nas
 - [B Boy Baby Turns 19 — Mutya Buena and Amy Winehouse, Released December 23, 2007](https://www.pariseighty.blog/2026/12/b-boy-baby-mutya-buena-december-23-2007.html) | 2026-12-23 | Labels: Amy Winehouse, B Boy Baby, Mutya Buena, r&b
 - [Earned It Turns 12 — The Weeknd's Fifty Shades Single, Released December 23, 2014](https://www.pariseighty.blog/2026/12/earned-it-the-weeknd-december-23-2014.html) | 2026-12-23 | Labels: Earned It, Fifty Shades of Grey, r&b, The Weeknd
 - [Lost Files Turns 4 — YoungBoy Never Broke Again's Compilation, Released December 23, 2022](https://www.pariseighty.blog/2026/12/lost-files-youngboy-never-broke-again-december-23-2022.html) | 2026-12-23 | Labels: Hip-Hop, Lost Files, NBA YoungBoy, YoungBoy Never Broke Again
@@ -109,7 +110,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Carla Thomas Was Born December 21, 1942 — The Queen of Memphis Soul](https://www.pariseighty.blog/2026/12/carla-thomas-born-december-21-1942.html) | 2026-12-21 | Labels: Carla Thomas, Memphis Soul, r&b, Stax
 - [Betty Wright Was Born December 21, 1953 — Miami's Clean Up Woman](https://www.pariseighty.blog/2026/12/betty-wright-born-december-21-1953.html) | 2026-12-21 | Labels: Betty Wright, Clean Up Woman, Miami, Soul
 - [Morning Star Turns 54 — Hubert Laws' CTI Classic, Released December 20, 1972](https://www.pariseighty.blog/2026/12/morning-star-hubert-laws-december-20-1972.html) | 2026-12-21 | Labels: CTI Records, Hubert Laws, Jazz, Morning Star
-- [The Champ Turns 15 — Nelly's ESPN Bowl Song, Released December 20, 2011](https://www.pariseighty.blog/2026/12/the-champ-nelly-december-20-.html) | 2026-12-21 | Labels: ESPN, Hip-Hop, Nelly, The Champ
 
 ## Supply The Work (House blog)
 
@@ -164,8 +164,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
+- [Wilmer Harris: Died December 23, 2004](https://sports.theotgnetwork.com/2026/12/wilmer-harris-died-december-2004.html) | 2026-12-23 | Labels: Baseball History, December 23, Negro Leagues, Philadelphia Stars, Wilmer Harris
 - [Lincoln Williams: Born December 23, 1917](https://sports.theotgnetwork.com/2026/12/lincoln-williams-born-december-1917.html) | 2026-12-23 | Labels: Baseball History, December 23, Lincoln Williams, Negro Leagues, New York Cubans
 - [Vet Barnes: Born December 23, 1911](https://sports.theotgnetwork.com/2026/12/vet-barnes-born-december-1911.html) | 2026-12-23 | Labels: Baseball History, December 23, Kansas City Monarchs, Negro Leagues, Vet Barnes
 - [Victoriano Sosa: Born December 23, 1918](https://sports.theotgnetwork.com/2026/12/victoriano-sosa-born-december-1918.html) | 2026-12-23 | Labels: Baseball History, December 23, Homestead Grays, Negro Leagues, Victoriano Sosa
@@ -207,7 +208,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 12.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 11.
 
 - [SR-71 Blackbird: First Flight on December 22, 1964](https://cars.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: First Flight, Lockheed, Mach 3, Palmdale, SR-71 Blackbird
 - [Sopwith Camel: First Flight December 22, 1916](https://cars.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-22 | Labels: Aviation History, December 22, Fighter Aircraft, Sopwith Camel, World War I
@@ -220,7 +221,6 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Audi TT (8N): The Design Icon Built Around the Circle](https://cars.theotgnetwork.com/2026/12/audi-tt-8n-design-icon-circle.html) | 2026-12-21 | Labels: Audi, Audi TT (8N), Freeman Thomas, quattro, Sports Cars
 - [Audi RS2 Avant: The First RS, Built by Porsche](https://cars.theotgnetwork.com/2026/12/audi-rs2-avant-first-rs-porsche.html) | 2026-12-21 | Labels: Audi, Audi RS2 Avant, Porsche, quattro, RS Models
 - [Audi A8 (D2): The Aluminium Space Frame Flagship](https://cars.theotgnetwork.com/2026/12/audi-a8-d2-aluminium-space-frame.html) | 2026-12-21 | Labels: Audi, Audi A8, Audi Space Frame, Luxury Saloons, quattro
-- [Audi V8: Audi's First V8, the Flagship Before the A8](https://cars.theotgnetwork.com/2026/12/audi-v8-first-flagship-quattro.html) | 2026-12-21 | Labels: Audi, Audi V8, DTM, Luxury Saloons, quattro
 
 ## O.T.G Movies (Lane blog)
 
@@ -272,8 +272,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 14.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 15.
 
+- [Nigo: Born December 23, 1970](https://culture.theotgnetwork.com/2026/12/nigo-born-december-1970.html) | 2026-12-23 | Labels: BAPE, December 23, Japanese Fashion, Nigo, Streetwear
 - [Brandon Montrell: Died December 23, 2022](https://culture.theotgnetwork.com/2026/12/blog-post_518.html) | 2026-12-23 | Labels: Boogie B, Brandon Montrell, Comedian, Hood History, New Orleans
 - [Ralph Fiennes: Born December 22, 1962](https://culture.theotgnetwork.com/2026/12/blog-post_895.html) | 2026-12-22 | Labels: Birthday, December 22, Harry Potter, Ralph Fiennes, Schindler's List
 - [Joe Strummer: Died December 22, 2002](https://culture.theotgnetwork.com/2026/12/blog-post_565.html) | 2026-12-22 | Labels: December 22, Joe Strummer, London Calling, Punk Rock, The Clash
@@ -370,7 +371,7 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 7.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 6.
 
 - [Nike Air Max CB 34: Barkley's Godzilla Signature of 1995](https://shoes.theotgnetwork.com/2026/12/nike-air-max-cb-34-godzilla-signature.html) | 2026-12-21 | Labels: Basketball Shoes, Charles Barkley, Nike, Nike Air Max CB 34, Signature Shoes
 - [Nike Air Max 95: Sergio Lozano's Anatomy Lesson in Neon](https://shoes.theotgnetwork.com/2026/12/nike-air-max-95-anatomy-lesson-neon.html) | 2026-12-21 | Labels: Air Max, Nike, Nike Air Max 95, Running Shoes, Sergio Lozano
@@ -378,7 +379,6 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 - [Fila Grant Hill 1: The Rookie Shoe That Moved 1.5 Million Pairs](https://shoes.theotgnetwork.com/2026/12/fila-grant-hill-1-rookie-shoe.html) | 2026-12-21 | Labels: Basketball Shoes, Fila, Fila Grant Hill 1, Grant Hill, Signature Shoes
 - [Air Jordan 10: The Career Carved Into the Outsole](https://shoes.theotgnetwork.com/2026/12/air-jordan-10-outsole-tribute.html) | 2026-12-21 | Labels: Air Jordan, Air Jordan 10, Basketball Shoes, Michael Jordan, Tinker Hatfield
 - [Reebok Kamikaze: Shawn Kemp's First Signature Shoe](https://shoes.theotgnetwork.com/2026/12/reebok-kamikaze-shawn-kemp-first-signature.html) | 2026-12-21 | Labels: Basketball Shoes, Reebok, Reebok Kamikaze, Shawn Kemp, Signature Shoes
-- [Nike Air Max2 CB 94: Barkley's Straitjacket Signature](https://shoes.theotgnetwork.com/2026/12/nike-air-max2-cb-94-barkley-straitjacket.html) | 2026-12-21 | Labels: Basketball Shoes, Charles Barkley, Nike, Nike Air Max2 CB 94, Signature Shoes
 
 ## O.T.G Space (Lane blog)
 
