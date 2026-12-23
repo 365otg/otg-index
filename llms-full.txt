@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T08:59:07Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-23T10:02:53Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Extended Family Turns 3 — The NBC Sitcom That Premiered December 23, 2023](https://www.otgdailynews.com/2026/12/extended-family-premiered-december-23-2023.html) | 2026-12-23 | Labels: Donald Faison, Extended Family, Jon Cryer, NBC, Sitcoms
+- [Street Fighter Turns 32 — The Van Damme Film That Hit Theaters December 23, 1994](https://www.otgdailynews.com/2026/12/street-fighter-film-december-23-1994.html) | 2026-12-23 | Labels: Film, Jean-Claude Van Damme, Raul Julia, Street Fighter
 - [Alice H. Parker Won Her Heating Patent on December 23, 1919 — The Inventor Who Warmed the Home](https://www.otgdailynews.com/2026/12/alice-h-parker-heating-patent-december-23-1919.html) | 2026-12-23 | Labels: Alice H. Parker, Black History, Inventors, Patents
 - [Ben Crump Stood With Valentina's Family After December 23, 2021](https://www.otgdailynews.com/2026/12/ben-crump-valentina-orellana-peralta-december-23-2021.html) | 2026-12-23 | Labels: Ben Crump, Civil Rights, Los Angeles, Valentina Orellana-Peralta
 - [Henry Highland Garnet Was Born December 23, 1815 — The Abolitionist Who Called for Resistance](https://www.otgdailynews.com/2026/12/henry-highland-garnet-born-december-23-1815.html) | 2026-12-23 | Labels: Abolitionists, Black History, Henry Highland Garnet, Slavery
@@ -61,12 +63,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Protocol Turns 42 — Goldie Hawn Goes to Washington, Released December 21, 1984](https://www.otgdailynews.com/2026/12/protocol-december-21-1984.html) | 2026-12-21 | Labels: Comedy, Film, Goldie Hawn, Protocol
 - [Up the Sandbox Turns 54 — Barbra Streisand's Fantasy, Released December 21, 1972](https://www.otgdailynews.com/2026/12/up-the-sandbox-december-21-1972.html) | 2026-12-21 | Labels: 1972, Barbra Streisand, Film, Up the Sandbox
 - [Mega Shark Versus Crocosaurus Turns 16 — Jaleel White's Monster Battle, Released December 21, 2010](https://www.otgdailynews.com/2026/12/mega-shark-versus-crocosaurus-december-21-2010.html) | 2026-12-21 | Labels: Film, Jaleel White, Mega Shark Versus Crocosaurus, The Asylum
-- [The Bonfire of the Vanities Turns 36 — Tom Hanks and Bruce Willis, Released December 21, 1990](https://www.otgdailynews.com/2026/12/bonfire-of-the-vanities-december-21-1990.html) | 2026-12-21 | Labels: Bruce Willis, Film, The Bonfire of the Vanities, Tom Hanks
-- [Walk Hard Turns 19 — The Dewey Cox Story, Released December 21, 2007](https://www.otgdailynews.com/2026/12/walk-hard-dewey-cox-story-december-21-2007.html) | 2026-12-21 | Labels: Comedy, Film, John C. Reilly, Walk Hard: The Dewey Cox Story
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 46.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 45.
 
 - [Joe Strummer Died December 22, 2002 — The Clash Frontman, Remembered](https://www.pariseighty.blog/2026/12/joe-strummer-died-december-.html) | 2026-12-22 | Labels: Joe Strummer, Music, Punk Rock, The Clash
 - [Jordin Sparks Turns 37 — The American Idol Winner Born December 22, 1989](https://www.pariseighty.blog/2026/12/jordin-sparks-born-december-22-1989.html) | 2026-12-22 | Labels: American Idol, Jordin Sparks, No Air, r&b
@@ -113,7 +113,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [NOISE Turns 10 — Adult Swim's Free Noise Compilation, Released December 20, 2016](https://www.pariseighty.blog/2026/12/noise-adult-swim-compilation-december-20-2016.html) | 2026-12-20 | Labels: Adult Swim, Compilation, NOISE
 - [Ethel Barrymore Theatre Turns 98 — Broadway's House Opens December 20, 1928](https://www.pariseighty.blog/2026/12/ethel-barrymore-theatre-december-20-1928.html) | 2026-12-20 | Labels: Broadway, Ethel Barrymore Theatre, New York, Theatre
 - [Drive Turns 2 — SZA's Late-Night Ballad, Released December 20, 2024](https://www.pariseighty.blog/2026/12/drive-sza-december-20-2024.html) | 2026-12-20 | Labels: Drive, Lana, r&b, SZA
-- [SOS Deluxe: Lana Turns 2 — SZA's Long-Awaited Deluxe, Released December 20, 2024](https://www.pariseighty.blog/2026/12/sos-deluxe-lana-sza-december-20-2024.html) | 2026-12-20 | Labels: albums, r&b, SOS Deluxe: Lana, SZA
 
 ## Supply The Work (House blog)
 
@@ -140,8 +139,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 24.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [Fredi Washington Born in Savannah on December 23, 1903](https://history.theotgnetwork.com/2026/12/fredi-washington-born-december-1903.html) | 2026-12-23 | Labels: Black History, Fredi Washington, Harlem Renaissance, Imitation of Life, Negro Actors Guild
 - [Alice H. Parker: Furnace Patent Granted December 23, 1919](https://history.theotgnetwork.com/2026/12/alice-parke.html) | 2026-12-23 | Labels: Alice H. Parker, Black History, Inventor, Morristown, Patent
 - [Ben Crump: Daunte Wright Verdict, December 23, 2021](https://history.theotgnetwork.com/2026/12/blog-post_700.html) | 2026-12-23 | Labels: Ben Crump, Civil Rights, Daunte Wright, Kim Potter, Minnesota
 - [Henry Highland Garnet: Born December 23, 1815](https://history.theotgnetwork.com/2026/12/henry-highland-garnet-born-.html) | 2026-12-23 | Labels: Abolitionist, Birthday, Black History, Henry Highland Garnet, Kent County
@@ -222,8 +222,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
+- [The Slender Thread Opened in New York on December 23, 1965](https://movies.theotgnetwork.com/2026/12/slender-thread-new-york-opening-1965.html) | 2026-12-23 | Labels: Anne Bancroft, Film History, Sidney Poitier, Sydney Pollack, The Slender Thread
 - [Extended Family: NBC Sitcom Premiered December 23, 2023](https://movies.theotgnetwork.com/2026/12/blog-post_656.html) | 2026-12-23 | Labels: Abigail Spencer, Donald Faison, Extended Family, Jon Cryer, NBC Sitcoms
 - [Street Fighter: The 1994 Film Released December 23](https://movies.theotgnetwork.com/2026/12/street-fighter-film-released-.html) | 2026-12-23 | Labels: Capcom, Jean-Claude Van Damme, Raul Julia, Street Fighter, Video Game Movies
 - [The Family Man: Released December 22, 2000](https://movies.theotgnetwork.com/2026/12/blog-post_525.html) | 2026-12-22 | Labels: Brett Ratner, December 22, Nicolas Cage, Romantic Fantasy, The Family Man
@@ -305,7 +306,7 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 9.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 8.
 
 - [Djembe: The Goblet Drum of the Mande World](https://gear.theotgnetwork.com/2026/12/djembe-goblet-drum-mande-world.html) | 2026-12-21 | Labels: Djembe, Goblet Drum, Hand Drums, Percussion Instruments, West African Music
 - [Vox Clyde McCoy Wah: The First Wah Ever Sold](https://gear.theotgnetwork.com/2026/12/vox-clyde-mccoy-first-wah.html) | 2026-12-21 | Labels: Clyde McCoy, Guitar Effects Pedals, Signature Pedals, Vox, Vox Clyde McCoy
@@ -315,12 +316,13 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 - [Reason: The Whole Studio in One Virtual Rack](https://gear.theotgnetwork.com/2026/12/reason-propellerhead-virtual-studio-rack.html) | 2026-12-21 | Labels: Propellerhead, Reason, Redrum, ReWire, Subtractor
 - [E-mu Mo'Phatt: The Purple Module Built for Hip-Hop](https://gear.theotgnetwork.com/2026/12/emu-mo-phatt-purple-hip-hop.html) | 2026-12-21 | Labels: E-mu, E-mu Mo'Phatt, Hip-Hop Production, Sound Modules, Z-Plane Filters
 - [E-mu Proteus 2000: The Rack Module With 128 Voices](https://gear.theotgnetwork.com/2026/12/emu-proteus-2000-composer-rom-module.html) | 2026-12-21 | Labels: E-mu, E-mu Proteus 2000, Hip-Hop Production, Sound Modules, Z-Plane Filters
-- [Roland SC-55: The First General MIDI Module](https://gear.theotgnetwork.com/2026/12/roland-sc-55-first-general-midi.html) | 2026-12-20 | Labels: General MIDI, Roland GS, Roland SC-55, Sound Canvas, Sound Modules
 
 ## O.T.G Music (Lane blog)
 
-Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 43.
+Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 44.
 
+- [Earned It: The Weeknd Released December 23, 2014](https://music.theotgnetwork.com/2026/12/earned-it-weeknd-single-2014.html) | 2026-12-23 | Labels: December 23, Earned It, Fifty Shades of Grey, Republic Records, The Weeknd
+- [Lost Files: YoungBoy Compilation Released December 23, 2022](https://music.theotgnetwork.com/2026/12/lost-files-youngboy-album-2022.html) | 2026-12-23 | Labels: Atlantic Records, December 23, Lost Files, Never Broke Again, YoungBoy Never Broke Again
 - [Mic Check: Juelz Santana Released December 23, 2004](https://music.theotgnetwork.com/2026/12/mic-check-juelz-santana-single-2004.html) | 2026-12-23 | Labels: Def Jam, Diplomats, Juelz Santana, Mic Check, What the Game's Been Missing
 - [Bad Season: Tech N9ne Mixtape Released December 23, 2010](https://music.theotgnetwork.com/2026/12/bad-season-tech-n9ne-mixtape-2010.html) | 2026-12-23 | Labels: Bad Season, DJ Whoo Kid, Strange Music, Tech N9ne, XXL
 - [Smoke the Weed: Snoop Lion Released December 23, 2013](https://music.theotgnetwork.com/2026/12/blog-post_502.html) | 2026-12-23 | Labels: Collie Buddz, Reincarnated, Smoke the Weed, Snoop Dogg, Snoop Lion
@@ -363,7 +365,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Carla Thomas: Born December 21, 1942 in Memphis](https://music.theotgnetwork.com/2026/12/carla-thomas-born-1942.html) | 2026-12-21 | Labels: Carla Thomas, December 21, Memphis Soul, Rufus Thomas, Stax Records
 - [Betty Wright: Born December 21, 1953 in Miami](https://music.theotgnetwork.com/2026/12/betty-wright-born-1953.html) | 2026-12-21 | Labels: Betty Wright, Clean Up Woman, December 21, Miami, Soul Music
 - [NLE Choppa, Cottonwood: Released December 20, 2019](https://music.theotgnetwork.com/2026/12/nle-choppa-cottonwood-december-2019.html) | 2026-12-20 | Labels: Album Anniversary, Cottonwood, December 20, HIP HOP, NLE Choppa
-- [Nelly, The Champ: Released December 20, 2011](https://music.theotgnetwork.com/2026/12/nelly-the-champ-single.html) | 2026-12-20 | Labels: ESPN, HIP HOP, Nelly, The Champ
 
 ## O.T.G Shoes (Lane blog)
 
@@ -380,7 +381,7 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 11.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 10.
 
 - [I Ching: The Book of Changes and Its Sixty-Four Hexagrams](https://space.theotgnetwork.com/2026/12/i-ching-book-of-changes-hexagrams.html) | 2026-12-21 | Labels: Book of Changes, Chinese Classics, Hexagrams, I Ching, Ten Wings
 - [Tarot: Triumphs, Trumps and the Book of Thoth](https://space.theotgnetwork.com/2026/12/tarot-game-to-book-of-thoth.html) | 2026-12-21 | Labels: Court de Gébelin, Hermetic Order of the Golden Dawn, Major Arcana, Tarot, Tarot de Marseille
@@ -392,4 +393,3 @@ Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/
 - [The Golden Dawn: The Hermetic Order of Grades and Ritual](https://space.theotgnetwork.com/2026/12/hermetic-order-of-the-golden-dawn.html) | 2026-12-21 | Labels: Cipher Manuscripts, Hermetic Order of the Golden Dawn, Hermeticism, Rosicrucianism, Western Esotericism
 - [Sefer Yetzirah: The Book of Formation and the Thirty-Two Paths](https://space.theotgnetwork.com/2026/12/sefer-yetzirah-book-of-formation.html) | 2026-12-21 | Labels: Hebrew Letters, Jewish Mysticism, Kabbalah, Sefer Yetzirah, Sefirot
 - [The Zohar: The Book of Splendor at Kabbalah's Center](https://space.theotgnetwork.com/2026/12/the-zohar-book-of-splendor.html) | 2026-12-20 | Labels: Jewish Mysticism, Kabbalah, Moses de León, Shimon bar Yochai, The Zohar
-- [Freemasonry: The Craft of the Square and Compasses](https://space.theotgnetwork.com/2026/12/freemasonry-square-and-compasses-craft.html) | 2026-12-20 | Labels: Freemasonry, Grand Lodge, Prince Hall Freemasonry, Speculative Masonry, Square and Compasses
