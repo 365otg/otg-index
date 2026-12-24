@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T07:02:40Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T08:03:10Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [I'm Not Rappaport Opened December 24, 1996 — Matthau and Davis on the Bench](https://www.otgdailynews.com/2026/12/im-not-rappaport-december-24-1996.html) | 2026-12-24 | Labels: Film, I'm Not Rappaport, Ossie Davis, Walter Matthau
 - [Ida B. Wells Won Her Railroad Case on Christmas Eve, 1884](https://www.otgdailynews.com/2026/12/ida-b-wells-railroad-case-december-24-1884.html) | 2026-12-24 | Labels: Black History, Chesapeake and Ohio Railroad, Civil Rights, Ida B. Wells
 - [O.T.G Daily News Reports — December 24, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-24-2026.html) | 2026-12-24 | Labels: Almanac, December 24, O.T.G Daily News, Podcast
 - [T.J. Oshie Turns 40 — The Stanley Cup Champion Born December 23, 1986](https://www.otgdailynews.com/2026/12/tj-oshie-born-december-23-1986.html) | 2026-12-24 | Labels: Hockey, NHL, T.J. Oshie, Washington Capitals
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Samuel L. Jackson Turns 78 — The Actor Born December 21, 1948](https://www.otgdailynews.com/2026/12/samuel-l-jackson-born-december-21-1948.html) | 2026-12-22 | Labels: Actors, Film, Pulp Fiction, Samuel L. Jackson
 - [Ray Romano Turns 69 — The Comedian Born December 21, 1957](https://www.otgdailynews.com/2026/12/ray-romano-born-december-21-1957.html) | 2026-12-21 | Labels: Comedy, Everybody Loves Raymond, Ray Romano, Television
 - [Jane Fonda Turns 89 — The Actress Born December 21, 1937](https://www.otgdailynews.com/2026/12/jane-fonda-born-december-21-1937.html) | 2026-12-21 | Labels: Academy Awards, Actresses, Film, Jane Fonda
-- [Alvin Ailey's Ariette Oubliée Turns 68 — The December 21, 1958 Premiere](https://www.otgdailynews.com/2026/12/alvin-ailey-ariette-oubliee-december-21-1958.html) | 2026-12-21 | Labels: Alvin Ailey, Ariette Oubliée, Black History, Dance
 
 ## Paris Eighty (House blog)
 
@@ -142,8 +142,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 24.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [Aladdin: The Las Vegas Hotel That Opened as the Tallyho in 1962](https://history.theotgnetwork.com/2026/12/aladdin-tallyho-las-vegas-1962.html) | 2026-12-24 | Labels: Aladdin Hotel, December 24, Hotel History, Las Vegas, Las Vegas Strip
 - [Ida B. Wells: Won Her Railroad Suit December 24, 1884](https://history.theotgnetwork.com/2026/12/ida-b-wells-railroad-suit-1884.html) | 2026-12-24 | Labels: Chesapeake and Ohio Railroad, Civil Rights, December 24, Ida B. Wells, Memphis
 - [Fredi Washington Born in Savannah on December 23, 1903](https://history.theotgnetwork.com/2026/12/fredi-washington-born-december-1903.html) | 2026-12-23 | Labels: Black History, Fredi Washington, Harlem Renaissance, Imitation of Life, Negro Actors Guild
 - [Alice H. Parker: Furnace Patent Granted December 23, 1919](https://history.theotgnetwork.com/2026/12/alice-parke.html) | 2026-12-23 | Labels: Alice H. Parker, Black History, Inventor, Morristown, Patent
@@ -204,13 +205,12 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 5.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 4.
 
 - [Bruges: The Canal City That Kept Its Medieval Heart](https://travel.theotgnetwork.com/2026/12/bruges-canal-city-medieval-heart.html) | 2026-12-21 | Labels: Belfry of Bruges, Bruges, Flanders, Hanseatic League, West Flanders
 - [Zermatt: The Car-Free Village at the Foot of the Matterhorn](https://travel.theotgnetwork.com/2026/12/zermatt-car-free-village-matterhorn.html) | 2026-12-21 | Labels: Matterhorn, Swiss Alps, Switzerland, Valais, Zermatt
 - [Lucerne: Chapel Bridge, Old Town and the River Reuss](https://travel.theotgnetwork.com/2026/12/lucerne-chapel-bridge-lake-reuss.html) | 2026-12-21 | Labels: Chapel Bridge, Lake Lucerne, Lucerne, Reuss, Switzerland
 - [Oaxaca Became a State of Mexico on December 21, 1823](https://travel.theotgnetwork.com/2026/12/oaxaca-statehood-december-1823.html) | 2026-12-21 | Labels: Mexican States, Mexico, Monte Albán, Oaxaca, Travel History
-- [Zurich: Switzerland's Largest City on Lake and River](https://travel.theotgnetwork.com/2026/12/zurich-largest-city-lake-limmat.html) | 2026-12-21 | Labels: Altstadt, Lake Zurich, Limmat, Switzerland, Zurich
 
 ## O.T.G Cars (Lane blog)
 
@@ -324,6 +324,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [I'm Me: Lil Wayne's Single Released December 24, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-im-me-december-2007.html) | 2026-12-24 | Labels: Cash Money Records, December 24, Lil Wayne, Singles, Tha Carter III
+- [Don't Go 2 Sleep: Makaveli and Daz EP, December 24, 2001](https://music.theotgnetwork.com/2026/12/dont-go-2-sleep-december-2001.html) | 2026-12-24 | Labels: Daz Dillinger, Death Row Records, December 24, Tupac Shakur, West Coast Hip Hop
+- [London Coliseum: Opened December 24, 1904 in the West End](https://music.theotgnetwork.com/2026/12/london-coliseum-opened-1904.html) | 2026-12-24 | Labels: English National Opera, Frank Matcham, London Coliseum, Theatres, West End
 - [Beacon Theatre: Opened December 24, 1929, in New York](https://music.theotgnetwork.com/2026/12/beacon-theatre-opened-1929.html) | 2026-12-24 | Labels: Beacon Theatre, December 24, Movie Palaces, New York City, Warner Bros.
 - [Lee Dorsey: Born December 24, 1924, in New Orleans](https://music.theotgnetwork.com/2026/12/lee-dorsey-born-december-1924.html) | 2026-12-24 | Labels: Allen Toussaint, December 24, Lee Dorsey, New Orleans, Soul
 - [Cottonwood: Expanded Edition December 23, 2019](https://music.theotgnetwork.com/2026/12/cottonwood-expanded-edition-december-23.html) | 2026-12-23 | Labels: 2019-12-23, Cottonwood, Music
@@ -371,9 +374,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Goodie Mob, World Party: Released December 21, 1999](https://music.theotgnetwork.com/2026/12/goodie-mob-world-party-album.html) | 2026-12-21 | Labels: December 21, Goodie Mob, LaFace Records, Southern Rap, World Party
 - [Keyshia Cole, Calling All Hearts: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/keyshia-cole-calling-all-hearts.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Keyshia Cole, Oakland, r&b
 - [The Weeknd, Echoes of Silence: Released December 21, 2011](https://music.theotgnetwork.com/2026/12/weeknd-echoes-of-silence.html) | 2026-12-21 | Labels: Alternative R&B, December 21, Mixtape, The Weeknd, Toronto
-- [Dionne Warwick, Here I Am: Released December 21, 1965](https://music.theotgnetwork.com/2026/12/dionne-warwick-here-i-am.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Dionne Warwick, Scepter Records, Soul
-- [Marvin Gaye, You: Released December 21, 1967](https://music.theotgnetwork.com/2026/12/marvin-gaye-you-single.html) | 2026-12-21 | Labels: December 21, Marvin Gaye, Motown, Tamla, You
-- [21 Savage, I Am > I Was: Released December 21, 2018](https://music.theotgnetwork.com/2026/12/21-savage-i-am-greater.html) | 2026-12-21 | Labels: 21 Savage, Album Anniversary, Atlanta, December 21, HIP HOP
 
 ## O.T.G Shoes (Lane blog)
 
