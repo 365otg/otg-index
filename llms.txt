@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-24T11:03:05Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-24T11:58:11Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Mega Man 2: Released in Japan December 24, 1988](https://comics.theotgnetwork.com/2026/12/mega-man-2-japan-1988.html): O.T.G Comics, 2026-12-24. Labels: Capcom, Famicom, Mega Man 2, Nintendo Entertainment System, Video Games
+- [The London Coliseum Opened Christmas Eve, 1904 — Horses on a Revolving Stage](https://www.otgdailynews.com/2026/12/london-coliseum-opened-december-24-1904.html): O.T.G Daily News, 2026-12-24. Labels: Frank Matcham, London, London Coliseum, Theatre
+- [Herman Purcell: Died December 24, 2005 in Michigan](https://sports.theotgnetwork.com/2026/12/herman-purcell-died-december-2005.html): O.T.G Sports, 2026-12-24. Labels: Baseball, Herman Purcell, Memphis Red Sox, Negro Leagues, Sports
 - [Wesley Barrow: Died December 24, 1965 in Louisiana](https://sports.theotgnetwork.com/2026/12/wesley-barrow-died-december-1965.html): O.T.G Sports, 2026-12-24. Labels: Baseball, Managers, Negro Leagues, Sports, Wesley Barrow
 - [The Tallyho Opened Christmas Eve, 1962 — The Hotel That Became the Aladdin](https://www.otgdailynews.com/2026/12/tallyho-hotel-opened-december-24-1962.html): O.T.G Daily News, 2026-12-24. Labels: Aladdin, Las Vegas, Las Vegas Strip, Tallyho Hotel
 - [Thad Christopher: Born December 24, 1912 in Tampa](https://sports.theotgnetwork.com/2026/12/thad-christopher-born-december-1912.html): O.T.G Sports, 2026-12-24. Labels: Baseball, Homestead Grays, Negro Leagues, Sports, Thad Christopher
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [True Confession: Released December 24, 1937](https://movies.theotgnetwork.com/2026/12/true-confession-1937-film.html): O.T.G Movies, 2026-12-24. Labels: Carole Lombard, December 24, Fred MacMurray, Screwball Comedy, True Confession
 - [I'm Not Rappaport: Released December 24, 1996](https://movies.theotgnetwork.com/2026/12/blog-post_832.html): O.T.G Movies, 2026-12-24. Labels: Comedy, December 24, I'm Not Rappaport, Ossie Davis, Walter Matthau
 - [Edison Filed the Phonograph Patent on Christmas Eve, 1877](https://www.supplythework.xyz/2026/12/edison-phonograph-patent-december-24-1877.html): Supply The Work, 2026-12-24. Labels: Inventions, Phonograph, Sound Recording, Thomas Edison
-- [Lee Dorsey: Born December 24, 1924, in New Orleans](https://music.theotgnetwork.com/2026/12/lee-dorsey-born-december-1924.html): O.T.G Music, 2026-12-24. Labels: Allen Toussaint, December 24, Lee Dorsey, New Orleans, Soul
-- [Phonograph: Edison's Patent Filed December 24, 1877](https://gear.theotgnetwork.com/2026/12/edison-phonograph-patent-1877.html): O.T.G Gear, 2026-12-24. Labels: December 24, Patent, Phonograph, Recorded Sound, Thomas Edison
-- [Earthrise: Apollo 8 Photograph Taken December 24, 1968](https://space.theotgnetwork.com/2026/12/earthrise-apollo-8-december-1968.html): O.T.G Space, 2026-12-24. Labels: Apollo 8, December 24, Earthrise, NASA, William Anders
 
 ## Optional
 
