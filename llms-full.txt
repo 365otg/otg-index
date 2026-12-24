@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T03:04:43Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T05:01:35Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [O.T.G Daily News Reports — December 24, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-24-2026.html) | 2026-12-24 | Labels: Almanac, December 24, O.T.G Daily News, Podcast
 - [T.J. Oshie Turns 40 — The Stanley Cup Champion Born December 23, 1986](https://www.otgdailynews.com/2026/12/tj-oshie-born-december-23-1986.html) | 2026-12-24 | Labels: Hockey, NHL, T.J. Oshie, Washington Capitals
 - [Susan Lucci Turns 80 — The All My Children Star Born December 23, 1946](https://www.otgdailynews.com/2026/12/susan-lucci-born-december-23-1946.html) | 2026-12-24 | Labels: All My Children, Erica Kane, Soap Operas, Susan Lucci
 - [Finn Wolfhard Turns 24 — The Stranger Things Star Born December 23, 2002](https://www.otgdailynews.com/2026/12/finn-wolfhard-born-december-23-2002.html) | 2026-12-24 | Labels: Actors, Finn Wolfhard, Mike Wheeler, Stranger Things
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Jane Fonda Turns 89 — The Actress Born December 21, 1937](https://www.otgdailynews.com/2026/12/jane-fonda-born-december-21-1937.html) | 2026-12-21 | Labels: Academy Awards, Actresses, Film, Jane Fonda
 - [Alvin Ailey's Ariette Oubliée Turns 68 — The December 21, 1958 Premiere](https://www.otgdailynews.com/2026/12/alvin-ailey-ariette-oubliee-december-21-1958.html) | 2026-12-21 | Labels: Alvin Ailey, Ariette Oubliée, Black History, Dance
 - [Chris Evert Turns 72 — The Tennis Great Born December 21, 1954](https://www.otgdailynews.com/2026/12/chris-evert-born-december-21-1954.html) | 2026-12-21 | Labels: Chris Evert, Grand Slam, Sports, Tennis
-- [Battleship Potemkin Premiered December 21, 1925 — Eisenstein's Silent Masterpiece Turns 101](https://www.otgdailynews.com/2026/12/battleship-potemkin-premiered-december-21-1925.html) | 2026-12-21 | Labels: Battleship Potemkin, Film, Sergei Eisenstein
 
 ## Paris Eighty (House blog)
 
@@ -141,8 +141,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 24.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [Ida B. Wells: Won Her Railroad Suit December 24, 1884](https://history.theotgnetwork.com/2026/12/ida-b-wells-railroad-suit-1884.html) | 2026-12-24 | Labels: Chesapeake and Ohio Railroad, Civil Rights, December 24, Ida B. Wells, Memphis
 - [Fredi Washington Born in Savannah on December 23, 1903](https://history.theotgnetwork.com/2026/12/fredi-washington-born-december-1903.html) | 2026-12-23 | Labels: Black History, Fredi Washington, Harlem Renaissance, Imitation of Life, Negro Actors Guild
 - [Alice H. Parker: Furnace Patent Granted December 23, 1919](https://history.theotgnetwork.com/2026/12/alice-parke.html) | 2026-12-23 | Labels: Alice H. Parker, Black History, Inventor, Morristown, Patent
 - [Ben Crump: Daunte Wright Verdict, December 23, 2021](https://history.theotgnetwork.com/2026/12/blog-post_700.html) | 2026-12-23 | Labels: Ben Crump, Civil Rights, Daunte Wright, Kim Potter, Minnesota
@@ -213,7 +214,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 11.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 10.
 
 - [Sikorsky S-92: First Flight December 23, 1998](https://cars.theotgnetwork.com/2026/12/sikorsky-first-flight-december-1998.html) | 2026-12-23 | Labels: December 23, First Flight, Helicopter, Sikorsky, Sikorsky S-92
 - [SR-71 Blackbird: First Flight on December 22, 1964](https://cars.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: First Flight, Lockheed, Mach 3, Palmdale, SR-71 Blackbird
@@ -225,7 +226,6 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Audi RS6 (C5): The Biturbo V8 That Stepped Up From the RS4](https://cars.theotgnetwork.com/2026/12/audi-rs6-c5-biturbo-v8-flagship.html) | 2026-12-21 | Labels: Audi, Audi RS6 (C5), Cosworth, quattro, RS Models
 - [Audi RS4 (B5): The Cosworth Wagon That Succeeded the RS2](https://cars.theotgnetwork.com/2026/12/audi-rs4-b5-cosworth-avant.html) | 2026-12-21 | Labels: Audi, Audi RS4 (B5), Cosworth, quattro, RS Models
 - [Audi TT (8N): The Design Icon Built Around the Circle](https://cars.theotgnetwork.com/2026/12/audi-tt-8n-design-icon-circle.html) | 2026-12-21 | Labels: Audi, Audi TT (8N), Freeman Thomas, quattro, Sports Cars
-- [Audi RS2 Avant: The First RS, Built by Porsche](https://cars.theotgnetwork.com/2026/12/audi-rs2-avant-first-rs-porsche.html) | 2026-12-21 | Labels: Audi, Audi RS2 Avant, Porsche, quattro, RS Models
 
 ## O.T.G Movies (Lane blog)
 

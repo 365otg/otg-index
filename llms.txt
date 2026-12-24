@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-24T03:04:43Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-24T05:01:35Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [O.T.G Daily News Reports — December 24, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-24-2026.html): O.T.G Daily News, 2026-12-24. Labels: Almanac, December 24, O.T.G Daily News, Podcast
+- [Ida B. Wells: Won Her Railroad Suit December 24, 1884](https://history.theotgnetwork.com/2026/12/ida-b-wells-railroad-suit-1884.html): O.T.G History, 2026-12-24. Labels: Chesapeake and Ohio Railroad, Civil Rights, December 24, Ida B. Wells, Memphis
 - [The Natch'l Blues Turns 58 — Taj Mahal's Second Album, Released December 23, 1968](https://www.pariseighty.blog/2026/12/the-natchl-blues-taj-mahal-december-23-1968.html): PARIS EIGHTY, 2026-12-24. Labels: albums, Blues, Taj Mahal, The Natch'l Blues
 - [T.J. Oshie Turns 40 — The Stanley Cup Champion Born December 23, 1986](https://www.otgdailynews.com/2026/12/tj-oshie-born-december-23-1986.html): O.T.G Daily News, 2026-12-24. Labels: Hockey, NHL, T.J. Oshie, Washington Capitals
 - [Susan Lucci Turns 80 — The All My Children Star Born December 23, 1946](https://www.otgdailynews.com/2026/12/susan-lucci-born-december-23-1946.html): O.T.G Daily News, 2026-12-24. Labels: All My Children, Erica Kane, Soap Operas, Susan Lucci
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Ghostly Swim 2 Turns 12 — Adult Swim and Ghostly International's Free Compilation, Released December 23, 2014](https://www.pariseighty.blog/2026/12/ghostly-swim-2-december-23-2014.html): PARIS EIGHTY, 2026-12-23. Labels: Adult Swim, Electronic, Ghostly International, Ghostly Swim 2
 - [Chet Baker: Born December 23, 1929](https://culture.theotgnetwork.com/2026/12/chet-baker-born-december-1929.html): O.T.G Culture, 2026-12-23. Labels: Chet Baker, Cool Jazz, December 23, Jazz, Trumpet
 - [The Good, the Bad and the Ugly: Released December 23, 1966](https://movies.theotgnetwork.com/2026/12/good-bad-ugly-released-1966.html): O.T.G Movies, 2026-12-23. Labels: Clint Eastwood, December 23, Sergio Leone, Spaghetti Western, the Bad and the Ugly
-- [Juve the Great Turns 23 — Juvenile's Platinum Album, Released December 23, 2003](https://www.pariseighty.blog/2026/12/juve-the-great-juvenile-december-23-2003.html): PARIS EIGHTY, 2026-12-23. Labels: albums, Hip-Hop, Juve the Great, Juvenile
-- [Sikorsky S-92: First Flight December 23, 1998](https://cars.theotgnetwork.com/2026/12/sikorsky-first-flight-december-1998.html): O.T.G Cars, 2026-12-23. Labels: December 23, First Flight, Helicopter, Sikorsky, Sikorsky S-92
 
 ## Optional
 
