@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T10:03:23Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T11:03:05Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The Tallyho Opened Christmas Eve, 1962 — The Hotel That Became the Aladdin](https://www.otgdailynews.com/2026/12/tallyho-hotel-opened-december-24-1962.html) | 2026-12-24 | Labels: Aladdin, Las Vegas, Las Vegas Strip, Tallyho Hotel
 - [There's That Woman Again Opened December 24, 1938](https://www.otgdailynews.com/2026/12/theres-that-woman-again-december-24-1938.html) | 2026-12-24 | Labels: Film, Melvyn Douglas, There's That Woman Again, Virginia Bruce
 - [True Confession Opened December 24, 1937 — Lombard and MacMurray's Last Pairing](https://www.otgdailynews.com/2026/12/true-confession-december-24-1937.html) | 2026-12-24 | Labels: Carole Lombard, Film, Fred MacMurray, True Confession
 - [I'm Not Rappaport Opened December 24, 1996 — Matthau and Davis on the Bench](https://www.otgdailynews.com/2026/12/im-not-rappaport-december-24-1996.html) | 2026-12-24 | Labels: Film, I'm Not Rappaport, Ossie Davis, Walter Matthau
@@ -62,12 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Monster Trucks Turns 10 — First Released December 21, 2016, in France](https://www.otgdailynews.com/2026/12/monster-trucks-december-21-2016.html) | 2026-12-22 | Labels: Family Film, Lucas Till, Monster Trucks, Paramount
 - [St Trinian's Turns 19 — The School Comedy, Released December 21, 2007](https://www.otgdailynews.com/2026/12/st-trinians-december-21-2007.html) | 2026-12-22 | Labels: British Comedy, Colin Firth, Rupert Everett, St Trinian's
 - [China Strike Force Turns 26 — The Hong Kong Action Film, Released December 21, 2000](https://www.otgdailynews.com/2026/12/china-strike-force-december-21-2000.html) | 2026-12-22 | Labels: Aaron Kwok, Action, China Strike Force, Hong Kong Film
-- [Samuel L. Jackson Turns 78 — The Actor Born December 21, 1948](https://www.otgdailynews.com/2026/12/samuel-l-jackson-born-december-21-1948.html) | 2026-12-22 | Labels: Actors, Film, Pulp Fiction, Samuel L. Jackson
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 48.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 49.
 
+- [The Beacon Theatre Opened Christmas Eve, 1929 — Two Months After the Crash](https://www.pariseighty.blog/2026/12/beacon-theatre-opened-december-24-1929.html) | 2026-12-24 | Labels: Beacon Theatre, Broadway, Concert Halls, New York City
 - [Lee Dorsey Was Born December 24, 1924 — The Voice of 'Working in the Coal Mine'](https://www.pariseighty.blog/2026/12/lee-dorsey-born-december-24-1924.html) | 2026-12-24 | Labels: Allen Toussaint, Lee Dorsey, New Orleans, r&b
 - [The Natch'l Blues Turns 58 — Taj Mahal's Second Album, Released December 23, 1968](https://www.pariseighty.blog/2026/12/the-natchl-blues-taj-mahal-december-23-1968.html) | 2026-12-24 | Labels: albums, Blues, Taj Mahal, The Natch'l Blues
 - [Chet Baker Born December 23, 1929 — The Prince of Cool, Remembered](https://www.pariseighty.blog/2026/12/chet-baker-born-december-23-1929.html) | 2026-12-24 | Labels: Chet Baker, Cool Jazz, Jazz, Trumpet
@@ -142,7 +143,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 25.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
 - [Dave Bartholomew: Born December 24, 1918 in Louisiana](https://history.theotgnetwork.com/2026/12/dave-bartholomew-born-1918.html) | 2026-12-24 | Labels: Dave Bartholomew, December 24, Fats Domino, New Orleans, Rock and Roll Hall of Fame
 - [Aladdin: The Las Vegas Hotel That Opened as the Tallyho in 1962](https://history.theotgnetwork.com/2026/12/aladdin-tallyho-las-vegas-1962.html) | 2026-12-24 | Labels: Aladdin Hotel, December 24, Hotel History, Las Vegas, Las Vegas Strip
@@ -168,12 +169,15 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [American Colonization Society: Founded December 21, 1816](https://history.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-21 | Labels: American Colonization Society, Black History, December 21, Liberia, Robert Finley
 - [Albert King: Died December 21, 1992](https://history.theotgnetwork.com/2026/12/albert-king-died-1992.html) | 2026-12-21 | Labels: Albert King, Blues, December 21, Memphis, Stax Records
 - [Cairo University: Founded December 21, 1908](https://history.theotgnetwork.com/2026/12/cairo-university-founded-1908.html) | 2026-12-21 | Labels: 1908, Cairo University, December 21, Egypt, Universities
-- [Florence Griffith Joyner: Born December 21, 1959](https://history.theotgnetwork.com/2026/12/florence-griffith-joyner-birthday.html) | 2026-12-21 | Labels: December 21, Florence Griffith Joyner, Olympic Games, Track and Field, World Records
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 28.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 32.
 
+- [Wesley Barrow: Died December 24, 1965 in Louisiana](https://sports.theotgnetwork.com/2026/12/wesley-barrow-died-december-1965.html) | 2026-12-24 | Labels: Baseball, Managers, Negro Leagues, Sports, Wesley Barrow
+- [Thad Christopher: Born December 24, 1912 in Tampa](https://sports.theotgnetwork.com/2026/12/thad-christopher-born-december-1912.html) | 2026-12-24 | Labels: Baseball, Homestead Grays, Negro Leagues, Sports, Thad Christopher
+- [Tex Burnett: Born December 24, 1899 in Houston](https://sports.theotgnetwork.com/2026/12/tex-burnett-born-december-1899.html) | 2026-12-24 | Labels: Baseball, Catchers, Negro Leagues, Sports, Tex Burnett
+- [Jimmy Smith: Negro Leagues Infielder Died December 24, 1960](https://sports.theotgnetwork.com/2026/12/jimmy-smith-died-december-1960.html) | 2026-12-24 | Labels: Baseball, Jimmy Smith, Leland Giants, Negro Leagues, Sports
 - [Jabbo Andrews: Born December 23, 1907 in Burnsville](https://sports.theotgnetwork.com/2026/12/jabbo-andrews-born-1907.html) | 2026-12-23 | Labels: Birmingham Black Barons, Indianapolis ABCs, Jabbo Andrews, Negro Leagues, Negro National League
 - [Wilmer Harris: Died December 23, 2004](https://sports.theotgnetwork.com/2026/12/wilmer-harris-died-december-2004.html) | 2026-12-23 | Labels: Baseball History, December 23, Negro Leagues, Philadelphia Stars, Wilmer Harris
 - [Lincoln Williams: Born December 23, 1917](https://sports.theotgnetwork.com/2026/12/lincoln-williams-born-december-1917.html) | 2026-12-23 | Labels: Baseball History, December 23, Lincoln Williams, Negro Leagues, New York Cubans
@@ -214,7 +218,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 10.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 9.
 
 - [Sikorsky S-92: First Flight December 23, 1998](https://cars.theotgnetwork.com/2026/12/sikorsky-first-flight-december-1998.html) | 2026-12-23 | Labels: December 23, First Flight, Helicopter, Sikorsky, Sikorsky S-92
 - [SR-71 Blackbird: First Flight on December 22, 1964](https://cars.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: First Flight, Lockheed, Mach 3, Palmdale, SR-71 Blackbird
@@ -225,7 +229,6 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Audi Q7: The First Audi SUV, Previewed by Pikes Peak](https://cars.theotgnetwork.com/2026/12/audi-q7-first-audi-suv.html) | 2026-12-21 | Labels: Audi, Audi Q7, Pikes Peak quattro, quattro, SUVs
 - [Audi RS6 (C5): The Biturbo V8 That Stepped Up From the RS4](https://cars.theotgnetwork.com/2026/12/audi-rs6-c5-biturbo-v8-flagship.html) | 2026-12-21 | Labels: Audi, Audi RS6 (C5), Cosworth, quattro, RS Models
 - [Audi RS4 (B5): The Cosworth Wagon That Succeeded the RS2](https://cars.theotgnetwork.com/2026/12/audi-rs4-b5-cosworth-avant.html) | 2026-12-21 | Labels: Audi, Audi RS4 (B5), Cosworth, quattro, RS Models
-- [Audi TT (8N): The Design Icon Built Around the Circle](https://cars.theotgnetwork.com/2026/12/audi-tt-8n-design-icon-circle.html) | 2026-12-21 | Labels: Audi, Audi TT (8N), Freeman Thomas, quattro, Sports Cars
 
 ## O.T.G Movies (Lane blog)
 
@@ -267,13 +270,12 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 5.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 4.
 
 - [Kingdom Hearts II: Released in Japan December 22, 2005](https://comics.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-22 | Labels: December 22, Kingdom Hearts II, PlayStation 2, Square Enix, Video Games
 - [Moon Knight: Marc Spector, the Fist of Khonshu](https://comics.theotgnetwork.com/2026/12/moon-knight-marc-spector-fist-khonshu.html) | 2026-12-21 | Labels: Doug Moench, Khonshu, Marc Spector, Marvel Comics, Moon Knight
 - [Green Goblin: Norman Osborn, Spider-Man's Greatest Enemy](https://comics.theotgnetwork.com/2026/12/green-goblin-norman-osborn-greatest-enemy.html) | 2026-12-21 | Labels: Green Goblin, Norman Osborn, Spider-Man, Stan Lee, Steve Ditko
 - [Judge Dredd: The Lawman Who Never Shows His Face](https://comics.theotgnetwork.com/2026/12/judge-dredd-the-faceless-lawman.html) | 2026-12-21 | Labels: British Comics, Carlos Ezquerra, John Wagner, Judge Dredd, Mega-City One
-- [Swamp Thing: The Plant That Thought It Was Alec Holland](https://comics.theotgnetwork.com/2026/12/swamp-thing-alec-holland-avatar-green.html) | 2026-12-21 | Labels: Alan Moore, Alec Holland, Bernie Wrightson, DC Comics, Swamp Thing
 
 ## O.T.G Culture (Lane blog)
 
@@ -303,12 +305,11 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 4.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
 - [Night Trap: The Game That Built the Ratings Board](https://games.theotgnetwork.com/2026/12/night-trap-senate-hearings-ratings-board.html) | 2026-12-21 | Labels: Digital Pictures, ESRB, Full-Motion Video, Night Trap, Sega CD
 - [NBA Jam Tournament Edition: The Update That Went Three Deep](https://games.theotgnetwork.com/2026/12/nba-jam-tournament-edition-three-deep.html) | 2026-12-21 | Labels: Acclaim, Midway, NBA Jam Tournament Edition, Sega Genesis, Sports Games
 - [Mortal Kombat 3: The Run Button and the Invasion of Earthrealm](https://games.theotgnetwork.com/2026/12/mortal-kombat-3-genesis-run-button.html) | 2026-12-21 | Labels: Fighting Games, Midway, Mortal Kombat, Mortal Kombat 3, Sega Genesis
-- [The Need for Speed: Road & Track's Supercars on the 3DO](https://games.theotgnetwork.com/2026/12/need-for-speed-3do-road-track.html) | 2026-12-21 | Labels: 3DO, Electronic Arts, Racing Games, Road & Track, The Need for Speed
 
 ## O.T.G Gear (Lane blog)
 
@@ -377,12 +378,11 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 4.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
 - [Nike Air Max CB 34: Barkley's Godzilla Signature of 1995](https://shoes.theotgnetwork.com/2026/12/nike-air-max-cb-34-godzilla-signature.html) | 2026-12-21 | Labels: Basketball Shoes, Charles Barkley, Nike, Nike Air Max CB 34, Signature Shoes
 - [Nike Air Max 95: Sergio Lozano's Anatomy Lesson in Neon](https://shoes.theotgnetwork.com/2026/12/nike-air-max-95-anatomy-lesson-neon.html) | 2026-12-21 | Labels: Air Max, Nike, Nike Air Max 95, Running Shoes, Sergio Lozano
 - [Fila Stackhouse: The Rookie Shoe of the FILADELPHIA Campaign](https://shoes.theotgnetwork.com/2026/12/fila-stackhouse-rookie-spaghetti-shoe.html) | 2026-12-21 | Labels: Basketball Shoes, Fila, Fila Stackhouse, Jerry Stackhouse, Signature Shoes
-- [Fila Grant Hill 1: The Rookie Shoe That Moved 1.5 Million Pairs](https://shoes.theotgnetwork.com/2026/12/fila-grant-hill-1-rookie-shoe.html) | 2026-12-21 | Labels: Basketball Shoes, Fila, Fila Grant Hill 1, Grant Hill, Signature Shoes
 
 ## O.T.G Space (Lane blog)
 
