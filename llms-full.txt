@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T00:22:55Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T01:07:36Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The Good, the Bad and the Ugly Turns 60 — Sergio Leone's Western, Released December 23, 1966](https://www.otgdailynews.com/2026/12/the-good-the-bad-and-the-ugly-december-23-1966.html) | 2026-12-24 | Labels: Clint Eastwood, Sergio Leone, the Bad and the Ugly, The Good, Westerns
 - [Dan Wilson Died December 23, 1986 — The Negro Leagues Outfielder, Remembered](https://www.otgdailynews.com/2026/12/dan-wilson-died-december-23-1986.html) | 2026-12-23 | Labels: Baseball, Dan Wilson, Homestead Grays, Negro Leagues
 - [Bienvenido Jiménez Died December 23, 1951 — The Cuban Second Baseman, Remembered](https://www.otgdailynews.com/2026/12/bienvenido-jimenez-died-december-23-1951.html) | 2026-12-23 | Labels: Baseball, Bienvenido Jiménez, Cuban League, Negro Leagues
 - [Bruce Petway Turns 141 — The Negro Leagues Catcher With the Rifle Arm, Born December 23, 1885](https://www.otgdailynews.com/2026/12/bruce-petway-born-december-23-1885.html) | 2026-12-23 | Labels: Baseball, Bruce Petway, Detroit Stars, Negro Leagues
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Boone and Crockett Club Turns 139 — Theodore Roosevelt's Club, Founded December 21, 1887](https://www.otgdailynews.com/2026/12/boone-and-crockett-club-founded-december-21-1887.html) | 2026-12-21 | Labels: Boone and Crockett Club, Conservation, History, Theodore Roosevelt
 - [American Colonization Society Turns 210 — Founded December 21, 1816, in Washington, D.C.](https://www.otgdailynews.com/2026/12/american-colonization-society-founded-december-21-1816.html) | 2026-12-21 | Labels: American Colonization Society, History, Liberia, Robert Finley
 - [Welcome to Marwen Turns 8 — Steve Carell's Film About Healing, Released December 21, 2018](https://www.otgdailynews.com/2026/12/welcome-to-marwen-turns-8-december-21-2018.html) | 2026-12-21 | Labels: Film, Robert Zemeckis, Steve Carell, Welcome to Marwen
-- [Dark Blue Turns 24 — Kurt Russell's Dirty-Cop Thriller, Premiered December 21, 2002](https://www.otgdailynews.com/2026/12/dark-blue-kurt-russell-december-21-2002.html) | 2026-12-21 | Labels: Dark Blue, Film, Kurt Russell, Ron Shelton
 
 ## Paris Eighty (House blog)
 
