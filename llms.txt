@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-24T19:59:02Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-24T20:07:00Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Wesley Barrow Died Christmas Eve, 1965 — 'The Skipper' of Black Baseball](https://www.otgdailynews.com/2026/12/blog-post_24.html): O.T.G Daily News, 2026-12-24. Labels: Black Baseball, Negro Leagues, New Orleans, Wesley Barrow
 - [Walter B. Rogers Died December 24, 1939 — The Man Behind Victor's Sound](https://www.otgdailynews.com/2026/12/walter-b-rogers-died-december-24-1939.html): O.T.G Daily News, 2026-12-24. Labels: Conductors, John Philip Sousa, Victor Talking Machine Company, Walter B. Rogers
 - [Carl Brisson Was Born December 24, 1893 — The Dane Who Dazzled Hitchcock](https://www.otgdailynews.com/2026/12/carl-brisson-born-december-24-1893.html): O.T.G Daily News, 2026-12-24. Labels: Alfred Hitchcock, Carl Brisson, Danish Cinema, The Manxman
 - [Run the Jewels 3 Dropped Christmas Eve, 2016 — Three Weeks Early](https://www.pariseighty.blog/2026/12/blog-post_57.html): PARIS EIGHTY, 2026-12-24. Labels: El-P, Killer Mike, Run the Jewels, Run the Jewels 3
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Walter B. Rogers: Victor Arranger Died December 24, 1939](https://music.theotgnetwork.com/2026/12/walter-rogers-died-december-1939.html): O.T.G Music, 2026-12-24. Labels: Arrangers, Cornet, Music, Victor Records, Walter B. Rogers
 - [Vernon Green: Medallions Leader Died December 24, 2000](https://music.theotgnetwork.com/2026/12/vernon-green-died-december-2000.html): O.T.G Music, 2026-12-24. Labels: Doo-Wop, Music, r&b, The Medallions, Vernon Green
 - [Carl Brisson: Born December 24, 1893 in Copenhagen](https://music.theotgnetwork.com/2026/12/carl-brisson-born-december-1893.html): O.T.G Music, 2026-12-24. Labels: 1930s, Carl Brisson, film, Music, Singers
-- [Run the Jewels 3: Surprise Release on December 24, 2016](https://music.theotgnetwork.com/2026/12/run-the-jewels-3-december-2016.html): O.T.G Music, 2026-12-24. Labels: Albums, December 24, El-P, Killer Mike, Run the Jewels
 
 ## Optional
 
