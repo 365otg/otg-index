@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T13:02:49Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T14:03:02Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 48.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 49.
 
+- [Lil Wayne's 'I'm Me' Dropped Christmas Eve, 2007](https://www.pariseighty.blog/2026/12/lil-wayne-im-me-december-24-2007.html) | 2026-12-24 | Labels: I'm Me, Lil Wayne, Tha Carter III, The Leak
 - [Don't Go 2 Sleep Arrived Christmas Eve, 2001 — Makaveli and Daz Dillinger](https://www.pariseighty.blog/2026/12/dont-go-2-sleep-december-24-2001.html) | 2026-12-24 | Labels: Daz Dillinger, Don't Go 2 Sleep, Makaveli, Tupac Shakur
 - [The Beacon Theatre Opened Christmas Eve, 1929 — Two Months After the Crash](https://www.pariseighty.blog/2026/12/beacon-theatre-opened-december-24-1929.html) | 2026-12-24 | Labels: Beacon Theatre, Broadway, Concert Halls, New York City
 - [Lee Dorsey Was Born December 24, 1924 — The Voice of 'Working in the Coal Mine'](https://www.pariseighty.blog/2026/12/lee-dorsey-born-december-24-1924.html) | 2026-12-24 | Labels: Allen Toussaint, Lee Dorsey, New Orleans, r&b
@@ -216,7 +217,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 9.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 8.
 
 - [Sikorsky S-92: First Flight December 23, 1998](https://cars.theotgnetwork.com/2026/12/sikorsky-first-flight-december-1998.html) | 2026-12-23 | Labels: December 23, First Flight, Helicopter, Sikorsky, Sikorsky S-92
 - [SR-71 Blackbird: First Flight on December 22, 1964](https://cars.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: First Flight, Lockheed, Mach 3, Palmdale, SR-71 Blackbird
@@ -226,12 +227,12 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Antonov An-225 Mriya First Flew on December 21, 1988](https://cars.theotgnetwork.com/2026/12/antonov-an-225-mriya-first-flight.html) | 2026-12-21 | Labels: Antonov An-225, Aviation History, Cargo Aircraft, December 21, O.T.G Cars
 - [Audi Q7: The First Audi SUV, Previewed by Pikes Peak](https://cars.theotgnetwork.com/2026/12/audi-q7-first-audi-suv.html) | 2026-12-21 | Labels: Audi, Audi Q7, Pikes Peak quattro, quattro, SUVs
 - [Audi RS6 (C5): The Biturbo V8 That Stepped Up From the RS4](https://cars.theotgnetwork.com/2026/12/audi-rs6-c5-biturbo-v8-flagship.html) | 2026-12-21 | Labels: Audi, Audi RS6 (C5), Cosworth, quattro, RS Models
-- [Audi RS4 (B5): The Cosworth Wagon That Succeeded the RS2](https://cars.theotgnetwork.com/2026/12/audi-rs4-b5-cosworth-avant.html) | 2026-12-21 | Labels: Audi, Audi RS4 (B5), Cosworth, quattro, RS Models
 
 ## O.T.G Movies (Lane blog)
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 28.
 
+- [Jack London: Released December 24, 1943](https://movies.theotgnetwork.com/2026/12/jack-london-film-december-1943.html) | 2026-12-24 | Labels: 1940s Film, Jack London, Michael O'Shea, Susan Hayward, United Artists
 - [There's That Woman Again: Released December 24, 1938](https://movies.theotgnetwork.com/2026/12/theres-that-woman-again-1938.html) | 2026-12-24 | Labels: Comedy Mystery, December 24, Melvyn Douglas, There's That Woman Again, Virginia Bruce
 - [True Confession: Released December 24, 1937](https://movies.theotgnetwork.com/2026/12/true-confession-1937-film.html) | 2026-12-24 | Labels: Carole Lombard, December 24, Fred MacMurray, Screwball Comedy, True Confession
 - [I'm Not Rappaport: Released December 24, 1996](https://movies.theotgnetwork.com/2026/12/blog-post_832.html) | 2026-12-24 | Labels: Comedy, December 24, I'm Not Rappaport, Ossie Davis, Walter Matthau
@@ -259,7 +260,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Walk Hard: The Dewey Cox Story Opened December 21, 2007](https://movies.theotgnetwork.com/2026/12/walk-hard-dewey-cox-2007.html) | 2026-12-21 | Labels: Comedy Films, John C. Reilly, Judd Apatow, Music Biopic Parody, Walk Hard
 - [Girl, Interrupted Opened in Theaters December 21, 1999](https://movies.theotgnetwork.com/2026/12/girl-interrupted-1999-release.html) | 2026-12-21 | Labels: 1990s Drama, Angelina Jolie, December 21, Girl Interrupted, Winona Ryder
 - [The President's Analyst Opened December 21, 1967](https://movies.theotgnetwork.com/2026/12/presidents-analyst-1967-release.html) | 2026-12-21 | Labels: 1960s Satire, Cult Films, December 21, James Coburn, The President's Analyst
-- [The Long Walk Home Opened December 21, 1990](https://movies.theotgnetwork.com/2026/12/long-walk-home-1990.html) | 2026-12-21 | Labels: Civil Rights Films, Montgomery Bus Boycott, Sissy Spacek, The Long Walk Home, Whoopi Goldberg
 
 ## The Journeyman Guild (Lane blog)
 
@@ -326,6 +326,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Folarin: Wale Mixtape Released December 24, 2012](https://music.theotgnetwork.com/2026/12/folarin-wale-mixtape-2012.html) | 2026-12-24 | Labels: DJ Clark Kent, Folarin, Mixtapes, Rick Ross, Wale
+- [Dabbin Fever: Rich the Kid Mixtape Released December 24, 2015](https://music.theotgnetwork.com/2026/12/dabbin-fever-rich-the-kid-2015.html) | 2026-12-24 | Labels: Dabbin Fever, Migos, Quality Control, Rich the Kid, Wiz Khalifa
 - [Walter B. Rogers: Victor Arranger Died December 24, 1939](https://music.theotgnetwork.com/2026/12/walter-rogers-died-december-1939.html) | 2026-12-24 | Labels: Arrangers, Cornet, Music, Victor Records, Walter B. Rogers
 - [Vernon Green: Medallions Leader Died December 24, 2000](https://music.theotgnetwork.com/2026/12/vernon-green-died-december-2000.html) | 2026-12-24 | Labels: Doo-Wop, Music, r&b, The Medallions, Vernon Green
 - [Carl Brisson: Born December 24, 1893 in Copenhagen](https://music.theotgnetwork.com/2026/12/carl-brisson-born-december-1893.html) | 2026-12-24 | Labels: 1930s, Carl Brisson, film, Music, Singers
@@ -374,8 +376,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Stronger with Each Tear: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/stronger-with-each-tear-release.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Mary J. Blige, Matriarch Records, r&b
 - [Hurricane Chris, Unleashed: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/hurricane-chris-unleashed-december-2009.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Hip Hop, Hurricane Chris, Polo Grounds Music
 - [Party All Night (Sleep All Day): Released December 21, 2010](https://music.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-21 | Labels: December 21, Party All Night (Sleep All Day), Pop Music, Sean Kingston, Single
-- [Carsten Woll: Died December 21, 1962](https://music.theotgnetwork.com/2026/12/carsten-woll-norwegian-tenor.html) | 2026-12-21 | Labels: Brunswick Records, Carsten Woll, Norwegian-American, Recording History, Tenor
-- [Huncho Jack, Jack Huncho: Released December 21, 2017](https://music.theotgnetwork.com/2026/12/huncho-jack-jack-huncho-album.html) | 2026-12-21 | Labels: Album Anniversary, HIP HOP, Huncho Jack, Quavo, Travis Scott
 
 ## O.T.G Shoes (Lane blog)
 
