@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T01:07:36Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T02:08:04Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Susan Lucci Turns 80 — The All My Children Star Born December 23, 1946](https://www.otgdailynews.com/2026/12/susan-lucci-born-december-23-1946.html) | 2026-12-24 | Labels: All My Children, Erica Kane, Soap Operas, Susan Lucci
+- [Finn Wolfhard Turns 24 — The Stranger Things Star Born December 23, 2002](https://www.otgdailynews.com/2026/12/finn-wolfhard-born-december-23-2002.html) | 2026-12-24 | Labels: Actors, Finn Wolfhard, Mike Wheeler, Stranger Things
 - [The Good, the Bad and the Ugly Turns 60 — Sergio Leone's Western, Released December 23, 1966](https://www.otgdailynews.com/2026/12/the-good-the-bad-and-the-ugly-december-23-1966.html) | 2026-12-24 | Labels: Clint Eastwood, Sergio Leone, the Bad and the Ugly, The Good, Westerns
 - [Dan Wilson Died December 23, 1986 — The Negro Leagues Outfielder, Remembered](https://www.otgdailynews.com/2026/12/dan-wilson-died-december-23-1986.html) | 2026-12-23 | Labels: Baseball, Dan Wilson, Homestead Grays, Negro Leagues
 - [Bienvenido Jiménez Died December 23, 1951 — The Cuban Second Baseman, Remembered](https://www.otgdailynews.com/2026/12/bienvenido-jimenez-died-december-23-1951.html) | 2026-12-23 | Labels: Baseball, Bienvenido Jiménez, Cuban League, Negro Leagues
@@ -61,13 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Chris Evert Turns 72 — The Tennis Great Born December 21, 1954](https://www.otgdailynews.com/2026/12/chris-evert-born-december-21-1954.html) | 2026-12-21 | Labels: Chris Evert, Grand Slam, Sports, Tennis
 - [Battleship Potemkin Premiered December 21, 1925 — Eisenstein's Silent Masterpiece Turns 101](https://www.otgdailynews.com/2026/12/battleship-potemkin-premiered-december-21-1925.html) | 2026-12-21 | Labels: Battleship Potemkin, Film, Sergei Eisenstein
 - [Boone and Crockett Club Turns 139 — Theodore Roosevelt's Club, Founded December 21, 1887](https://www.otgdailynews.com/2026/12/boone-and-crockett-club-founded-december-21-1887.html) | 2026-12-21 | Labels: Boone and Crockett Club, Conservation, History, Theodore Roosevelt
-- [American Colonization Society Turns 210 — Founded December 21, 1816, in Washington, D.C.](https://www.otgdailynews.com/2026/12/american-colonization-society-founded-december-21-1816.html) | 2026-12-21 | Labels: American Colonization Society, History, Liberia, Robert Finley
-- [Welcome to Marwen Turns 8 — Steve Carell's Film About Healing, Released December 21, 2018](https://www.otgdailynews.com/2026/12/welcome-to-marwen-turns-8-december-21-2018.html) | 2026-12-21 | Labels: Film, Robert Zemeckis, Steve Carell, Welcome to Marwen
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 45.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 46.
 
+- [Chet Baker Born December 23, 1929 — The Prince of Cool, Remembered](https://www.pariseighty.blog/2026/12/chet-baker-born-december-23-1929.html) | 2026-12-24 | Labels: Chet Baker, Cool Jazz, Jazz, Trumpet
 - [Quincy Jones III Turns 58 — The Producer Born December 23, 1968](https://www.pariseighty.blog/2026/12/quincy-jones-iii-born-december-23-1968.html) | 2026-12-23 | Labels: Hip-Hop, producers, QDIII, Quincy Jones III
 - [Eddie Vedder Turns 62 — The Pearl Jam Singer Born December 23, 1964](https://www.pariseighty.blog/2026/12/eddie-vedder-born-december-23-1964.html) | 2026-12-23 | Labels: Birthdays, Eddie Vedder, Pearl Jam, Rock
 - [Ghostly Swim 2 Turns 12 — Adult Swim and Ghostly International's Free Compilation, Released December 23, 2014](https://www.pariseighty.blog/2026/12/ghostly-swim-2-december-23-2014.html) | 2026-12-23 | Labels: Adult Swim, Electronic, Ghostly International, Ghostly Swim 2
@@ -300,13 +301,12 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 5.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 4.
 
 - [Night Trap: The Game That Built the Ratings Board](https://games.theotgnetwork.com/2026/12/night-trap-senate-hearings-ratings-board.html) | 2026-12-21 | Labels: Digital Pictures, ESRB, Full-Motion Video, Night Trap, Sega CD
 - [NBA Jam Tournament Edition: The Update That Went Three Deep](https://games.theotgnetwork.com/2026/12/nba-jam-tournament-edition-three-deep.html) | 2026-12-21 | Labels: Acclaim, Midway, NBA Jam Tournament Edition, Sega Genesis, Sports Games
 - [Mortal Kombat 3: The Run Button and the Invasion of Earthrealm](https://games.theotgnetwork.com/2026/12/mortal-kombat-3-genesis-run-button.html) | 2026-12-21 | Labels: Fighting Games, Midway, Mortal Kombat, Mortal Kombat 3, Sega Genesis
 - [The Need for Speed: Road & Track's Supercars on the 3DO](https://games.theotgnetwork.com/2026/12/need-for-speed-3do-road-track.html) | 2026-12-21 | Labels: 3DO, Electronic Arts, Racing Games, Road & Track, The Need for Speed
-- [Final Fantasy VI: Fourteen Heroes, an Opera, the Last in 2D](https://games.theotgnetwork.com/2026/12/final-fantasy-vi-fourteen-heroes-opera.html) | 2026-12-21 | Labels: Final Fantasy VI, Nobuo Uematsu, Role-Playing Games, Square, Yoshitaka Amano
 
 ## O.T.G Gear (Lane blog)
 

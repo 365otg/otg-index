@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-24T01:07:36Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-24T02:08:04Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Susan Lucci Turns 80 — The All My Children Star Born December 23, 1946](https://www.otgdailynews.com/2026/12/susan-lucci-born-december-23-1946.html): O.T.G Daily News, 2026-12-24. Labels: All My Children, Erica Kane, Soap Operas, Susan Lucci
+- [Finn Wolfhard Turns 24 — The Stranger Things Star Born December 23, 2002](https://www.otgdailynews.com/2026/12/finn-wolfhard-born-december-23-2002.html): O.T.G Daily News, 2026-12-24. Labels: Actors, Finn Wolfhard, Mike Wheeler, Stranger Things
+- [Chet Baker Born December 23, 1929 — The Prince of Cool, Remembered](https://www.pariseighty.blog/2026/12/chet-baker-born-december-23-1929.html): PARIS EIGHTY, 2026-12-24. Labels: Chet Baker, Cool Jazz, Jazz, Trumpet
 - [The Good, the Bad and the Ugly Turns 60 — Sergio Leone's Western, Released December 23, 1966](https://www.otgdailynews.com/2026/12/the-good-the-bad-and-the-ugly-december-23-1966.html): O.T.G Daily News, 2026-12-24. Labels: Clint Eastwood, Sergio Leone, the Bad and the Ugly, The Good, Westerns
 - [Sikorsky S-92 Turns 28 — First Flight December 23, 1998](https://www.supplythework.xyz/2026/12/sikorsky-s-92-first-flight-december-23-1998.html): Supply The Work, 2026-12-24. Labels: Aviation, Helicopters, Sikorsky, Sikorsky S-92
 - [Nigo Turns 56 — The BAPE Founder Born December 23, 1970](https://www.supplythework.xyz/2026/12/nigo-born-december-23-1970.html): Supply The Work, 2026-12-23. Labels: BAPE, Kenzo, Nigo, Streetwear
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Sikorsky S-92: First Flight December 23, 1998](https://cars.theotgnetwork.com/2026/12/sikorsky-first-flight-december-1998.html): O.T.G Cars, 2026-12-23. Labels: December 23, First Flight, Helicopter, Sikorsky, Sikorsky S-92
 - [Nigo: Born December 23, 1970](https://culture.theotgnetwork.com/2026/12/nigo-born-december-1970.html): O.T.G Culture, 2026-12-23. Labels: BAPE, December 23, Japanese Fashion, Nigo, Streetwear
 - [Bravehearted Turns 23 — The Bravehearts' Debut Album, Released December 23, 2003](https://www.pariseighty.blog/2026/12/bravehearted-bravehearts-december-23-2003.html): PARIS EIGHTY, 2026-12-23. Labels: Bravehearted, Bravehearts, Hip-Hop, Nas
-- [Wilmer Harris: Died December 23, 2004](https://sports.theotgnetwork.com/2026/12/wilmer-harris-died-december-2004.html): O.T.G Sports, 2026-12-23. Labels: Baseball History, December 23, Negro Leagues, Philadelphia Stars, Wilmer Harris
-- [Clint Eastwood Dies at 96](https://www.otgdailynews.com/2026/12/clint-eastwood-dies-at-96.html): O.T.G Daily News, 2026-12-23. Labels: Breaking News, Clint Eastwood, Film, Hollywood, Obituary
-- [Lincoln Williams: Born December 23, 1917](https://sports.theotgnetwork.com/2026/12/lincoln-williams-born-december-1917.html): O.T.G Sports, 2026-12-23. Labels: Baseball History, December 23, Lincoln Williams, Negro Leagues, New York Cubans
 
 ## Optional
 
