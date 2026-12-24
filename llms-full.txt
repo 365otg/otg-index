@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T20:58:42Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T22:03:32Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -137,8 +137,9 @@ The tech lane: gear, software and tools for working creators. Home: [https://www
 
 ## O.T.G Deals (House blog)
 
-Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](https://deals.theotgnetwork.com/). [sitemap.xml](https://deals.theotgnetwork.com/sitemap.xml) | [atom.xml](https://deals.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](https://deals.theotgnetwork.com/). [sitemap.xml](https://deals.theotgnetwork.com/sitemap.xml) | [atom.xml](https://deals.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
+- [Mega Man 2 Launched December 24, 1988 — Capcom's Christmas Eve Classic](https://deals.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-24 | Labels: Capcom, Mega Man 2, Nintendo, Video Games
 - [Kingdom Hearts II Turns 21 — The PlayStation 2 Classic, Released in Japan December 22, 2005](https://deals.theotgnetwork.com/2026/12/kingdom-hearts-ii-december-22-2005.html) | 2026-12-22 | Labels: Games, Kingdom Hearts II, PlayStation 2, Square Enix
 
 ## O.T.G History (Lane blog)
@@ -230,7 +231,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 28.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
 - [Jack London: Released December 24, 1943](https://movies.theotgnetwork.com/2026/12/jack-london-film-december-1943.html) | 2026-12-24 | Labels: 1940s Film, Jack London, Michael O'Shea, Susan Hayward, United Artists
 - [There's That Woman Again: Released December 24, 1938](https://movies.theotgnetwork.com/2026/12/theres-that-woman-again-1938.html) | 2026-12-24 | Labels: Comedy Mystery, December 24, Melvyn Douglas, There's That Woman Again, Virginia Bruce
@@ -259,7 +260,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Bonfire of the Vanities Opened December 21, 1990](https://movies.theotgnetwork.com/2026/12/bonfire-of-the-vanities-1990.html) | 2026-12-21 | Labels: Brian De Palma, December 21, The Bonfire of the Vanities, Tom Hanks, Tom Wolfe
 - [Walk Hard: The Dewey Cox Story Opened December 21, 2007](https://movies.theotgnetwork.com/2026/12/walk-hard-dewey-cox-2007.html) | 2026-12-21 | Labels: Comedy Films, John C. Reilly, Judd Apatow, Music Biopic Parody, Walk Hard
 - [Girl, Interrupted Opened in Theaters December 21, 1999](https://movies.theotgnetwork.com/2026/12/girl-interrupted-1999-release.html) | 2026-12-21 | Labels: 1990s Drama, Angelina Jolie, December 21, Girl Interrupted, Winona Ryder
-- [The President's Analyst Opened December 21, 1967](https://movies.theotgnetwork.com/2026/12/presidents-analyst-1967-release.html) | 2026-12-21 | Labels: 1960s Satire, Cult Films, December 21, James Coburn, The President's Analyst
 
 ## The Journeyman Guild (Lane blog)
 
