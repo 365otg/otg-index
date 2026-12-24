@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-24T17:04:31Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-24T18:00:20Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Run the Jewels 3 Dropped Christmas Eve, 2016 — Three Weeks Early](https://www.pariseighty.blog/2026/12/blog-post_57.html): PARIS EIGHTY, 2026-12-24. Labels: El-P, Killer Mike, Run the Jewels, Run the Jewels 3
 - [Dave Bartholomew Was Born December 24, 1918 — The Architect of New Orleans R&B](https://www.otgdailynews.com/2026/12/dave-bartholomew-born-december-24-1918.html): O.T.G Daily News, 2026-12-24. Labels: Black History, Dave Bartholomew, Fats Domino, New Orleans
 - [Post Malone Dropped 'Wow' on Christmas Eve, 2018](https://www.pariseighty.blog/2026/12/blog-post_354.html): PARIS EIGHTY, 2026-12-24. Labels: Hollywood's Bleeding, Post Malone, Republic Records, Wow
 - [Rick Ross Dropped Ashes to Ashes on Christmas Eve, 2010](https://www.pariseighty.blog/2026/12/blog-post_24.html): PARIS EIGHTY, 2026-12-24. Labels: Ashes to Ashes, Maybach Music Group, Mixtapes, Rick Ross
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Run the Jewels 3: Surprise Release on December 24, 2016](https://music.theotgnetwork.com/2026/12/run-the-jewels-3-december-2016.html): O.T.G Music, 2026-12-24. Labels: Albums, December 24, El-P, Killer Mike, Run the Jewels
 - [There's That Woman Again Opened December 24, 1938](https://www.otgdailynews.com/2026/12/theres-that-woman-again-december-24-1938.html): O.T.G Daily News, 2026-12-24. Labels: Film, Melvyn Douglas, There's That Woman Again, Virginia Bruce
 - [Dave Bartholomew: Born December 24, 1918 in Louisiana](https://history.theotgnetwork.com/2026/12/dave-bartholomew-born-1918.html): O.T.G History, 2026-12-24. Labels: Dave Bartholomew, December 24, Fats Domino, New Orleans, Rock and Roll Hall of Fame
-- [Wow.: Post Malone's Single Released December 24, 2018](https://music.theotgnetwork.com/2026/12/post-malone-wow-december-2018.html): O.T.G Music, 2026-12-24. Labels: Billboard Hot 100, December 24, Post Malone, Republic Records, Singles
 
 ## Optional
 

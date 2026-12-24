@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T17:04:31Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T18:00:20Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -68,6 +68,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Run the Jewels 3 Dropped Christmas Eve, 2016 — Three Weeks Early](https://www.pariseighty.blog/2026/12/blog-post_57.html) | 2026-12-24 | Labels: El-P, Killer Mike, Run the Jewels, Run the Jewels 3
 - [Post Malone Dropped 'Wow' on Christmas Eve, 2018](https://www.pariseighty.blog/2026/12/blog-post_354.html) | 2026-12-24 | Labels: Hollywood's Bleeding, Post Malone, Republic Records, Wow
 - [Rick Ross Dropped Ashes to Ashes on Christmas Eve, 2010](https://www.pariseighty.blog/2026/12/blog-post_24.html) | 2026-12-24 | Labels: Ashes to Ashes, Maybach Music Group, Mixtapes, Rick Ross
 - [Nas Dropped Magic on Christmas Eve, 2021 — A Surprise Album With Hit-Boy](https://www.pariseighty.blog/2026/12/nas-magic-december-24-2021.html) | 2026-12-24 | Labels: Hit-Boy, Magic, Mass Appeal Records, Nas
@@ -117,7 +118,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [The Marathon Turns 16 — Nipsey Hussle's First All Money In Mixtape, Released December 21, 2010](https://www.pariseighty.blog/2026/12/the-marathon-nipsey-hussle-december-21-2010.html) | 2026-12-21 | Labels: All Money In, Hip-Hop, Nipsey Hussle, The Marathon
 - [...And Then There Was X Turns 27 — DMX's Third Straight No. 1 Album, Released December 21, 1999](https://www.pariseighty.blog/2026/12/and-then-there-was-x-dmx-december-21-1999.html) | 2026-12-21 | Labels: ... And Then There Was X, DMX, Hip-Hop, Ruff Ryders
 - [Apollo Kids Turns 16 — Ghostface Killah's Ninth Album, Released December 21, 2010](https://www.pariseighty.blog/2026/12/apollo-kids-ghostface-killah-december-21-2010.html) | 2026-12-21 | Labels: Apollo Kids, Ghostface Killah, Hip-Hop, Wu-Tang Clan
-- [Disco Inferno Turns 22 — 50 Cent's Lead Single From The Massacre, Released December 21, 2004](https://www.pariseighty.blog/2026/12/disco-inferno-50-cent-december-21-2004.html) | 2026-12-21 | Labels: 50 Cent, Disco Inferno, Hip-Hop, The Massacre
 
 ## Supply The Work (House blog)
 
