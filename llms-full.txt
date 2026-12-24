@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T11:58:11Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T13:02:49Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -68,6 +68,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 48.
 
+- [Don't Go 2 Sleep Arrived Christmas Eve, 2001 — Makaveli and Daz Dillinger](https://www.pariseighty.blog/2026/12/dont-go-2-sleep-december-24-2001.html) | 2026-12-24 | Labels: Daz Dillinger, Don't Go 2 Sleep, Makaveli, Tupac Shakur
 - [The Beacon Theatre Opened Christmas Eve, 1929 — Two Months After the Crash](https://www.pariseighty.blog/2026/12/beacon-theatre-opened-december-24-1929.html) | 2026-12-24 | Labels: Beacon Theatre, Broadway, Concert Halls, New York City
 - [Lee Dorsey Was Born December 24, 1924 — The Voice of 'Working in the Coal Mine'](https://www.pariseighty.blog/2026/12/lee-dorsey-born-december-24-1924.html) | 2026-12-24 | Labels: Allen Toussaint, Lee Dorsey, New Orleans, r&b
 - [The Natch'l Blues Turns 58 — Taj Mahal's Second Album, Released December 23, 1968](https://www.pariseighty.blog/2026/12/the-natchl-blues-taj-mahal-december-23-1968.html) | 2026-12-24 | Labels: albums, Blues, Taj Mahal, The Natch'l Blues
@@ -115,7 +116,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Disco Inferno Turns 22 — 50 Cent's Lead Single From The Massacre, Released December 21, 2004](https://www.pariseighty.blog/2026/12/disco-inferno-50-cent-december-21-2004.html) | 2026-12-21 | Labels: 50 Cent, Disco Inferno, Hip-Hop, The Massacre
 - [Still I Rise Turns 27 — 2Pac and the Outlawz, Released December 21, 1999](https://www.pariseighty.blog/2026/12/still-i-rise-2pac-december-21-1999.html) | 2026-12-21 | Labels: 2pac, Hip-Hop, Outlawz, Still I Rise
 - [Best Night of My Life Turns 16 — Jamie Foxx's Fourth Album, Released December 21, 2010](https://www.pariseighty.blog/2026/12/best-night-of-my-life-jamie-foxx-december-21-2010.html) | 2026-12-21 | Labels: albums, Best Night of My Life, Jamie Foxx, r&b
-- [Carla Thomas Was Born December 21, 1942 — The Queen of Memphis Soul](https://www.pariseighty.blog/2026/12/carla-thomas-born-december-21-1942.html) | 2026-12-21 | Labels: Carla Thomas, Memphis Soul, r&b, Stax
 
 ## Supply The Work (House blog)
 
@@ -209,12 +209,10 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 4.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
 - [Bruges: The Canal City That Kept Its Medieval Heart](https://travel.theotgnetwork.com/2026/12/bruges-canal-city-medieval-heart.html) | 2026-12-21 | Labels: Belfry of Bruges, Bruges, Flanders, Hanseatic League, West Flanders
 - [Zermatt: The Car-Free Village at the Foot of the Matterhorn](https://travel.theotgnetwork.com/2026/12/zermatt-car-free-village-matterhorn.html) | 2026-12-21 | Labels: Matterhorn, Swiss Alps, Switzerland, Valais, Zermatt
-- [Lucerne: Chapel Bridge, Old Town and the River Reuss](https://travel.theotgnetwork.com/2026/12/lucerne-chapel-bridge-lake-reuss.html) | 2026-12-21 | Labels: Chapel Bridge, Lake Lucerne, Lucerne, Reuss, Switzerland
-- [Oaxaca Became a State of Mexico on December 21, 1823](https://travel.theotgnetwork.com/2026/12/oaxaca-statehood-december-1823.html) | 2026-12-21 | Labels: Mexican States, Mexico, Monte Albán, Oaxaca, Travel History
 
 ## O.T.G Cars (Lane blog)
 
@@ -280,8 +278,13 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 21.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [Ryan Seacrest: Born December 24, 1974 in Atlanta](https://culture.theotgnetwork.com/2026/12/ryan-seacrest-born-december-1974.html) | 2026-12-24 | Labels: American Idol, Atlanta, Ryan Seacrest, Television, Wheel of Fortune
+- [Ricky Martin: Born December 24, 1971 in San Juan](https://culture.theotgnetwork.com/2026/12/ricky-martin-born-december-1971.html) | 2026-12-24 | Labels: Latin Pop, Livin' la Vida Loca, Menudo, Puerto Rico, Ricky Martin
+- [Howard Hughes: Born December 24, 1905 in Houston](https://culture.theotgnetwork.com/2026/12/howard-hughes-born-december-1905.html) | 2026-12-24 | Labels: Aviation, Houston, Howard Hughes, Hughes Aircraft, RKO Pictures
+- [Ava Gardner: Born December 24, 1922 in North Carolina](https://culture.theotgnetwork.com/2026/12/ava-gardner-born-december-1922.html) | 2026-12-24 | Labels: Ava Gardner, Classic Hollywood, MGM, North Carolina, The Killers
+- [Anthony Fauci: Born December 24, 1940 in Brooklyn](https://culture.theotgnetwork.com/2026/12/anthony-fauci-born-december-1940.html) | 2026-12-24 | Labels: Anthony Fauci, Brooklyn, National Institutes of Health, NIAID, Public Health
 - [Michelle Thomas, Died December 23, 1998](https://culture.theotgnetwork.com/2026/12/michelle-thomas-died-december-23-1998.html) | 2026-12-23 | Labels: Culture, December 23, Family Matters, Michelle Thomas, Television
 - [Brian Babylon, Born December 23, 1975](https://culture.theotgnetwork.com/2026/12/brian-babylon-born-december-23-1975.html) | 2026-12-23 | Labels: Brian Babylon, Chicago, Comedy, Culture, December 23
 - [T.J. Oshie: Born December 23, 1986 in Mount Vernon](https://culture.theotgnetwork.com/2026/12/tj-oshie-born-1986.html) | 2026-12-23 | Labels: NHL, St. Louis Blues, Stanley Cup, T.J. Oshie, Washington Capitals
@@ -302,25 +305,22 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Frank Zappa: Born December 21, 1940](https://culture.theotgnetwork.com/2026/12/frank-zappa-born-1940.html) | 2026-12-21 | Labels: Baltimore, Birthday, December 21, Frank Zappa, Rock Music
 - [Ali Siddiq's Mondays Special Premiered December 21, 2025](https://culture.theotgnetwork.com/2026/12/ali-siddiq-mondays-special-premiere.html) | 2026-12-21 | Labels: Ali Siddiq, Comedy Specials, December 21, O.T.G Culture, Stand-Up Comedy
 - [Marca: First Published December 21, 1938](https://culture.theotgnetwork.com/2026/12/marca-newspaper-first-issue.html) | 2026-12-21 | Labels: December 21, Madrid, Marca, Spain, Sports Newspaper
-- [Quinta Brunson Was Born on December 21, 1989](https://culture.theotgnetwork.com/2026/12/quinta-brunson-born-december-1989.html) | 2026-12-21 | Labels: Abbott Elementary, Black Women in Comedy, Emmy Awards, Philadelphia, Quinta Brunson
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 3.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
 - [Night Trap: The Game That Built the Ratings Board](https://games.theotgnetwork.com/2026/12/night-trap-senate-hearings-ratings-board.html) | 2026-12-21 | Labels: Digital Pictures, ESRB, Full-Motion Video, Night Trap, Sega CD
 - [NBA Jam Tournament Edition: The Update That Went Three Deep](https://games.theotgnetwork.com/2026/12/nba-jam-tournament-edition-three-deep.html) | 2026-12-21 | Labels: Acclaim, Midway, NBA Jam Tournament Edition, Sega Genesis, Sports Games
-- [Mortal Kombat 3: The Run Button and the Invasion of Earthrealm](https://games.theotgnetwork.com/2026/12/mortal-kombat-3-genesis-run-button.html) | 2026-12-21 | Labels: Fighting Games, Midway, Mortal Kombat, Mortal Kombat 3, Sega Genesis
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 5.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 4.
 
 - [Phonograph: Edison's Patent Filed December 24, 1877](https://gear.theotgnetwork.com/2026/12/edison-phonograph-patent-1877.html) | 2026-12-24 | Labels: December 24, Patent, Phonograph, Recorded Sound, Thomas Edison
 - [Djembe: The Goblet Drum of the Mande World](https://gear.theotgnetwork.com/2026/12/djembe-goblet-drum-mande-world.html) | 2026-12-21 | Labels: Djembe, Goblet Drum, Hand Drums, Percussion Instruments, West African Music
 - [Vox Clyde McCoy Wah: The First Wah Ever Sold](https://gear.theotgnetwork.com/2026/12/vox-clyde-mccoy-first-wah.html) | 2026-12-21 | Labels: Clyde McCoy, Guitar Effects Pedals, Signature Pedals, Vox, Vox Clyde McCoy
 - [Wah-Wah Pedal: The Accident That Taught Guitars to Cry](https://gear.theotgnetwork.com/2026/12/wah-wah-pedal-november-1966-accident.html) | 2026-12-21 | Labels: Clyde McCoy, Cry Baby, Guitar Effects Pedals, Vox, Wah-Wah Pedal
-- [Banjo: The African Instrument America Made Its Own](https://gear.theotgnetwork.com/2026/12/banjo-african-roots-american-making.html) | 2026-12-21 | Labels: Banjo, Bluegrass, Clawhammer, Five-String Banjo, String Instruments
 
 ## O.T.G Music (Lane blog)
 
