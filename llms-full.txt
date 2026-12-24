@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T08:59:15Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T10:03:23Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [There's That Woman Again Opened December 24, 1938](https://www.otgdailynews.com/2026/12/theres-that-woman-again-december-24-1938.html) | 2026-12-24 | Labels: Film, Melvyn Douglas, There's That Woman Again, Virginia Bruce
 - [True Confession Opened December 24, 1937 — Lombard and MacMurray's Last Pairing](https://www.otgdailynews.com/2026/12/true-confession-december-24-1937.html) | 2026-12-24 | Labels: Carole Lombard, Film, Fred MacMurray, True Confession
 - [I'm Not Rappaport Opened December 24, 1996 — Matthau and Davis on the Bench](https://www.otgdailynews.com/2026/12/im-not-rappaport-december-24-1996.html) | 2026-12-24 | Labels: Film, I'm Not Rappaport, Ossie Davis, Walter Matthau
 - [Ida B. Wells Won Her Railroad Case on Christmas Eve, 1884](https://www.otgdailynews.com/2026/12/ida-b-wells-railroad-case-december-24-1884.html) | 2026-12-24 | Labels: Black History, Chesapeake and Ohio Railroad, Civil Rights, Ida B. Wells
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [St Trinian's Turns 19 — The School Comedy, Released December 21, 2007](https://www.otgdailynews.com/2026/12/st-trinians-december-21-2007.html) | 2026-12-22 | Labels: British Comedy, Colin Firth, Rupert Everett, St Trinian's
 - [China Strike Force Turns 26 — The Hong Kong Action Film, Released December 21, 2000](https://www.otgdailynews.com/2026/12/china-strike-force-december-21-2000.html) | 2026-12-22 | Labels: Aaron Kwok, Action, China Strike Force, Hong Kong Film
 - [Samuel L. Jackson Turns 78 — The Actor Born December 21, 1948](https://www.otgdailynews.com/2026/12/samuel-l-jackson-born-december-21-1948.html) | 2026-12-22 | Labels: Actors, Film, Pulp Fiction, Samuel L. Jackson
-- [Ray Romano Turns 69 — The Comedian Born December 21, 1957](https://www.otgdailynews.com/2026/12/ray-romano-born-december-21-1957.html) | 2026-12-21 | Labels: Comedy, Everybody Loves Raymond, Ray Romano, Television
 
 ## Paris Eighty (House blog)
 
@@ -144,6 +144,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [Dave Bartholomew: Born December 24, 1918 in Louisiana](https://history.theotgnetwork.com/2026/12/dave-bartholomew-born-1918.html) | 2026-12-24 | Labels: Dave Bartholomew, December 24, Fats Domino, New Orleans, Rock and Roll Hall of Fame
 - [Aladdin: The Las Vegas Hotel That Opened as the Tallyho in 1962](https://history.theotgnetwork.com/2026/12/aladdin-tallyho-las-vegas-1962.html) | 2026-12-24 | Labels: Aladdin Hotel, December 24, Hotel History, Las Vegas, Las Vegas Strip
 - [Ida B. Wells: Won Her Railroad Suit December 24, 1884](https://history.theotgnetwork.com/2026/12/ida-b-wells-railroad-suit-1884.html) | 2026-12-24 | Labels: Chesapeake and Ohio Railroad, Civil Rights, December 24, Ida B. Wells, Memphis
 - [Fredi Washington Born in Savannah on December 23, 1903](https://history.theotgnetwork.com/2026/12/fredi-washington-born-december-1903.html) | 2026-12-23 | Labels: Black History, Fredi Washington, Harlem Renaissance, Imitation of Life, Negro Actors Guild
@@ -168,7 +169,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Albert King: Died December 21, 1992](https://history.theotgnetwork.com/2026/12/albert-king-died-1992.html) | 2026-12-21 | Labels: Albert King, Blues, December 21, Memphis, Stax Records
 - [Cairo University: Founded December 21, 1908](https://history.theotgnetwork.com/2026/12/cairo-university-founded-1908.html) | 2026-12-21 | Labels: 1908, Cairo University, December 21, Egypt, Universities
 - [Florence Griffith Joyner: Born December 21, 1959](https://history.theotgnetwork.com/2026/12/florence-griffith-joyner-birthday.html) | 2026-12-21 | Labels: December 21, Florence Griffith Joyner, Olympic Games, Track and Field, World Records
-- [Josh Gibson: Born December 21, 1911](https://history.theotgnetwork.com/2026/12/josh-gibson-born-1911.html) | 2026-12-21 | Labels: Baseball Hall of Fame, December 21, Homestead Grays, Josh Gibson, Negro Leagues
 
 ## O.T.G Sports (Lane blog)
 
@@ -324,6 +324,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Walter B. Rogers: Victor Arranger Died December 24, 1939](https://music.theotgnetwork.com/2026/12/walter-rogers-died-december-1939.html) | 2026-12-24 | Labels: Arrangers, Cornet, Music, Victor Records, Walter B. Rogers
+- [Vernon Green: Medallions Leader Died December 24, 2000](https://music.theotgnetwork.com/2026/12/vernon-green-died-december-2000.html) | 2026-12-24 | Labels: Doo-Wop, Music, r&b, The Medallions, Vernon Green
+- [Carl Brisson: Born December 24, 1893 in Copenhagen](https://music.theotgnetwork.com/2026/12/carl-brisson-born-december-1893.html) | 2026-12-24 | Labels: 1930s, Carl Brisson, film, Music, Singers
+- [Run the Jewels 3: Surprise Release on December 24, 2016](https://music.theotgnetwork.com/2026/12/run-the-jewels-3-december-2016.html) | 2026-12-24 | Labels: Albums, December 24, El-P, Killer Mike, Run the Jewels
 - [Wow.: Post Malone's Single Released December 24, 2018](https://music.theotgnetwork.com/2026/12/post-malone-wow-december-2018.html) | 2026-12-24 | Labels: Billboard Hot 100, December 24, Post Malone, Republic Records, Singles
 - [Ashes to Ashes: Rick Ross Mixtape, December 24, 2010](https://music.theotgnetwork.com/2026/12/rick-ross-ashes-to-ashes-2010.html) | 2026-12-24 | Labels: December 24, Maybach Music Group, Meek Mill, Mixtapes, Rick Ross
 - [Magic: Nas's Surprise Album Released December 24, 2021](https://music.theotgnetwork.com/2026/12/nas-magic-december-2021.html) | 2026-12-24 | Labels: Albums, December 24, Hit-Boy, Mass Appeal Records, Nas
@@ -370,10 +374,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Party All Night (Sleep All Day): Released December 21, 2010](https://music.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-21 | Labels: December 21, Party All Night (Sleep All Day), Pop Music, Sean Kingston, Single
 - [Carsten Woll: Died December 21, 1962](https://music.theotgnetwork.com/2026/12/carsten-woll-norwegian-tenor.html) | 2026-12-21 | Labels: Brunswick Records, Carsten Woll, Norwegian-American, Recording History, Tenor
 - [Huncho Jack, Jack Huncho: Released December 21, 2017](https://music.theotgnetwork.com/2026/12/huncho-jack-jack-huncho-album.html) | 2026-12-21 | Labels: Album Anniversary, HIP HOP, Huncho Jack, Quavo, Travis Scott
-- [Willie D, Controversy: Released December 21, 1989](https://music.theotgnetwork.com/2026/12/willie-d-controversy-album.html) | 2026-12-21 | Labels: Album Anniversary, Controversy, HIP HOP, Rap-A-Lot Records, Willie D
-- [Young Money, We Are Young Money: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/we-are-young-money-album.html) | 2026-12-21 | Labels: Album Anniversary, HIP HOP, Lil Wayne, We Are Young Money, Young Money Entertainment
-- [The Mind of Mannie Fresh: Released December 21, 2004](https://music.theotgnetwork.com/2026/12/mind-of-mannie-fresh-album.html) | 2026-12-21 | Labels: Cash Money Records, December 21, Mannie Fresh, Southern Rap, The Mind of Mannie Fresh
-- [808 State, Thermo Kings: Released December 21, 1996](https://music.theotgnetwork.com/2026/12/thermo-kings-remix-album.html) | 2026-12-21 | Labels: 808 State, December 21, Electronic Music, Remix Album, Thermo Kings
 
 ## O.T.G Shoes (Lane blog)
 

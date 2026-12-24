@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-24T08:59:15Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-24T10:03:23Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Walter B. Rogers: Victor Arranger Died December 24, 1939](https://music.theotgnetwork.com/2026/12/walter-rogers-died-december-1939.html): O.T.G Music, 2026-12-24. Labels: Arrangers, Cornet, Music, Victor Records, Walter B. Rogers
+- [Vernon Green: Medallions Leader Died December 24, 2000](https://music.theotgnetwork.com/2026/12/vernon-green-died-december-2000.html): O.T.G Music, 2026-12-24. Labels: Doo-Wop, Music, r&b, The Medallions, Vernon Green
+- [Carl Brisson: Born December 24, 1893 in Copenhagen](https://music.theotgnetwork.com/2026/12/carl-brisson-born-december-1893.html): O.T.G Music, 2026-12-24. Labels: 1930s, Carl Brisson, film, Music, Singers
+- [Run the Jewels 3: Surprise Release on December 24, 2016](https://music.theotgnetwork.com/2026/12/run-the-jewels-3-december-2016.html): O.T.G Music, 2026-12-24. Labels: Albums, December 24, El-P, Killer Mike, Run the Jewels
+- [There's That Woman Again Opened December 24, 1938](https://www.otgdailynews.com/2026/12/theres-that-woman-again-december-24-1938.html): O.T.G Daily News, 2026-12-24. Labels: Film, Melvyn Douglas, There's That Woman Again, Virginia Bruce
+- [Dave Bartholomew: Born December 24, 1918 in Louisiana](https://history.theotgnetwork.com/2026/12/dave-bartholomew-born-1918.html): O.T.G History, 2026-12-24. Labels: Dave Bartholomew, December 24, Fats Domino, New Orleans, Rock and Roll Hall of Fame
 - [Wow.: Post Malone's Single Released December 24, 2018](https://music.theotgnetwork.com/2026/12/post-malone-wow-december-2018.html): O.T.G Music, 2026-12-24. Labels: Billboard Hot 100, December 24, Post Malone, Republic Records, Singles
 - [Ashes to Ashes: Rick Ross Mixtape, December 24, 2010](https://music.theotgnetwork.com/2026/12/rick-ross-ashes-to-ashes-2010.html): O.T.G Music, 2026-12-24. Labels: December 24, Maybach Music Group, Meek Mill, Mixtapes, Rick Ross
 - [True Confession Opened December 24, 1937 — Lombard and MacMurray's Last Pairing](https://www.otgdailynews.com/2026/12/true-confession-december-24-1937.html): O.T.G Daily News, 2026-12-24. Labels: Carole Lombard, Film, Fred MacMurray, True Confession
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [The Natch'l Blues Turns 58 — Taj Mahal's Second Album, Released December 23, 1968](https://www.pariseighty.blog/2026/12/the-natchl-blues-taj-mahal-december-23-1968.html): PARIS EIGHTY, 2026-12-24. Labels: albums, Blues, Taj Mahal, The Natch'l Blues
 - [T.J. Oshie Turns 40 — The Stanley Cup Champion Born December 23, 1986](https://www.otgdailynews.com/2026/12/tj-oshie-born-december-23-1986.html): O.T.G Daily News, 2026-12-24. Labels: Hockey, NHL, T.J. Oshie, Washington Capitals
 - [Susan Lucci Turns 80 — The All My Children Star Born December 23, 1946](https://www.otgdailynews.com/2026/12/susan-lucci-born-december-23-1946.html): O.T.G Daily News, 2026-12-24. Labels: All My Children, Erica Kane, Soap Operas, Susan Lucci
-- [Finn Wolfhard Turns 24 — The Stranger Things Star Born December 23, 2002](https://www.otgdailynews.com/2026/12/finn-wolfhard-born-december-23-2002.html): O.T.G Daily News, 2026-12-24. Labels: Actors, Finn Wolfhard, Mike Wheeler, Stranger Things
-- [Chet Baker Born December 23, 1929 — The Prince of Cool, Remembered](https://www.pariseighty.blog/2026/12/chet-baker-born-december-23-1929.html): PARIS EIGHTY, 2026-12-24. Labels: Chet Baker, Cool Jazz, Jazz, Trumpet
-- [The Good, the Bad and the Ugly Turns 60 — Sergio Leone's Western, Released December 23, 1966](https://www.otgdailynews.com/2026/12/the-good-the-bad-and-the-ugly-december-23-1966.html): O.T.G Daily News, 2026-12-24. Labels: Clint Eastwood, Sergio Leone, the Bad and the Ugly, The Good, Westerns
-- [Sikorsky S-92 Turns 28 — First Flight December 23, 1998](https://www.supplythework.xyz/2026/12/sikorsky-s-92-first-flight-december-23-1998.html): Supply The Work, 2026-12-24. Labels: Aviation, Helicopters, Sikorsky, Sikorsky S-92
-- [Nigo Turns 56 — The BAPE Founder Born December 23, 1970](https://www.supplythework.xyz/2026/12/nigo-born-december-23-1970.html): Supply The Work, 2026-12-23. Labels: BAPE, Kenzo, Nigo, Streetwear
-- [Cottonwood: Expanded Edition December 23, 2019](https://music.theotgnetwork.com/2026/12/cottonwood-expanded-edition-december-23.html): O.T.G Music, 2026-12-23. Labels: 2019-12-23, Cottonwood, Music
 
 ## Optional
 
