@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-23T22:03:26Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-24T00:04:07Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Nigo Turns 56 — The BAPE Founder Born December 23, 1970](https://www.supplythework.xyz/2026/12/nigo-born-december-23-1970.html): Supply The Work, 2026-12-23. Labels: BAPE, Kenzo, Nigo, Streetwear
 - [Cottonwood: Expanded Edition December 23, 2019](https://music.theotgnetwork.com/2026/12/cottonwood-expanded-edition-december-23.html): O.T.G Music, 2026-12-23. Labels: 2019-12-23, Cottonwood, Music
 - [Dan Wilson Died December 23, 1986 — The Negro Leagues Outfielder, Remembered](https://www.otgdailynews.com/2026/12/dan-wilson-died-december-23-1986.html): O.T.G Daily News, 2026-12-23. Labels: Baseball, Dan Wilson, Homestead Grays, Negro Leagues
 - [Capital Steez — Died December 23, 2012, Aged 19](https://music.theotgnetwork.com/2026/12/capital-steez-died-december-23-2012.html): O.T.G Music, 2026-12-23. Labels: 2012-12-23, Brooklyn, Capital Steez, Music, Pro Era
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Lincoln Williams: Born December 23, 1917](https://sports.theotgnetwork.com/2026/12/lincoln-williams-born-december-1917.html): O.T.G Sports, 2026-12-23. Labels: Baseball History, December 23, Lincoln Williams, Negro Leagues, New York Cubans
 - [Fredi Washington Was Born December 23, 1903 — The Imitation of Life Actress, Remembered](https://www.otgdailynews.com/2026/12/fredi-washington-born-december-23-1903.html): O.T.G Daily News, 2026-12-23. Labels: Actresses, Black History, Fredi Washington, Imitation of Life
 - [Vet Barnes: Born December 23, 1911](https://sports.theotgnetwork.com/2026/12/vet-barnes-born-december-1911.html): O.T.G Sports, 2026-12-23. Labels: Baseball History, December 23, Kansas City Monarchs, Negro Leagues, Vet Barnes
-- [Victoriano Sosa: Born December 23, 1918](https://sports.theotgnetwork.com/2026/12/victoriano-sosa-born-december-1918.html): O.T.G Sports, 2026-12-23. Labels: Baseball History, December 23, Homestead Grays, Negro Leagues, Victoriano Sosa
 
 ## Optional
 
