@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T06:32:05Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T07:02:40Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 47.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 48.
 
+- [Lee Dorsey Was Born December 24, 1924 — The Voice of 'Working in the Coal Mine'](https://www.pariseighty.blog/2026/12/lee-dorsey-born-december-24-1924.html) | 2026-12-24 | Labels: Allen Toussaint, Lee Dorsey, New Orleans, r&b
 - [The Natch'l Blues Turns 58 — Taj Mahal's Second Album, Released December 23, 1968](https://www.pariseighty.blog/2026/12/the-natchl-blues-taj-mahal-december-23-1968.html) | 2026-12-24 | Labels: albums, Blues, Taj Mahal, The Natch'l Blues
 - [Chet Baker Born December 23, 1929 — The Prince of Cool, Remembered](https://www.pariseighty.blog/2026/12/chet-baker-born-december-23-1929.html) | 2026-12-24 | Labels: Chet Baker, Cool Jazz, Jazz, Trumpet
 - [Quincy Jones III Turns 58 — The Producer Born December 23, 1968](https://www.pariseighty.blog/2026/12/quincy-jones-iii-born-december-23-1968.html) | 2026-12-23 | Labels: Hip-Hop, producers, QDIII, Quincy Jones III
@@ -311,19 +312,19 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 6.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 5.
 
 - [Phonograph: Edison's Patent Filed December 24, 1877](https://gear.theotgnetwork.com/2026/12/edison-phonograph-patent-1877.html) | 2026-12-24 | Labels: December 24, Patent, Phonograph, Recorded Sound, Thomas Edison
 - [Djembe: The Goblet Drum of the Mande World](https://gear.theotgnetwork.com/2026/12/djembe-goblet-drum-mande-world.html) | 2026-12-21 | Labels: Djembe, Goblet Drum, Hand Drums, Percussion Instruments, West African Music
 - [Vox Clyde McCoy Wah: The First Wah Ever Sold](https://gear.theotgnetwork.com/2026/12/vox-clyde-mccoy-first-wah.html) | 2026-12-21 | Labels: Clyde McCoy, Guitar Effects Pedals, Signature Pedals, Vox, Vox Clyde McCoy
 - [Wah-Wah Pedal: The Accident That Taught Guitars to Cry](https://gear.theotgnetwork.com/2026/12/wah-wah-pedal-november-1966-accident.html) | 2026-12-21 | Labels: Clyde McCoy, Cry Baby, Guitar Effects Pedals, Vox, Wah-Wah Pedal
 - [Banjo: The African Instrument America Made Its Own](https://gear.theotgnetwork.com/2026/12/banjo-african-roots-american-making.html) | 2026-12-21 | Labels: Banjo, Bluegrass, Clawhammer, Five-String Banjo, String Instruments
-- [Eventide H3000: The Intelligent Pitch-Changer](https://gear.theotgnetwork.com/2026/12/eventide-h3000-intelligent-pitch-changer.html) | 2026-12-21 | Labels: Eventide, Eventide H3000, Harmonizer, Pitch Shifting, Studio Effects
 
 ## O.T.G Music (Lane blog)
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Beacon Theatre: Opened December 24, 1929, in New York](https://music.theotgnetwork.com/2026/12/beacon-theatre-opened-1929.html) | 2026-12-24 | Labels: Beacon Theatre, December 24, Movie Palaces, New York City, Warner Bros.
 - [Lee Dorsey: Born December 24, 1924, in New Orleans](https://music.theotgnetwork.com/2026/12/lee-dorsey-born-december-1924.html) | 2026-12-24 | Labels: Allen Toussaint, December 24, Lee Dorsey, New Orleans, Soul
 - [Cottonwood: Expanded Edition December 23, 2019](https://music.theotgnetwork.com/2026/12/cottonwood-expanded-edition-december-23.html) | 2026-12-23 | Labels: 2019-12-23, Cottonwood, Music
 - [Capital Steez — Died December 23, 2012, Aged 19](https://music.theotgnetwork.com/2026/12/capital-steez-died-december-23-2012.html) | 2026-12-23 | Labels: 2012-12-23, Brooklyn, Capital Steez, Music, Pro Era
@@ -373,7 +374,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Dionne Warwick, Here I Am: Released December 21, 1965](https://music.theotgnetwork.com/2026/12/dionne-warwick-here-i-am.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Dionne Warwick, Scepter Records, Soul
 - [Marvin Gaye, You: Released December 21, 1967](https://music.theotgnetwork.com/2026/12/marvin-gaye-you-single.html) | 2026-12-21 | Labels: December 21, Marvin Gaye, Motown, Tamla, You
 - [21 Savage, I Am > I Was: Released December 21, 2018](https://music.theotgnetwork.com/2026/12/21-savage-i-am-greater.html) | 2026-12-21 | Labels: 21 Savage, Album Anniversary, Atlanta, December 21, HIP HOP
-- [Nipsey Hussle, The Marathon: Released December 21, 2010](https://music.theotgnetwork.com/2026/12/nipsey-hussle-the-marathon.html) | 2026-12-21 | Labels: December 21, HIP HOP, Los Angeles, Mixtape, Nipsey Hussle
 
 ## O.T.G Shoes (Lane blog)
 
