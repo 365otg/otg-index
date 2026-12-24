@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-24T08:03:10Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-24T08:59:15Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Wow.: Post Malone's Single Released December 24, 2018](https://music.theotgnetwork.com/2026/12/post-malone-wow-december-2018.html): O.T.G Music, 2026-12-24. Labels: Billboard Hot 100, December 24, Post Malone, Republic Records, Singles
+- [Ashes to Ashes: Rick Ross Mixtape, December 24, 2010](https://music.theotgnetwork.com/2026/12/rick-ross-ashes-to-ashes-2010.html): O.T.G Music, 2026-12-24. Labels: December 24, Maybach Music Group, Meek Mill, Mixtapes, Rick Ross
+- [True Confession Opened December 24, 1937 — Lombard and MacMurray's Last Pairing](https://www.otgdailynews.com/2026/12/true-confession-december-24-1937.html): O.T.G Daily News, 2026-12-24. Labels: Carole Lombard, Film, Fred MacMurray, True Confession
+- [Magic: Nas's Surprise Album Released December 24, 2021](https://music.theotgnetwork.com/2026/12/nas-magic-december-2021.html): O.T.G Music, 2026-12-24. Labels: Albums, December 24, Hit-Boy, Mass Appeal Records, Nas
 - [I'm Me: Lil Wayne's Single Released December 24, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-im-me-december-2007.html): O.T.G Music, 2026-12-24. Labels: Cash Money Records, December 24, Lil Wayne, Singles, Tha Carter III
 - [Don't Go 2 Sleep: Makaveli and Daz EP, December 24, 2001](https://music.theotgnetwork.com/2026/12/dont-go-2-sleep-december-2001.html): O.T.G Music, 2026-12-24. Labels: Daz Dillinger, Death Row Records, December 24, Tupac Shakur, West Coast Hip Hop
 - [I'm Not Rappaport Opened December 24, 1996 — Matthau and Davis on the Bench](https://www.otgdailynews.com/2026/12/im-not-rappaport-december-24-1996.html): O.T.G Daily News, 2026-12-24. Labels: Film, I'm Not Rappaport, Ossie Davis, Walter Matthau
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Sikorsky S-92 Turns 28 — First Flight December 23, 1998](https://www.supplythework.xyz/2026/12/sikorsky-s-92-first-flight-december-23-1998.html): Supply The Work, 2026-12-24. Labels: Aviation, Helicopters, Sikorsky, Sikorsky S-92
 - [Nigo Turns 56 — The BAPE Founder Born December 23, 1970](https://www.supplythework.xyz/2026/12/nigo-born-december-23-1970.html): Supply The Work, 2026-12-23. Labels: BAPE, Kenzo, Nigo, Streetwear
 - [Cottonwood: Expanded Edition December 23, 2019](https://music.theotgnetwork.com/2026/12/cottonwood-expanded-edition-december-23.html): O.T.G Music, 2026-12-23. Labels: 2019-12-23, Cottonwood, Music
-- [Dan Wilson Died December 23, 1986 — The Negro Leagues Outfielder, Remembered](https://www.otgdailynews.com/2026/12/dan-wilson-died-december-23-1986.html): O.T.G Daily News, 2026-12-23. Labels: Baseball, Dan Wilson, Homestead Grays, Negro Leagues
-- [Capital Steez — Died December 23, 2012, Aged 19](https://music.theotgnetwork.com/2026/12/capital-steez-died-december-23-2012.html): O.T.G Music, 2026-12-23. Labels: 2012-12-23, Brooklyn, Capital Steez, Music, Pro Era
-- [Bienvenido Jiménez Died December 23, 1951 — The Cuban Second Baseman, Remembered](https://www.otgdailynews.com/2026/12/bienvenido-jimenez-died-december-23-1951.html): O.T.G Daily News, 2026-12-23. Labels: Baseball, Bienvenido Jiménez, Cuban League, Negro Leagues
-- [Bruce Petway Turns 141 — The Negro Leagues Catcher With the Rifle Arm, Born December 23, 1885](https://www.otgdailynews.com/2026/12/bruce-petway-born-december-23-1885.html): O.T.G Daily News, 2026-12-23. Labels: Baseball, Bruce Petway, Detroit Stars, Negro Leagues
 
 ## Optional
 
