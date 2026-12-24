@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-24T15:08:44Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-24T16:07:03Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Post Malone Dropped 'Wow' on Christmas Eve, 2018](https://www.pariseighty.blog/2026/12/blog-post_354.html): PARIS EIGHTY, 2026-12-24. Labels: Hollywood's Bleeding, Post Malone, Republic Records, Wow
 - [Rick Ross Dropped Ashes to Ashes on Christmas Eve, 2010](https://www.pariseighty.blog/2026/12/blog-post_24.html): PARIS EIGHTY, 2026-12-24. Labels: Ashes to Ashes, Maybach Music Group, Mixtapes, Rick Ross
 - [Nas Dropped Magic on Christmas Eve, 2021 — A Surprise Album With Hit-Boy](https://www.pariseighty.blog/2026/12/nas-magic-december-24-2021.html): PARIS EIGHTY, 2026-12-24. Labels: Hit-Boy, Magic, Mass Appeal Records, Nas
 - [Jack London: Released December 24, 1943](https://movies.theotgnetwork.com/2026/12/jack-london-film-december-1943.html): O.T.G Movies, 2026-12-24. Labels: 1940s Film, Jack London, Michael O'Shea, Susan Hayward, United Artists
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Dave Bartholomew: Born December 24, 1918 in Louisiana](https://history.theotgnetwork.com/2026/12/dave-bartholomew-born-1918.html): O.T.G History, 2026-12-24. Labels: Dave Bartholomew, December 24, Fats Domino, New Orleans, Rock and Roll Hall of Fame
 - [Wow.: Post Malone's Single Released December 24, 2018](https://music.theotgnetwork.com/2026/12/post-malone-wow-december-2018.html): O.T.G Music, 2026-12-24. Labels: Billboard Hot 100, December 24, Post Malone, Republic Records, Singles
 - [Ashes to Ashes: Rick Ross Mixtape, December 24, 2010](https://music.theotgnetwork.com/2026/12/rick-ross-ashes-to-ashes-2010.html): O.T.G Music, 2026-12-24. Labels: December 24, Maybach Music Group, Meek Mill, Mixtapes, Rick Ross
-- [True Confession Opened December 24, 1937 — Lombard and MacMurray's Last Pairing](https://www.otgdailynews.com/2026/12/true-confession-december-24-1937.html): O.T.G Daily News, 2026-12-24. Labels: Carole Lombard, Film, Fred MacMurray, True Confession
 
 ## Optional
 
