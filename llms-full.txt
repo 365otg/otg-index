@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T14:03:02Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T14:22:52Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 49.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Nas Dropped Magic on Christmas Eve, 2021 — A Surprise Album With Hit-Boy](https://www.pariseighty.blog/2026/12/nas-magic-december-24-2021.html) | 2026-12-24 | Labels: Hit-Boy, Magic, Mass Appeal Records, Nas
 - [Lil Wayne's 'I'm Me' Dropped Christmas Eve, 2007](https://www.pariseighty.blog/2026/12/lil-wayne-im-me-december-24-2007.html) | 2026-12-24 | Labels: I'm Me, Lil Wayne, Tha Carter III, The Leak
 - [Don't Go 2 Sleep Arrived Christmas Eve, 2001 — Makaveli and Daz Dillinger](https://www.pariseighty.blog/2026/12/dont-go-2-sleep-december-24-2001.html) | 2026-12-24 | Labels: Daz Dillinger, Don't Go 2 Sleep, Makaveli, Tupac Shakur
 - [The Beacon Theatre Opened Christmas Eve, 1929 — Two Months After the Crash](https://www.pariseighty.blog/2026/12/beacon-theatre-opened-december-24-1929.html) | 2026-12-24 | Labels: Beacon Theatre, Broadway, Concert Halls, New York City
@@ -120,7 +121,7 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 12.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 11.
 
 - [Edison Filed the Phonograph Patent on Christmas Eve, 1877](https://www.supplythework.xyz/2026/12/edison-phonograph-patent-december-24-1877.html) | 2026-12-24 | Labels: Inventions, Phonograph, Sound Recording, Thomas Edison
 - [Sikorsky S-92 Turns 28 — First Flight December 23, 1998](https://www.supplythework.xyz/2026/12/sikorsky-s-92-first-flight-december-23-1998.html) | 2026-12-24 | Labels: Aviation, Helicopters, Sikorsky, Sikorsky S-92
@@ -133,7 +134,6 @@ The tech lane: gear, software and tools for working creators. Home: [https://www
 - [Antonov An-225 Mriya First Flew December 21, 1988 — The Largest Plane Ever Built](https://www.supplythework.xyz/2026/12/antonov-an-225-mriya-first-flight-december-21-1988.html) | 2026-12-21 | Labels: An-225, Antonov An-225 Mriya, Aviation
 - [Marca Turns 88 — Spain's Sports Daily, Founded December 21, 1938](https://www.supplythework.xyz/2026/12/marca-newspaper-founded-december-21-1938.html) | 2026-12-21 | Labels: Football, Marca, Newspapers, Spain
 - [Sprint Corporation Turns 127 — The Phone Company Founded December 21, 1899](https://www.supplythework.xyz/2026/12/sprint-corporation-founded-december-21-1899.html) | 2026-12-21 | Labels: Business, Kansas, Sprint Corporation, Telephones
-- [Quinta Brunson Was Born December 21, 1989 — The Creator of Abbott Elementary](https://www.supplythework.xyz/2026/12/quinta-brunson-born-december-21-1989.html) | 2026-12-21 | Labels: Abbott Elementary, Comedy, Quinta Brunson, Television
 
 ## O.T.G Deals (House blog)
 

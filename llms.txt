@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-24T14:03:02Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-24T14:22:52Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Nas Dropped Magic on Christmas Eve, 2021 — A Surprise Album With Hit-Boy](https://www.pariseighty.blog/2026/12/nas-magic-december-24-2021.html): PARIS EIGHTY, 2026-12-24. Labels: Hit-Boy, Magic, Mass Appeal Records, Nas
 - [Jack London: Released December 24, 1943](https://movies.theotgnetwork.com/2026/12/jack-london-film-december-1943.html): O.T.G Movies, 2026-12-24. Labels: 1940s Film, Jack London, Michael O'Shea, Susan Hayward, United Artists
 - [Folarin: Wale Mixtape Released December 24, 2012](https://music.theotgnetwork.com/2026/12/folarin-wale-mixtape-2012.html): O.T.G Music, 2026-12-24. Labels: DJ Clark Kent, Folarin, Mixtapes, Rick Ross, Wale
 - [Lil Wayne's 'I'm Me' Dropped Christmas Eve, 2007](https://www.pariseighty.blog/2026/12/lil-wayne-im-me-december-24-2007.html): PARIS EIGHTY, 2026-12-24. Labels: I'm Me, Lil Wayne, Tha Carter III, The Leak
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Ashes to Ashes: Rick Ross Mixtape, December 24, 2010](https://music.theotgnetwork.com/2026/12/rick-ross-ashes-to-ashes-2010.html): O.T.G Music, 2026-12-24. Labels: December 24, Maybach Music Group, Meek Mill, Mixtapes, Rick Ross
 - [True Confession Opened December 24, 1937 — Lombard and MacMurray's Last Pairing](https://www.otgdailynews.com/2026/12/true-confession-december-24-1937.html): O.T.G Daily News, 2026-12-24. Labels: Carole Lombard, Film, Fred MacMurray, True Confession
 - [Magic: Nas's Surprise Album Released December 24, 2021](https://music.theotgnetwork.com/2026/12/nas-magic-december-2021.html): O.T.G Music, 2026-12-24. Labels: Albums, December 24, Hit-Boy, Mass Appeal Records, Nas
-- [I'm Me: Lil Wayne's Single Released December 24, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-im-me-december-2007.html): O.T.G Music, 2026-12-24. Labels: Cash Money Records, December 24, Lil Wayne, Singles, Tha Carter III
 
 ## Optional
 
