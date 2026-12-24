@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T02:08:04Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T03:04:43Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [T.J. Oshie Turns 40 — The Stanley Cup Champion Born December 23, 1986](https://www.otgdailynews.com/2026/12/tj-oshie-born-december-23-1986.html) | 2026-12-24 | Labels: Hockey, NHL, T.J. Oshie, Washington Capitals
 - [Susan Lucci Turns 80 — The All My Children Star Born December 23, 1946](https://www.otgdailynews.com/2026/12/susan-lucci-born-december-23-1946.html) | 2026-12-24 | Labels: All My Children, Erica Kane, Soap Operas, Susan Lucci
 - [Finn Wolfhard Turns 24 — The Stranger Things Star Born December 23, 2002](https://www.otgdailynews.com/2026/12/finn-wolfhard-born-december-23-2002.html) | 2026-12-24 | Labels: Actors, Finn Wolfhard, Mike Wheeler, Stranger Things
 - [The Good, the Bad and the Ugly Turns 60 — Sergio Leone's Western, Released December 23, 1966](https://www.otgdailynews.com/2026/12/the-good-the-bad-and-the-ugly-december-23-1966.html) | 2026-12-24 | Labels: Clint Eastwood, Sergio Leone, the Bad and the Ugly, The Good, Westerns
@@ -62,12 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Alvin Ailey's Ariette Oubliée Turns 68 — The December 21, 1958 Premiere](https://www.otgdailynews.com/2026/12/alvin-ailey-ariette-oubliee-december-21-1958.html) | 2026-12-21 | Labels: Alvin Ailey, Ariette Oubliée, Black History, Dance
 - [Chris Evert Turns 72 — The Tennis Great Born December 21, 1954](https://www.otgdailynews.com/2026/12/chris-evert-born-december-21-1954.html) | 2026-12-21 | Labels: Chris Evert, Grand Slam, Sports, Tennis
 - [Battleship Potemkin Premiered December 21, 1925 — Eisenstein's Silent Masterpiece Turns 101](https://www.otgdailynews.com/2026/12/battleship-potemkin-premiered-december-21-1925.html) | 2026-12-21 | Labels: Battleship Potemkin, Film, Sergei Eisenstein
-- [Boone and Crockett Club Turns 139 — Theodore Roosevelt's Club, Founded December 21, 1887](https://www.otgdailynews.com/2026/12/boone-and-crockett-club-founded-december-21-1887.html) | 2026-12-21 | Labels: Boone and Crockett Club, Conservation, History, Theodore Roosevelt
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 46.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 47.
 
+- [The Natch'l Blues Turns 58 — Taj Mahal's Second Album, Released December 23, 1968](https://www.pariseighty.blog/2026/12/the-natchl-blues-taj-mahal-december-23-1968.html) | 2026-12-24 | Labels: albums, Blues, Taj Mahal, The Natch'l Blues
 - [Chet Baker Born December 23, 1929 — The Prince of Cool, Remembered](https://www.pariseighty.blog/2026/12/chet-baker-born-december-23-1929.html) | 2026-12-24 | Labels: Chet Baker, Cool Jazz, Jazz, Trumpet
 - [Quincy Jones III Turns 58 — The Producer Born December 23, 1968](https://www.pariseighty.blog/2026/12/quincy-jones-iii-born-december-23-1968.html) | 2026-12-23 | Labels: Hip-Hop, producers, QDIII, Quincy Jones III
 - [Eddie Vedder Turns 62 — The Pearl Jam Singer Born December 23, 1964](https://www.pariseighty.blog/2026/12/eddie-vedder-born-december-23-1964.html) | 2026-12-23 | Labels: Birthdays, Eddie Vedder, Pearl Jam, Rock
@@ -228,7 +229,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
 - [The Good, the Bad and the Ugly: Released December 23, 1966](https://movies.theotgnetwork.com/2026/12/good-bad-ugly-released-1966.html) | 2026-12-23 | Labels: Clint Eastwood, December 23, Sergio Leone, Spaghetti Western, the Bad and the Ugly, The Good
 - [The Slender Thread Opened in New York on December 23, 1965](https://movies.theotgnetwork.com/2026/12/slender-thread-new-york-opening-1965.html) | 2026-12-23 | Labels: Anne Bancroft, Film History, Sidney Poitier, Sydney Pollack, The Slender Thread
@@ -255,7 +256,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Girl, Interrupted Opened in Theaters December 21, 1999](https://movies.theotgnetwork.com/2026/12/girl-interrupted-1999-release.html) | 2026-12-21 | Labels: 1990s Drama, Angelina Jolie, December 21, Girl Interrupted, Winona Ryder
 - [The President's Analyst Opened December 21, 1967](https://movies.theotgnetwork.com/2026/12/presidents-analyst-1967-release.html) | 2026-12-21 | Labels: 1960s Satire, Cult Films, December 21, James Coburn, The President's Analyst
 - [The Long Walk Home Opened December 21, 1990](https://movies.theotgnetwork.com/2026/12/long-walk-home-1990.html) | 2026-12-21 | Labels: Civil Rights Films, Montgomery Bus Boycott, Sissy Spacek, The Long Walk Home, Whoopi Goldberg
-- [How High: Method Man and Redman, Released December 21, 2001](https://movies.theotgnetwork.com/2026/12/how-high-film-2001.html) | 2026-12-21 | Labels: Comedy Films, December 21, How High, Method Man, Redman
 
 ## The Journeyman Guild (Lane blog)
 
