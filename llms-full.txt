@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T20:07:00Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T20:58:42Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Herman Purcell Died December 24, 2005 — Memphis Red Sox Pitcher of 1947](https://www.otgdailynews.com/2026/12/blog-post_80.html) | 2026-12-24 | Labels: Baseball, Herman Purcell, Memphis Red Sox, Negro Leagues
 - [Wesley Barrow Died Christmas Eve, 1965 — 'The Skipper' of Black Baseball](https://www.otgdailynews.com/2026/12/blog-post_24.html) | 2026-12-24 | Labels: Black Baseball, Negro Leagues, New Orleans, Wesley Barrow
 - [Walter B. Rogers Died December 24, 1939 — The Man Behind Victor's Sound](https://www.otgdailynews.com/2026/12/walter-b-rogers-died-december-24-1939.html) | 2026-12-24 | Labels: Conductors, John Philip Sousa, Victor Talking Machine Company, Walter B. Rogers
 - [Carl Brisson Was Born December 24, 1893 — The Dane Who Dazzled Hitchcock](https://www.otgdailynews.com/2026/12/carl-brisson-born-december-24-1893.html) | 2026-12-24 | Labels: Alfred Hitchcock, Carl Brisson, Danish Cinema, The Manxman
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Little Fockers Turns 16 — The Focker Family Grew Up, Released December 22, 2010](https://www.otgdailynews.com/2026/12/little-fockers-december-22-2010.html) | 2026-12-22 | Labels: Ben Stiller, Film, Little Fockers, Robert De Niro
 - [Jean-Michel Basquiat Was Born December 22, 1960 — The Brooklyn Kid Who Painted His Way to the Top](https://www.otgdailynews.com/2026/12/jean-michel-basquiat-born-december-22-1960.html) | 2026-12-22 | Labels: Art, Brooklyn, Jean-Michel Basquiat, Painting
 - [Bill Russell Made His NBA Debut December 22, 1956 — 70 Years Ago, the Celtics Found Their Anchor](https://www.otgdailynews.com/2026/12/bill-russell-nba-debut-december-22-1956.html) | 2026-12-22 | Labels: Basketball, Bill Russell, Boston Celtics, nba
-- [Any Given Sunday Turns 27 — Oliver Stone's Football Epic, Released December 22, 1999](https://www.otgdailynews.com/2026/12/any-given-sunday-december-22-1999.html) | 2026-12-22 | Labels: Al Pacino, Any Given Sunday, Film, Oliver Stone
 
 ## Paris Eighty (House blog)
 
