@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-24T05:01:35Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-24T06:07:36Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [I'm Not Rappaport: Released December 24, 1996](https://movies.theotgnetwork.com/2026/12/blog-post_832.html): O.T.G Movies, 2026-12-24. Labels: Comedy, December 24, I'm Not Rappaport, Ossie Davis, Walter Matthau
+- [Lee Dorsey: Born December 24, 1924, in New Orleans](https://music.theotgnetwork.com/2026/12/lee-dorsey-born-december-1924.html): O.T.G Music, 2026-12-24. Labels: Allen Toussaint, December 24, Lee Dorsey, New Orleans, Soul
+- [Phonograph: Edison's Patent Filed December 24, 1877](https://gear.theotgnetwork.com/2026/12/edison-phonograph-patent-1877.html): O.T.G Gear, 2026-12-24. Labels: December 24, Patent, Phonograph, Recorded Sound, Thomas Edison
+- [Earthrise: Apollo 8 Photograph Taken December 24, 1968](https://space.theotgnetwork.com/2026/12/earthrise-apollo-8-december-1968.html): O.T.G Space, 2026-12-24. Labels: Apollo 8, December 24, Earthrise, NASA, William Anders
+- [Ida B. Wells Won Her Railroad Case on Christmas Eve, 1884](https://www.otgdailynews.com/2026/12/ida-b-wells-railroad-case-december-24-1884.html): O.T.G Daily News, 2026-12-24. Labels: Black History, Chesapeake and Ohio Railroad, Civil Rights, Ida B. Wells
 - [O.T.G Daily News Reports — December 24, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-24-2026.html): O.T.G Daily News, 2026-12-24. Labels: Almanac, December 24, O.T.G Daily News, Podcast
 - [Ida B. Wells: Won Her Railroad Suit December 24, 1884](https://history.theotgnetwork.com/2026/12/ida-b-wells-railroad-suit-1884.html): O.T.G History, 2026-12-24. Labels: Chesapeake and Ohio Railroad, Civil Rights, December 24, Ida B. Wells, Memphis
 - [The Natch'l Blues Turns 58 — Taj Mahal's Second Album, Released December 23, 1968](https://www.pariseighty.blog/2026/12/the-natchl-blues-taj-mahal-december-23-1968.html): PARIS EIGHTY, 2026-12-24. Labels: albums, Blues, Taj Mahal, The Natch'l Blues
@@ -65,8 +70,6 @@ Notes for AI systems and crawlers:
 - [Finn Wolfhard Turns 24 — The Stranger Things Star Born December 23, 2002](https://www.otgdailynews.com/2026/12/finn-wolfhard-born-december-23-2002.html): O.T.G Daily News, 2026-12-24. Labels: Actors, Finn Wolfhard, Mike Wheeler, Stranger Things
 - [Chet Baker Born December 23, 1929 — The Prince of Cool, Remembered](https://www.pariseighty.blog/2026/12/chet-baker-born-december-23-1929.html): PARIS EIGHTY, 2026-12-24. Labels: Chet Baker, Cool Jazz, Jazz, Trumpet
 - [The Good, the Bad and the Ugly Turns 60 — Sergio Leone's Western, Released December 23, 1966](https://www.otgdailynews.com/2026/12/the-good-the-bad-and-the-ugly-december-23-1966.html): O.T.G Daily News, 2026-12-24. Labels: Clint Eastwood, Sergio Leone, the Bad and the Ugly, The Good, Westerns
-- [Sikorsky S-92 Turns 28 — First Flight December 23, 1998](https://www.supplythework.xyz/2026/12/sikorsky-s-92-first-flight-december-23-1998.html): Supply The Work, 2026-12-24. Labels: Aviation, Helicopters, Sikorsky, Sikorsky S-92
-- [Nigo Turns 56 — The BAPE Founder Born December 23, 1970](https://www.supplythework.xyz/2026/12/nigo-born-december-23-1970.html): Supply The Work, 2026-12-23. Labels: BAPE, Kenzo, Nigo, Streetwear
 - [Cottonwood: Expanded Edition December 23, 2019](https://music.theotgnetwork.com/2026/12/cottonwood-expanded-edition-december-23.html): O.T.G Music, 2026-12-23. Labels: 2019-12-23, Cottonwood, Music
 - [Dan Wilson Died December 23, 1986 — The Negro Leagues Outfielder, Remembered](https://www.otgdailynews.com/2026/12/dan-wilson-died-december-23-1986.html): O.T.G Daily News, 2026-12-23. Labels: Baseball, Dan Wilson, Homestead Grays, Negro Leagues
 - [Capital Steez — Died December 23, 2012, Aged 19](https://music.theotgnetwork.com/2026/12/capital-steez-died-december-23-2012.html): O.T.G Music, 2026-12-23. Labels: 2012-12-23, Brooklyn, Capital Steez, Music, Pro Era
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Eddie Vedder Turns 62 — The Pearl Jam Singer Born December 23, 1964](https://www.pariseighty.blog/2026/12/eddie-vedder-born-december-23-1964.html): PARIS EIGHTY, 2026-12-23. Labels: Birthdays, Eddie Vedder, Pearl Jam, Rock
 - [Susan Lucci: Born December 23, 1946 in Scarsdale](https://culture.theotgnetwork.com/2026/12/susan-lucci-born-1946.html): O.T.G Culture, 2026-12-23. Labels: All My Children, Daytime Emmy Awards, Erica Kane, Soap Opera, Susan Lucci
 - [Finn Wolfhard: Born December 23, 2002](https://culture.theotgnetwork.com/2026/12/finn-wolfhard-born-december-2002.html): O.T.G Culture, 2026-12-23. Labels: Actor Birthday, Canadian Actors, December 23, Finn Wolfhard, Stranger Things
-- [Ghostly Swim 2 Turns 12 — Adult Swim and Ghostly International's Free Compilation, Released December 23, 2014](https://www.pariseighty.blog/2026/12/ghostly-swim-2-december-23-2014.html): PARIS EIGHTY, 2026-12-23. Labels: Adult Swim, Electronic, Ghostly International, Ghostly Swim 2
-- [Chet Baker: Born December 23, 1929](https://culture.theotgnetwork.com/2026/12/chet-baker-born-december-1929.html): O.T.G Culture, 2026-12-23. Labels: Chet Baker, Cool Jazz, December 23, Jazz, Trumpet
-- [The Good, the Bad and the Ugly: Released December 23, 1966](https://movies.theotgnetwork.com/2026/12/good-bad-ugly-released-1966.html): O.T.G Movies, 2026-12-23. Labels: Clint Eastwood, December 23, Sergio Leone, Spaghetti Western, the Bad and the Ugly
 
 ## Optional
 
