@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-25T00:59:51Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-25T02:01:13Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Rich the Kid Dropped Dabbin Fever on Christmas Eve, 2015](https://www.pariseighty.blog/2026/12/blog-post_869.html): PARIS EIGHTY, 2026-12-25. Labels: Dabbin Fever, Migos, Mixtapes, Rich the Kid
+- [Ryan Seacrest Was Born December 24, 1974 — From Atlanta Radio to American Idol](https://www.otgdailynews.com/2026/12/blog-post_925.html): O.T.G Daily News, 2026-12-25. Labels: American Idol, Radio, Ryan Seacrest, Wheel of Fortune
 - [Ricky Martin Was Born December 24, 1971 — From Menudo to 'Livin' la Vida Loca'](https://www.otgdailynews.com/2026/12/blog-post_495.html): O.T.G Daily News, 2026-12-25. Labels: Latin Pop, Menudo, Puerto Rico, Ricky Martin
 - [Ava Gardner Was Born December 24, 1922 — From Grabtown to Hollywood Stardom](https://www.otgdailynews.com/2026/12/blog-post_674.html): O.T.G Daily News, 2026-12-24. Labels: Ava Gardner, Hollywood, MGM, The Killers
 - [Anthony Fauci Was Born December 24, 1940 — From a Brooklyn Pharmacy to NIAID](https://www.otgdailynews.com/2026/12/blog-post_372.html): O.T.G Daily News, 2026-12-24. Labels: Anthony Fauci, Medicine, NIAID, Public Health
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Herman Purcell: Died December 24, 2005 in Michigan](https://sports.theotgnetwork.com/2026/12/herman-purcell-died-december-2005.html): O.T.G Sports, 2026-12-24. Labels: Baseball, Herman Purcell, Memphis Red Sox, Negro Leagues, Sports
 - [Wesley Barrow: Died December 24, 1965 in Louisiana](https://sports.theotgnetwork.com/2026/12/wesley-barrow-died-december-1965.html): O.T.G Sports, 2026-12-24. Labels: Baseball, Managers, Negro Leagues, Sports, Wesley Barrow
 - [The Tallyho Opened Christmas Eve, 1962 — The Hotel That Became the Aladdin](https://www.otgdailynews.com/2026/12/tallyho-hotel-opened-december-24-1962.html): O.T.G Daily News, 2026-12-24. Labels: Aladdin, Las Vegas, Las Vegas Strip, Tallyho Hotel
-- [Thad Christopher: Born December 24, 1912 in Tampa](https://sports.theotgnetwork.com/2026/12/thad-christopher-born-december-1912.html): O.T.G Sports, 2026-12-24. Labels: Baseball, Homestead Grays, Negro Leagues, Sports, Thad Christopher
-- [Tex Burnett: Born December 24, 1899 in Houston](https://sports.theotgnetwork.com/2026/12/tex-burnett-born-december-1899.html): O.T.G Sports, 2026-12-24. Labels: Baseball, Catchers, Negro Leagues, Sports, Tex Burnett
 
 ## Optional
 
