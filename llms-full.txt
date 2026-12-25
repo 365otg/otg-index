@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T09:06:00Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T10:01:27Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Bedtime Stories Turns 18 — Adam Sandler's Tall Tales Opened December 25, 2008](https://www.otgdailynews.com/2026/12/blog-post_592.html) | 2026-12-25 | Labels: Adam Sandler, Bedtime Stories, Film
+- [Grudge Match Turns 13 — De Niro and Stallone Settled It December 25, 2013](https://www.otgdailynews.com/2026/12/blog-post_709.html) | 2026-12-25 | Labels: Film, Grudge Match, Robert De Niro, Sylvester Stallone
+- [Fat Albert Turns 22 — Kenan Thompson Brought the Cartoon to Life December 25, 2004](https://www.otgdailynews.com/2026/12/fat-albert-december-25-2004.html) | 2026-12-25 | Labels: Fat Albert, Film, Kenan Thompson
 - [Ellen and William Craft Reached Philadelphia on Christmas Day 1848](https://www.otgdailynews.com/2026/12/ellen-and-william-craft-christmas-day-1848.html) | 2026-12-25 | Labels: Black History, Ellen and William Craft, Underground Railroad
 - [James Brown Died December 25, 2006 — The Godfather of Soul at 73](https://www.otgdailynews.com/2026/12/james-brown-died-december-25-2006.html) | 2026-12-25 | Labels: Black History, Godfather of Soul, James Brown
 - [Rickey Henderson Was Born December 25, 1958 — Baseball's Man of Steal](https://www.otgdailynews.com/2026/12/rickey-henderson-born-december-25-1958.html) | 2026-12-25 | Labels: Baseball, Black History, Rickey Henderson
@@ -60,9 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Giacomo Puccini Was Born December 22, 1858 — The Composer of La Bohème, Tosca and Madama Butterfly](https://www.otgdailynews.com/2026/12/giacomo-puccini-born-december-.html) | 2026-12-22 | Labels: Composers, Giacomo Puccini, La Bohème, Opera
 - [Diane Sawyer Turns 81 — The Broadcast Journalist Born December 22, 1945](https://www.otgdailynews.com/2026/12/diane-sawyer-born-december-.html) | 2026-12-22 | Labels: ABC News, Diane Sawyer, Journalism, Television
 - [George Spriggs Died December 22, 2020 — The Royals Outfielder Who Came Up Through the Negro Leagues, Remembered](https://www.otgdailynews.com/2026/12/george-spriggs-died-december-22-2020.html) | 2026-12-22 | Labels: Baseball, George Spriggs, Kansas City Royals, Pittsburgh Pirates
-- [Clarence Lytle Was Born December 22, 1879 — The Chicago Union Giants Pitcher, Remembered](https://www.otgdailynews.com/2026/12/clarence-lytle-born-december-22-1879.html) | 2026-12-22 | Labels: Baseball, Chicago Union Giants, Clarence Lytle, Negro Leagues
-- [William Ross Died December 22, 1964 — The Negro Leagues Pitcher Called Nacogdoches, Remembered](https://www.otgdailynews.com/2026/12/william-ross-died-december-22-1964.html) | 2026-12-22 | Labels: Baseball, Homestead Grays, Negro Leagues, St. Louis Stars, William Ross
-- [Johnny Juran Died December 22, 1972 — The Birmingham Black Barons Pitcher, Remembered](https://www.otgdailynews.com/2026/12/johnny-juran-died-december-22-1972.html) | 2026-12-22 | Labels: Baseball, Birmingham Black Barons, Johnny Juran, Negro Leagues
 
 ## Paris Eighty (House blog)
 
@@ -147,8 +147,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 29.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
+- [George W. Lee: Born December 25, 1903 in Mississippi](https://history.theotgnetwork.com/2026/12/george-w-lee-december-1903.html) | 2026-12-25 | Labels: Civil Rights, George W. Lee, Mississippi, NAACP, Voter Registration
+- [Harry and Harriette Moore: Killed December 25, 1951 in Mims](https://history.theotgnetwork.com/2026/12/harry-harriette-moore-december-1951.html) | 2026-12-25 | Labels: Civil Rights, Harriette Moore, Harry T. Moore, Mims, NAACP
 - [Ellen and William Craft: Reached Philadelphia December 25, 1848](https://history.theotgnetwork.com/2026/12/crafts-reach-philadelphia-christmas-.html) | 2026-12-25 | Labels: Abolition, Black History, December 25, Philadelphia, Slavery
 - [James Brown: Godfather of Soul Died December 25, 2006](https://history.theotgnetwork.com/2026/12/blog-post_205.html) | 2026-12-25 | Labels: December 25, Funk, History, James Brown, Soul Music
 - [Lorenzo Nichols: 'Fat Cat' Born December 25, 1958](https://history.theotgnetwork.com/2026/12/blog-post_321.html) | 2026-12-25 | Labels: December 25, History, Lorenzo Nichols, New York, Queens
@@ -177,7 +179,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Alvin Ailey's Ariette Oubliée Premiered December 21, 1958](https://history.theotgnetwork.com/2026/12/alvin-ailey-ariette-oubliee-1958.html) | 2026-12-21 | Labels: Alvin Ailey, Black History, Dance Theater, December 21, Modern Dance
 - [Florynce Kennedy: Died December 21, 2000](https://history.theotgnetwork.com/2026/12/florynce-kennedy-death-2000.html) | 2026-12-21 | Labels: Black History, Civil Rights, December 21, Feminism, Florynce Kennedy
 - [American Colonization Society: Founded December 21, 1816](https://history.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-21 | Labels: American Colonization Society, Black History, December 21, Liberia, Robert Finley
-- [Albert King: Died December 21, 1992](https://history.theotgnetwork.com/2026/12/albert-king-died-1992.html) | 2026-12-21 | Labels: Albert King, Blues, December 21, Memphis, Stax Records
 
 ## O.T.G Sports (Lane blog)
 
@@ -219,9 +220,8 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
 
-- [Bruges: The Canal City That Kept Its Medieval Heart](https://travel.theotgnetwork.com/2026/12/bruges-canal-city-medieval-heart.html) | 2026-12-21 | Labels: Belfry of Bruges, Bruges, Flanders, Hanseatic League, West Flanders
 
 ## O.T.G Cars (Lane blog)
 
@@ -237,8 +237,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 25.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
+- [Friday Foster: Pam Grier Film Released December 25, 1975](https://movies.theotgnetwork.com/2026/12/friday-foster-december-1975.html) | 2026-12-25 | Labels: Arthur Marks, Eartha Kitt, Friday Foster, Pam Grier, Yaphet Kotto
+- [Bedtime Stories: Opened in Theaters December 25, 2008](https://movies.theotgnetwork.com/2026/12/bedtime-stories-opens-christmas-2008.html) | 2026-12-25 | Labels: 2008 Films, Adam Sandler, Bedtime Stories, Disney, Family Films
 - [Grudge Match: Opened in Theaters December 25, 2013](https://movies.theotgnetwork.com/2026/12/grudge-match-opens-christmas-2013.html) | 2026-12-25 | Labels: 2013 Films, Boxing Films, Grudge Match, Robert De Niro, Sylvester Stallone
 - [Fat Albert: Opened in Theaters December 25, 2004](https://movies.theotgnetwork.com/2026/12/fat-albert-opens-christmas-2004.html) | 2026-12-25 | Labels: 2004 Films, Bill Cosby, Family Films, Fat Albert, Kenan Thompson
 - [Selma: Limited Release Began December 25, 2014](https://movies.theotgnetwork.com/2026/12/selma-limited-release-december-2014.html) | 2026-12-25 | Labels: Ava DuVernay, Civil Rights, December 25, Movies, Selma
@@ -313,17 +315,15 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
 
-- [Night Trap: The Game That Built the Ratings Board](https://games.theotgnetwork.com/2026/12/night-trap-senate-hearings-ratings-board.html) | 2026-12-21 | Labels: Digital Pictures, ESRB, Full-Motion Video, Night Trap, Sega CD
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 3.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
 - [Phonograph: Edison's Patent Filed December 24, 1877](https://gear.theotgnetwork.com/2026/12/edison-phonograph-patent-1877.html) | 2026-12-24 | Labels: December 24, Patent, Phonograph, Recorded Sound, Thomas Edison
 - [Djembe: The Goblet Drum of the Mande World](https://gear.theotgnetwork.com/2026/12/djembe-goblet-drum-mande-world.html) | 2026-12-21 | Labels: Djembe, Goblet Drum, Hand Drums, Percussion Instruments, West African Music
-- [Vox Clyde McCoy Wah: The First Wah Ever Sold](https://gear.theotgnetwork.com/2026/12/vox-clyde-mccoy-first-wah.html) | 2026-12-21 | Labels: Clyde McCoy, Guitar Effects Pedals, Signature Pedals, Vox, Vox Clyde McCoy
 
 ## O.T.G Music (Lane blog)
 

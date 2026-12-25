@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-25T09:06:00Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-25T10:01:27Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [George W. Lee: Born December 25, 1903 in Mississippi](https://history.theotgnetwork.com/2026/12/george-w-lee-december-1903.html): O.T.G History, 2026-12-25. Labels: Civil Rights, George W. Lee, Mississippi, NAACP, Voter Registration
+- [Bedtime Stories Turns 18 — Adam Sandler's Tall Tales Opened December 25, 2008](https://www.otgdailynews.com/2026/12/blog-post_592.html): O.T.G Daily News, 2026-12-25. Labels: Adam Sandler, Bedtime Stories, Film
+- [Harry and Harriette Moore: Killed December 25, 1951 in Mims](https://history.theotgnetwork.com/2026/12/harry-harriette-moore-december-1951.html): O.T.G History, 2026-12-25. Labels: Civil Rights, Harriette Moore, Harry T. Moore, Mims, NAACP
+- [Grudge Match Turns 13 — De Niro and Stallone Settled It December 25, 2013](https://www.otgdailynews.com/2026/12/blog-post_709.html): O.T.G Daily News, 2026-12-25. Labels: Film, Grudge Match, Robert De Niro, Sylvester Stallone
+- [Friday Foster: Pam Grier Film Released December 25, 1975](https://movies.theotgnetwork.com/2026/12/friday-foster-december-1975.html): O.T.G Movies, 2026-12-25. Labels: Arthur Marks, Eartha Kitt, Friday Foster, Pam Grier, Yaphet Kotto
+- [Fat Albert Turns 22 — Kenan Thompson Brought the Cartoon to Life December 25, 2004](https://www.otgdailynews.com/2026/12/fat-albert-december-25-2004.html): O.T.G Daily News, 2026-12-25. Labels: Fat Albert, Film, Kenan Thompson
+- [Bedtime Stories: Opened in Theaters December 25, 2008](https://movies.theotgnetwork.com/2026/12/bedtime-stories-opens-christmas-2008.html): O.T.G Movies, 2026-12-25. Labels: 2008 Films, Adam Sandler, Bedtime Stories, Disney, Family Films
 - [Eartha Kitt Died December 25, 2008 — Santa Baby, Catwoman, and a Voice Like No Other](https://www.supplythework.xyz/2026/12/eartha-kitt-died-december-25-2008.html): Supply The Work, 2026-12-25. Labels: Eartha Kitt, Music, Santa Baby
 - [Grudge Match: Opened in Theaters December 25, 2013](https://movies.theotgnetwork.com/2026/12/grudge-match-opens-christmas-2013.html): O.T.G Movies, 2026-12-25. Labels: 2013 Films, Boxing Films, Grudge Match, Robert De Niro, Sylvester Stallone
 - [Damita Jo Died December 25, 1998 — The Singer Behind I'll Be There](https://www.supplythework.xyz/2026/12/damita-jo-died-december-25-1998.html): Supply The Work, 2026-12-25. Labels: Damita Jo, Damita Jo DeBlanc, Music
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [James Webb Space Telescope: Launched December 25, 2021](https://space.theotgnetwork.com/2026/12/james-webb-telescope-launched-2021.html): O.T.G Space, 2026-12-25. Labels: December 25, Hubble Space Telescope, James Webb Space Telescope, NASA, Space
 - [Selma Turns 12 — The December 25, 2014 Opening That Put the March on Screen](https://www.otgdailynews.com/2026/12/selma-december-25-2014.html): O.T.G Daily News, 2026-12-25. Labels: Ava DuVernay, David Oyelowo, Film, Selma
 - [Selma: Limited Release Began December 25, 2014](https://movies.theotgnetwork.com/2026/12/selma-limited-release-december-2014.html): O.T.G Movies, 2026-12-25. Labels: Ava DuVernay, Civil Rights, December 25, Movies, Selma
-- [Dreamgirls Turns 20 — Beyoncé, Jennifer Hudson and the December 25, 2006 Opening](https://www.otgdailynews.com/2026/12/dreamgirls-december-25-2006.html): O.T.G Daily News, 2026-12-25. Labels: Beyoncé, Dreamgirls, Film, Jennifer Hudson
-- [Dreamgirls: Film Opened Everywhere December 25, 2006](https://movies.theotgnetwork.com/2026/12/dreamgirls-film-december-25-2006.html): O.T.G Movies, 2026-12-25. Labels: December 25, Dreamgirls, Jennifer Hudson, Movies, Musicals
-- [Christmas Day — The December 25 Celebration First Recorded in Rome in 336](https://www.otgdailynews.com/2026/12/christmas-day-december-25.html): O.T.G Daily News, 2026-12-25. Labels: Christmas, Christmas Day, Holidays
-- [O.T.G Daily News Reports — December 25, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-25-2026.html): O.T.G Daily News, 2026-12-25. Labels: Almanac, December 25, O.T.G Daily News, Podcast
-- [Christmas: December 25 in Rome's Calendar by AD 336](https://culture.theotgnetwork.com/2026/12/christmas-december-25-rome-336.html): O.T.G Culture, 2026-12-25. Labels: Christmas, Christmas Day, December 25, History, Holidays
-- [Jack London Opened December 24, 1943 — The Biopic of the Call of the Wild Author](https://www.otgdailynews.com/2026/12/blog-post_888.html): O.T.G Daily News, 2026-12-25. Labels: Film, Jack London, Michael O'Shea, Susan Hayward
-- [Wale Dropped Folarin on Christmas Eve, 2012 — The Mixtape That Gave Us 'Bad'](https://www.pariseighty.blog/2026/12/blog-post_635.html): PARIS EIGHTY, 2026-12-25. Labels: DJ Clark Kent, Folarin, Maybach Music Group, Wale
 
 ## Optional
 
