@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T12:05:04Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T13:01:54Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -68,6 +68,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Tyler, the Creator's Bastard Turns 17 — The Mixtape That Launched Odd Future, December 25, 2009](https://www.pariseighty.blog/2026/12/blog-post_343.html) | 2026-12-25 | Labels: Bastard, Mixtapes, Odd Future, the Creator, Tyler
 - [George Michael Died December 25, 2016 — The Voice of Faith and Careless Whisper](https://www.pariseighty.blog/2026/12/george-michael-died-december-25-2016.html) | 2026-12-25 | Labels: George Michael, Music, Wham!
 - [Wale Dropped Folarin on Christmas Eve, 2012 — The Mixtape That Gave Us 'Bad'](https://www.pariseighty.blog/2026/12/blog-post_635.html) | 2026-12-25 | Labels: DJ Clark Kent, Folarin, Maybach Music Group, Wale
 - [Skillz Dropped Thoughts Become Things on Christmas Eve, 2012](https://www.pariseighty.blog/2026/12/skillz-thoughts-become-things-december-2.html) | 2026-12-25 | Labels: Hip-Hop, Richmond, Skillz, Thoughts Become Things
@@ -117,7 +118,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Calling All Hearts Turns 16 — Keyshia Cole's Fourth Album, Released December 21, 2010](https://www.pariseighty.blog/2026/12/calling-all-hearts-keyshia-cole-december-21-2010.html) | 2026-12-21 | Labels: albums, Calling All Hearts, Keyshia Cole, r&b
 - [Echoes of Silence Turns 15 — The Weeknd's Third Mixtape, Released December 21, 2011](https://www.pariseighty.blog/2026/12/echoes-of-silence-the-weeknd-december-21-2011.html) | 2026-12-21 | Labels: Echoes of Silence, r&b, The Weeknd, XO
 - [Here I Am Turns 61 — Dionne Warwick's Fifth Album, Released December 21, 1965](https://www.pariseighty.blog/2026/12/here-i-am-dionne-warwick-december-21-1965.html) | 2026-12-21 | Labels: Burt Bacharach, Dionne Warwick, Here I Am, Soul
-- [You Turns 59 — Marvin Gaye's Tamla Single, Released December 21, 1967](https://www.pariseighty.blog/2026/12/you-marvin-gaye-december-21-1967.html) | 2026-12-21 | Labels: Marvin Gaye, Motown, Soul, You
 
 ## Supply The Work (House blog)
 
@@ -329,6 +329,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [George Michael, December Song: Released December 25, 2008](https://music.theotgnetwork.com/2026/12/george-michael-december-song.html) | 2026-12-25 | Labels: 25 Live, Christmas Music, December 25, December Song, George Michael
+- [Chris Brown, Royalty International: Released December 25, 2015](https://music.theotgnetwork.com/2026/12/chris-brown-royalty-international-ep.html) | 2026-12-25 | Labels: Chris Brown, December 25, r&b, Royalty, Royalty International
+- [SZA, Good Days: Released December 25, 2020](https://music.theotgnetwork.com/2026/12/sza-good-days-2020.html) | 2026-12-25 | Labels: December 25, Good Days, r&b, SZA, Top Dawg Entertainment
+- [Playboi Carti, Whole Lotta Red: Released December 25, 2020](https://music.theotgnetwork.com/2026/12/playboi-carti-whole-lotta-red.html) | 2026-12-25 | Labels: Album Anniversary, December 25, Playboi Carti, Rage, Whole Lotta Red
 - [Fabolous, There Is No Competition 3: Released December 25, 2011](https://music.theotgnetwork.com/2026/12/there-is-no-competition-3.html) | 2026-12-25 | Labels: December 25, Desert Storm Records, Fabolous, Mixtape, There Is No Competition 3
 - [Fabolous, The Young OG Project: Released December 25, 2014](https://music.theotgnetwork.com/2026/12/fabolous-young-og-project-2014.html) | 2026-12-25 | Labels: December 25, Desert Storm Records, Fabolous, Hip-Hop Albums, The Young OG Project
 - [Gucci Mane's The State vs. Radric Davis II: December 25, 2013](https://music.theotgnetwork.com/2026/12/gucci-mane-caged-bird-december-2013.html) | 2026-12-25 | Labels: 1017 Records, December 25, Gucci Mane, Mixtapes, The State vs. Radric Davis
@@ -375,10 +379,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Big Scarr, Memphis Rapper of 1017 Records: Died December 22, 2022](https://music.theotgnetwork.com/2026/12/blog-post_513.html) | 2026-12-22 | Labels: 1017 Records, Big Grim Reaper, Big Scarr, December 22, Memphis Rap
 - [Joshua Bassett of High School Musical: Born December 22, 2000](https://music.theotgnetwork.com/2026/12/joshua-bassett-born-december-.html) | 2026-12-22 | Labels: Birthday, December 22, High School Musical, Joshua Bassett, Pop Music
 - [Ruth Wallis, Queen of the Double Entendre: Died December 22, 2007](https://music.theotgnetwork.com/2026/12/blog-post_990.html) | 2026-12-22 | Labels: Boobs! The Musical, Cabaret, December 22, Novelty Songs, Ruth Wallis
-- [Ray Pennington, Born December 22, 1933 in Clay County, Kentucky](https://music.theotgnetwork.com/2026/12/blog-post_338.html) | 2026-12-22 | Labels: 1933, Country music, Music History, Songwriters, Step One Records
-- [Marva Whitney Died December 22, 2012 in Kansas City, Kansas](https://music.theotgnetwork.com/2026/12/blog-post_995.html) | 2026-12-22 | Labels: 2012, Funk, James Brown, Marva Whitney, Music History
-- [Hawkshaw Hawkins, Born December 22, 1921 in West Virginia](https://music.theotgnetwork.com/2026/12/blog-post_890.html) | 2026-12-22 | Labels: 1921, Country music, Grand Ole Opry, King Records, Music History
-- [Blue Funk: Heavy D & the Boyz Album Released December 22, 1992](https://music.theotgnetwork.com/2026/12/blog-post_620.html) | 2026-12-22 | Labels: 1992, Heavy D, HIP HOP, Music History, Uptown Records
 
 ## O.T.G Shoes (Lane blog)
 

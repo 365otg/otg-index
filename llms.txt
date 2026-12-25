@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-25T12:05:04Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-25T13:01:54Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [George Michael, December Song: Released December 25, 2008](https://music.theotgnetwork.com/2026/12/george-michael-december-song.html): O.T.G Music, 2026-12-25. Labels: 25 Live, Christmas Music, December 25, December Song, George Michael
+- [Tyler, the Creator's Bastard Turns 17 — The Mixtape That Launched Odd Future, December 25, 2009](https://www.pariseighty.blog/2026/12/blog-post_343.html): PARIS EIGHTY, 2026-12-25. Labels: Bastard, Mixtapes, Odd Future, the Creator, Tyler
+- [Chris Brown, Royalty International: Released December 25, 2015](https://music.theotgnetwork.com/2026/12/chris-brown-royalty-international-ep.html): O.T.G Music, 2026-12-25. Labels: Chris Brown, December 25, r&b, Royalty, Royalty International
+- [SZA, Good Days: Released December 25, 2020](https://music.theotgnetwork.com/2026/12/sza-good-days-2020.html): O.T.G Music, 2026-12-25. Labels: December 25, Good Days, r&b, SZA, Top Dawg Entertainment
+- [Playboi Carti, Whole Lotta Red: Released December 25, 2020](https://music.theotgnetwork.com/2026/12/playboi-carti-whole-lotta-red.html): O.T.G Music, 2026-12-25. Labels: Album Anniversary, December 25, Playboi Carti, Rage, Whole Lotta Red
 - [Fabolous, There Is No Competition 3: Released December 25, 2011](https://music.theotgnetwork.com/2026/12/there-is-no-competition-3.html): O.T.G Music, 2026-12-25. Labels: December 25, Desert Storm Records, Fabolous, Mixtape, There Is No Competition 3
 - [Halley's Comet Returned on Christmas Day 1758 — The Farmer Who Proved Halley Right](https://www.otgdailynews.com/2026/12/blog-post_377.html): O.T.G Daily News, 2026-12-25. Labels: Astronomy, Edmond Halley, Halley's Comet, Johann Georg Palitzsch
 - [Fabolous, The Young OG Project: Released December 25, 2014](https://music.theotgnetwork.com/2026/12/fabolous-young-og-project-2014.html): O.T.G Music, 2026-12-25. Labels: December 25, Desert Storm Records, Fabolous, Hip-Hop Albums, The Young OG Project
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Eartha Kitt: Died in Weston, Connecticut December 25, 2008](https://culture.theotgnetwork.com/2026/12/eartha-kitt-dies-christmas-2008.html): O.T.G Culture, 2026-12-25. Labels: Actresses, December 25, Eartha Kitt, Santa Baby, Singers
 - [George Michael Died December 25, 2016 — The Voice of Faith and Careless Whisper](https://www.pariseighty.blog/2026/12/george-michael-died-december-25-2016.html): PARIS EIGHTY, 2026-12-25. Labels: George Michael, Music, Wham!
 - [Damita Jo DeBlanc: Died in Baltimore December 25, 1998](https://culture.theotgnetwork.com/2026/12/damita-jo-dies-christmas-1998.html): O.T.G Culture, 2026-12-25. Labels: Answer Songs, Damita Jo, December 25, Mercury Records, R&B
-- [George Michael: Died at Goring-on-Thames December 25, 2016](https://music.theotgnetwork.com/2026/12/george-michael-dies-christmas-2016.html): O.T.G Music, 2026-12-25. Labels: 1980s Music, December 25, George Michael, Pop Music, Wham!
-- [Merry Clayton: Born in New Orleans December 25, 1948](https://music.theotgnetwork.com/2026/12/merry-clayton-born-christmas-1948.html): O.T.G Music, 2026-12-25. Labels: Background Singers, December 25, Merry Clayton, New Orleans, Soul Music
-- [Ellen and William Craft Reached Philadelphia on Christmas Day 1848](https://www.otgdailynews.com/2026/12/ellen-and-william-craft-christmas-day-1848.html): O.T.G Daily News, 2026-12-25. Labels: Black History, Ellen and William Craft, Underground Railroad
-- [Johnny Ace: Died in Houston December 25, 1954](https://music.theotgnetwork.com/2026/12/blog-post_19.html): O.T.G Music, 2026-12-25. Labels: 1950s Music, December 25, Duke Records, Johnny Ace, r&b
-- [James Brown Died December 25, 2006 — The Godfather of Soul at 73](https://www.otgdailynews.com/2026/12/james-brown-died-december-25-2006.html): O.T.G Daily News, 2026-12-25. Labels: Black History, Godfather of Soul, James Brown
 
 ## Optional
 
