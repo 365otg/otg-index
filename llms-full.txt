@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T21:03:35Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T22:06:03Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -240,6 +240,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
+- [Extremely Loud & Incredibly Close: Opened December 25, 2011](https://movies.theotgnetwork.com/2026/12/extremely-loud-incredibly-close-2011.html) | 2026-12-25 | Labels: December 25, Extremely Loud & Incredibly Close, Sandra Bullock, Tom Hanks, Warner Bros.
 - [The Member of the Wedding: The Christmas Opening](https://movies.theotgnetwork.com/2026/12/the-member-of-the-wedding-opening.html) | 2026-12-25 | Labels: Carson McCullers, December 25, Ethel Waters, Julie Harris, The Member of the Wedding
 - [The Faculty: Rodriguez's Christmas Day Horror](https://movies.theotgnetwork.com/2026/12/the-faculty-christmas-day-horror.html) | 2026-12-25 | Labels: Christmas Day Releases, December 25, Kevin Williamson, Robert Rodriguez, The Faculty
 - [To Kill a Mockingbird: The Los Angeles Opening](https://movies.theotgnetwork.com/2026/12/to-kill-a-mockingbird-opening.html) | 2026-12-25 | Labels: Christmas Day Releases, December 25, Gregory Peck, Harper Lee, To Kill a Mockingbird
@@ -270,7 +271,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Monster Trucks: First Released December 21, 2016](https://movies.theotgnetwork.com/2026/12/blog-post_773.html) | 2026-12-21 | Labels: Chris Wedge, December 21, Family Film, Monster Trucks, Paramount Pictures
 - [St Trinian's: Released December 21, 2007](https://movies.theotgnetwork.com/2026/12/blog-post_944.html) | 2026-12-21 | Labels: British Film, Comedy Film, December 21, Rupert Everett, St Trinian's
 - [China Strike Force: Released December 21, 2000](https://movies.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-21 | Labels: Aaron Kwok, Action Film, China Strike Force, December 21, Hong Kong Cinema
-- [Battleship Potemkin First Screened December 21, 1925](https://movies.theotgnetwork.com/2026/12/battleship-potemkin-first-screening-1925.html) | 2026-12-21 | Labels: Battleship Potemkin, December 21, Film History, Sergei Eisenstein, Silent Film
 
 ## The Journeyman Guild (Lane blog)
 
@@ -331,6 +331,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Made in the Streets: Fredro Starr, December 25, 2013](https://music.theotgnetwork.com/2026/12/made-in-the-streets-2013.html) | 2026-12-25 | Labels: Albums, December 25, Fredro Starr, Mad Money Movement, Onyx
+- [Hey Baby (Jump Off): The Single Released December 25, 2007](https://music.theotgnetwork.com/2026/12/hey-baby-jump-off-2007.html) | 2026-12-25 | Labels: Bow Wow, December 25, Face Off, Omarion, Singles
+- [Welcome 2 Cashville: Young Buck's Mixtape of December 25, 2012](https://music.theotgnetwork.com/2026/12/welcome-2-cashville-december-2012.html) | 2026-12-25 | Labels: Cashville Records, December 25, Mixtapes, The Outlawz, Young Buck
 - [Rich Than Famous: Rich the Kid's Christmas Tape](https://music.theotgnetwork.com/2026/12/rich-than-famous-christmas-tape.html) | 2026-12-25 | Labels: December 25, Mixtapes, Quality Control, Rich Than Famous, Rich the Kid
 - [Rap vs. Grime: Chip's Christmas Day Mixtape](https://music.theotgnetwork.com/2026/12/rap-vs-grime-christmas-day-mixtape.html) | 2026-12-25 | Labels: Chip, December 25, Grime, Mixtapes, Rap vs. Grime
 - [Belle Baker Born in New York on December 25, 1893](https://music.theotgnetwork.com/2026/12/belle-baker-born-new-york-1893.html) | 2026-12-25 | Labels: Broadway, December 25, Irving Berlin, Jazz Age Singers, Vaudeville
@@ -378,9 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Eddie Vedder Born in Evanston on December 23, 1964](https://music.theotgnetwork.com/2026/12/eddie-vedder-born-december-1964.html) | 2026-12-23 | Labels: Birthdays, December 23, Eddie Vedder, Pearl Jam, Rock Music
 - [Ghostly Swim 2 Released as a Free Download on December 23, 2014](https://music.theotgnetwork.com/2026/12/ghostly-swim-2-free-download-2014.html) | 2026-12-23 | Labels: Adult Swim, Compilations, Electronic Music, Ghostly International, Ghostly Swim 2
 - [Juve the Great: Juvenile's Album Released December 23, 2003](https://music.theotgnetwork.com/2026/12/juve-the-great-juvenile-december-2003.html) | 2026-12-23 | Labels: Cash Money Records, Hip Hop Albums, Juve the Great, Juvenile, Slow Motion
-- [Bravehearted: The Bravehearts Debut Album of December 23, 2003](https://music.theotgnetwork.com/2026/12/bravehearted-bravehearts-debut-album-2003.html) | 2026-12-23 | Labels: Bravehearted, Bravehearts, Hip Hop Albums, Ill Will Records, Nas
-- [Earned It: The Weeknd Released December 23, 2014](https://music.theotgnetwork.com/2026/12/earned-it-weeknd-single-2014.html) | 2026-12-23 | Labels: December 23, Earned It, Fifty Shades of Grey, Republic Records, The Weeknd
-- [Lost Files: YoungBoy Compilation Released December 23, 2022](https://music.theotgnetwork.com/2026/12/lost-files-youngboy-album-2022.html) | 2026-12-23 | Labels: Atlantic Records, December 23, Lost Files, Never Broke Again, YoungBoy Never Broke Again
 
 ## O.T.G Shoes (Lane blog)
 
