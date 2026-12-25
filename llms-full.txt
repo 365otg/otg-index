@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T23:31:08Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T23:58:16Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [To Kill a Mockingbird Turns 64 — Gregory Peck as Atticus Finch, December 25, 1962](https://www.otgdailynews.com/2026/12/blog-post_820.html) | 2026-12-25 | Labels: Film, Gregory Peck, Harper Lee, To Kill a Mockingbird
+- [The Sting Turns 53 — Newman and Redford's Great Con, December 25, 1973](https://www.otgdailynews.com/2026/12/the-sting-decemb.html) | 2026-12-25 | Labels: Film, Paul Newman, Robert Redford, The Sting
 - [The Faculty Turns 28 — Robert Rodriguez's Alien High School, December 25, 1998](https://www.otgdailynews.com/2026/12/blog-post_79.html) | 2026-12-25 | Labels: Film, Josh Hartnett, Robert Rodriguez, The Faculty
 - [Belle Baker Was Born December 25, 1893 — The Vaudeville Star Who Gave the World Blue Skies](https://www.otgdailynews.com/2026/12/belle-baker-.html) | 2026-12-25 | Labels: Belle Baker, Blue Skies, Irving Berlin, Vaudeville
 - [CCH Pounder Turns 74 — Born December 25, 1952, From Guyana to The Shield and Avatar](https://www.otgdailynews.com/2026/12/blog-post_422.html) | 2026-12-25 | Labels: Avatar, CCH Pounder, NCIS: New Orleans, The Shield
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Slender Thread Turns 61 — Sidney Poitier and Anne Bancroft, Released December 23, 1965](https://www.otgdailynews.com/2026/12/the-slender-thread-december-23-1965.html) | 2026-12-23 | Labels: Anne Bancroft, Films, Sidney Poitier, Sydney Pollack, The Slender Thread
 - [Extended Family Turns 3 — The NBC Sitcom That Premiered December 23, 2023](https://www.otgdailynews.com/2026/12/extended-family-premiered-december-23-2023.html) | 2026-12-23 | Labels: Donald Faison, Extended Family, Jon Cryer, NBC, Sitcoms
 - [Street Fighter Turns 32 — The Van Damme Film That Hit Theaters December 23, 1994](https://www.otgdailynews.com/2026/12/street-fighter-film-december-23-1994.html) | 2026-12-23 | Labels: Film, Jean-Claude Van Damme, Raul Julia, Street Fighter
-- [Alice H. Parker Won Her Heating Patent on December 23, 1919 — The Inventor Who Warmed the Home](https://www.otgdailynews.com/2026/12/alice-h-parker-heating-patent-december-23-1919.html) | 2026-12-23 | Labels: Alice H. Parker, Black History, Inventors, Patents
-- [Ben Crump Stood With Valentina's Family After December 23, 2021](https://www.otgdailynews.com/2026/12/ben-crump-valentina-orellana-peralta-december-23-2021.html) | 2026-12-23 | Labels: Ben Crump, Civil Rights, Los Angeles, Valentina Orellana-Peralta
 
 ## Paris Eighty (House blog)
 
