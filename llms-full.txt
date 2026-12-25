@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-24T23:02:15Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T00:00:21Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Ava Gardner Was Born December 24, 1922 — From Grabtown to Hollywood Stardom](https://www.otgdailynews.com/2026/12/blog-post_674.html) | 2026-12-24 | Labels: Ava Gardner, Hollywood, MGM, The Killers
 - [Anthony Fauci Was Born December 24, 1940 — From a Brooklyn Pharmacy to NIAID](https://www.otgdailynews.com/2026/12/blog-post_372.html) | 2026-12-24 | Labels: Anthony Fauci, Medicine, NIAID, Public Health
 - [Herman Purcell Died December 24, 2005 — Memphis Red Sox Pitcher of 1947](https://www.otgdailynews.com/2026/12/blog-post_80.html) | 2026-12-24 | Labels: Baseball, Herman Purcell, Memphis Red Sox, Negro Leagues
 - [Wesley Barrow Died Christmas Eve, 1965 — 'The Skipper' of Black Baseball](https://www.otgdailynews.com/2026/12/blog-post_24.html) | 2026-12-24 | Labels: Black Baseball, Negro Leagues, New Orleans, Wesley Barrow
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Meet the Fockers Turns 22 — The Byrnes Meet the Fockers, Released December 22, 2004](https://www.otgdailynews.com/2026/12/meet-the-fockers-december-22-2004.html) | 2026-12-22 | Labels: Ben Stiller, Film, Meet the Fockers, Robert De Niro
 - [Waiting to Exhale Turns 31 — Whitney Houston's Phoenix Story, Released December 22, 1995](https://www.otgdailynews.com/2026/12/waiting-to-exhale-december-22-1995.html) | 2026-12-22 | Labels: Angela Bassett, Film, Waiting to Exhale, Whitney Houston
 - [Little Fockers Turns 16 — The Focker Family Grew Up, Released December 22, 2010](https://www.otgdailynews.com/2026/12/little-fockers-december-22-2010.html) | 2026-12-22 | Labels: Ben Stiller, Film, Little Fockers, Robert De Niro
-- [Jean-Michel Basquiat Was Born December 22, 1960 — The Brooklyn Kid Who Painted His Way to the Top](https://www.otgdailynews.com/2026/12/jean-michel-basquiat-born-december-22-1960.html) | 2026-12-22 | Labels: Art, Brooklyn, Jean-Michel Basquiat, Painting
 
 ## Paris Eighty (House blog)
 
