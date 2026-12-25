@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T13:41:54Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T14:00:58Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -68,6 +68,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Playboi Carti's Whole Lotta Red Turns 6 — The Christmas Day Album That Split the Room](https://www.pariseighty.blog/2026/12/blog-post_25.html) | 2026-12-25 | Labels: AWGE, Interscope, Playboi Carti, Whole Lotta Red
 - [Fabolous's There Is No Competition 3 Turns 15 — Death Comes in 3's, December 25, 2011](https://www.pariseighty.blog/2026/12/fabolous-there-is-no-competition-3-december-2.html) | 2026-12-25 | Labels: Desert Storm, Fabolous, Mixtapes, There Is No Competition 3
 - [Fabolous's The Young OG Project Turns 12 — The Christmas Day Album, December 25, 2014](https://www.pariseighty.blog/2026/12/blog-post_731.html) | 2026-12-25 | Labels: albums, Def Jam, Fabolous, The Young OG Project
 - [Gucci Mane's The State vs. Radric Davis II Turns 13 — The Caged Bird Sings, December 25, 2013](https://www.pariseighty.blog/2026/12/gucci-mane-the-state-vs-radric-davis-ii-december-.html) | 2026-12-25 | Labels: 1017 Records, Gucci Mane, Mixtapes, The State vs. Radric Davis II
@@ -117,7 +118,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [We Are Young Money Turns 17 — The Label's First Compilation, Released December 21, 2009](https://www.pariseighty.blog/2026/12/we-are-young-money-december-21-2009.html) | 2026-12-21 | Labels: Hip-Hop, Lil Wayne, We Are Young Money, Young Money
 - [The Mind of Mannie Fresh Turns 22 — The Cash Money Producer's Solo Debut, Released December 21, 2004](https://www.pariseighty.blog/2026/12/the-mind-of-mannie-fresh-december-21-2004.html) | 2026-12-21 | Labels: Cash Money Records, Hip-Hop, Mannie Fresh, The Mind of Mannie Fresh
 - [Thermo Kings Turns 30 — 808 State's Remix Album, Released December 21, 1996](https://www.pariseighty.blog/2026/12/thermo-kings-808-state-december-21-1996.html) | 2026-12-21 | Labels: 808 State, albums, Electronic, Thermo Kings
-- [World Party Turns 27 — Goodie Mob's Third Album, Released December 21, 1999](https://www.pariseighty.blog/2026/12/world-party-goodie-mob-december-21-1999.html) | 2026-12-21 | Labels: CeeLo Green, Goodie Mob, Hip-Hop, World Party
 
 ## Supply The Work (House blog)
 
@@ -330,6 +330,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Broadway Theatre: Opened December 25, 1924](https://music.theotgnetwork.com/2026/12/broadway-theatre-opened-1924.html) | 2026-12-25 | Labels: Broadway Theatre, Colony Theatre, December 25, New York City, Theater District
 - [George Michael, December Song: Released December 25, 2008](https://music.theotgnetwork.com/2026/12/george-michael-december-song.html) | 2026-12-25 | Labels: 25 Live, Christmas Music, December 25, December Song, George Michael
 - [Chris Brown, Royalty International: Released December 25, 2015](https://music.theotgnetwork.com/2026/12/chris-brown-royalty-international-ep.html) | 2026-12-25 | Labels: Chris Brown, December 25, r&b, Royalty, Royalty International
 - [SZA, Good Days: Released December 25, 2020](https://music.theotgnetwork.com/2026/12/sza-good-days-2020.html) | 2026-12-25 | Labels: December 25, Good Days, r&b, SZA, Top Dawg Entertainment
@@ -379,7 +380,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Meghan Trainor of All About That Bass: Born December 22, 1993](https://music.theotgnetwork.com/2026/12/blog-post_543.html) | 2026-12-22 | Labels: All About That Bass, Birthday, December 22, Meghan Trainor, Pop Music
 - [Big Scarr, Memphis Rapper of 1017 Records: Died December 22, 2022](https://music.theotgnetwork.com/2026/12/blog-post_513.html) | 2026-12-22 | Labels: 1017 Records, Big Grim Reaper, Big Scarr, December 22, Memphis Rap
 - [Joshua Bassett of High School Musical: Born December 22, 2000](https://music.theotgnetwork.com/2026/12/joshua-bassett-born-december-.html) | 2026-12-22 | Labels: Birthday, December 22, High School Musical, Joshua Bassett, Pop Music
-- [Ruth Wallis, Queen of the Double Entendre: Died December 22, 2007](https://music.theotgnetwork.com/2026/12/blog-post_990.html) | 2026-12-22 | Labels: Boobs! The Musical, Cabaret, December 22, Novelty Songs, Ruth Wallis
 
 ## O.T.G Shoes (Lane blog)
 
