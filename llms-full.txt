@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T14:59:46Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T16:07:10Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Trespass Turns 34 — Ice Cube, Ice-T and Bill Paxton in Walter Hill's Christmas Day Thriller](https://www.otgdailynews.com/2026/12/blog-post_25.html) | 2026-12-25 | Labels: Bill Paxton, Ice Cube, Ice-T, Trespass, Walter Hill
+- [Wapakman Turns 17 — Manny Pacquiao's Superhero Film Opened December 25, 2009](https://www.otgdailynews.com/2026/12/wapakman-december-.html) | 2026-12-25 | Labels: Film, Manny Pacquiao, Metro Manila Film Festival, Wapakman
 - [Halley's Comet Returned on Christmas Day 1758 — The Farmer Who Proved Halley Right](https://www.otgdailynews.com/2026/12/blog-post_377.html) | 2026-12-25 | Labels: Astronomy, Edmond Halley, Halley's Comet, Johann Georg Palitzsch
 - [Cab Calloway Was Born December 25, 1907 — The Hi-De-Ho Man of the Cotton Club](https://www.otgdailynews.com/2026/12/blog-post_875.html) | 2026-12-25 | Labels: Cab Calloway, Cotton Club, Jazz, Minnie the Moocher
 - [Harry and Harriette Moore Were Murdered on Christmas Night 1951 — The Bombing in Mims, Florida](https://www.otgdailynews.com/2026/12/blog-post_785.html) | 2026-12-25 | Labels: Civil Rights, Harriette Moore, Harry T. Moore, NAACP
@@ -61,13 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Henry Highland Garnet Was Born December 23, 1815 — The Abolitionist Who Called for Resistance](https://www.otgdailynews.com/2026/12/henry-highland-garnet-born-december-23-1815.html) | 2026-12-23 | Labels: Abolitionists, Black History, Henry Highland Garnet, Slavery
 - [Madam C.J. Walker Was Born December 23, 1867 — From Washerwoman to Millionaire](https://www.otgdailynews.com/2026/12/madam-cj-walker-born-december-23-1867.html) | 2026-12-23 | Labels: Black History, Entrepreneurs, Madam C.J. Walker, Sarah Breedlove
 - [The Immaculate Reception Turns 54 — Franco Harris's Miracle Catch, December 23, 1972](https://www.otgdailynews.com/2026/12/immaculate-reception-december-23-1972.html) | 2026-12-23 | Labels: Franco Harris, NFL, Pittsburgh Steelers, The Immaculate Reception
-- [O.T.G Daily News Reports — December 23, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-23-2026.html) | 2026-12-23 | Labels: Almanac, December 23, O.T.G Daily News, Podcast
-- [The Family Man Turns 26 — Nicolas Cage's Christmas What-If, Released December 22, 2000](https://www.otgdailynews.com/2026/12/the-family-man-december-22-.html) | 2026-12-22 | Labels: Film, Nicolas Cage, The Family Man, Téa Leoni
 
 ## Paris Eighty (House blog)
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [The Broadway Theatre Opened 102 Years Ago — Christmas Day 1924 at 1681 Broadway](https://www.pariseighty.blog/2026/12/blog-post_82.html) | 2026-12-25 | Labels: 1681 Broadway, Broadway Theatre, New York, Theatre
 - [George Michael Gave Away December Song on Christmas Day 2008 — I Dreamed of Christmas](https://www.pariseighty.blog/2026/12/blog-post_663.html) | 2026-12-25 | Labels: Christmas, David Austin, December Song, George Michael
 - [Chris Brown's Royalty International Turns 11 — The Christmas Day EP, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_148.html) | 2026-12-25 | Labels: Chris Brown, RCA, Royalty, Royalty International
 - [SZA's Good Days Turns 6 — The Christmas Day Single That Led to SOS](https://www.pariseighty.blog/2026/12/blog-post_426.html) | 2026-12-25 | Labels: Good Days, SOS, SZA, Top Dawg
@@ -117,7 +118,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Party All Night (Sleep All Day) Turns 16 — Sean Kingston's Single, Released December 21, 2010](https://www.pariseighty.blog/2026/12/party-all-night-sleep-all-day-sean-kingston-december-21-2010.html) | 2026-12-22 | Labels: Party All Night (Sleep All Day), Pop, Sean Kingston, Singles
 - [Frank Zappa Was Born December 21, 1940 — The Composer, Guitarist and Satirist, Remembered](https://www.pariseighty.blog/2026/12/frank-zappa-born-december-21-1940.html) | 2026-12-21 | Labels: Composers, Frank Zappa, Mothers of Invention, Rock
 - [Carsten Woll Died December 21, 1962 — The Norwegian-American Singer, Remembered](https://www.pariseighty.blog/2026/12/carsten-woll-died-december-21-1962.html) | 2026-12-21 | Labels: Carsten Woll, Music, Norwegian-American Music
-- [Huncho Jack, Jack Huncho Turns 9 — Travis Scott and Quavo's Album, Released December 21, 2017](https://www.pariseighty.blog/2026/12/huncho-jack-jack-huncho-december-21-2017.html) | 2026-12-21 | Labels: Hip-Hop, Huncho Jack, Jack Huncho, Quavo, Travis Scott
 
 ## Supply The Work (House blog)
 
@@ -331,6 +331,11 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Belle Baker Born in New York on December 25, 1893](https://music.theotgnetwork.com/2026/12/belle-baker-born-new-york-1893.html) | 2026-12-25 | Labels: Broadway, December 25, Irving Berlin, Jazz Age Singers, Vaudeville
+- [Eddie Taylor Dies on December 25, 1985 in Chicago](https://music.theotgnetwork.com/2026/12/eddie-taylor-dies-december-1985.html) | 2026-12-25 | Labels: Blues Guitarists, Chicago Blues, December 25, Jimmy Reed, Obituaries
+- [Alberta Adams, Detroit's Queen of the Blues, Dies at 97](https://music.theotgnetwork.com/2026/12/alberta-adams-dies-december-2014.html) | 2026-12-25 | Labels: Chess Records, December 25, Detroit, Detroit Blues, Obituaries
+- [London Boy: Chip's Christmas Day 2012 Grand Hustle Mixtape](https://music.theotgnetwork.com/2026/12/london-boy-chip-christmas-2012.html) | 2026-12-25 | Labels: Chip, December 25, Grand Hustle, Mixtapes, UK Rap
+- [Strictly Leakage: Atmosphere's Christmas Day 2007 Mixtape](https://music.theotgnetwork.com/2026/12/strictly-leakage-atmosphere-christmas-2007.html) | 2026-12-25 | Labels: Atmosphere, December 25, Mixtapes, Rhymesayers, Slug
 - [Broadway Theatre: Opened December 25, 1924](https://music.theotgnetwork.com/2026/12/broadway-theatre-opened-1924.html) | 2026-12-25 | Labels: Broadway Theatre, Colony Theatre, December 25, New York City, Theater District
 - [George Michael, December Song: Released December 25, 2008](https://music.theotgnetwork.com/2026/12/george-michael-december-song.html) | 2026-12-25 | Labels: 25 Live, Christmas Music, December 25, December Song, George Michael
 - [Chris Brown, Royalty International: Released December 25, 2015](https://music.theotgnetwork.com/2026/12/chris-brown-royalty-international-ep.html) | 2026-12-25 | Labels: Chris Brown, December 25, r&b, Royalty, Royalty International
@@ -376,11 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Lost Files: YoungBoy Compilation Released December 23, 2022](https://music.theotgnetwork.com/2026/12/lost-files-youngboy-album-2022.html) | 2026-12-23 | Labels: Atlantic Records, December 23, Lost Files, Never Broke Again, YoungBoy Never Broke Again
 - [Mic Check: Juelz Santana Released December 23, 2004](https://music.theotgnetwork.com/2026/12/mic-check-juelz-santana-single-2004.html) | 2026-12-23 | Labels: Def Jam, Diplomats, Juelz Santana, Mic Check, What the Game's Been Missing
 - [Bad Season: Tech N9ne Mixtape Released December 23, 2010](https://music.theotgnetwork.com/2026/12/bad-season-tech-n9ne-mixtape-2010.html) | 2026-12-23 | Labels: Bad Season, DJ Whoo Kid, Strange Music, Tech N9ne, XXL
-- [Smoke the Weed: Snoop Lion Released December 23, 2013](https://music.theotgnetwork.com/2026/12/blog-post_502.html) | 2026-12-23 | Labels: Collie Buddz, Reincarnated, Smoke the Weed, Snoop Dogg, Snoop Lion
-- [Jordin Sparks, Youngest American Idol Winner: Born December 22, 1989](https://music.theotgnetwork.com/2026/12/blog-post_129.html) | 2026-12-22 | Labels: American Idol, Birthday, December 22, Jordin Sparks, No Air
-- [Meghan Trainor of All About That Bass: Born December 22, 1993](https://music.theotgnetwork.com/2026/12/blog-post_543.html) | 2026-12-22 | Labels: All About That Bass, Birthday, December 22, Meghan Trainor, Pop Music
-- [Big Scarr, Memphis Rapper of 1017 Records: Died December 22, 2022](https://music.theotgnetwork.com/2026/12/blog-post_513.html) | 2026-12-22 | Labels: 1017 Records, Big Grim Reaper, Big Scarr, December 22, Memphis Rap
-- [Joshua Bassett of High School Musical: Born December 22, 2000](https://music.theotgnetwork.com/2026/12/joshua-bassett-born-december-.html) | 2026-12-22 | Labels: Birthday, December 22, High School Musical, Joshua Bassett, Pop Music
 
 ## O.T.G Shoes (Lane blog)
 

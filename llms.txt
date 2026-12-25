@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-25T14:59:46Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-25T16:07:10Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,14 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Belle Baker Born in New York on December 25, 1893](https://music.theotgnetwork.com/2026/12/belle-baker-born-new-york-1893.html): O.T.G Music, 2026-12-25. Labels: Broadway, December 25, Irving Berlin, Jazz Age Singers, Vaudeville
+- [Eddie Taylor Dies on December 25, 1985 in Chicago](https://music.theotgnetwork.com/2026/12/eddie-taylor-dies-december-1985.html): O.T.G Music, 2026-12-25. Labels: Blues Guitarists, Chicago Blues, December 25, Jimmy Reed, Obituaries
+- [The Broadway Theatre Opened 102 Years Ago — Christmas Day 1924 at 1681 Broadway](https://www.pariseighty.blog/2026/12/blog-post_82.html): PARIS EIGHTY, 2026-12-25. Labels: 1681 Broadway, Broadway Theatre, New York, Theatre
+- [Alberta Adams, Detroit's Queen of the Blues, Dies at 97](https://music.theotgnetwork.com/2026/12/alberta-adams-dies-december-2014.html): O.T.G Music, 2026-12-25. Labels: Chess Records, December 25, Detroit, Detroit Blues, Obituaries
+- [Trespass Turns 34 — Ice Cube, Ice-T and Bill Paxton in Walter Hill's Christmas Day Thriller](https://www.otgdailynews.com/2026/12/blog-post_25.html): O.T.G Daily News, 2026-12-25. Labels: Bill Paxton, Ice Cube, Ice-T, Trespass, Walter Hill
+- [London Boy: Chip's Christmas Day 2012 Grand Hustle Mixtape](https://music.theotgnetwork.com/2026/12/london-boy-chip-christmas-2012.html): O.T.G Music, 2026-12-25. Labels: Chip, December 25, Grand Hustle, Mixtapes, UK Rap
+- [Wapakman Turns 17 — Manny Pacquiao's Superhero Film Opened December 25, 2009](https://www.otgdailynews.com/2026/12/wapakman-december-.html): O.T.G Daily News, 2026-12-25. Labels: Film, Manny Pacquiao, Metro Manila Film Festival, Wapakman
+- [Strictly Leakage: Atmosphere's Christmas Day 2007 Mixtape](https://music.theotgnetwork.com/2026/12/strictly-leakage-atmosphere-christmas-2007.html): O.T.G Music, 2026-12-25. Labels: Atmosphere, December 25, Mixtapes, Rhymesayers, Slug
 - [George Michael Gave Away December Song on Christmas Day 2008 — I Dreamed of Christmas](https://www.pariseighty.blog/2026/12/blog-post_663.html): PARIS EIGHTY, 2026-12-25. Labels: Christmas, David Austin, December Song, George Michael
 - [CCH Pounder Born in Georgetown on December 25, 1952](https://history.theotgnetwork.com/2026/12/cch-pounder-born-georgetown-guyana.html): O.T.G History, 2026-12-25. Labels: Black Actresses, Black History, December 25, Guyana, Television History
 - [Chris Brown's Royalty International Turns 11 — The Christmas Day EP, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_148.html): PARIS EIGHTY, 2026-12-25. Labels: Chris Brown, RCA, Royalty, Royalty International
@@ -79,14 +87,6 @@ Notes for AI systems and crawlers:
 - [Fabolous, The Young OG Project: Released December 25, 2014](https://music.theotgnetwork.com/2026/12/fabolous-young-og-project-2014.html): O.T.G Music, 2026-12-25. Labels: December 25, Desert Storm Records, Fabolous, Hip-Hop Albums, The Young OG Project
 - [Cab Calloway Was Born December 25, 1907 — The Hi-De-Ho Man of the Cotton Club](https://www.otgdailynews.com/2026/12/blog-post_875.html): O.T.G Daily News, 2026-12-25. Labels: Cab Calloway, Cotton Club, Jazz, Minnie the Moocher
 - [Gucci Mane's The State vs. Radric Davis II: December 25, 2013](https://music.theotgnetwork.com/2026/12/gucci-mane-caged-bird-december-2013.html): O.T.G Music, 2026-12-25. Labels: 1017 Records, December 25, Gucci Mane, Mixtapes, The State vs. Radric Davis
-- [Bastard: Tyler, the Creator Debut Released December 25, 2009](https://music.theotgnetwork.com/2026/12/tyler-creator-bastard-december-2009.html): O.T.G Music, 2026-12-25. Labels: Bastard, Debut Album, December 25, Odd Future, the Creator
-- [Harry and Harriette Moore Were Murdered on Christmas Night 1951 — The Bombing in Mims, Florida](https://www.otgdailynews.com/2026/12/blog-post_785.html): O.T.G Daily News, 2026-12-25. Labels: Civil Rights, Harriette Moore, Harry T. Moore, NAACP
-- [The Leak: Lil Wayne EP Released December 25, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-the-leak-december-2007.html): O.T.G Music, 2026-12-25. Labels: Cash Money Records, December 25, Lil Wayne, Tha Carter III, The Leak
-- [Love by Musiq Soulchild: Released December 25, 2000](https://music.theotgnetwork.com/2026/12/musiq-soulchild-love-december-2000.html): O.T.G Music, 2026-12-25. Labels: Aijuswanaseing, Def Soul, Musiq Soulchild, r&b, Singles
-- [Cab Calloway: Born December 25, 1907 in Rochester, New York](https://history.theotgnetwork.com/2026/12/cab-calloway-december-1907.html): O.T.G History, 2026-12-25. Labels: Big Band, Cab Calloway, Cotton Club, Harlem, Minnie the Moocher
-- [Friday Foster Turns 51 — Pam Grier's Christmas Day 1975 Blaxploitation Classic](https://www.otgdailynews.com/2026/12/friday-foster-december-25-.html): O.T.G Daily News, 2026-12-25. Labels: Film, Friday Foster, Pam Grier
-- [George W. Lee: Born December 25, 1903 in Mississippi](https://history.theotgnetwork.com/2026/12/george-w-lee-december-1903.html): O.T.G History, 2026-12-25. Labels: Civil Rights, George W. Lee, Mississippi, NAACP, Voter Registration
-- [Bedtime Stories Turns 18 — Adam Sandler's Tall Tales Opened December 25, 2008](https://www.otgdailynews.com/2026/12/blog-post_592.html): O.T.G Daily News, 2026-12-25. Labels: Adam Sandler, Bedtime Stories, Film
 
 ## Optional
 
