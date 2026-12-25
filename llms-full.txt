@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T13:01:54Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T13:41:54Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -68,6 +68,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Fabolous's There Is No Competition 3 Turns 15 — Death Comes in 3's, December 25, 2011](https://www.pariseighty.blog/2026/12/fabolous-there-is-no-competition-3-december-2.html) | 2026-12-25 | Labels: Desert Storm, Fabolous, Mixtapes, There Is No Competition 3
+- [Fabolous's The Young OG Project Turns 12 — The Christmas Day Album, December 25, 2014](https://www.pariseighty.blog/2026/12/blog-post_731.html) | 2026-12-25 | Labels: albums, Def Jam, Fabolous, The Young OG Project
+- [Gucci Mane's The State vs. Radric Davis II Turns 13 — The Caged Bird Sings, December 25, 2013](https://www.pariseighty.blog/2026/12/gucci-mane-the-state-vs-radric-davis-ii-december-.html) | 2026-12-25 | Labels: 1017 Records, Gucci Mane, Mixtapes, The State vs. Radric Davis II
 - [Tyler, the Creator's Bastard Turns 17 — The Mixtape That Launched Odd Future, December 25, 2009](https://www.pariseighty.blog/2026/12/blog-post_343.html) | 2026-12-25 | Labels: Bastard, Mixtapes, Odd Future, the Creator, Tyler
 - [George Michael Died December 25, 2016 — The Voice of Faith and Careless Whisper](https://www.pariseighty.blog/2026/12/george-michael-died-december-25-2016.html) | 2026-12-25 | Labels: George Michael, Music, Wham!
 - [Wale Dropped Folarin on Christmas Eve, 2012 — The Mixtape That Gave Us 'Bad'](https://www.pariseighty.blog/2026/12/blog-post_635.html) | 2026-12-25 | Labels: DJ Clark Kent, Folarin, Maybach Music Group, Wale
@@ -115,9 +118,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [The Mind of Mannie Fresh Turns 22 — The Cash Money Producer's Solo Debut, Released December 21, 2004](https://www.pariseighty.blog/2026/12/the-mind-of-mannie-fresh-december-21-2004.html) | 2026-12-21 | Labels: Cash Money Records, Hip-Hop, Mannie Fresh, The Mind of Mannie Fresh
 - [Thermo Kings Turns 30 — 808 State's Remix Album, Released December 21, 1996](https://www.pariseighty.blog/2026/12/thermo-kings-808-state-december-21-1996.html) | 2026-12-21 | Labels: 808 State, albums, Electronic, Thermo Kings
 - [World Party Turns 27 — Goodie Mob's Third Album, Released December 21, 1999](https://www.pariseighty.blog/2026/12/world-party-goodie-mob-december-21-1999.html) | 2026-12-21 | Labels: CeeLo Green, Goodie Mob, Hip-Hop, World Party
-- [Calling All Hearts Turns 16 — Keyshia Cole's Fourth Album, Released December 21, 2010](https://www.pariseighty.blog/2026/12/calling-all-hearts-keyshia-cole-december-21-2010.html) | 2026-12-21 | Labels: albums, Calling All Hearts, Keyshia Cole, r&b
-- [Echoes of Silence Turns 15 — The Weeknd's Third Mixtape, Released December 21, 2011](https://www.pariseighty.blog/2026/12/echoes-of-silence-the-weeknd-december-21-2011.html) | 2026-12-21 | Labels: Echoes of Silence, r&b, The Weeknd, XO
-- [Here I Am Turns 61 — Dionne Warwick's Fifth Album, Released December 21, 1965](https://www.pariseighty.blog/2026/12/here-i-am-dionne-warwick-december-21-1965.html) | 2026-12-21 | Labels: Burt Bacharach, Dionne Warwick, Here I Am, Soul
 
 ## Supply The Work (House blog)
 
@@ -237,8 +237,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 27.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 29.
 
+- [Trespass: Walter Hill Film Released December 25, 1992](https://movies.theotgnetwork.com/2026/12/trespass-film-december-1992.html) | 2026-12-25 | Labels: Crime Thriller, Ice Cube, Ice-T, Trespass, Walter Hill
+- [Wapakman: Manny Pacquiao Film Released December 25, 2009](https://movies.theotgnetwork.com/2026/12/wapakman-film-december-2009.html) | 2026-12-25 | Labels: 2009 Film, Manny Pacquiao, Metro Manila Film Festival, Rufa Mae Quinto, Wapakman
 - [Friday Foster: Pam Grier Film Released December 25, 1975](https://movies.theotgnetwork.com/2026/12/friday-foster-december-1975.html) | 2026-12-25 | Labels: Arthur Marks, Eartha Kitt, Friday Foster, Pam Grier, Yaphet Kotto
 - [Bedtime Stories: Opened in Theaters December 25, 2008](https://movies.theotgnetwork.com/2026/12/bedtime-stories-opens-christmas-2008.html) | 2026-12-25 | Labels: 2008 Films, Adam Sandler, Bedtime Stories, Disney, Family Films
 - [Grudge Match: Opened in Theaters December 25, 2013](https://movies.theotgnetwork.com/2026/12/grudge-match-opens-christmas-2013.html) | 2026-12-25 | Labels: 2013 Films, Boxing Films, Grudge Match, Robert De Niro, Sylvester Stallone
@@ -274,11 +276,10 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 3.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
 - [Mega Man 2: Released in Japan December 24, 1988](https://comics.theotgnetwork.com/2026/12/mega-man-2-japan-1988.html) | 2026-12-24 | Labels: Capcom, Famicom, Mega Man 2, Nintendo Entertainment System, Video Games
 - [Kingdom Hearts II: Released in Japan December 22, 2005](https://comics.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-22 | Labels: December 22, Kingdom Hearts II, PlayStation 2, Square Enix, Video Games
-- [Moon Knight: Marc Spector, the Fist of Khonshu](https://comics.theotgnetwork.com/2026/12/moon-knight-marc-spector-fist-khonshu.html) | 2026-12-21 | Labels: Doug Moench, Khonshu, Marc Spector, Marvel Comics, Moon Knight
 
 ## O.T.G Culture (Lane blog)
 
@@ -382,9 +383,8 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
 
-- [Nike Air Max CB 34: Barkley's Godzilla Signature of 1995](https://shoes.theotgnetwork.com/2026/12/nike-air-max-cb-34-godzilla-signature.html) | 2026-12-21 | Labels: Basketball Shoes, Charles Barkley, Nike, Nike Air Max CB 34, Signature Shoes
 
 ## O.T.G Space (Lane blog)
 

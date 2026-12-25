@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-25T13:01:54Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-25T13:41:54Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Fabolous's There Is No Competition 3 Turns 15 — Death Comes in 3's, December 25, 2011](https://www.pariseighty.blog/2026/12/fabolous-there-is-no-competition-3-december-2.html): PARIS EIGHTY, 2026-12-25. Labels: Desert Storm, Fabolous, Mixtapes, There Is No Competition 3
+- [Trespass: Walter Hill Film Released December 25, 1992](https://movies.theotgnetwork.com/2026/12/trespass-film-december-1992.html): O.T.G Movies, 2026-12-25. Labels: Crime Thriller, Ice Cube, Ice-T, Trespass, Walter Hill
+- [Fabolous's The Young OG Project Turns 12 — The Christmas Day Album, December 25, 2014](https://www.pariseighty.blog/2026/12/blog-post_731.html): PARIS EIGHTY, 2026-12-25. Labels: albums, Def Jam, Fabolous, The Young OG Project
+- [Wapakman: Manny Pacquiao Film Released December 25, 2009](https://movies.theotgnetwork.com/2026/12/wapakman-film-december-2009.html): O.T.G Movies, 2026-12-25. Labels: 2009 Film, Manny Pacquiao, Metro Manila Film Festival, Rufa Mae Quinto, Wapakman
+- [Gucci Mane's The State vs. Radric Davis II Turns 13 — The Caged Bird Sings, December 25, 2013](https://www.pariseighty.blog/2026/12/gucci-mane-the-state-vs-radric-davis-ii-december-.html): PARIS EIGHTY, 2026-12-25. Labels: 1017 Records, Gucci Mane, Mixtapes, The State vs. Radric Davis II
 - [George Michael, December Song: Released December 25, 2008](https://music.theotgnetwork.com/2026/12/george-michael-december-song.html): O.T.G Music, 2026-12-25. Labels: 25 Live, Christmas Music, December 25, December Song, George Michael
 - [Tyler, the Creator's Bastard Turns 17 — The Mixtape That Launched Odd Future, December 25, 2009](https://www.pariseighty.blog/2026/12/blog-post_343.html): PARIS EIGHTY, 2026-12-25. Labels: Bastard, Mixtapes, Odd Future, the Creator, Tyler
 - [Chris Brown, Royalty International: Released December 25, 2015](https://music.theotgnetwork.com/2026/12/chris-brown-royalty-international-ep.html): O.T.G Music, 2026-12-25. Labels: Chris Brown, December 25, r&b, Royalty, Royalty International
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Bedtime Stories: Opened in Theaters December 25, 2008](https://movies.theotgnetwork.com/2026/12/bedtime-stories-opens-christmas-2008.html): O.T.G Movies, 2026-12-25. Labels: 2008 Films, Adam Sandler, Bedtime Stories, Disney, Family Films
 - [Eartha Kitt Died December 25, 2008 — Santa Baby, Catwoman, and a Voice Like No Other](https://www.supplythework.xyz/2026/12/eartha-kitt-died-december-25-2008.html): Supply The Work, 2026-12-25. Labels: Eartha Kitt, Music, Santa Baby
 - [Grudge Match: Opened in Theaters December 25, 2013](https://movies.theotgnetwork.com/2026/12/grudge-match-opens-christmas-2013.html): O.T.G Movies, 2026-12-25. Labels: 2013 Films, Boxing Films, Grudge Match, Robert De Niro, Sylvester Stallone
-- [Damita Jo Died December 25, 1998 — The Singer Behind I'll Be There](https://www.supplythework.xyz/2026/12/damita-jo-died-december-25-1998.html): Supply The Work, 2026-12-25. Labels: Damita Jo, Damita Jo DeBlanc, Music
-- [Fat Albert: Opened in Theaters December 25, 2004](https://movies.theotgnetwork.com/2026/12/fat-albert-opens-christmas-2004.html): O.T.G Movies, 2026-12-25. Labels: 2004 Films, Bill Cosby, Family Films, Fat Albert, Kenan Thompson
-- [Eartha Kitt: Died in Weston, Connecticut December 25, 2008](https://culture.theotgnetwork.com/2026/12/eartha-kitt-dies-christmas-2008.html): O.T.G Culture, 2026-12-25. Labels: Actresses, December 25, Eartha Kitt, Santa Baby, Singers
-- [George Michael Died December 25, 2016 — The Voice of Faith and Careless Whisper](https://www.pariseighty.blog/2026/12/george-michael-died-december-25-2016.html): PARIS EIGHTY, 2026-12-25. Labels: George Michael, Music, Wham!
-- [Damita Jo DeBlanc: Died in Baltimore December 25, 1998](https://culture.theotgnetwork.com/2026/12/damita-jo-dies-christmas-1998.html): O.T.G Culture, 2026-12-25. Labels: Answer Songs, Damita Jo, December 25, Mercury Records, R&B
 
 ## Optional
 
