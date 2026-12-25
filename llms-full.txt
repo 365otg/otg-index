@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T06:05:36Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T07:01:27Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Rickey Henderson Was Born December 25, 1958 — Baseball's Man of Steal](https://www.otgdailynews.com/2026/12/rickey-henderson-born-december-25-1958.html) | 2026-12-25 | Labels: Baseball, Black History, Rickey Henderson
 - [Selma Turns 12 — The December 25, 2014 Opening That Put the March on Screen](https://www.otgdailynews.com/2026/12/selma-december-25-2014.html) | 2026-12-25 | Labels: Ava DuVernay, David Oyelowo, Film, Selma
 - [Dreamgirls Turns 20 — Beyoncé, Jennifer Hudson and the December 25, 2006 Opening](https://www.otgdailynews.com/2026/12/dreamgirls-december-25-2006.html) | 2026-12-25 | Labels: Beyoncé, Dreamgirls, Film, Jennifer Hudson
 - [Christmas Day — The December 25 Celebration First Recorded in Rome in 336](https://www.otgdailynews.com/2026/12/christmas-day-december-25.html) | 2026-12-25 | Labels: Christmas, Christmas Day, Holidays
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Johnny Juran Died December 22, 1972 — The Birmingham Black Barons Pitcher, Remembered](https://www.otgdailynews.com/2026/12/johnny-juran-died-december-22-1972.html) | 2026-12-22 | Labels: Baseball, Birmingham Black Barons, Johnny Juran, Negro Leagues
 - [Arthur Wergs Mitchell Was Born December 22, 1883 — The First Black Democrat Elected to Congress](https://www.otgdailynews.com/2026/12/arthur-wergs-mitchell-born-december-22-1883.html) | 2026-12-22 | Labels: Arthur Wergs Mitchell, Black History, Chicago, Congress
 - [Butterfly McQueen Died December 22, 1995 — Prissy in Gone With the Wind, Remembered](https://www.otgdailynews.com/2026/12/butterfly-mcqueen-died-december-22-199.html) | 2026-12-22 | Labels: Butterfly McQueen, Classic Film, Gone with the Wind, Prissy
-- [James W. Ford Was Born December 22, 1893 — The First Black American on a Presidential Ticket](https://www.otgdailynews.com/2026/12/james-w-ford-born-december-.html) | 2026-12-22 | Labels: Black History, Fisk University, James W. Ford, POLITICS
 
 ## Paris Eighty (House blog)
 
@@ -145,8 +145,12 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 25.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 29.
 
+- [James Brown: Godfather of Soul Died December 25, 2006](https://history.theotgnetwork.com/2026/12/blog-post_205.html) | 2026-12-25 | Labels: December 25, Funk, History, James Brown, Soul Music
+- [Lorenzo Nichols: 'Fat Cat' Born December 25, 1958](https://history.theotgnetwork.com/2026/12/blog-post_321.html) | 2026-12-25 | Labels: December 25, History, Lorenzo Nichols, New York, Queens
+- [Stephanie St. Clair: Born December 25, 1897](https://history.theotgnetwork.com/2026/12/blog-post_837.html) | 2026-12-25 | Labels: Black History, Bumpy Johnson, Harlem, Numbers Game, Stephanie St. Clair
+- [Rickey Henderson: Born December 25, 1958 in Chicago](https://history.theotgnetwork.com/2026/12/blog-post_490.html) | 2026-12-25 | Labels: Baseball, December 25, History, Oakland Athletics, Rickey Henderson
 - [Christina Jenkins: Hair-Weev Inventor Born December 25, 1920](https://history.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-25 | Labels: Black Inventors, Christina Jenkins, December 25, Hair-Weev, History
 - [Dave Bartholomew: Born December 24, 1918 in Louisiana](https://history.theotgnetwork.com/2026/12/dave-bartholomew-born-1918.html) | 2026-12-24 | Labels: Dave Bartholomew, December 24, Fats Domino, New Orleans, Rock and Roll Hall of Fame
 - [Aladdin: The Las Vegas Hotel That Opened as the Tallyho in 1962](https://history.theotgnetwork.com/2026/12/aladdin-tallyho-las-vegas-1962.html) | 2026-12-24 | Labels: Aladdin Hotel, December 24, Hotel History, Las Vegas, Las Vegas Strip
@@ -213,10 +217,9 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 2.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
 - [Bruges: The Canal City That Kept Its Medieval Heart](https://travel.theotgnetwork.com/2026/12/bruges-canal-city-medieval-heart.html) | 2026-12-21 | Labels: Belfry of Bruges, Bruges, Flanders, Hanseatic League, West Flanders
-- [Zermatt: The Car-Free Village at the Foot of the Matterhorn](https://travel.theotgnetwork.com/2026/12/zermatt-car-free-village-matterhorn.html) | 2026-12-21 | Labels: Matterhorn, Swiss Alps, Switzerland, Valais, Zermatt
 
 ## O.T.G Cars (Lane blog)
 
@@ -233,7 +236,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
 - [Selma: Limited Release Began December 25, 2014](https://movies.theotgnetwork.com/2026/12/selma-limited-release-december-2014.html) | 2026-12-25 | Labels: Ava DuVernay, Civil Rights, December 25, Movies, Selma
 - [Dreamgirls: Film Opened Everywhere December 25, 2006](https://movies.theotgnetwork.com/2026/12/dreamgirls-film-december-25-2006.html) | 2026-12-25 | Labels: December 25, Dreamgirls, Jennifer Hudson, Movies, Musicals
@@ -259,8 +262,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Welcome to Marwen: Released December 21, 2018](https://movies.theotgnetwork.com/2026/12/welcome-to-marwen-release-date.html) | 2026-12-21 | Labels: December 21, Robert Zemeckis, Steve Carell, Universal Pictures, Welcome to Marwen
 - [Anhoni: Premiered December 21, 1973](https://movies.theotgnetwork.com/2026/12/anhoni-waheed-murad-1973.html) | 2026-12-21 | Labels: Anhoni, December 21, Pakistani Cinema, Urdu Film, Waheed Murad
 - [Protocol: Released December 21, 1984](https://movies.theotgnetwork.com/2026/12/protocol-goldie-hawn-comedy.html) | 2026-12-21 | Labels: Comedy Films, December 21, Goldie Hawn, Herbert Ross, Protocol
-- [Up the Sandbox Premiered December 21, 1972](https://movies.theotgnetwork.com/2026/12/up-the-sandbox-1972-premiere.html) | 2026-12-21 | Labels: 1970s Film, Barbra Streisand, December 21, Irvin Kershner, Up the Sandbox
-- [Mega Shark Versus Crocosaurus Hit DVD December 21, 2010](https://movies.theotgnetwork.com/2026/12/mega-shark-versus-crocosaurus-2010.html) | 2026-12-21 | Labels: Creature Features, December 21, Jaleel White, Mega Shark Versus Crocosaurus, The Asylum
 
 ## The Journeyman Guild (Lane blog)
 
@@ -316,12 +317,11 @@ Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/
 
 ## O.T.G Gear (Lane blog)
 
-Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 4.
+Machines, instruments and the tools behind the sound. Home: [https://gear.theotgnetwork.com/](https://gear.theotgnetwork.com/). [sitemap.xml](https://gear.theotgnetwork.com/sitemap.xml) | [atom.xml](https://gear.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
 - [Phonograph: Edison's Patent Filed December 24, 1877](https://gear.theotgnetwork.com/2026/12/edison-phonograph-patent-1877.html) | 2026-12-24 | Labels: December 24, Patent, Phonograph, Recorded Sound, Thomas Edison
 - [Djembe: The Goblet Drum of the Mande World](https://gear.theotgnetwork.com/2026/12/djembe-goblet-drum-mande-world.html) | 2026-12-21 | Labels: Djembe, Goblet Drum, Hand Drums, Percussion Instruments, West African Music
 - [Vox Clyde McCoy Wah: The First Wah Ever Sold](https://gear.theotgnetwork.com/2026/12/vox-clyde-mccoy-first-wah.html) | 2026-12-21 | Labels: Clyde McCoy, Guitar Effects Pedals, Signature Pedals, Vox, Vox Clyde McCoy
-- [Wah-Wah Pedal: The Accident That Taught Guitars to Cry](https://gear.theotgnetwork.com/2026/12/wah-wah-pedal-november-1966-accident.html) | 2026-12-21 | Labels: Clyde McCoy, Cry Baby, Guitar Effects Pedals, Vox, Wah-Wah Pedal
 
 ## O.T.G Music (Lane blog)
 

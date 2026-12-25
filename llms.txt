@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-25T06:05:36Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-25T07:01:27Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [James Brown: Godfather of Soul Died December 25, 2006](https://history.theotgnetwork.com/2026/12/blog-post_205.html): O.T.G History, 2026-12-25. Labels: December 25, Funk, History, James Brown, Soul Music
+- [Lorenzo Nichols: 'Fat Cat' Born December 25, 1958](https://history.theotgnetwork.com/2026/12/blog-post_321.html): O.T.G History, 2026-12-25. Labels: December 25, History, Lorenzo Nichols, New York, Queens
+- [Stephanie St. Clair: Born December 25, 1897](https://history.theotgnetwork.com/2026/12/blog-post_837.html): O.T.G History, 2026-12-25. Labels: Black History, Bumpy Johnson, Harlem, Numbers Game, Stephanie St. Clair
+- [Rickey Henderson Was Born December 25, 1958 — Baseball's Man of Steal](https://www.otgdailynews.com/2026/12/rickey-henderson-born-december-25-1958.html): O.T.G Daily News, 2026-12-25. Labels: Baseball, Black History, Rickey Henderson
+- [Rickey Henderson: Born December 25, 1958 in Chicago](https://history.theotgnetwork.com/2026/12/blog-post_490.html): O.T.G History, 2026-12-25. Labels: Baseball, December 25, History, Oakland Athletics, Rickey Henderson
 - [Christina Jenkins: Hair-Weev Inventor Born December 25, 1920](https://history.theotgnetwork.com/2026/12/blog-post_19.html): O.T.G History, 2026-12-25. Labels: Black Inventors, Christina Jenkins, December 25, Hair-Weev, History
 - [The James Webb Space Telescope Turns 5 — Launched Christmas Day 2021](https://www.supplythework.xyz/2026/12/james-webb-space-telescope-launched-december-25-2021.html): Supply The Work, 2026-12-25. Labels: James Webb Space Telescope, NASA, Space
 - [James Webb Space Telescope: Launched December 25, 2021](https://space.theotgnetwork.com/2026/12/james-webb-telescope-launched-2021.html): O.T.G Space, 2026-12-25. Labels: December 25, Hubble Space Telescope, James Webb Space Telescope, NASA, Space
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Carl Brisson Was Born December 24, 1893 — The Dane Who Dazzled Hitchcock](https://www.otgdailynews.com/2026/12/carl-brisson-born-december-24-1893.html): O.T.G Daily News, 2026-12-24. Labels: Alfred Hitchcock, Carl Brisson, Danish Cinema, The Manxman
 - [Run the Jewels 3 Dropped Christmas Eve, 2016 — Three Weeks Early](https://www.pariseighty.blog/2026/12/blog-post_57.html): PARIS EIGHTY, 2026-12-24. Labels: El-P, Killer Mike, Run the Jewels, Run the Jewels 3
 - [Dave Bartholomew Was Born December 24, 1918 — The Architect of New Orleans R&B](https://www.otgdailynews.com/2026/12/dave-bartholomew-born-december-24-1918.html): O.T.G Daily News, 2026-12-24. Labels: Black History, Dave Bartholomew, Fats Domino, New Orleans
-- [Post Malone Dropped 'Wow' on Christmas Eve, 2018](https://www.pariseighty.blog/2026/12/blog-post_354.html): PARIS EIGHTY, 2026-12-24. Labels: Hollywood's Bleeding, Post Malone, Republic Records, Wow
-- [Rick Ross Dropped Ashes to Ashes on Christmas Eve, 2010](https://www.pariseighty.blog/2026/12/blog-post_24.html): PARIS EIGHTY, 2026-12-24. Labels: Ashes to Ashes, Maybach Music Group, Mixtapes, Rick Ross
-- [Nas Dropped Magic on Christmas Eve, 2021 — A Surprise Album With Hit-Boy](https://www.pariseighty.blog/2026/12/nas-magic-december-24-2021.html): PARIS EIGHTY, 2026-12-24. Labels: Hit-Boy, Magic, Mass Appeal Records, Nas
-- [Jack London: Released December 24, 1943](https://movies.theotgnetwork.com/2026/12/jack-london-film-december-1943.html): O.T.G Movies, 2026-12-24. Labels: 1940s Film, Jack London, Michael O'Shea, Susan Hayward, United Artists
-- [Folarin: Wale Mixtape Released December 24, 2012](https://music.theotgnetwork.com/2026/12/folarin-wale-mixtape-2012.html): O.T.G Music, 2026-12-24. Labels: DJ Clark Kent, Folarin, Mixtapes, Rick Ross, Wale
 
 ## Optional
 
