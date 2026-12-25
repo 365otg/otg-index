@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-25T05:06:59Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-25T06:03:58Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Christina Jenkins: Hair-Weev Inventor Born December 25, 1920](https://history.theotgnetwork.com/2026/12/blog-post_19.html): O.T.G History, 2026-12-25. Labels: Black Inventors, Christina Jenkins, December 25, Hair-Weev, History
+- [The James Webb Space Telescope Turns 5 — Launched Christmas Day 2021](https://www.supplythework.xyz/2026/12/james-webb-space-telescope-launched-december-25-2021.html): Supply The Work, 2026-12-25. Labels: James Webb Space Telescope, NASA, Space
+- [James Webb Space Telescope: Launched December 25, 2021](https://space.theotgnetwork.com/2026/12/james-webb-telescope-launched-2021.html): O.T.G Space, 2026-12-25. Labels: December 25, Hubble Space Telescope, James Webb Space Telescope, NASA, Space
+- [Selma Turns 12 — The December 25, 2014 Opening That Put the March on Screen](https://www.otgdailynews.com/2026/12/selma-december-25-2014.html): O.T.G Daily News, 2026-12-25. Labels: Ava DuVernay, David Oyelowo, Film, Selma
+- [Selma: Limited Release Began December 25, 2014](https://movies.theotgnetwork.com/2026/12/selma-limited-release-december-2014.html): O.T.G Movies, 2026-12-25. Labels: Ava DuVernay, Civil Rights, December 25, Movies, Selma
+- [Dreamgirls Turns 20 — Beyoncé, Jennifer Hudson and the December 25, 2006 Opening](https://www.otgdailynews.com/2026/12/dreamgirls-december-25-2006.html): O.T.G Daily News, 2026-12-25. Labels: Beyoncé, Dreamgirls, Film, Jennifer Hudson
+- [Dreamgirls: Film Opened Everywhere December 25, 2006](https://movies.theotgnetwork.com/2026/12/dreamgirls-film-december-25-2006.html): O.T.G Movies, 2026-12-25. Labels: December 25, Dreamgirls, Jennifer Hudson, Movies, Musicals
 - [Christmas Day — The December 25 Celebration First Recorded in Rome in 336](https://www.otgdailynews.com/2026/12/christmas-day-december-25.html): O.T.G Daily News, 2026-12-25. Labels: Christmas, Christmas Day, Holidays
 - [O.T.G Daily News Reports — December 25, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-25-2026.html): O.T.G Daily News, 2026-12-25. Labels: Almanac, December 25, O.T.G Daily News, Podcast
 - [Christmas: December 25 in Rome's Calendar by AD 336](https://culture.theotgnetwork.com/2026/12/christmas-december-25-rome-336.html): O.T.G Culture, 2026-12-25. Labels: Christmas, Christmas Day, December 25, History, Holidays
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [Nas Dropped Magic on Christmas Eve, 2021 — A Surprise Album With Hit-Boy](https://www.pariseighty.blog/2026/12/nas-magic-december-24-2021.html): PARIS EIGHTY, 2026-12-24. Labels: Hit-Boy, Magic, Mass Appeal Records, Nas
 - [Jack London: Released December 24, 1943](https://movies.theotgnetwork.com/2026/12/jack-london-film-december-1943.html): O.T.G Movies, 2026-12-24. Labels: 1940s Film, Jack London, Michael O'Shea, Susan Hayward, United Artists
 - [Folarin: Wale Mixtape Released December 24, 2012](https://music.theotgnetwork.com/2026/12/folarin-wale-mixtape-2012.html): O.T.G Music, 2026-12-24. Labels: DJ Clark Kent, Folarin, Mixtapes, Rick Ross, Wale
-- [Lil Wayne's 'I'm Me' Dropped Christmas Eve, 2007](https://www.pariseighty.blog/2026/12/lil-wayne-im-me-december-24-2007.html): PARIS EIGHTY, 2026-12-24. Labels: I'm Me, Lil Wayne, Tha Carter III, The Leak
-- [Dabbin Fever: Rich the Kid Mixtape Released December 24, 2015](https://music.theotgnetwork.com/2026/12/dabbin-fever-rich-the-kid-2015.html): O.T.G Music, 2026-12-24. Labels: Dabbin Fever, Migos, Quality Control, Rich the Kid, Wiz Khalifa
-- [Ryan Seacrest: Born December 24, 1974 in Atlanta](https://culture.theotgnetwork.com/2026/12/ryan-seacrest-born-december-1974.html): O.T.G Culture, 2026-12-24. Labels: American Idol, Atlanta, Ryan Seacrest, Television, Wheel of Fortune
-- [Ricky Martin: Born December 24, 1971 in San Juan](https://culture.theotgnetwork.com/2026/12/ricky-martin-born-december-1971.html): O.T.G Culture, 2026-12-24. Labels: Latin Pop, Livin' la Vida Loca, Menudo, Puerto Rico, Ricky Martin
-- [Don't Go 2 Sleep Arrived Christmas Eve, 2001 — Makaveli and Daz Dillinger](https://www.pariseighty.blog/2026/12/dont-go-2-sleep-december-24-2001.html): PARIS EIGHTY, 2026-12-24. Labels: Daz Dillinger, Don't Go 2 Sleep, Makaveli, Tupac Shakur
-- [Howard Hughes: Born December 24, 1905 in Houston](https://culture.theotgnetwork.com/2026/12/howard-hughes-born-december-1905.html): O.T.G Culture, 2026-12-24. Labels: Aviation, Houston, Howard Hughes, Hughes Aircraft, RKO Pictures
-- [Ava Gardner: Born December 24, 1922 in North Carolina](https://culture.theotgnetwork.com/2026/12/ava-gardner-born-december-1922.html): O.T.G Culture, 2026-12-24. Labels: Ava Gardner, Classic Hollywood, MGM, North Carolina, The Killers
 
 ## Optional
 
