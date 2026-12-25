@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T10:59:26Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T12:05:04Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Halley's Comet Returned on Christmas Day 1758 — The Farmer Who Proved Halley Right](https://www.otgdailynews.com/2026/12/blog-post_377.html) | 2026-12-25 | Labels: Astronomy, Edmond Halley, Halley's Comet, Johann Georg Palitzsch
+- [Cab Calloway Was Born December 25, 1907 — The Hi-De-Ho Man of the Cotton Club](https://www.otgdailynews.com/2026/12/blog-post_875.html) | 2026-12-25 | Labels: Cab Calloway, Cotton Club, Jazz, Minnie the Moocher
+- [Harry and Harriette Moore Were Murdered on Christmas Night 1951 — The Bombing in Mims, Florida](https://www.otgdailynews.com/2026/12/blog-post_785.html) | 2026-12-25 | Labels: Civil Rights, Harriette Moore, Harry T. Moore, NAACP
 - [Friday Foster Turns 51 — Pam Grier's Christmas Day 1975 Blaxploitation Classic](https://www.otgdailynews.com/2026/12/friday-foster-december-25-.html) | 2026-12-25 | Labels: Film, Friday Foster, Pam Grier
 - [Bedtime Stories Turns 18 — Adam Sandler's Tall Tales Opened December 25, 2008](https://www.otgdailynews.com/2026/12/blog-post_592.html) | 2026-12-25 | Labels: Adam Sandler, Bedtime Stories, Film
 - [Grudge Match Turns 13 — De Niro and Stallone Settled It December 25, 2013](https://www.otgdailynews.com/2026/12/blog-post_709.html) | 2026-12-25 | Labels: Film, Grudge Match, Robert De Niro, Sylvester Stallone
@@ -60,9 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Immaculate Reception Turns 54 — Franco Harris's Miracle Catch, December 23, 1972](https://www.otgdailynews.com/2026/12/immaculate-reception-december-23-1972.html) | 2026-12-23 | Labels: Franco Harris, NFL, Pittsburgh Steelers, The Immaculate Reception
 - [O.T.G Daily News Reports — December 23, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-23-2026.html) | 2026-12-23 | Labels: Almanac, December 23, O.T.G Daily News, Podcast
 - [The Family Man Turns 26 — Nicolas Cage's Christmas What-If, Released December 22, 2000](https://www.otgdailynews.com/2026/12/the-family-man-december-22-.html) | 2026-12-22 | Labels: Film, Nicolas Cage, The Family Man, Téa Leoni
-- [Ralph Fiennes Turns 64 — The Actor Born December 22, 1962](https://www.otgdailynews.com/2026/12/ralph-fiennes-born-december-.html) | 2026-12-22 | Labels: Actors, Harry Potter, Ralph Fiennes, Schindler's List
-- [Giacomo Puccini Was Born December 22, 1858 — The Composer of La Bohème, Tosca and Madama Butterfly](https://www.otgdailynews.com/2026/12/giacomo-puccini-born-december-.html) | 2026-12-22 | Labels: Composers, Giacomo Puccini, La Bohème, Opera
-- [Diane Sawyer Turns 81 — The Broadcast Journalist Born December 22, 1945](https://www.otgdailynews.com/2026/12/diane-sawyer-born-december-.html) | 2026-12-22 | Labels: ABC News, Diane Sawyer, Journalism, Television
 
 ## Paris Eighty (House blog)
 
@@ -329,6 +329,11 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Fabolous, There Is No Competition 3: Released December 25, 2011](https://music.theotgnetwork.com/2026/12/there-is-no-competition-3.html) | 2026-12-25 | Labels: December 25, Desert Storm Records, Fabolous, Mixtape, There Is No Competition 3
+- [Fabolous, The Young OG Project: Released December 25, 2014](https://music.theotgnetwork.com/2026/12/fabolous-young-og-project-2014.html) | 2026-12-25 | Labels: December 25, Desert Storm Records, Fabolous, Hip-Hop Albums, The Young OG Project
+- [Gucci Mane's The State vs. Radric Davis II: December 25, 2013](https://music.theotgnetwork.com/2026/12/gucci-mane-caged-bird-december-2013.html) | 2026-12-25 | Labels: 1017 Records, December 25, Gucci Mane, Mixtapes, The State vs. Radric Davis
+- [Bastard: Tyler, the Creator Debut Released December 25, 2009](https://music.theotgnetwork.com/2026/12/tyler-creator-bastard-december-2009.html) | 2026-12-25 | Labels: Bastard, Debut Album, December 25, Odd Future, the Creator, Tyler
+- [The Leak: Lil Wayne EP Released December 25, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-the-leak-december-2007.html) | 2026-12-25 | Labels: Cash Money Records, December 25, Lil Wayne, Tha Carter III, The Leak
 - [Love by Musiq Soulchild: Released December 25, 2000](https://music.theotgnetwork.com/2026/12/musiq-soulchild-love-december-2000.html) | 2026-12-25 | Labels: Aijuswanaseing, Def Soul, Musiq Soulchild, r&b, Singles
 - [George Michael: Died at Goring-on-Thames December 25, 2016](https://music.theotgnetwork.com/2026/12/george-michael-dies-christmas-2016.html) | 2026-12-25 | Labels: 1980s Music, December 25, George Michael, Pop Music, Wham!
 - [Merry Clayton: Born in New Orleans December 25, 1948](https://music.theotgnetwork.com/2026/12/merry-clayton-born-christmas-1948.html) | 2026-12-25 | Labels: Background Singers, December 25, Merry Clayton, New Orleans, Soul Music
@@ -374,11 +379,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Marva Whitney Died December 22, 2012 in Kansas City, Kansas](https://music.theotgnetwork.com/2026/12/blog-post_995.html) | 2026-12-22 | Labels: 2012, Funk, James Brown, Marva Whitney, Music History
 - [Hawkshaw Hawkins, Born December 22, 1921 in West Virginia](https://music.theotgnetwork.com/2026/12/blog-post_890.html) | 2026-12-22 | Labels: 1921, Country music, Grand Ole Opry, King Records, Music History
 - [Blue Funk: Heavy D & the Boyz Album Released December 22, 1992](https://music.theotgnetwork.com/2026/12/blog-post_620.html) | 2026-12-22 | Labels: 1992, Heavy D, HIP HOP, Music History, Uptown Records
-- [Bartier Cardi: Cardi B and 21 Savage, Released December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_97.html) | 2026-12-22 | Labels: 2017, 21 Savage, Cardi B, HIP HOP, Music History
-- [La Modelo by Ozuna and Cardi B, Released December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_354.html) | 2026-12-22 | Labels: 2017, Cardi B, Music History, Ozuna, Reggaeton
-- [Gucci Mane, El Gato: The Human Glacier: Out December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_140.html) | 2026-12-22 | Labels: 2017, Atlantic Records, El Gato The Human Glacier, Gucci Mane, Southside
-- [DMX, Flesh of My Flesh: Released December 22, 1998](https://music.theotgnetwork.com/2026/12/blog-post_69.html) | 2026-12-22 | Labels: 1998, Def Jam, DMX, Flesh of My Flesh Blood of My Blood, Ruff Ryders
-- [Boyz II Men, Covered: Winter: Released December 22, 2010](https://music.theotgnetwork.com/2026/12/blog-post_639.html) | 2026-12-22 | Labels: 2010, Boyz II Men, Covered Winter, r&b, Rhythm Zone
 
 ## O.T.G Shoes (Lane blog)
 
