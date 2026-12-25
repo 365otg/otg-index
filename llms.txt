@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-25T18:04:09Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-25T19:06:18Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Belle Baker Was Born December 25, 1893 — The Vaudeville Star Who Gave the World Blue Skies](https://www.otgdailynews.com/2026/12/belle-baker-.html): O.T.G Daily News, 2026-12-25. Labels: Belle Baker, Blue Skies, Irving Berlin, Vaudeville
+- [James Lynch: Born December 25, 1888](https://sports.theotgnetwork.com/2026/12/james-lynch-born-1888.html): O.T.G Sports, 2026-12-25. Labels: December 25, French Lick Plutos, James Lynch, Negro Leagues, San Antonio
+- [José Muñoz: Died December 25, 1945](https://sports.theotgnetwork.com/2026/12/jose-munoz-died-december-1945.html): O.T.G Sports, 2026-12-25. Labels: Baseball Deaths, Cuban League, December 25, José Muñoz, Negro Leagues
+- [Black Bottom Buford: Born December 25, 1906](https://sports.theotgnetwork.com/2026/12/black-bottom-buford-born-1906.html): O.T.G Sports, 2026-12-25. Labels: Baseball Birthdays, Black Bottom Buford, December 25, Nashville Elite Giants, Negro Leagues
 - [Chester Williams: Died December 25, 1952](https://sports.theotgnetwork.com/2026/12/chester-williams-died-december-1952.html): O.T.G Sports, 2026-12-25. Labels: Baseball Deaths, Chester Williams, December 25, Negro Leagues, Pittsburgh Crawfords
 - [Quincy Trouppe: Born December 25, 1912](https://sports.theotgnetwork.com/2026/12/quincy-trouppe-born-december-1912.html): O.T.G Sports, 2026-12-25. Labels: Baseball Birthdays, Cleveland Buckeyes, December 25, Negro Leagues, Quincy Trouppe
 - [Atmosphere's Strictly Leakage Turns 19 — The Christmas Day Free Download From 2007](https://www.pariseighty.blog/2026/12/blog-post_390.html): PARIS EIGHTY, 2026-12-25. Labels: Atmosphere, Rhymesayers, Slug, Strictly Leakage
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [SZA's Good Days Turns 6 — The Christmas Day Single That Led to SOS](https://www.pariseighty.blog/2026/12/blog-post_426.html): PARIS EIGHTY, 2026-12-25. Labels: Good Days, SOS, SZA, Top Dawg
 - [Playboi Carti's Whole Lotta Red Turns 6 — The Christmas Day Album That Split the Room](https://www.pariseighty.blog/2026/12/blog-post_25.html): PARIS EIGHTY, 2026-12-25. Labels: AWGE, Interscope, Playboi Carti, Whole Lotta Red
 - [Broadway Theatre: Opened December 25, 1924](https://music.theotgnetwork.com/2026/12/broadway-theatre-opened-1924.html): O.T.G Music, 2026-12-25. Labels: Broadway Theatre, Colony Theatre, December 25, New York City, Theater District
-- [Fabolous's There Is No Competition 3 Turns 15 — Death Comes in 3's, December 25, 2011](https://www.pariseighty.blog/2026/12/fabolous-there-is-no-competition-3-december-2.html): PARIS EIGHTY, 2026-12-25. Labels: Desert Storm, Fabolous, Mixtapes, There Is No Competition 3
-- [Trespass: Walter Hill Film Released December 25, 1992](https://movies.theotgnetwork.com/2026/12/trespass-film-december-1992.html): O.T.G Movies, 2026-12-25. Labels: Crime Thriller, Ice Cube, Ice-T, Trespass, Walter Hill
-- [Fabolous's The Young OG Project Turns 12 — The Christmas Day Album, December 25, 2014](https://www.pariseighty.blog/2026/12/blog-post_731.html): PARIS EIGHTY, 2026-12-25. Labels: albums, Def Jam, Fabolous, The Young OG Project
-- [Wapakman: Manny Pacquiao Film Released December 25, 2009](https://movies.theotgnetwork.com/2026/12/wapakman-film-december-2009.html): O.T.G Movies, 2026-12-25. Labels: 2009 Film, Manny Pacquiao, Metro Manila Film Festival, Rufa Mae Quinto, Wapakman
 
 ## Optional
 
