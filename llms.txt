@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-25T14:00:58Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-25T14:59:46Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [George Michael Gave Away December Song on Christmas Day 2008 — I Dreamed of Christmas](https://www.pariseighty.blog/2026/12/blog-post_663.html): PARIS EIGHTY, 2026-12-25. Labels: Christmas, David Austin, December Song, George Michael
+- [CCH Pounder Born in Georgetown on December 25, 1952](https://history.theotgnetwork.com/2026/12/cch-pounder-born-georgetown-guyana.html): O.T.G History, 2026-12-25. Labels: Black Actresses, Black History, December 25, Guyana, Television History
+- [Chris Brown's Royalty International Turns 11 — The Christmas Day EP, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_148.html): PARIS EIGHTY, 2026-12-25. Labels: Chris Brown, RCA, Royalty, Royalty International
+- [Joan Myers Brown Born in Philadelphia on December 25, 1931](https://history.theotgnetwork.com/2026/12/joan-myers-brown-born-philadelphia.html): O.T.G History, 2026-12-25. Labels: Black Dance History, Black History, December 25, PHILADANCO, Philadelphia
+- [SZA's Good Days Turns 6 — The Christmas Day Single That Led to SOS](https://www.pariseighty.blog/2026/12/blog-post_426.html): PARIS EIGHTY, 2026-12-25. Labels: Good Days, SOS, SZA, Top Dawg
 - [Playboi Carti's Whole Lotta Red Turns 6 — The Christmas Day Album That Split the Room](https://www.pariseighty.blog/2026/12/blog-post_25.html): PARIS EIGHTY, 2026-12-25. Labels: AWGE, Interscope, Playboi Carti, Whole Lotta Red
 - [Broadway Theatre: Opened December 25, 1924](https://music.theotgnetwork.com/2026/12/broadway-theatre-opened-1924.html): O.T.G Music, 2026-12-25. Labels: Broadway Theatre, Colony Theatre, December 25, New York City, Theater District
 - [Fabolous's There Is No Competition 3 Turns 15 — Death Comes in 3's, December 25, 2011](https://www.pariseighty.blog/2026/12/fabolous-there-is-no-competition-3-december-2.html): PARIS EIGHTY, 2026-12-25. Labels: Desert Storm, Fabolous, Mixtapes, There Is No Competition 3
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Friday Foster Turns 51 — Pam Grier's Christmas Day 1975 Blaxploitation Classic](https://www.otgdailynews.com/2026/12/friday-foster-december-25-.html): O.T.G Daily News, 2026-12-25. Labels: Film, Friday Foster, Pam Grier
 - [George W. Lee: Born December 25, 1903 in Mississippi](https://history.theotgnetwork.com/2026/12/george-w-lee-december-1903.html): O.T.G History, 2026-12-25. Labels: Civil Rights, George W. Lee, Mississippi, NAACP, Voter Registration
 - [Bedtime Stories Turns 18 — Adam Sandler's Tall Tales Opened December 25, 2008](https://www.otgdailynews.com/2026/12/blog-post_592.html): O.T.G Daily News, 2026-12-25. Labels: Adam Sandler, Bedtime Stories, Film
-- [Harry and Harriette Moore: Killed December 25, 1951 in Mims](https://history.theotgnetwork.com/2026/12/harry-harriette-moore-december-1951.html): O.T.G History, 2026-12-25. Labels: Civil Rights, Harriette Moore, Harry T. Moore, Mims, NAACP
-- [Grudge Match Turns 13 — De Niro and Stallone Settled It December 25, 2013](https://www.otgdailynews.com/2026/12/blog-post_709.html): O.T.G Daily News, 2026-12-25. Labels: Film, Grudge Match, Robert De Niro, Sylvester Stallone
-- [Friday Foster: Pam Grier Film Released December 25, 1975](https://movies.theotgnetwork.com/2026/12/friday-foster-december-1975.html): O.T.G Movies, 2026-12-25. Labels: Arthur Marks, Eartha Kitt, Friday Foster, Pam Grier, Yaphet Kotto
-- [Fat Albert Turns 22 — Kenan Thompson Brought the Cartoon to Life December 25, 2004](https://www.otgdailynews.com/2026/12/fat-albert-december-25-2004.html): O.T.G Daily News, 2026-12-25. Labels: Fat Albert, Film, Kenan Thompson
-- [Bedtime Stories: Opened in Theaters December 25, 2008](https://movies.theotgnetwork.com/2026/12/bedtime-stories-opens-christmas-2008.html): O.T.G Movies, 2026-12-25. Labels: 2008 Films, Adam Sandler, Bedtime Stories, Disney, Family Films
 
 ## Optional
 

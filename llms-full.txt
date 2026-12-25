@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T14:00:58Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T14:59:46Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -68,6 +68,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [George Michael Gave Away December Song on Christmas Day 2008 — I Dreamed of Christmas](https://www.pariseighty.blog/2026/12/blog-post_663.html) | 2026-12-25 | Labels: Christmas, David Austin, December Song, George Michael
+- [Chris Brown's Royalty International Turns 11 — The Christmas Day EP, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_148.html) | 2026-12-25 | Labels: Chris Brown, RCA, Royalty, Royalty International
+- [SZA's Good Days Turns 6 — The Christmas Day Single That Led to SOS](https://www.pariseighty.blog/2026/12/blog-post_426.html) | 2026-12-25 | Labels: Good Days, SOS, SZA, Top Dawg
 - [Playboi Carti's Whole Lotta Red Turns 6 — The Christmas Day Album That Split the Room](https://www.pariseighty.blog/2026/12/blog-post_25.html) | 2026-12-25 | Labels: AWGE, Interscope, Playboi Carti, Whole Lotta Red
 - [Fabolous's There Is No Competition 3 Turns 15 — Death Comes in 3's, December 25, 2011](https://www.pariseighty.blog/2026/12/fabolous-there-is-no-competition-3-december-2.html) | 2026-12-25 | Labels: Desert Storm, Fabolous, Mixtapes, There Is No Competition 3
 - [Fabolous's The Young OG Project Turns 12 — The Christmas Day Album, December 25, 2014](https://www.pariseighty.blog/2026/12/blog-post_731.html) | 2026-12-25 | Labels: albums, Def Jam, Fabolous, The Young OG Project
@@ -115,9 +118,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Frank Zappa Was Born December 21, 1940 — The Composer, Guitarist and Satirist, Remembered](https://www.pariseighty.blog/2026/12/frank-zappa-born-december-21-1940.html) | 2026-12-21 | Labels: Composers, Frank Zappa, Mothers of Invention, Rock
 - [Carsten Woll Died December 21, 1962 — The Norwegian-American Singer, Remembered](https://www.pariseighty.blog/2026/12/carsten-woll-died-december-21-1962.html) | 2026-12-21 | Labels: Carsten Woll, Music, Norwegian-American Music
 - [Huncho Jack, Jack Huncho Turns 9 — Travis Scott and Quavo's Album, Released December 21, 2017](https://www.pariseighty.blog/2026/12/huncho-jack-jack-huncho-december-21-2017.html) | 2026-12-21 | Labels: Hip-Hop, Huncho Jack, Jack Huncho, Quavo, Travis Scott
-- [We Are Young Money Turns 17 — The Label's First Compilation, Released December 21, 2009](https://www.pariseighty.blog/2026/12/we-are-young-money-december-21-2009.html) | 2026-12-21 | Labels: Hip-Hop, Lil Wayne, We Are Young Money, Young Money
-- [The Mind of Mannie Fresh Turns 22 — The Cash Money Producer's Solo Debut, Released December 21, 2004](https://www.pariseighty.blog/2026/12/the-mind-of-mannie-fresh-december-21-2004.html) | 2026-12-21 | Labels: Cash Money Records, Hip-Hop, Mannie Fresh, The Mind of Mannie Fresh
-- [Thermo Kings Turns 30 — 808 State's Remix Album, Released December 21, 1996](https://www.pariseighty.blog/2026/12/thermo-kings-808-state-december-21-1996.html) | 2026-12-21 | Labels: 808 State, albums, Electronic, Thermo Kings
 
 ## Supply The Work (House blog)
 
@@ -147,8 +147,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 31.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 33.
 
+- [CCH Pounder Born in Georgetown on December 25, 1952](https://history.theotgnetwork.com/2026/12/cch-pounder-born-georgetown-guyana.html) | 2026-12-25 | Labels: Black Actresses, Black History, December 25, Guyana, Television History
+- [Joan Myers Brown Born in Philadelphia on December 25, 1931](https://history.theotgnetwork.com/2026/12/joan-myers-brown-born-philadelphia.html) | 2026-12-25 | Labels: Black Dance History, Black History, December 25, PHILADANCO, Philadelphia
 - [Cab Calloway: Born December 25, 1907 in Rochester, New York](https://history.theotgnetwork.com/2026/12/cab-calloway-december-1907.html) | 2026-12-25 | Labels: Big Band, Cab Calloway, Cotton Club, Harlem, Minnie the Moocher
 - [George W. Lee: Born December 25, 1903 in Mississippi](https://history.theotgnetwork.com/2026/12/george-w-lee-december-1903.html) | 2026-12-25 | Labels: Civil Rights, George W. Lee, Mississippi, NAACP, Voter Registration
 - [Harry and Harriette Moore: Killed December 25, 1951 in Mims](https://history.theotgnetwork.com/2026/12/harry-harriette-moore-december-1951.html) | 2026-12-25 | Labels: Civil Rights, Harriette Moore, Harry T. Moore, Mims, NAACP
@@ -237,7 +239,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 29.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 28.
 
 - [Trespass: Walter Hill Film Released December 25, 1992](https://movies.theotgnetwork.com/2026/12/trespass-film-december-1992.html) | 2026-12-25 | Labels: Crime Thriller, Ice Cube, Ice-T, Trespass, Walter Hill
 - [Wapakman: Manny Pacquiao Film Released December 25, 2009](https://movies.theotgnetwork.com/2026/12/wapakman-film-december-2009.html) | 2026-12-25 | Labels: 2009 Film, Manny Pacquiao, Metro Manila Film Festival, Rufa Mae Quinto, Wapakman
@@ -267,7 +269,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [China Strike Force: Released December 21, 2000](https://movies.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-21 | Labels: Aaron Kwok, Action Film, China Strike Force, December 21, Hong Kong Cinema
 - [Battleship Potemkin First Screened December 21, 1925](https://movies.theotgnetwork.com/2026/12/battleship-potemkin-first-screening-1925.html) | 2026-12-21 | Labels: Battleship Potemkin, December 21, Film History, Sergei Eisenstein, Silent Film
 - [Welcome to Marwen: Released December 21, 2018](https://movies.theotgnetwork.com/2026/12/welcome-to-marwen-release-date.html) | 2026-12-21 | Labels: December 21, Robert Zemeckis, Steve Carell, Universal Pictures, Welcome to Marwen
-- [Anhoni: Premiered December 21, 1973](https://movies.theotgnetwork.com/2026/12/anhoni-waheed-murad-1973.html) | 2026-12-21 | Labels: Anhoni, December 21, Pakistani Cinema, Urdu Film, Waheed Murad
 
 ## The Journeyman Guild (Lane blog)
 
@@ -388,8 +389,7 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 3.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
 - [James Webb Space Telescope: Launched December 25, 2021](https://space.theotgnetwork.com/2026/12/james-webb-telescope-launched-2021.html) | 2026-12-25 | Labels: December 25, Hubble Space Telescope, James Webb Space Telescope, NASA, Space
 - [Earthrise: Apollo 8 Photograph Taken December 24, 1968](https://space.theotgnetwork.com/2026/12/earthrise-apollo-8-december-1968.html) | 2026-12-24 | Labels: Apollo 8, December 24, Earthrise, NASA, William Anders
-- [I Ching: The Book of Changes and Its Sixty-Four Hexagrams](https://space.theotgnetwork.com/2026/12/i-ching-book-of-changes-hexagrams.html) | 2026-12-21 | Labels: Book of Changes, Chinese Classics, Hexagrams, I Ching, Ten Wings
