@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T22:06:03Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T23:05:01Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -68,6 +68,8 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [Rap vs. Grime Turns 11 — Chip's Christmas Day Mixtape, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_601.html) | 2026-12-25 | Labels: Chip, Grime, Rap vs. Grime, Stormzy
+- [Made in the Streets Turns 13 — Fredro Starr's Album, December 25, 2013](https://www.pariseighty.blog/2026/12/made-in-the-streets-fredro-starr-december-.html) | 2026-12-25 | Labels: Fredro Starr, Hip-Hop, Made in the Streets, Onyx
 - [Atmosphere's Strictly Leakage Turns 19 — The Christmas Day Free Download From 2007](https://www.pariseighty.blog/2026/12/blog-post_390.html) | 2026-12-25 | Labels: Atmosphere, Rhymesayers, Slug, Strictly Leakage
 - [Tony Yayo's Bloody Xmas Turns 18 — The G-Unit Mixtape That Dropped December 25, 2008](https://www.pariseighty.blog/2026/12/blog-post_592.html) | 2026-12-25 | Labels: Bloody Xmas, G-Unit, Mixtape, Tony Yayo
 - [The Broadway Theatre Opened 102 Years Ago — Christmas Day 1924 at 1681 Broadway](https://www.pariseighty.blog/2026/12/blog-post_82.html) | 2026-12-25 | Labels: 1681 Broadway, Broadway Theatre, New York, Theatre
@@ -116,8 +118,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [La Modelo Turns 9 — Ozuna and Cardi B's Bilingual Hit, Released December 22, 2017](https://www.pariseighty.blog/2026/12/la-modelo-ozuna-cardi-b-december-22-2017.html) | 2026-12-22 | Labels: Cardi B, La Modelo, Ozuna, Reggaeton
 - [El Gato: The Human Glacier Turns 9 — Gucci Mane's Third Project of 2017, Released December 22](https://www.pariseighty.blog/2026/12/el-gato-the-human-glacier-gucci-mane-december-22-2017.html) | 2026-12-22 | Labels: El Gato: The Human Glacier, Gucci Mane, Hip-Hop, Mixtapes
 - [Flesh of My Flesh, Blood of My Blood Turns 28 — DMX's Second No. 1 Album of 1998](https://www.pariseighty.blog/2026/12/flesh-of-my-flesh-blood-of-my-blood-.html) | 2026-12-22 | Labels: albums, Blood of My Blood, DMX, Flesh of My Flesh, Hip-Hop
-- [Covered: Winter Turns 16 — Boyz II Men's Japan-Only Album, Released December 22, 2010](https://www.pariseighty.blog/2026/12/covered-winter-boyz-ii-men-.html) | 2026-12-22 | Labels: albums, Boyz II Men, Covered: Winter, r&b
-- [Party All Night (Sleep All Day) Turns 16 — Sean Kingston's Single, Released December 21, 2010](https://www.pariseighty.blog/2026/12/party-all-night-sleep-all-day-sean-kingston-december-21-2010.html) | 2026-12-22 | Labels: Party All Night (Sleep All Day), Pop, Sean Kingston, Singles
 
 ## Supply The Work (House blog)
 
@@ -145,7 +145,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 31.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
 - [CCH Pounder Born in Georgetown on December 25, 1952](https://history.theotgnetwork.com/2026/12/cch-pounder-born-georgetown-guyana.html) | 2026-12-25 | Labels: Black Actresses, Black History, December 25, Guyana, Television History
 - [Joan Myers Brown Born in Philadelphia on December 25, 1931](https://history.theotgnetwork.com/2026/12/joan-myers-brown-born-philadelphia.html) | 2026-12-25 | Labels: Black Dance History, Black History, December 25, PHILADANCO, Philadelphia
@@ -177,11 +177,10 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Jean-Michel Basquiat: Born December 22, 1960](https://history.theotgnetwork.com/2026/12/blog-post_792.html) | 2026-12-22 | Labels: Art, Brooklyn, December 22, Jean-Michel Basquiat, Neo-expressionism
 - [Bill Russell's NBA Debut: December 22, 1956](https://history.theotgnetwork.com/2026/12/blog-post_294.html) | 2026-12-22 | Labels: Basketball, Bill Russell, Boston Celtics, December 22, NBA
 - [St. Elmo Brady: Born December 22, 1884](https://history.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: Black History, Chemistry, December 22, Fisk University, St. Elmo Brady
-- [Alvin Ailey's Ariette Oubliée Premiered December 21, 1958](https://history.theotgnetwork.com/2026/12/alvin-ailey-ariette-oubliee-1958.html) | 2026-12-21 | Labels: Alvin Ailey, Black History, Dance Theater, December 21, Modern Dance
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 37.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 36.
 
 - [James Lynch: Born December 25, 1888](https://sports.theotgnetwork.com/2026/12/james-lynch-born-1888.html) | 2026-12-25 | Labels: December 25, French Lick Plutos, James Lynch, Negro Leagues, San Antonio
 - [José Muñoz: Died December 25, 1945](https://sports.theotgnetwork.com/2026/12/jose-munoz-died-december-1945.html) | 2026-12-25 | Labels: Baseball Deaths, Cuban League, December 25, José Muñoz, Negro Leagues
@@ -219,7 +218,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Andy Sarvis, Negro League Pitcher Called Smoky: Born December 22, 1907](https://sports.theotgnetwork.com/2026/12/blog-post_881.html) | 2026-12-22 | Labels: Andy Sarvis, December 22, Jacksonville Red Caps, Negro Leagues, Pitcher
 - [Johnny Juran, Birmingham Black Barons Pitcher: Died December 22, 1972](https://sports.theotgnetwork.com/2026/12/blog-post_258.html) | 2026-12-22 | Labels: Birmingham Black Barons, December 22, Johnny Juran, Negro Leagues, Pitcher
 - [Clyde Sowell, Elite Giants Pitcher at 16: Born December 22, 1931](https://sports.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: Baltimore Elite Giants, Clyde Sowell, December 22, Negro Leagues, Pitcher
-- [Chris Evert Was Born on December 21, 1954, in Florida](https://sports.theotgnetwork.com/2026/12/chris-evert-born-december-1954.html) | 2026-12-21 | Labels: Chris Evert, December 21, Grand Slam, O.T.G Sports, Tennis History
 
 ## O.T.G Travel (Lane blog)
 
@@ -228,18 +226,22 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 5.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 4.
 
 - [Sikorsky S-92: First Flight December 23, 1998](https://cars.theotgnetwork.com/2026/12/sikorsky-first-flight-december-1998.html) | 2026-12-23 | Labels: December 23, First Flight, Helicopter, Sikorsky, Sikorsky S-92
 - [SR-71 Blackbird: First Flight on December 22, 1964](https://cars.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: First Flight, Lockheed, Mach 3, Palmdale, SR-71 Blackbird
 - [Sopwith Camel: First Flight December 22, 1916](https://cars.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-22 | Labels: Aviation History, December 22, Fighter Aircraft, Sopwith Camel, World War I
 - [Beechcraft Bonanza: First Flight December 22, 1945](https://cars.theotgnetwork.com/2026/12/beechcraft-bonanza-.html) | 2026-12-22 | Labels: Aviation History, Beechcraft, Beechcraft Bonanza, December 22, V-Tail
-- [The F-14 Tomcat First Flew on December 21, 1970](https://cars.theotgnetwork.com/2026/12/f-14-tomcat-first-flight.html) | 2026-12-21 | Labels: December 21, F-14 Tomcat, Grumman, Naval Aviation, O.T.G Cars
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 36.
 
+- [Abby: The Blaxploitation Horror of December 25, 1974](https://movies.theotgnetwork.com/2026/12/abby-movie-december-1974.html) | 2026-12-25 | Labels: Abby, Blaxploitation, Carol Speed, December 25, William Girdler
+- [Stepmom: Roberts and Sarandon, Released December 25, 1998](https://movies.theotgnetwork.com/2026/12/stepmom-movie-december-1998.html) | 2026-12-25 | Labels: Chris Columbus, December 25, Julia Roberts, Stepmom, Susan Sarandon
+- [Kate & Leopold: Released on December 25, 2001](https://movies.theotgnetwork.com/2026/12/kate-and-leopold-december-2001.html) | 2026-12-25 | Labels: December 25, Hugh Jackman, Kate & Leopold, Meg Ryan, Miramax
+- [Grumpy Old Men: Lemmon and Matthau on December 25, 1993](https://movies.theotgnetwork.com/2026/12/grumpy-old-men-december-1993.html) | 2026-12-25 | Labels: December 25, Grumpy Old Men, Jack Lemmon, Walter Matthau, Warner Bros.
+- [Sex and the Single Girl: Released December 25, 1964](https://movies.theotgnetwork.com/2026/12/sex-and-the-single-girl-1964.html) | 2026-12-25 | Labels: December 25, Natalie Wood, Sex and the Single Girl, Tony Curtis, Warner Bros.
 - [Extremely Loud & Incredibly Close: Opened December 25, 2011](https://movies.theotgnetwork.com/2026/12/extremely-loud-incredibly-close-2011.html) | 2026-12-25 | Labels: December 25, Extremely Loud & Incredibly Close, Sandra Bullock, Tom Hanks, Warner Bros.
 - [The Member of the Wedding: The Christmas Opening](https://movies.theotgnetwork.com/2026/12/the-member-of-the-wedding-opening.html) | 2026-12-25 | Labels: Carson McCullers, December 25, Ethel Waters, Julie Harris, The Member of the Wedding
 - [The Faculty: Rodriguez's Christmas Day Horror](https://movies.theotgnetwork.com/2026/12/the-faculty-christmas-day-horror.html) | 2026-12-25 | Labels: Christmas Day Releases, December 25, Kevin Williamson, Robert Rodriguez, The Faculty
@@ -286,7 +288,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 27.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
 - [Jimmy Buffett: Born on Christmas Day in Pascagoula](https://culture.theotgnetwork.com/2026/12/jimmy-buffett-born-christmas-day.html) | 2026-12-25 | Labels: December 25, Gulf Coast, Jimmy Buffett, Margaritaville, Pascagoula
 - [Eartha Kitt: Died in Weston, Connecticut December 25, 2008](https://culture.theotgnetwork.com/2026/12/eartha-kitt-dies-christmas-2008.html) | 2026-12-25 | Labels: Actresses, December 25, Eartha Kitt, Santa Baby, Singers
@@ -313,8 +315,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Jeris Lee Poindexter: Born December 22, 1950](https://culture.theotgnetwork.com/2026/12/blog-post_922.html) | 2026-12-22 | Labels: Actor, Comedy, December 22, Everybody Hates Chris, Jeris Lee Poindexter
 - [Samuel L. Jackson: Born December 21, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-21 | Labels: Actor, Birthday, December 21, Pulp Fiction, Samuel L. Jackson
 - [Ray Romano: Born December 21, 1957](https://culture.theotgnetwork.com/2026/12/ray-romano-born-1957.html) | 2026-12-21 | Labels: Birthday, Comedy, December 21, Everybody Loves Raymond, Ray Romano
-- [Jane Fonda: Born December 21, 1937](https://culture.theotgnetwork.com/2026/12/jane-fonda-born-1937.html) | 2026-12-21 | Labels: Academy Awards, Actress, Birthday, December 21, Jane Fonda
-- [Frank Zappa: Born December 21, 1940](https://culture.theotgnetwork.com/2026/12/frank-zappa-born-1940.html) | 2026-12-21 | Labels: Baltimore, Birthday, December 21, Frank Zappa, Rock Music
 
 ## O.T.G Games (Lane blog)
 

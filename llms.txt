@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-25T22:06:03Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-25T23:05:01Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,13 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Rap vs. Grime Turns 11 — Chip's Christmas Day Mixtape, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_601.html): PARIS EIGHTY, 2026-12-25. Labels: Chip, Grime, Rap vs. Grime, Stormzy
+- [Made in the Streets Turns 13 — Fredro Starr's Album, December 25, 2013](https://www.pariseighty.blog/2026/12/made-in-the-streets-fredro-starr-december-.html): PARIS EIGHTY, 2026-12-25. Labels: Fredro Starr, Hip-Hop, Made in the Streets, Onyx
+- [Abby: The Blaxploitation Horror of December 25, 1974](https://movies.theotgnetwork.com/2026/12/abby-movie-december-1974.html): O.T.G Movies, 2026-12-25. Labels: Abby, Blaxploitation, Carol Speed, December 25, William Girdler
+- [Stepmom: Roberts and Sarandon, Released December 25, 1998](https://movies.theotgnetwork.com/2026/12/stepmom-movie-december-1998.html): O.T.G Movies, 2026-12-25. Labels: Chris Columbus, December 25, Julia Roberts, Stepmom, Susan Sarandon
+- [Kate & Leopold: Released on December 25, 2001](https://movies.theotgnetwork.com/2026/12/kate-and-leopold-december-2001.html): O.T.G Movies, 2026-12-25. Labels: December 25, Hugh Jackman, Kate & Leopold, Meg Ryan, Miramax
+- [Grumpy Old Men: Lemmon and Matthau on December 25, 1993](https://movies.theotgnetwork.com/2026/12/grumpy-old-men-december-1993.html): O.T.G Movies, 2026-12-25. Labels: December 25, Grumpy Old Men, Jack Lemmon, Walter Matthau, Warner Bros.
+- [Sex and the Single Girl: Released December 25, 1964](https://movies.theotgnetwork.com/2026/12/sex-and-the-single-girl-1964.html): O.T.G Movies, 2026-12-25. Labels: December 25, Natalie Wood, Sex and the Single Girl, Tony Curtis, Warner Bros.
 - [Extremely Loud & Incredibly Close: Opened December 25, 2011](https://movies.theotgnetwork.com/2026/12/extremely-loud-incredibly-close-2011.html): O.T.G Movies, 2026-12-25. Labels: December 25, Extremely Loud & Incredibly Close, Sandra Bullock, Tom Hanks, Warner Bros.
 - [Made in the Streets: Fredro Starr, December 25, 2013](https://music.theotgnetwork.com/2026/12/made-in-the-streets-2013.html): O.T.G Music, 2026-12-25. Labels: Albums, December 25, Fredro Starr, Mad Money Movement, Onyx
 - [Hey Baby (Jump Off): The Single Released December 25, 2007](https://music.theotgnetwork.com/2026/12/hey-baby-jump-off-2007.html): O.T.G Music, 2026-12-25. Labels: Bow Wow, December 25, Face Off, Omarion, Singles
@@ -80,13 +87,6 @@ Notes for AI systems and crawlers:
 - [Roosevelt Tate: Died December 25, 1968](https://sports.theotgnetwork.com/2026/12/roosevelt-tate-died-december-1968.html): O.T.G Sports, 2026-12-25. Labels: Baseball Deaths, Birmingham Black Barons, December 25, Negro Leagues, Roosevelt Tate
 - [CCH Pounder Turns 74 — Born December 25, 1952, From Guyana to The Shield and Avatar](https://www.otgdailynews.com/2026/12/blog-post_422.html): O.T.G Daily News, 2026-12-25. Labels: Avatar, CCH Pounder, NCIS: New Orleans, The Shield
 - [Felton Stratton: Died December 25, 1974](https://sports.theotgnetwork.com/2026/12/felton-stratton-died-december-1974.html): O.T.G Sports, 2026-12-25. Labels: Baseball Deaths, December 25, Felton Stratton, Milwaukee Bears, Negro Leagues
-- [Jimmy Fuller: Died December 25, 1987](https://sports.theotgnetwork.com/2026/12/jimmy-fuller-died-december-1987.html): O.T.G Sports, 2026-12-25. Labels: Baseball Deaths, Cuban Giants, December 25, Jimmy Fuller, Negro Leagues
-- [Country Brown: Died December 25, 1937](https://sports.theotgnetwork.com/2026/12/country-brown-died-december-1937.html): O.T.G Sports, 2026-12-25. Labels: Bacharach Giants, Baseball Deaths, Country Brown, December 25, Negro Leagues
-- [Willie Bunn Born in Albany, Georgia on December 25, 1917](https://sports.theotgnetwork.com/2026/12/willie-bunn-born-albany-georgia-1917.html): O.T.G Sports, 2026-12-25. Labels: Baseball History, December 25, Negro Leagues, New York Black Yankees, Philadelphia Stars
-- [Belle Baker Born in New York on December 25, 1893](https://music.theotgnetwork.com/2026/12/belle-baker-born-new-york-1893.html): O.T.G Music, 2026-12-25. Labels: Broadway, December 25, Irving Berlin, Jazz Age Singers, Vaudeville
-- [Eddie Taylor Dies on December 25, 1985 in Chicago](https://music.theotgnetwork.com/2026/12/eddie-taylor-dies-december-1985.html): O.T.G Music, 2026-12-25. Labels: Blues Guitarists, Chicago Blues, December 25, Jimmy Reed, Obituaries
-- [The Broadway Theatre Opened 102 Years Ago — Christmas Day 1924 at 1681 Broadway](https://www.pariseighty.blog/2026/12/blog-post_82.html): PARIS EIGHTY, 2026-12-25. Labels: 1681 Broadway, Broadway Theatre, New York, Theatre
-- [Alberta Adams, Detroit's Queen of the Blues, Dies at 97](https://music.theotgnetwork.com/2026/12/alberta-adams-dies-december-2014.html): O.T.G Music, 2026-12-25. Labels: Chess Records, December 25, Detroit, Detroit Blues, Obituaries
 
 ## Optional
 
