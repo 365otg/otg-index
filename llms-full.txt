@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T08:03:07Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T09:06:00Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -68,6 +68,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 50.
 
+- [George Michael Died December 25, 2016 — The Voice of Faith and Careless Whisper](https://www.pariseighty.blog/2026/12/george-michael-died-december-25-2016.html) | 2026-12-25 | Labels: George Michael, Music, Wham!
 - [Wale Dropped Folarin on Christmas Eve, 2012 — The Mixtape That Gave Us 'Bad'](https://www.pariseighty.blog/2026/12/blog-post_635.html) | 2026-12-25 | Labels: DJ Clark Kent, Folarin, Maybach Music Group, Wale
 - [Skillz Dropped Thoughts Become Things on Christmas Eve, 2012](https://www.pariseighty.blog/2026/12/skillz-thoughts-become-things-december-2.html) | 2026-12-25 | Labels: Hip-Hop, Richmond, Skillz, Thoughts Become Things
 - [Rich the Kid Dropped Dabbin Fever on Christmas Eve, 2015](https://www.pariseighty.blog/2026/12/blog-post_869.html) | 2026-12-25 | Labels: Dabbin Fever, Migos, Mixtapes, Rich the Kid
@@ -117,12 +118,13 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Echoes of Silence Turns 15 — The Weeknd's Third Mixtape, Released December 21, 2011](https://www.pariseighty.blog/2026/12/echoes-of-silence-the-weeknd-december-21-2011.html) | 2026-12-21 | Labels: Echoes of Silence, r&b, The Weeknd, XO
 - [Here I Am Turns 61 — Dionne Warwick's Fifth Album, Released December 21, 1965](https://www.pariseighty.blog/2026/12/here-i-am-dionne-warwick-december-21-1965.html) | 2026-12-21 | Labels: Burt Bacharach, Dionne Warwick, Here I Am, Soul
 - [You Turns 59 — Marvin Gaye's Tamla Single, Released December 21, 1967](https://www.pariseighty.blog/2026/12/you-marvin-gaye-december-21-1967.html) | 2026-12-21 | Labels: Marvin Gaye, Motown, Soul, You
-- [I Am Greater than I Was Turns 8 — 21 Savage's First No. 1 Album, Released December 21, 2018](https://www.pariseighty.blog/2026/12/i-am-greater-than-i-was-21-savage-december-21-2018.html) | 2026-12-21 | Labels: 21 Savage, albums, Hip-Hop, I Am Greater than I Was
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 12.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 14.
 
+- [Eartha Kitt Died December 25, 2008 — Santa Baby, Catwoman, and a Voice Like No Other](https://www.supplythework.xyz/2026/12/eartha-kitt-died-december-25-2008.html) | 2026-12-25 | Labels: Eartha Kitt, Music, Santa Baby
+- [Damita Jo Died December 25, 1998 — The Singer Behind I'll Be There](https://www.supplythework.xyz/2026/12/damita-jo-died-december-25-1998.html) | 2026-12-25 | Labels: Damita Jo, Damita Jo DeBlanc, Music
 - [The James Webb Space Telescope Turns 5 — Launched Christmas Day 2021](https://www.supplythework.xyz/2026/12/james-webb-space-telescope-launched-december-25-2021.html) | 2026-12-25 | Labels: James Webb Space Telescope, NASA, Space
 - [Edison Filed the Phonograph Patent on Christmas Eve, 1877](https://www.supplythework.xyz/2026/12/edison-phonograph-patent-december-24-1877.html) | 2026-12-24 | Labels: Inventions, Phonograph, Sound Recording, Thomas Edison
 - [Sikorsky S-92 Turns 28 — First Flight December 23, 1998](https://www.supplythework.xyz/2026/12/sikorsky-s-92-first-flight-december-23-1998.html) | 2026-12-24 | Labels: Aviation, Helicopters, Sikorsky, Sikorsky S-92
@@ -145,7 +147,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 29.
 
 - [Ellen and William Craft: Reached Philadelphia December 25, 1848](https://history.theotgnetwork.com/2026/12/crafts-reach-philadelphia-christmas-.html) | 2026-12-25 | Labels: Abolition, Black History, December 25, Philadelphia, Slavery
 - [James Brown: Godfather of Soul Died December 25, 2006](https://history.theotgnetwork.com/2026/12/blog-post_205.html) | 2026-12-25 | Labels: December 25, Funk, History, James Brown, Soul Music
@@ -176,7 +178,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Florynce Kennedy: Died December 21, 2000](https://history.theotgnetwork.com/2026/12/florynce-kennedy-death-2000.html) | 2026-12-21 | Labels: Black History, Civil Rights, December 21, Feminism, Florynce Kennedy
 - [American Colonization Society: Founded December 21, 1816](https://history.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-21 | Labels: American Colonization Society, Black History, December 21, Liberia, Robert Finley
 - [Albert King: Died December 21, 1992](https://history.theotgnetwork.com/2026/12/albert-king-died-1992.html) | 2026-12-21 | Labels: Albert King, Blues, December 21, Memphis, Stax Records
-- [Cairo University: Founded December 21, 1908](https://history.theotgnetwork.com/2026/12/cairo-university-founded-1908.html) | 2026-12-21 | Labels: 1908, Cairo University, December 21, Egypt, Universities
 
 ## O.T.G Sports (Lane blog)
 
@@ -224,7 +225,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 8.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 7.
 
 - [Sikorsky S-92: First Flight December 23, 1998](https://cars.theotgnetwork.com/2026/12/sikorsky-first-flight-december-1998.html) | 2026-12-23 | Labels: December 23, First Flight, Helicopter, Sikorsky, Sikorsky S-92
 - [SR-71 Blackbird: First Flight on December 22, 1964](https://cars.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: First Flight, Lockheed, Mach 3, Palmdale, SR-71 Blackbird
@@ -233,12 +234,13 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [The F-14 Tomcat First Flew on December 21, 1970](https://cars.theotgnetwork.com/2026/12/f-14-tomcat-first-flight.html) | 2026-12-21 | Labels: December 21, F-14 Tomcat, Grumman, Naval Aviation, O.T.G Cars
 - [Antonov An-225 Mriya First Flew on December 21, 1988](https://cars.theotgnetwork.com/2026/12/antonov-an-225-mriya-first-flight.html) | 2026-12-21 | Labels: Antonov An-225, Aviation History, Cargo Aircraft, December 21, O.T.G Cars
 - [Audi Q7: The First Audi SUV, Previewed by Pikes Peak](https://cars.theotgnetwork.com/2026/12/audi-q7-first-audi-suv.html) | 2026-12-21 | Labels: Audi, Audi Q7, Pikes Peak quattro, quattro, SUVs
-- [Audi RS6 (C5): The Biturbo V8 That Stepped Up From the RS4](https://cars.theotgnetwork.com/2026/12/audi-rs6-c5-biturbo-v8-flagship.html) | 2026-12-21 | Labels: Audi, Audi RS6 (C5), Cosworth, quattro, RS Models
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 24.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [Grudge Match: Opened in Theaters December 25, 2013](https://movies.theotgnetwork.com/2026/12/grudge-match-opens-christmas-2013.html) | 2026-12-25 | Labels: 2013 Films, Boxing Films, Grudge Match, Robert De Niro, Sylvester Stallone
+- [Fat Albert: Opened in Theaters December 25, 2004](https://movies.theotgnetwork.com/2026/12/fat-albert-opens-christmas-2004.html) | 2026-12-25 | Labels: 2004 Films, Bill Cosby, Family Films, Fat Albert, Kenan Thompson
 - [Selma: Limited Release Began December 25, 2014](https://movies.theotgnetwork.com/2026/12/selma-limited-release-december-2014.html) | 2026-12-25 | Labels: Ava DuVernay, Civil Rights, December 25, Movies, Selma
 - [Dreamgirls: Film Opened Everywhere December 25, 2006](https://movies.theotgnetwork.com/2026/12/dreamgirls-film-december-25-2006.html) | 2026-12-25 | Labels: December 25, Dreamgirls, Jennifer Hudson, Movies, Musicals
 - [Jack London: Released December 24, 1943](https://movies.theotgnetwork.com/2026/12/jack-london-film-december-1943.html) | 2026-12-24 | Labels: 1940s Film, Jack London, Michael O'Shea, Susan Hayward, United Artists
@@ -262,7 +264,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Battleship Potemkin First Screened December 21, 1925](https://movies.theotgnetwork.com/2026/12/battleship-potemkin-first-screening-1925.html) | 2026-12-21 | Labels: Battleship Potemkin, December 21, Film History, Sergei Eisenstein, Silent Film
 - [Welcome to Marwen: Released December 21, 2018](https://movies.theotgnetwork.com/2026/12/welcome-to-marwen-release-date.html) | 2026-12-21 | Labels: December 21, Robert Zemeckis, Steve Carell, Universal Pictures, Welcome to Marwen
 - [Anhoni: Premiered December 21, 1973](https://movies.theotgnetwork.com/2026/12/anhoni-waheed-murad-1973.html) | 2026-12-21 | Labels: Anhoni, December 21, Pakistani Cinema, Urdu Film, Waheed Murad
-- [Protocol: Released December 21, 1984](https://movies.theotgnetwork.com/2026/12/protocol-goldie-hawn-comedy.html) | 2026-12-21 | Labels: Comedy Films, December 21, Goldie Hawn, Herbert Ross, Protocol
 
 ## The Journeyman Guild (Lane blog)
 
@@ -271,17 +272,18 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 4.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
 - [Mega Man 2: Released in Japan December 24, 1988](https://comics.theotgnetwork.com/2026/12/mega-man-2-japan-1988.html) | 2026-12-24 | Labels: Capcom, Famicom, Mega Man 2, Nintendo Entertainment System, Video Games
 - [Kingdom Hearts II: Released in Japan December 22, 2005](https://comics.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-22 | Labels: December 22, Kingdom Hearts II, PlayStation 2, Square Enix, Video Games
 - [Moon Knight: Marc Spector, the Fist of Khonshu](https://comics.theotgnetwork.com/2026/12/moon-knight-marc-spector-fist-khonshu.html) | 2026-12-21 | Labels: Doug Moench, Khonshu, Marc Spector, Marvel Comics, Moon Knight
-- [Green Goblin: Norman Osborn, Spider-Man's Greatest Enemy](https://comics.theotgnetwork.com/2026/12/green-goblin-norman-osborn-greatest-enemy.html) | 2026-12-21 | Labels: Green Goblin, Norman Osborn, Spider-Man, Stan Lee, Steve Ditko
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 26.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 28.
 
+- [Eartha Kitt: Died in Weston, Connecticut December 25, 2008](https://culture.theotgnetwork.com/2026/12/eartha-kitt-dies-christmas-2008.html) | 2026-12-25 | Labels: Actresses, December 25, Eartha Kitt, Santa Baby, Singers
+- [Damita Jo DeBlanc: Died in Baltimore December 25, 1998](https://culture.theotgnetwork.com/2026/12/damita-jo-dies-christmas-1998.html) | 2026-12-25 | Labels: Answer Songs, Damita Jo, December 25, Mercury Records, R&B
 - [Christmas: December 25 in Rome's Calendar by AD 336](https://culture.theotgnetwork.com/2026/12/christmas-december-25-rome-336.html) | 2026-12-25 | Labels: Christmas, Christmas Day, December 25, History, Holidays
 - [Ryan Seacrest: Born December 24, 1974 in Atlanta](https://culture.theotgnetwork.com/2026/12/ryan-seacrest-born-december-1974.html) | 2026-12-24 | Labels: American Idol, Atlanta, Ryan Seacrest, Television, Wheel of Fortune
 - [Ricky Martin: Born December 24, 1971 in San Juan](https://culture.theotgnetwork.com/2026/12/ricky-martin-born-december-1971.html) | 2026-12-24 | Labels: Latin Pop, Livin' la Vida Loca, Menudo, Puerto Rico, Ricky Martin
@@ -380,16 +382,14 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 
 ## O.T.G Shoes (Lane blog)
 
-Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 2.
+Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/). [sitemap.xml](https://shoes.theotgnetwork.com/sitemap.xml) | [atom.xml](https://shoes.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
 - [Nike Air Max CB 34: Barkley's Godzilla Signature of 1995](https://shoes.theotgnetwork.com/2026/12/nike-air-max-cb-34-godzilla-signature.html) | 2026-12-21 | Labels: Basketball Shoes, Charles Barkley, Nike, Nike Air Max CB 34, Signature Shoes
-- [Nike Air Max 95: Sergio Lozano's Anatomy Lesson in Neon](https://shoes.theotgnetwork.com/2026/12/nike-air-max-95-anatomy-lesson-neon.html) | 2026-12-21 | Labels: Air Max, Nike, Nike Air Max 95, Running Shoes, Sergio Lozano
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 4.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
 - [James Webb Space Telescope: Launched December 25, 2021](https://space.theotgnetwork.com/2026/12/james-webb-telescope-launched-2021.html) | 2026-12-25 | Labels: December 25, Hubble Space Telescope, James Webb Space Telescope, NASA, Space
 - [Earthrise: Apollo 8 Photograph Taken December 24, 1968](https://space.theotgnetwork.com/2026/12/earthrise-apollo-8-december-1968.html) | 2026-12-24 | Labels: Apollo 8, December 24, Earthrise, NASA, William Anders
 - [I Ching: The Book of Changes and Its Sixty-Four Hexagrams](https://space.theotgnetwork.com/2026/12/i-ching-book-of-changes-hexagrams.html) | 2026-12-21 | Labels: Book of Changes, Chinese Classics, Hexagrams, I Ching, Ten Wings
-- [Tarot: Triumphs, Trumps and the Book of Thoth](https://space.theotgnetwork.com/2026/12/tarot-game-to-book-of-thoth.html) | 2026-12-21 | Labels: Court de Gébelin, Hermetic Order of the Golden Dawn, Major Arcana, Tarot, Tarot de Marseille
