@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T10:01:27Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T10:59:26Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Friday Foster Turns 51 — Pam Grier's Christmas Day 1975 Blaxploitation Classic](https://www.otgdailynews.com/2026/12/friday-foster-december-25-.html) | 2026-12-25 | Labels: Film, Friday Foster, Pam Grier
 - [Bedtime Stories Turns 18 — Adam Sandler's Tall Tales Opened December 25, 2008](https://www.otgdailynews.com/2026/12/blog-post_592.html) | 2026-12-25 | Labels: Adam Sandler, Bedtime Stories, Film
 - [Grudge Match Turns 13 — De Niro and Stallone Settled It December 25, 2013](https://www.otgdailynews.com/2026/12/blog-post_709.html) | 2026-12-25 | Labels: Film, Grudge Match, Robert De Niro, Sylvester Stallone
 - [Fat Albert Turns 22 — Kenan Thompson Brought the Cartoon to Life December 25, 2004](https://www.otgdailynews.com/2026/12/fat-albert-december-25-2004.html) | 2026-12-25 | Labels: Fat Albert, Film, Kenan Thompson
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Ralph Fiennes Turns 64 — The Actor Born December 22, 1962](https://www.otgdailynews.com/2026/12/ralph-fiennes-born-december-.html) | 2026-12-22 | Labels: Actors, Harry Potter, Ralph Fiennes, Schindler's List
 - [Giacomo Puccini Was Born December 22, 1858 — The Composer of La Bohème, Tosca and Madama Butterfly](https://www.otgdailynews.com/2026/12/giacomo-puccini-born-december-.html) | 2026-12-22 | Labels: Composers, Giacomo Puccini, La Bohème, Opera
 - [Diane Sawyer Turns 81 — The Broadcast Journalist Born December 22, 1945](https://www.otgdailynews.com/2026/12/diane-sawyer-born-december-.html) | 2026-12-22 | Labels: ABC News, Diane Sawyer, Journalism, Television
-- [George Spriggs Died December 22, 2020 — The Royals Outfielder Who Came Up Through the Negro Leagues, Remembered](https://www.otgdailynews.com/2026/12/george-spriggs-died-december-22-2020.html) | 2026-12-22 | Labels: Baseball, George Spriggs, Kansas City Royals, Pittsburgh Pirates
 
 ## Paris Eighty (House blog)
 
@@ -147,8 +147,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
+- [Cab Calloway: Born December 25, 1907 in Rochester, New York](https://history.theotgnetwork.com/2026/12/cab-calloway-december-1907.html) | 2026-12-25 | Labels: Big Band, Cab Calloway, Cotton Club, Harlem, Minnie the Moocher
 - [George W. Lee: Born December 25, 1903 in Mississippi](https://history.theotgnetwork.com/2026/12/george-w-lee-december-1903.html) | 2026-12-25 | Labels: Civil Rights, George W. Lee, Mississippi, NAACP, Voter Registration
 - [Harry and Harriette Moore: Killed December 25, 1951 in Mims](https://history.theotgnetwork.com/2026/12/harry-harriette-moore-december-1951.html) | 2026-12-25 | Labels: Civil Rights, Harriette Moore, Harry T. Moore, Mims, NAACP
 - [Ellen and William Craft: Reached Philadelphia December 25, 1848](https://history.theotgnetwork.com/2026/12/crafts-reach-philadelphia-christmas-.html) | 2026-12-25 | Labels: Abolition, Black History, December 25, Philadelphia, Slavery
@@ -225,7 +226,7 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 7.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 6.
 
 - [Sikorsky S-92: First Flight December 23, 1998](https://cars.theotgnetwork.com/2026/12/sikorsky-first-flight-december-1998.html) | 2026-12-23 | Labels: December 23, First Flight, Helicopter, Sikorsky, Sikorsky S-92
 - [SR-71 Blackbird: First Flight on December 22, 1964](https://cars.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: First Flight, Lockheed, Mach 3, Palmdale, SR-71 Blackbird
@@ -233,7 +234,6 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 - [Beechcraft Bonanza: First Flight December 22, 1945](https://cars.theotgnetwork.com/2026/12/beechcraft-bonanza-.html) | 2026-12-22 | Labels: Aviation History, Beechcraft, Beechcraft Bonanza, December 22, V-Tail
 - [The F-14 Tomcat First Flew on December 21, 1970](https://cars.theotgnetwork.com/2026/12/f-14-tomcat-first-flight.html) | 2026-12-21 | Labels: December 21, F-14 Tomcat, Grumman, Naval Aviation, O.T.G Cars
 - [Antonov An-225 Mriya First Flew on December 21, 1988](https://cars.theotgnetwork.com/2026/12/antonov-an-225-mriya-first-flight.html) | 2026-12-21 | Labels: Antonov An-225, Aviation History, Cargo Aircraft, December 21, O.T.G Cars
-- [Audi Q7: The First Audi SUV, Previewed by Pikes Peak](https://cars.theotgnetwork.com/2026/12/audi-q7-first-audi-suv.html) | 2026-12-21 | Labels: Audi, Audi Q7, Pikes Peak quattro, quattro, SUVs
 
 ## O.T.G Movies (Lane blog)
 
@@ -329,6 +329,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Love by Musiq Soulchild: Released December 25, 2000](https://music.theotgnetwork.com/2026/12/musiq-soulchild-love-december-2000.html) | 2026-12-25 | Labels: Aijuswanaseing, Def Soul, Musiq Soulchild, r&b, Singles
 - [George Michael: Died at Goring-on-Thames December 25, 2016](https://music.theotgnetwork.com/2026/12/george-michael-dies-christmas-2016.html) | 2026-12-25 | Labels: 1980s Music, December 25, George Michael, Pop Music, Wham!
 - [Merry Clayton: Born in New Orleans December 25, 1948](https://music.theotgnetwork.com/2026/12/merry-clayton-born-christmas-1948.html) | 2026-12-25 | Labels: Background Singers, December 25, Merry Clayton, New Orleans, Soul Music
 - [Johnny Ace: Died in Houston December 25, 1954](https://music.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-25 | Labels: 1950s Music, December 25, Duke Records, Johnny Ace, r&b
@@ -378,7 +379,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Gucci Mane, El Gato: The Human Glacier: Out December 22, 2017](https://music.theotgnetwork.com/2026/12/blog-post_140.html) | 2026-12-22 | Labels: 2017, Atlantic Records, El Gato The Human Glacier, Gucci Mane, Southside
 - [DMX, Flesh of My Flesh: Released December 22, 1998](https://music.theotgnetwork.com/2026/12/blog-post_69.html) | 2026-12-22 | Labels: 1998, Def Jam, DMX, Flesh of My Flesh Blood of My Blood, Ruff Ryders
 - [Boyz II Men, Covered: Winter: Released December 22, 2010](https://music.theotgnetwork.com/2026/12/blog-post_639.html) | 2026-12-22 | Labels: 2010, Boyz II Men, Covered Winter, r&b, Rhythm Zone
-- [Thom Bell, Philadelphia Soul Architect: Died December 22, 2022](https://music.theotgnetwork.com/2026/12/blog-post_137.html) | 2026-12-22 | Labels: Philadelphia Soul, The Delfonics, The Spinners, The Stylistics, Thom Bell
 
 ## O.T.G Shoes (Lane blog)
 

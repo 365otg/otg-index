@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-25T10:01:27Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-25T10:59:26Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Love by Musiq Soulchild: Released December 25, 2000](https://music.theotgnetwork.com/2026/12/musiq-soulchild-love-december-2000.html): O.T.G Music, 2026-12-25. Labels: Aijuswanaseing, Def Soul, Musiq Soulchild, r&b, Singles
+- [Cab Calloway: Born December 25, 1907 in Rochester, New York](https://history.theotgnetwork.com/2026/12/cab-calloway-december-1907.html): O.T.G History, 2026-12-25. Labels: Big Band, Cab Calloway, Cotton Club, Harlem, Minnie the Moocher
+- [Friday Foster Turns 51 — Pam Grier's Christmas Day 1975 Blaxploitation Classic](https://www.otgdailynews.com/2026/12/friday-foster-december-25-.html): O.T.G Daily News, 2026-12-25. Labels: Film, Friday Foster, Pam Grier
 - [George W. Lee: Born December 25, 1903 in Mississippi](https://history.theotgnetwork.com/2026/12/george-w-lee-december-1903.html): O.T.G History, 2026-12-25. Labels: Civil Rights, George W. Lee, Mississippi, NAACP, Voter Registration
 - [Bedtime Stories Turns 18 — Adam Sandler's Tall Tales Opened December 25, 2008](https://www.otgdailynews.com/2026/12/blog-post_592.html): O.T.G Daily News, 2026-12-25. Labels: Adam Sandler, Bedtime Stories, Film
 - [Harry and Harriette Moore: Killed December 25, 1951 in Mims](https://history.theotgnetwork.com/2026/12/harry-harriette-moore-december-1951.html): O.T.G History, 2026-12-25. Labels: Civil Rights, Harriette Moore, Harry T. Moore, Mims, NAACP
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Rickey Henderson: Born December 25, 1958 in Chicago](https://history.theotgnetwork.com/2026/12/blog-post_490.html): O.T.G History, 2026-12-25. Labels: Baseball, December 25, History, Oakland Athletics, Rickey Henderson
 - [Christina Jenkins: Hair-Weev Inventor Born December 25, 1920](https://history.theotgnetwork.com/2026/12/blog-post_19.html): O.T.G History, 2026-12-25. Labels: Black Inventors, Christina Jenkins, December 25, Hair-Weev, History
 - [The James Webb Space Telescope Turns 5 — Launched Christmas Day 2021](https://www.supplythework.xyz/2026/12/james-webb-space-telescope-launched-december-25-2021.html): Supply The Work, 2026-12-25. Labels: James Webb Space Telescope, NASA, Space
-- [James Webb Space Telescope: Launched December 25, 2021](https://space.theotgnetwork.com/2026/12/james-webb-telescope-launched-2021.html): O.T.G Space, 2026-12-25. Labels: December 25, Hubble Space Telescope, James Webb Space Telescope, NASA, Space
-- [Selma Turns 12 — The December 25, 2014 Opening That Put the March on Screen](https://www.otgdailynews.com/2026/12/selma-december-25-2014.html): O.T.G Daily News, 2026-12-25. Labels: Ava DuVernay, David Oyelowo, Film, Selma
-- [Selma: Limited Release Began December 25, 2014](https://movies.theotgnetwork.com/2026/12/selma-limited-release-december-2014.html): O.T.G Movies, 2026-12-25. Labels: Ava DuVernay, Civil Rights, December 25, Movies, Selma
 
 ## Optional
 
