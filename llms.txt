@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-25T07:01:27Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-25T08:03:07Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [George Michael: Died at Goring-on-Thames December 25, 2016](https://music.theotgnetwork.com/2026/12/george-michael-dies-christmas-2016.html): O.T.G Music, 2026-12-25. Labels: 1980s Music, December 25, George Michael, Pop Music, Wham!
+- [Merry Clayton: Born in New Orleans December 25, 1948](https://music.theotgnetwork.com/2026/12/merry-clayton-born-christmas-1948.html): O.T.G Music, 2026-12-25. Labels: Background Singers, December 25, Merry Clayton, New Orleans, Soul Music
+- [Ellen and William Craft Reached Philadelphia on Christmas Day 1848](https://www.otgdailynews.com/2026/12/ellen-and-william-craft-christmas-day-1848.html): O.T.G Daily News, 2026-12-25. Labels: Black History, Ellen and William Craft, Underground Railroad
+- [Johnny Ace: Died in Houston December 25, 1954](https://music.theotgnetwork.com/2026/12/blog-post_19.html): O.T.G Music, 2026-12-25. Labels: 1950s Music, December 25, Duke Records, Johnny Ace, r&b
+- [James Brown Died December 25, 2006 — The Godfather of Soul at 73](https://www.otgdailynews.com/2026/12/james-brown-died-december-25-2006.html): O.T.G Daily News, 2026-12-25. Labels: Black History, Godfather of Soul, James Brown
+- [Ellen and William Craft: Reached Philadelphia December 25, 1848](https://history.theotgnetwork.com/2026/12/crafts-reach-philadelphia-christmas-.html): O.T.G History, 2026-12-25. Labels: Abolition, Black History, December 25, Philadelphia, Slavery
 - [James Brown: Godfather of Soul Died December 25, 2006](https://history.theotgnetwork.com/2026/12/blog-post_205.html): O.T.G History, 2026-12-25. Labels: December 25, Funk, History, James Brown, Soul Music
 - [Lorenzo Nichols: 'Fat Cat' Born December 25, 1958](https://history.theotgnetwork.com/2026/12/blog-post_321.html): O.T.G History, 2026-12-25. Labels: December 25, History, Lorenzo Nichols, New York, Queens
 - [Stephanie St. Clair: Born December 25, 1897](https://history.theotgnetwork.com/2026/12/blog-post_837.html): O.T.G History, 2026-12-25. Labels: Black History, Bumpy Johnson, Harlem, Numbers Game, Stephanie St. Clair
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Ava Gardner Was Born December 24, 1922 — From Grabtown to Hollywood Stardom](https://www.otgdailynews.com/2026/12/blog-post_674.html): O.T.G Daily News, 2026-12-24. Labels: Ava Gardner, Hollywood, MGM, The Killers
 - [Anthony Fauci Was Born December 24, 1940 — From a Brooklyn Pharmacy to NIAID](https://www.otgdailynews.com/2026/12/blog-post_372.html): O.T.G Daily News, 2026-12-24. Labels: Anthony Fauci, Medicine, NIAID, Public Health
 - [Mega Man 2 Launched December 24, 1988 — Capcom's Christmas Eve Classic](https://deals.theotgnetwork.com/2026/12/blog-post.html): O.T.G Deals, 2026-12-24. Labels: Capcom, Mega Man 2, Nintendo, Video Games
-- [Herman Purcell Died December 24, 2005 — Memphis Red Sox Pitcher of 1947](https://www.otgdailynews.com/2026/12/blog-post_80.html): O.T.G Daily News, 2026-12-24. Labels: Baseball, Herman Purcell, Memphis Red Sox, Negro Leagues
-- [Wesley Barrow Died Christmas Eve, 1965 — 'The Skipper' of Black Baseball](https://www.otgdailynews.com/2026/12/blog-post_24.html): O.T.G Daily News, 2026-12-24. Labels: Black Baseball, Negro Leagues, New Orleans, Wesley Barrow
-- [Walter B. Rogers Died December 24, 1939 — The Man Behind Victor's Sound](https://www.otgdailynews.com/2026/12/walter-b-rogers-died-december-24-1939.html): O.T.G Daily News, 2026-12-24. Labels: Conductors, John Philip Sousa, Victor Talking Machine Company, Walter B. Rogers
-- [Carl Brisson Was Born December 24, 1893 — The Dane Who Dazzled Hitchcock](https://www.otgdailynews.com/2026/12/carl-brisson-born-december-24-1893.html): O.T.G Daily News, 2026-12-24. Labels: Alfred Hitchcock, Carl Brisson, Danish Cinema, The Manxman
-- [Run the Jewels 3 Dropped Christmas Eve, 2016 — Three Weeks Early](https://www.pariseighty.blog/2026/12/blog-post_57.html): PARIS EIGHTY, 2026-12-24. Labels: El-P, Killer Mike, Run the Jewels, Run the Jewels 3
-- [Dave Bartholomew Was Born December 24, 1918 — The Architect of New Orleans R&B](https://www.otgdailynews.com/2026/12/dave-bartholomew-born-december-24-1918.html): O.T.G Daily News, 2026-12-24. Labels: Black History, Dave Bartholomew, Fats Domino, New Orleans
 
 ## Optional
 

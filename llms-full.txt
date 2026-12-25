@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T07:01:27Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-25T08:03:07Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Ellen and William Craft Reached Philadelphia on Christmas Day 1848](https://www.otgdailynews.com/2026/12/ellen-and-william-craft-christmas-day-1848.html) | 2026-12-25 | Labels: Black History, Ellen and William Craft, Underground Railroad
+- [James Brown Died December 25, 2006 — The Godfather of Soul at 73](https://www.otgdailynews.com/2026/12/james-brown-died-december-25-2006.html) | 2026-12-25 | Labels: Black History, Godfather of Soul, James Brown
 - [Rickey Henderson Was Born December 25, 1958 — Baseball's Man of Steal](https://www.otgdailynews.com/2026/12/rickey-henderson-born-december-25-1958.html) | 2026-12-25 | Labels: Baseball, Black History, Rickey Henderson
 - [Selma Turns 12 — The December 25, 2014 Opening That Put the March on Screen](https://www.otgdailynews.com/2026/12/selma-december-25-2014.html) | 2026-12-25 | Labels: Ava DuVernay, David Oyelowo, Film, Selma
 - [Dreamgirls Turns 20 — Beyoncé, Jennifer Hudson and the December 25, 2006 Opening](https://www.otgdailynews.com/2026/12/dreamgirls-december-25-2006.html) | 2026-12-25 | Labels: Beyoncé, Dreamgirls, Film, Jennifer Hudson
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Clarence Lytle Was Born December 22, 1879 — The Chicago Union Giants Pitcher, Remembered](https://www.otgdailynews.com/2026/12/clarence-lytle-born-december-22-1879.html) | 2026-12-22 | Labels: Baseball, Chicago Union Giants, Clarence Lytle, Negro Leagues
 - [William Ross Died December 22, 1964 — The Negro Leagues Pitcher Called Nacogdoches, Remembered](https://www.otgdailynews.com/2026/12/william-ross-died-december-22-1964.html) | 2026-12-22 | Labels: Baseball, Homestead Grays, Negro Leagues, St. Louis Stars, William Ross
 - [Johnny Juran Died December 22, 1972 — The Birmingham Black Barons Pitcher, Remembered](https://www.otgdailynews.com/2026/12/johnny-juran-died-december-22-1972.html) | 2026-12-22 | Labels: Baseball, Birmingham Black Barons, Johnny Juran, Negro Leagues
-- [Arthur Wergs Mitchell Was Born December 22, 1883 — The First Black Democrat Elected to Congress](https://www.otgdailynews.com/2026/12/arthur-wergs-mitchell-born-december-22-1883.html) | 2026-12-22 | Labels: Arthur Wergs Mitchell, Black History, Chicago, Congress
-- [Butterfly McQueen Died December 22, 1995 — Prissy in Gone With the Wind, Remembered](https://www.otgdailynews.com/2026/12/butterfly-mcqueen-died-december-22-199.html) | 2026-12-22 | Labels: Butterfly McQueen, Classic Film, Gone with the Wind, Prissy
 
 ## Paris Eighty (House blog)
 
@@ -145,8 +145,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 29.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
+- [Ellen and William Craft: Reached Philadelphia December 25, 1848](https://history.theotgnetwork.com/2026/12/crafts-reach-philadelphia-christmas-.html) | 2026-12-25 | Labels: Abolition, Black History, December 25, Philadelphia, Slavery
 - [James Brown: Godfather of Soul Died December 25, 2006](https://history.theotgnetwork.com/2026/12/blog-post_205.html) | 2026-12-25 | Labels: December 25, Funk, History, James Brown, Soul Music
 - [Lorenzo Nichols: 'Fat Cat' Born December 25, 1958](https://history.theotgnetwork.com/2026/12/blog-post_321.html) | 2026-12-25 | Labels: December 25, History, Lorenzo Nichols, New York, Queens
 - [Stephanie St. Clair: Born December 25, 1897](https://history.theotgnetwork.com/2026/12/blog-post_837.html) | 2026-12-25 | Labels: Black History, Bumpy Johnson, Harlem, Numbers Game, Stephanie St. Clair
@@ -310,10 +311,9 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 
 ## O.T.G Games (Lane blog)
 
-Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 2.
+Games. Home: [https://games.theotgnetwork.com/](https://games.theotgnetwork.com/). [sitemap.xml](https://games.theotgnetwork.com/sitemap.xml) | [atom.xml](https://games.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
 - [Night Trap: The Game That Built the Ratings Board](https://games.theotgnetwork.com/2026/12/night-trap-senate-hearings-ratings-board.html) | 2026-12-21 | Labels: Digital Pictures, ESRB, Full-Motion Video, Night Trap, Sega CD
-- [NBA Jam Tournament Edition: The Update That Went Three Deep](https://games.theotgnetwork.com/2026/12/nba-jam-tournament-edition-three-deep.html) | 2026-12-21 | Labels: Acclaim, Midway, NBA Jam Tournament Edition, Sega Genesis, Sports Games
 
 ## O.T.G Gear (Lane blog)
 
@@ -327,6 +327,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [George Michael: Died at Goring-on-Thames December 25, 2016](https://music.theotgnetwork.com/2026/12/george-michael-dies-christmas-2016.html) | 2026-12-25 | Labels: 1980s Music, December 25, George Michael, Pop Music, Wham!
+- [Merry Clayton: Born in New Orleans December 25, 1948](https://music.theotgnetwork.com/2026/12/merry-clayton-born-christmas-1948.html) | 2026-12-25 | Labels: Background Singers, December 25, Merry Clayton, New Orleans, Soul Music
+- [Johnny Ace: Died in Houston December 25, 1954](https://music.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-25 | Labels: 1950s Music, December 25, Duke Records, Johnny Ace, r&b
 - [Folarin: Wale Mixtape Released December 24, 2012](https://music.theotgnetwork.com/2026/12/folarin-wale-mixtape-2012.html) | 2026-12-24 | Labels: DJ Clark Kent, Folarin, Mixtapes, Rick Ross, Wale
 - [Dabbin Fever: Rich the Kid Mixtape Released December 24, 2015](https://music.theotgnetwork.com/2026/12/dabbin-fever-rich-the-kid-2015.html) | 2026-12-24 | Labels: Dabbin Fever, Migos, Quality Control, Rich the Kid, Wiz Khalifa
 - [Walter B. Rogers: Victor Arranger Died December 24, 1939](https://music.theotgnetwork.com/2026/12/walter-rogers-died-december-1939.html) | 2026-12-24 | Labels: Arrangers, Cornet, Music, Victor Records, Walter B. Rogers
@@ -374,9 +377,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [DMX, Flesh of My Flesh: Released December 22, 1998](https://music.theotgnetwork.com/2026/12/blog-post_69.html) | 2026-12-22 | Labels: 1998, Def Jam, DMX, Flesh of My Flesh Blood of My Blood, Ruff Ryders
 - [Boyz II Men, Covered: Winter: Released December 22, 2010](https://music.theotgnetwork.com/2026/12/blog-post_639.html) | 2026-12-22 | Labels: 2010, Boyz II Men, Covered Winter, r&b, Rhythm Zone
 - [Thom Bell, Philadelphia Soul Architect: Died December 22, 2022](https://music.theotgnetwork.com/2026/12/blog-post_137.html) | 2026-12-22 | Labels: Philadelphia Soul, The Delfonics, The Spinners, The Stylistics, Thom Bell
-- [Stronger with Each Tear: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/stronger-with-each-tear-release.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Mary J. Blige, Matriarch Records, r&b
-- [Hurricane Chris, Unleashed: Released December 21, 2009](https://music.theotgnetwork.com/2026/12/hurricane-chris-unleashed-december-2009.html) | 2026-12-21 | Labels: Album Anniversary, December 21, Hip Hop, Hurricane Chris, Polo Grounds Music
-- [Party All Night (Sleep All Day): Released December 21, 2010](https://music.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-21 | Labels: December 21, Party All Night (Sleep All Day), Pop Music, Sean Kingston, Single
 
 ## O.T.G Shoes (Lane blog)
 
