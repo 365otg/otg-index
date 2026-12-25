@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-25T20:01:14Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-25T21:03:35Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [The Member of the Wedding: The Christmas Opening](https://movies.theotgnetwork.com/2026/12/the-member-of-the-wedding-opening.html): O.T.G Movies, 2026-12-25. Labels: Carson McCullers, December 25, Ethel Waters, Julie Harris, The Member of the Wedding
+- [Rich Than Famous: Rich the Kid's Christmas Tape](https://music.theotgnetwork.com/2026/12/rich-than-famous-christmas-tape.html): O.T.G Music, 2026-12-25. Labels: December 25, Mixtapes, Quality Control, Rich Than Famous, Rich the Kid
+- [The Faculty: Rodriguez's Christmas Day Horror](https://movies.theotgnetwork.com/2026/12/the-faculty-christmas-day-horror.html): O.T.G Movies, 2026-12-25. Labels: Christmas Day Releases, December 25, Kevin Williamson, Robert Rodriguez, The Faculty
+- [Rap vs. Grime: Chip's Christmas Day Mixtape](https://music.theotgnetwork.com/2026/12/rap-vs-grime-christmas-day-mixtape.html): O.T.G Music, 2026-12-25. Labels: Chip, December 25, Grime, Mixtapes, Rap vs. Grime
 - [Jimmy Buffett: Born on Christmas Day in Pascagoula](https://culture.theotgnetwork.com/2026/12/jimmy-buffett-born-christmas-day.html): O.T.G Culture, 2026-12-25. Labels: December 25, Gulf Coast, Jimmy Buffett, Margaritaville, Pascagoula
 - [To Kill a Mockingbird: The Los Angeles Opening](https://movies.theotgnetwork.com/2026/12/to-kill-a-mockingbird-opening.html): O.T.G Movies, 2026-12-25. Labels: Christmas Day Releases, December 25, Gregory Peck, Harper Lee, To Kill a Mockingbird
 - [The Sting: Newman and Redford's Christmas Day Caper](https://movies.theotgnetwork.com/2026/12/blog-post_19.html): O.T.G Movies, 2026-12-25. Labels: Christmas Day Releases, December 25, Paul Newman, Robert Redford, The Sting
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [London Boy: Chip's Christmas Day 2012 Grand Hustle Mixtape](https://music.theotgnetwork.com/2026/12/london-boy-chip-christmas-2012.html): O.T.G Music, 2026-12-25. Labels: Chip, December 25, Grand Hustle, Mixtapes, UK Rap
 - [Wapakman Turns 17 — Manny Pacquiao's Superhero Film Opened December 25, 2009](https://www.otgdailynews.com/2026/12/wapakman-december-.html): O.T.G Daily News, 2026-12-25. Labels: Film, Manny Pacquiao, Metro Manila Film Festival, Wapakman
 - [Strictly Leakage: Atmosphere's Christmas Day 2007 Mixtape](https://music.theotgnetwork.com/2026/12/strictly-leakage-atmosphere-christmas-2007.html): O.T.G Music, 2026-12-25. Labels: Atmosphere, December 25, Mixtapes, Rhymesayers, Slug
-- [George Michael Gave Away December Song on Christmas Day 2008 — I Dreamed of Christmas](https://www.pariseighty.blog/2026/12/blog-post_663.html): PARIS EIGHTY, 2026-12-25. Labels: Christmas, David Austin, December Song, George Michael
-- [CCH Pounder Born in Georgetown on December 25, 1952](https://history.theotgnetwork.com/2026/12/cch-pounder-born-georgetown-guyana.html): O.T.G History, 2026-12-25. Labels: Black Actresses, Black History, December 25, Guyana, Television History
-- [Chris Brown's Royalty International Turns 11 — The Christmas Day EP, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_148.html): PARIS EIGHTY, 2026-12-25. Labels: Chris Brown, RCA, Royalty, Royalty International
-- [Joan Myers Brown Born in Philadelphia on December 25, 1931](https://history.theotgnetwork.com/2026/12/joan-myers-brown-born-philadelphia.html): O.T.G History, 2026-12-25. Labels: Black Dance History, Black History, December 25, PHILADANCO, Philadelphia
 
 ## Optional
 
