@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-26T12:02:40Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-26T13:01:48Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Phil Spector: Born December 26, 1939](https://music.theotgnetwork.com/2026/12/phil-spector-born-december-1939.html): O.T.G Music, 2026-12-26. Labels: Birthday, Music History, Phil Spector, Philles Records, Wall of Sound
+- [OG Maco: Atlanta Rapper Died December 26, 2024](https://music.theotgnetwork.com/2026/12/og-maco-died-december-2024.html): O.T.G Music, 2026-12-26. Labels: Atlanta Hip Hop, December 26, OG Maco, Quality Control Music, U Guessed It
+- [Apache: Flavor Unit Rapper Born December 26, 1964](https://music.theotgnetwork.com/2026/12/apache-rapper-born-december-1964.html): O.T.G Music, 2026-12-26. Labels: Apache, December 26, Flavor Unit, Hip Hop History, Tommy Boy Records
+- [Sleepy LaBeef: Rockabilly Singer Died December 26, 2019](https://music.theotgnetwork.com/2026/12/sleepy-labeef-died-december-2019.html): O.T.G Music, 2026-12-26. Labels: Arkansas Music, December 26, Rockabilly, Sleepy LaBeef, Sun Records
 - [Don Bryant: Memphis Songwriter Died December 26, 2025](https://music.theotgnetwork.com/2026/12/don-bryant-died-december-2025.html): O.T.G Music, 2026-12-26. Labels: Ann Peebles, December 26, Don Bryant, Hi Records, Memphis Soul
 - [The Best of N.W.A: Released December 26, 2006](https://music.theotgnetwork.com/2026/12/best-of-nwa-december-2006.html): O.T.G Music, 2026-12-26. Labels: December 26, Hip Hop Compilations, N.W.A, Priority Records, The Best of N.W.A
 - [15 Years on Death Row: Released December 26, 2006](https://music.theotgnetwork.com/2026/12/15-years-death-row-december-2006.html): O.T.G Music, 2026-12-26. Labels: 15 Years on Death Row, Death Row Records, December 26, Hip Hop Compilations, Snoop Dogg
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Kwanzaa: First Celebrated December 26, 1966](https://culture.theotgnetwork.com/2026/12/kwanzaa-first-celebrated-1966.html): O.T.G Culture, 2026-12-26. Labels: December 26, Holidays, Kwanzaa, Maulana Karenga, Nguzo Saba
 - [Flamingo Las Vegas: The Casino Opened December 26, 1946](https://travel.theotgnetwork.com/2026/12/flamingo-las-vegas-opened-1946.html): O.T.G Travel, 2026-12-26. Labels: Bugsy Siegel, Casinos, December 26, Flamingo Las Vegas, Las Vegas Strip
 - [O.T.G Daily News Reports — December 26, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-26-2026.html): O.T.G Daily News, 2026-12-26. Labels: Almanac, December 26, O.T.G Daily News, Podcast
-- [Shenandoah National Park: Established December 26, 1935](https://travel.theotgnetwork.com/2026/12/shenandoah-national-park-established-1935.html): O.T.G Travel, 2026-12-26. Labels: December 26, National Parks, Shenandoah National Park, Skyline Drive, Virginia
-- [Sex and the Single Girl Turns 62 — Natalie Wood and Tony Curtis, December 25, 1964](https://www.otgdailynews.com/2026/12/blog-post_382.html): O.T.G Daily News, 2026-12-26. Labels: Film, Natalie Wood, Sex and the Single Girl, Tony Curtis
-- [Extremely Loud & Incredibly Close Turns 15 — A Boy, a Key, and 9/11, December 25, 2011](https://www.otgdailynews.com/2026/12/extremely-loud-incredibly-close-turns.html): O.T.G Daily News, 2026-12-26. Labels: Extremely Loud & Incredibly Close, Film, Sandra Bullock, Tom Hanks
-- [Jimmy Buffett Was Born on Christmas Day 1946 — Margaritaville's Son, 80 Years Ago](https://www.otgdailynews.com/2026/12/jimmy-buffett-born-december-.html): O.T.G Daily News, 2026-12-26. Labels: Birthdays, Jimmy Buffett, Margaritaville, Music
 
 ## Optional
 

@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T12:02:40Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T13:01:48Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -331,6 +331,10 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Phil Spector: Born December 26, 1939](https://music.theotgnetwork.com/2026/12/phil-spector-born-december-1939.html) | 2026-12-26 | Labels: Birthday, Music History, Phil Spector, Philles Records, Wall of Sound
+- [OG Maco: Atlanta Rapper Died December 26, 2024](https://music.theotgnetwork.com/2026/12/og-maco-died-december-2024.html) | 2026-12-26 | Labels: Atlanta Hip Hop, December 26, OG Maco, Quality Control Music, U Guessed It
+- [Apache: Flavor Unit Rapper Born December 26, 1964](https://music.theotgnetwork.com/2026/12/apache-rapper-born-december-1964.html) | 2026-12-26 | Labels: Apache, December 26, Flavor Unit, Hip Hop History, Tommy Boy Records
+- [Sleepy LaBeef: Rockabilly Singer Died December 26, 2019](https://music.theotgnetwork.com/2026/12/sleepy-labeef-died-december-2019.html) | 2026-12-26 | Labels: Arkansas Music, December 26, Rockabilly, Sleepy LaBeef, Sun Records
 - [Don Bryant: Memphis Songwriter Died December 26, 2025](https://music.theotgnetwork.com/2026/12/don-bryant-died-december-2025.html) | 2026-12-26 | Labels: Ann Peebles, December 26, Don Bryant, Hi Records, Memphis Soul
 - [The Best of N.W.A: Released December 26, 2006](https://music.theotgnetwork.com/2026/12/best-of-nwa-december-2006.html) | 2026-12-26 | Labels: December 26, Hip Hop Compilations, N.W.A, Priority Records, The Best of N.W.A
 - [15 Years on Death Row: Released December 26, 2006](https://music.theotgnetwork.com/2026/12/15-years-death-row-december-2006.html) | 2026-12-26 | Labels: 15 Years on Death Row, Death Row Records, December 26, Hip Hop Compilations, Snoop Dogg
@@ -377,10 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Magic: Nas's Surprise Album Released December 24, 2021](https://music.theotgnetwork.com/2026/12/nas-magic-december-2021.html) | 2026-12-24 | Labels: Albums, December 24, Hit-Boy, Mass Appeal Records, Nas
 - [I'm Me: Lil Wayne's Single Released December 24, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-im-me-december-2007.html) | 2026-12-24 | Labels: Cash Money Records, December 24, Lil Wayne, Singles, Tha Carter III
 - [Don't Go 2 Sleep: Makaveli and Daz EP, December 24, 2001](https://music.theotgnetwork.com/2026/12/dont-go-2-sleep-december-2001.html) | 2026-12-24 | Labels: Daz Dillinger, Death Row Records, December 24, Tupac Shakur, West Coast Hip Hop
-- [London Coliseum: Opened December 24, 1904 in the West End](https://music.theotgnetwork.com/2026/12/london-coliseum-opened-1904.html) | 2026-12-24 | Labels: English National Opera, Frank Matcham, London Coliseum, Theatres, West End
-- [Beacon Theatre: Opened December 24, 1929, in New York](https://music.theotgnetwork.com/2026/12/beacon-theatre-opened-1929.html) | 2026-12-24 | Labels: Beacon Theatre, December 24, Movie Palaces, New York City, Warner Bros.
-- [Lee Dorsey: Born December 24, 1924, in New Orleans](https://music.theotgnetwork.com/2026/12/lee-dorsey-born-december-1924.html) | 2026-12-24 | Labels: Allen Toussaint, December 24, Lee Dorsey, New Orleans, Soul
-- [Cottonwood: Expanded Edition December 23, 2019](https://music.theotgnetwork.com/2026/12/cottonwood-expanded-edition-december-23.html) | 2026-12-23 | Labels: 2019-12-23, Cottonwood, Music
 
 ## O.T.G Shoes (Lane blog)
 
