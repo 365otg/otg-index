@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T02:59:00Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T05:06:04Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [O.T.G Daily News Reports — December 26, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-26-2026.html) | 2026-12-26 | Labels: Almanac, December 26, O.T.G Daily News, Podcast
 - [Sex and the Single Girl Turns 62 — Natalie Wood and Tony Curtis, December 25, 1964](https://www.otgdailynews.com/2026/12/blog-post_382.html) | 2026-12-26 | Labels: Film, Natalie Wood, Sex and the Single Girl, Tony Curtis
 - [Extremely Loud & Incredibly Close Turns 15 — A Boy, a Key, and 9/11, December 25, 2011](https://www.otgdailynews.com/2026/12/extremely-loud-incredibly-close-turns.html) | 2026-12-26 | Labels: Extremely Loud & Incredibly Close, Film, Sandra Bullock, Tom Hanks
 - [Jimmy Buffett Was Born on Christmas Day 1946 — Margaritaville's Son, 80 Years Ago](https://www.otgdailynews.com/2026/12/jimmy-buffett-born-december-.html) | 2026-12-26 | Labels: Birthdays, Jimmy Buffett, Margaritaville, Music
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Bienvenido Jiménez Died December 23, 1951 — The Cuban Second Baseman, Remembered](https://www.otgdailynews.com/2026/12/bienvenido-jimenez-died-december-23-1951.html) | 2026-12-23 | Labels: Baseball, Bienvenido Jiménez, Cuban League, Negro Leagues
 - [Bruce Petway Turns 141 — The Negro Leagues Catcher With the Rifle Arm, Born December 23, 1885](https://www.otgdailynews.com/2026/12/bruce-petway-born-december-23-1885.html) | 2026-12-23 | Labels: Baseball, Bruce Petway, Detroit Stars, Negro Leagues
 - [Clint Eastwood Dies at 96](https://www.otgdailynews.com/2026/12/clint-eastwood-dies-at-96.html) | 2026-12-23 | Labels: Breaking News, Clint Eastwood, Film, Hollywood, Obituary
-- [Fredi Washington Was Born December 23, 1903 — The Imitation of Life Actress, Remembered](https://www.otgdailynews.com/2026/12/fredi-washington-born-december-23-1903.html) | 2026-12-23 | Labels: Actresses, Black History, Fredi Washington, Imitation of Life
 
 ## Paris Eighty (House blog)
 
@@ -121,7 +121,7 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 12.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 11.
 
 - [Eartha Kitt Died December 25, 2008 — Santa Baby, Catwoman, and a Voice Like No Other](https://www.supplythework.xyz/2026/12/eartha-kitt-died-december-25-2008.html) | 2026-12-25 | Labels: Eartha Kitt, Music, Santa Baby
 - [Damita Jo Died December 25, 1998 — The Singer Behind I'll Be There](https://www.supplythework.xyz/2026/12/damita-jo-died-december-25-1998.html) | 2026-12-25 | Labels: Damita Jo, Damita Jo DeBlanc, Music
@@ -134,7 +134,6 @@ The tech lane: gear, software and tools for working creators. Home: [https://www
 - [The Sopwith Camel Took Flight December 22, 1916 — The Great War's Deadliest Allied Fighter](https://www.supplythework.xyz/2026/12/sopwith-camel-first-flight-december-22-1916.html) | 2026-12-22 | Labels: Aviation, Fighter Aircraft, First World War, Sopwith Camel
 - [The Beechcraft Bonanza Took Flight December 22, 1945 — The V-Tail That Never Stopped Flying](https://www.supplythework.xyz/2026/12/beechcraft-bonanza-first-flight-december-22-1945.html) | 2026-12-22 | Labels: Aviation, Beechcraft Bonanza, First Flight, V-Tail
 - [The F-14 Tomcat Turns 56 — First Flight December 21, 1970](https://www.supplythework.xyz/2026/12/f-14-tomcat-first-flight-december-21-1970.html) | 2026-12-21 | Labels: Aircraft, F-14 Tomcat, Grumman, U.S. Navy
-- [Antonov An-225 Mriya First Flew December 21, 1988 — The Largest Plane Ever Built](https://www.supplythework.xyz/2026/12/antonov-an-225-mriya-first-flight-december-21-1988.html) | 2026-12-21 | Labels: An-225, Antonov An-225 Mriya, Aviation
 
 ## O.T.G Deals (House blog)
 
@@ -221,8 +220,9 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
+- [Shenandoah National Park: Established December 26, 1935](https://travel.theotgnetwork.com/2026/12/shenandoah-national-park-established-1935.html) | 2026-12-26 | Labels: December 26, National Parks, Shenandoah National Park, Skyline Drive, Virginia
 
 ## O.T.G Cars (Lane blog)
 

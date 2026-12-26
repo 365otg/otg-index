@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-26T02:59:00Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-26T05:06:04Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [O.T.G Daily News Reports — December 26, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-26-2026.html): O.T.G Daily News, 2026-12-26. Labels: Almanac, December 26, O.T.G Daily News, Podcast
+- [Shenandoah National Park: Established December 26, 1935](https://travel.theotgnetwork.com/2026/12/shenandoah-national-park-established-1935.html): O.T.G Travel, 2026-12-26. Labels: December 26, National Parks, Shenandoah National Park, Skyline Drive, Virginia
 - [Sex and the Single Girl Turns 62 — Natalie Wood and Tony Curtis, December 25, 1964](https://www.otgdailynews.com/2026/12/blog-post_382.html): O.T.G Daily News, 2026-12-26. Labels: Film, Natalie Wood, Sex and the Single Girl, Tony Curtis
 - [Extremely Loud & Incredibly Close Turns 15 — A Boy, a Key, and 9/11, December 25, 2011](https://www.otgdailynews.com/2026/12/extremely-loud-incredibly-close-turns.html): O.T.G Daily News, 2026-12-26. Labels: Extremely Loud & Incredibly Close, Film, Sandra Bullock, Tom Hanks
 - [Jimmy Buffett Was Born on Christmas Day 1946 — Margaritaville's Son, 80 Years Ago](https://www.otgdailynews.com/2026/12/jimmy-buffett-born-december-.html): O.T.G Daily News, 2026-12-26. Labels: Birthdays, Jimmy Buffett, Margaritaville, Music
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [James Lynch: Born December 25, 1888](https://sports.theotgnetwork.com/2026/12/james-lynch-born-1888.html): O.T.G Sports, 2026-12-25. Labels: December 25, French Lick Plutos, James Lynch, Negro Leagues, San Antonio
 - [José Muñoz: Died December 25, 1945](https://sports.theotgnetwork.com/2026/12/jose-munoz-died-december-1945.html): O.T.G Sports, 2026-12-25. Labels: Baseball Deaths, Cuban League, December 25, José Muñoz, Negro Leagues
 - [Black Bottom Buford: Born December 25, 1906](https://sports.theotgnetwork.com/2026/12/black-bottom-buford-born-1906.html): O.T.G Sports, 2026-12-25. Labels: Baseball Birthdays, Black Bottom Buford, December 25, Nashville Elite Giants, Negro Leagues
-- [Chester Williams: Died December 25, 1952](https://sports.theotgnetwork.com/2026/12/chester-williams-died-december-1952.html): O.T.G Sports, 2026-12-25. Labels: Baseball Deaths, Chester Williams, December 25, Negro Leagues, Pittsburgh Crawfords
-- [Quincy Trouppe: Born December 25, 1912](https://sports.theotgnetwork.com/2026/12/quincy-trouppe-born-december-1912.html): O.T.G Sports, 2026-12-25. Labels: Baseball Birthdays, Cleveland Buckeyes, December 25, Negro Leagues, Quincy Trouppe
 
 ## Optional
 
