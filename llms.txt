@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-26T13:58:34Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-26T14:59:19Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Martin Cooper: Born December 26, 1928](https://culture.theotgnetwork.com/2026/12/blog-post_677.html): O.T.G Culture, 2026-12-26. Labels: Birthday, Cell Phone History, Inventors, Martin Cooper, Motorola
+- [Jared Leto: Born December 26, 1971](https://culture.theotgnetwork.com/2026/12/blog-post_19.html): O.T.G Culture, 2026-12-26. Labels: Academy Award Winners, Birthday, December 26, Jared Leto, Thirty Seconds to Mars
+- [Wild Strawberries: Released December 26, 1957](https://movies.theotgnetwork.com/2026/12/wild-strawberries-released-december-1957.html): O.T.G Movies, 2026-12-26. Labels: December 26, Ingmar Bergman, Swedish Film, Victor Sjöström, Wild Strawberries
 - [The Exorcist: Released December 26, 1973](https://movies.theotgnetwork.com/2026/12/blog-post_769.html): O.T.G Movies, 2026-12-26. Labels: 1970s Film, December 26, Horror Films, The Exorcist, William Friedkin
 - [Milt Laurent: Born December 26, 1901](https://sports.theotgnetwork.com/2026/12/milt-laurent-born-december-1901.html): O.T.G Sports, 2026-12-26. Labels: Baseball History, December 26, Milt Laurent, Negro Leagues, New Orleans Crescent Stars
 - [John Tapley: Died December 26, 1956](https://sports.theotgnetwork.com/2026/12/john-tapley-died-december-1956.html): O.T.G Sports, 2026-12-26. Labels: Akron Black Tyrites, Baseball History, December 26, John Tapley, Negro Leagues
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Curtis Mayfield: Died December 26, 1999 in Roswell, Georgia](https://music.theotgnetwork.com/2026/12/curtis-mayfield-died-december-1999.html): O.T.G Music, 2026-12-26. Labels: Curtis Mayfield, December 26, O.T.G Music, Soul Music, Super Fly
 - [Jack Johnson: Won the Heavyweight Title December 26, 1908](https://history.theotgnetwork.com/2026/12/jack-johnson-wins-title-december-1908.html): O.T.G History, 2026-12-26. Labels: Black History, Boxing, December 26, Jack Johnson, O.T.G History
 - [Ozzie Smith: Born December 26, 1954](https://history.theotgnetwork.com/2026/12/ozzie-smith-born-1954.html): O.T.G History, 2026-12-26. Labels: Baseball, December 26, Hall of Fame, Ozzie Smith, St. Louis Cardinals
-- [Reggie White: Died December 26, 2004](https://history.theotgnetwork.com/2026/12/reggie-white-died-2004.html): O.T.G History, 2026-12-26. Labels: December 26, Green Bay Packers, NFL, Philadelphia Eagles, Reggie White
-- [James Harden: The Record Game of December 26, 2013](https://history.theotgnetwork.com/2026/12/james-harden-record-game-2013.html): O.T.G History, 2026-12-26. Labels: December 26, Houston Rockets, James Harden, Memphis Grizzlies, NBA Records
-- [Frank S. Greene Jr.: Died December 26, 2009](https://history.theotgnetwork.com/2026/12/frank-s-greene-jr-died-2009.html): O.T.G History, 2026-12-26. Labels: Black History, December 26, Frank S. Greene, Silicon Valley, Technology
 
 ## Optional
 

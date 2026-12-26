@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T13:58:34Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T14:59:19Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -143,7 +143,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 35.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 33.
 
 - [Lonne Elder III: Born December 26 in Americus, Georgia](https://history.theotgnetwork.com/2026/12/lonne-elder-iii-born-december-26.html) | 2026-12-26 | Labels: Black History, December 26, Lonne Elder III, Playwrights, Sounder
 - [Barbara Jacket: Born December 26, 1934 in Port Arthur](https://history.theotgnetwork.com/2026/12/barbara-jacket-born-december-1934.html) | 2026-12-26 | Labels: Barbara Jacket, Black History, December 26, Prairie View A&M, Track and Field
@@ -178,8 +178,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Mabel Houze Hubbard, Born December 22, 1936 in Detroit](https://history.theotgnetwork.com/2026/12/blog-post_101.html) | 2026-12-22 | Labels: 1936, Baltimore, Black History, Judges, Maryland
 - [James W. Ford: Born December 22, 1893](https://history.theotgnetwork.com/2026/12/james-w.html) | 2026-12-22 | Labels: 1893, Communist Party USA, Harlem, James W. Ford, Presidential History
 - [Ma Rainey, Mother of the Blues, Died December 22, 1939](https://history.theotgnetwork.com/2026/12/blog-post_541.html) | 2026-12-22 | Labels: 1939, Blues, Columbus Georgia, Ma Rainey, Mother of the Blues
-- [South Point Opened as the South Coast on December 22, 2005](https://history.theotgnetwork.com/2026/12/blog-post_514.html) | 2026-12-22 | Labels: 2005, Coast Casinos, Las Vegas, Michael Gaughan, South Point
-- [Encore Las Vegas Opened on December 22, 2008](https://history.theotgnetwork.com/2026/12/blog-post_221.html) | 2026-12-22 | Labels: 2008, Encore Las Vegas, Las Vegas Strip, Steve Wynn, Wynn Resorts
 
 ## O.T.G Sports (Lane blog)
 
@@ -242,8 +240,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 30.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
+- [Wild Strawberries: Released December 26, 1957](https://movies.theotgnetwork.com/2026/12/wild-strawberries-released-december-1957.html) | 2026-12-26 | Labels: December 26, Ingmar Bergman, Swedish Film, Victor Sjöström, Wild Strawberries
 - [The Exorcist: Released December 26, 1973](https://movies.theotgnetwork.com/2026/12/blog-post_769.html) | 2026-12-26 | Labels: 1970s Film, December 26, Horror Films, The Exorcist, William Friedkin
 - [Monterey Pop: Opened December 26, 1968 at Lincoln Center](https://movies.theotgnetwork.com/2026/12/monterey-pop-opened-1968.html) | 2026-12-26 | Labels: Concert Film, D. A. Pennebaker, December 26, Documentary, Monterey Pop
 - [Dolly Parton: Here I Am: Released December 26, 2019](https://movies.theotgnetwork.com/2026/12/dolly-parton-here-i-am.html) | 2026-12-26 | Labels: Country Music, December 26, Documentary, Dolly Parton, Netflix
@@ -289,8 +288,10 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 24.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [Martin Cooper: Born December 26, 1928](https://culture.theotgnetwork.com/2026/12/blog-post_677.html) | 2026-12-26 | Labels: Birthday, Cell Phone History, Inventors, Martin Cooper, Motorola
+- [Jared Leto: Born December 26, 1971](https://culture.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-26 | Labels: Academy Award Winners, Birthday, December 26, Jared Leto, Thirty Seconds to Mars
 - [Ricky Harris: Died December 26, 2016 in Los Angeles](https://culture.theotgnetwork.com/2026/12/ricky-harris-died-december-2016.html) | 2026-12-26 | Labels: Comedy, December 26, O.T.G Culture, Ricky Harris, Snoop Dogg
 - [Kwanzaa: First Celebrated December 26, 1966](https://culture.theotgnetwork.com/2026/12/kwanzaa-first-celebrated-1966.html) | 2026-12-26 | Labels: December 26, Holidays, Kwanzaa, Maulana Karenga, Nguzo Saba
 - [Jimmy Buffett: Born on Christmas Day in Pascagoula](https://culture.theotgnetwork.com/2026/12/jimmy-buffett-born-christmas-day.html) | 2026-12-25 | Labels: December 25, Gulf Coast, Jimmy Buffett, Margaritaville, Pascagoula
@@ -314,7 +315,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Joe Strummer: Died December 22, 2002](https://culture.theotgnetwork.com/2026/12/blog-post_565.html) | 2026-12-22 | Labels: December 22, Joe Strummer, London Calling, Punk Rock, The Clash
 - [Giacomo Puccini: Born December 22, 1858](https://culture.theotgnetwork.com/2026/12/giacomo-puccini-born-1.html) | 2026-12-22 | Labels: Birthday, Giacomo Puccini, Italian Composers, Lucca, Opera
 - [Diane Sawyer: Born December 22, 1945](https://culture.theotgnetwork.com/2026/12/blog-post_133.html) | 2026-12-22 | Labels: Birthday, Broadcast News, December 22, Diane Sawyer, Kentucky
-- [KPIX-TV Signed On in San Francisco December 22, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_794.html) | 2026-12-22 | Labels: 1948, CBS, KPIX-TV, San Francisco, Television History
 
 ## O.T.G Games (Lane blog)
 
