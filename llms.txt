@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-26T11:04:40Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-26T12:02:40Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Don Bryant: Memphis Songwriter Died December 26, 2025](https://music.theotgnetwork.com/2026/12/don-bryant-died-december-2025.html): O.T.G Music, 2026-12-26. Labels: Ann Peebles, December 26, Don Bryant, Hi Records, Memphis Soul
+- [The Best of N.W.A: Released December 26, 2006](https://music.theotgnetwork.com/2026/12/best-of-nwa-december-2006.html): O.T.G Music, 2026-12-26. Labels: December 26, Hip Hop Compilations, N.W.A, Priority Records, The Best of N.W.A
+- [15 Years on Death Row: Released December 26, 2006](https://music.theotgnetwork.com/2026/12/15-years-death-row-december-2006.html): O.T.G Music, 2026-12-26. Labels: 15 Years on Death Row, Death Row Records, December 26, Hip Hop Compilations, Snoop Dogg
+- [Lonne Elder III: Born December 26 in Americus, Georgia](https://history.theotgnetwork.com/2026/12/lonne-elder-iii-born-december-26.html): O.T.G History, 2026-12-26. Labels: Black History, December 26, Lonne Elder III, Playwrights, Sounder
 - [Barbara Jacket: Born December 26, 1934 in Port Arthur](https://history.theotgnetwork.com/2026/12/barbara-jacket-born-december-1934.html): O.T.G History, 2026-12-26. Labels: Barbara Jacket, Black History, December 26, Prairie View A&M, Track and Field
 - [LaGrange College: Chartered December 26, 1831 in Georgia](https://history.theotgnetwork.com/2026/12/lagrange-college-chartered-1831.html): O.T.G History, 2026-12-26. Labels: 1831, College History, December 26, Georgia, LaGrange College
 - [Earl Carroll Theatre: Opened December 26, 1938 in Hollywood](https://music.theotgnetwork.com/2026/12/blog-post_677.html): O.T.G Music, 2026-12-26. Labels: December 26, Earl Carroll Theatre, Hollywood, Streamline Moderne, Sunset Boulevard
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Sex and the Single Girl Turns 62 — Natalie Wood and Tony Curtis, December 25, 1964](https://www.otgdailynews.com/2026/12/blog-post_382.html): O.T.G Daily News, 2026-12-26. Labels: Film, Natalie Wood, Sex and the Single Girl, Tony Curtis
 - [Extremely Loud & Incredibly Close Turns 15 — A Boy, a Key, and 9/11, December 25, 2011](https://www.otgdailynews.com/2026/12/extremely-loud-incredibly-close-turns.html): O.T.G Daily News, 2026-12-26. Labels: Extremely Loud & Incredibly Close, Film, Sandra Bullock, Tom Hanks
 - [Jimmy Buffett Was Born on Christmas Day 1946 — Margaritaville's Son, 80 Years Ago](https://www.otgdailynews.com/2026/12/jimmy-buffett-born-december-.html): O.T.G Daily News, 2026-12-26. Labels: Birthdays, Jimmy Buffett, Margaritaville, Music
-- [To Kill a Mockingbird Turns 64 — Gregory Peck as Atticus Finch, December 25, 1962](https://www.otgdailynews.com/2026/12/blog-post_820.html): O.T.G Daily News, 2026-12-25. Labels: Film, Gregory Peck, Harper Lee, To Kill a Mockingbird
-- [The Sting Turns 53 — Newman and Redford's Great Con, December 25, 1973](https://www.otgdailynews.com/2026/12/the-sting-decemb.html): O.T.G Daily News, 2026-12-25. Labels: Film, Paul Newman, Robert Redford, The Sting
-- [The Faculty Turns 28 — Robert Rodriguez's Alien High School, December 25, 1998](https://www.otgdailynews.com/2026/12/blog-post_79.html): O.T.G Daily News, 2026-12-25. Labels: Film, Josh Hartnett, Robert Rodriguez, The Faculty
-- [Rap vs. Grime Turns 11 — Chip's Christmas Day Mixtape, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_601.html): PARIS EIGHTY, 2026-12-25. Labels: Chip, Grime, Rap vs. Grime, Stormzy
 
 ## Optional
 
