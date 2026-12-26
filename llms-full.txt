@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T06:00:48Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T07:04:05Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -121,7 +121,7 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 11.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 10.
 
 - [Eartha Kitt Died December 25, 2008 — Santa Baby, Catwoman, and a Voice Like No Other](https://www.supplythework.xyz/2026/12/eartha-kitt-died-december-25-2008.html) | 2026-12-25 | Labels: Eartha Kitt, Music, Santa Baby
 - [Damita Jo Died December 25, 1998 — The Singer Behind I'll Be There](https://www.supplythework.xyz/2026/12/damita-jo-died-december-25-1998.html) | 2026-12-25 | Labels: Damita Jo, Damita Jo DeBlanc, Music
@@ -133,7 +133,6 @@ The tech lane: gear, software and tools for working creators. Home: [https://www
 - [The SR-71 Blackbird Took Flight December 22, 1964 — Mach 3 at 85,000 Feet](https://www.supplythework.xyz/2026/12/sr-71-blackbird-first-flight-december-22-1964.html) | 2026-12-22 | Labels: Aviation, Lockheed, Spy Plane, SR-71 Blackbird
 - [The Sopwith Camel Took Flight December 22, 1916 — The Great War's Deadliest Allied Fighter](https://www.supplythework.xyz/2026/12/sopwith-camel-first-flight-december-22-1916.html) | 2026-12-22 | Labels: Aviation, Fighter Aircraft, First World War, Sopwith Camel
 - [The Beechcraft Bonanza Took Flight December 22, 1945 — The V-Tail That Never Stopped Flying](https://www.supplythework.xyz/2026/12/beechcraft-bonanza-first-flight-december-22-1945.html) | 2026-12-22 | Labels: Aviation, Beechcraft Bonanza, First Flight, V-Tail
-- [The F-14 Tomcat Turns 56 — First Flight December 21, 1970](https://www.supplythework.xyz/2026/12/f-14-tomcat-first-flight-december-21-1970.html) | 2026-12-21 | Labels: Aircraft, F-14 Tomcat, Grumman, U.S. Navy
 
 ## O.T.G Deals (House blog)
 
@@ -144,8 +143,12 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 31.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 35.
 
+- [Jack Johnson: Won the Heavyweight Title December 26, 1908](https://history.theotgnetwork.com/2026/12/jack-johnson-wins-title-december-1908.html) | 2026-12-26 | Labels: Black History, Boxing, December 26, Jack Johnson, O.T.G History
+- [Ozzie Smith: Born December 26, 1954](https://history.theotgnetwork.com/2026/12/ozzie-smith-born-1954.html) | 2026-12-26 | Labels: Baseball, December 26, Hall of Fame, Ozzie Smith, St. Louis Cardinals
+- [Reggie White: Died December 26, 2004](https://history.theotgnetwork.com/2026/12/reggie-white-died-2004.html) | 2026-12-26 | Labels: December 26, Green Bay Packers, NFL, Philadelphia Eagles, Reggie White
+- [James Harden: The Record Game of December 26, 2013](https://history.theotgnetwork.com/2026/12/james-harden-record-game-2013.html) | 2026-12-26 | Labels: December 26, Houston Rockets, James Harden, Memphis Grizzlies, NBA Records
 - [Frank S. Greene Jr.: Died December 26, 2009](https://history.theotgnetwork.com/2026/12/frank-s-greene-jr-died-2009.html) | 2026-12-26 | Labels: Black History, December 26, Frank S. Greene, Silicon Valley, Technology
 - [CCH Pounder Born in Georgetown on December 25, 1952](https://history.theotgnetwork.com/2026/12/cch-pounder-born-georgetown-guyana.html) | 2026-12-25 | Labels: Black Actresses, Black History, December 25, Guyana, Television History
 - [Joan Myers Brown Born in Philadelphia on December 25, 1931](https://history.theotgnetwork.com/2026/12/joan-myers-brown-born-philadelphia.html) | 2026-12-25 | Labels: Black Dance History, Black History, December 25, PHILADANCO, Philadelphia
@@ -237,7 +240,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 35.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 32.
 
 - [Abby: The Blaxploitation Horror of December 25, 1974](https://movies.theotgnetwork.com/2026/12/abby-movie-december-1974.html) | 2026-12-25 | Labels: Abby, Blaxploitation, Carol Speed, December 25, William Girdler
 - [Stepmom: Roberts and Sarandon, Released December 25, 1998](https://movies.theotgnetwork.com/2026/12/stepmom-movie-december-1998.html) | 2026-12-25 | Labels: Chris Columbus, December 25, Julia Roberts, Stepmom, Susan Sarandon
@@ -271,9 +274,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Little Fockers: Released December 22, 2010](https://movies.theotgnetwork.com/2026/12/blog-post_199.html) | 2026-12-22 | Labels: Ben Stiller, Comedy, December 22, Little Fockers, Robert De Niro
 - [Any Given Sunday: Released December 22, 1999](https://movies.theotgnetwork.com/2026/12/blog-post_868.html) | 2026-12-22 | Labels: Al Pacino, Any Given Sunday, Jamie Foxx, Oliver Stone, Sports Drama
 - [Music for Millions Was Released December 21, 1944](https://movies.theotgnetwork.com/2026/12/music-for-millions-released-december-1944.html) | 2026-12-21 | Labels: December 21, Film Anniversary, Jimmy Durante, Margaret O'Brien, Music for Millions
-- [Flying Down to Rio: Premiered December 21, 1933](https://movies.theotgnetwork.com/2026/12/blog-post_294.html) | 2026-12-21 | Labels: December 21, Flying Down to Rio, Fred Astaire, Ginger Rogers, Musical Film
-- [Monster Trucks: First Released December 21, 2016](https://movies.theotgnetwork.com/2026/12/blog-post_773.html) | 2026-12-21 | Labels: Chris Wedge, December 21, Family Film, Monster Trucks, Paramount Pictures
-- [St Trinian's: Released December 21, 2007](https://movies.theotgnetwork.com/2026/12/blog-post_944.html) | 2026-12-21 | Labels: British Film, Comedy Film, December 21, Rupert Everett, St Trinian's
 
 ## The Journeyman Guild (Lane blog)
 
