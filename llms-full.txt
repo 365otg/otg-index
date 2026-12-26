@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T09:05:44Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T10:02:37Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -143,7 +143,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 36.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 35.
 
 - [Percy Sutton: Died December 26, 2009 in New York City](https://history.theotgnetwork.com/2026/12/blog-post_690.html) | 2026-12-26 | Labels: Apollo Theater, Black History, Harlem, Inner City Broadcasting, Percy Sutton
 - [Jack Johnson: Won the Heavyweight Title December 26, 1908](https://history.theotgnetwork.com/2026/12/jack-johnson-wins-title-december-1908.html) | 2026-12-26 | Labels: Black History, Boxing, December 26, Jack Johnson, O.T.G History
@@ -180,7 +180,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Kuwasi Balagoon: Born December 22, 1946](https://history.theotgnetwork.com/2026/12/blog-post_600.html) | 2026-12-22 | Labels: Black History, Black Liberation Army, Black Panther Party, December 22, Kuwasi Balagoon
 - [Jean-Michel Basquiat: Born December 22, 1960](https://history.theotgnetwork.com/2026/12/blog-post_792.html) | 2026-12-22 | Labels: Art, Brooklyn, December 22, Jean-Michel Basquiat, Neo-expressionism
 - [Bill Russell's NBA Debut: December 22, 1956](https://history.theotgnetwork.com/2026/12/blog-post_294.html) | 2026-12-22 | Labels: Basketball, Bill Russell, Boston Celtics, December 22, NBA
-- [St. Elmo Brady: Born December 22, 1884](https://history.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: Black History, Chemistry, December 22, Fisk University, St. Elmo Brady
 
 ## O.T.G Sports (Lane blog)
 
@@ -241,8 +240,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 30.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
+- [Dolly Parton: Here I Am: Released December 26, 2019](https://movies.theotgnetwork.com/2026/12/dolly-parton-here-i-am.html) | 2026-12-26 | Labels: Country Music, December 26, Documentary, Dolly Parton, Netflix
 - [Abby: The Blaxploitation Horror of December 25, 1974](https://movies.theotgnetwork.com/2026/12/abby-movie-december-1974.html) | 2026-12-25 | Labels: Abby, Blaxploitation, Carol Speed, December 25, William Girdler
 - [Stepmom: Roberts and Sarandon, Released December 25, 1998](https://movies.theotgnetwork.com/2026/12/stepmom-movie-december-1998.html) | 2026-12-25 | Labels: Chris Columbus, December 25, Julia Roberts, Stepmom, Susan Sarandon
 - [Kate & Leopold: Released on December 25, 2001](https://movies.theotgnetwork.com/2026/12/kate-and-leopold-december-2001.html) | 2026-12-25 | Labels: December 25, Hugh Jackman, Kate & Leopold, Meg Ryan, Miramax
@@ -331,6 +331,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Solange, Solo Star: Japan Release December 26, 2002](https://music.theotgnetwork.com/2026/12/solange-solo-star-japan-2002.html) | 2026-12-26 | Labels: Album Anniversary, December 26, r&b, Solange, Solo Star
+- [G Herbo, Pistol P Project: Released December 26, 2014](https://music.theotgnetwork.com/2026/12/blog-post_676.html) | 2026-12-26 | Labels: Chicago Rap, December 26, G Herbo, Mixtape, Pistol P Project
+- [Deion Sanders, Prime Time: Released December 26, 1994](https://music.theotgnetwork.com/2026/12/deion-sanders-prime-time-1994.html) | 2026-12-26 | Labels: Album Anniversary, Bust It Records, Deion Sanders, Hip-Hop, Prime Time
 - [London Palladium: Opened December 26, 1910 in London](https://music.theotgnetwork.com/2026/12/london-palladium-opened-december-1910.html) | 2026-12-26 | Labels: December 26, London Palladium, Music History, O.T.G Music, The Beatles
 - [Fontella Bass: Died December 26, 2012 in St. Louis](https://music.theotgnetwork.com/2026/12/fontella-bass-died-december-2012.html) | 2026-12-26 | Labels: December 26, Fontella Bass, O.T.G Music, Rescue Me, Soul Music
 - [Teena Marie: Died December 26, 2010 in Pasadena, California](https://music.theotgnetwork.com/2026/12/teena-marie-died-december-2010.html) | 2026-12-26 | Labels: December 26, O.T.G Music, Rick James, Soul Music, Teena Marie
@@ -378,9 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [B Boy Baby — Mutya Buena featuring Amy Winehouse (December 23, 2007)](https://music.theotgnetwork.com/2026/12/b-boy-baby-mutya-buena-featuring-amy.html) | 2026-12-23 | Labels: 2007-12-23, B Boy Baby, Music
 - [Lyrics of a Pimp — 8Ball &amp; MJG (December 23, 1997)](https://music.theotgnetwork.com/2026/12/lyrics-of-pimp-8ball-mjg-december-23.html) | 2026-12-23 | Labels: 1997-12-23, Lyrics of a Pimp, Music
 - [Crashin’ a Party — Lumidee featuring N.O.R.E. (December 23, 2003)](https://music.theotgnetwork.com/2026/12/crashin-party-lumidee-featuring-nore.html) | 2026-12-23 | Labels: 2003-12-23, Crashin' a Party, Music
-- [The Natch'l Blues: Released December 23, 1968](https://music.theotgnetwork.com/2026/12/the-natchl-blues-1968.html) | 2026-12-23 | Labels: Blues, Columbia Records, She Caught the Katy, Taj Mahal, The Natch'l Blues
-- [Tim Whitsett: Born December 23, 1943](https://music.theotgnetwork.com/2026/12/tim-whitsett-born-1943.html) | 2026-12-23 | Labels: Imperial Show Band, Jackson Mississippi, Music Publishing, Stax Records, Tim Whitsett
-- [Quincy Jones III: Born December 23, 1968](https://music.theotgnetwork.com/2026/12/quincy-jones-iii-born-1968.html) | 2026-12-23 | Labels: Beef Documentary, Hip Hop Producer, QD3, Quincy Jones III, Qwest Records
 
 ## O.T.G Shoes (Lane blog)
 
