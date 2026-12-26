@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T10:27:47Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T11:04:40Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -145,6 +145,8 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 34.
 
+- [Barbara Jacket: Born December 26, 1934 in Port Arthur](https://history.theotgnetwork.com/2026/12/barbara-jacket-born-december-1934.html) | 2026-12-26 | Labels: Barbara Jacket, Black History, December 26, Prairie View A&M, Track and Field
+- [LaGrange College: Chartered December 26, 1831 in Georgia](https://history.theotgnetwork.com/2026/12/lagrange-college-chartered-1831.html) | 2026-12-26 | Labels: 1831, College History, December 26, Georgia, LaGrange College
 - [Percy Sutton: Died December 26, 2009 in New York City](https://history.theotgnetwork.com/2026/12/blog-post_690.html) | 2026-12-26 | Labels: Apollo Theater, Black History, Harlem, Inner City Broadcasting, Percy Sutton
 - [Jack Johnson: Won the Heavyweight Title December 26, 1908](https://history.theotgnetwork.com/2026/12/jack-johnson-wins-title-december-1908.html) | 2026-12-26 | Labels: Black History, Boxing, December 26, Jack Johnson, O.T.G History
 - [Ozzie Smith: Born December 26, 1954](https://history.theotgnetwork.com/2026/12/ozzie-smith-born-1954.html) | 2026-12-26 | Labels: Baseball, December 26, Hall of Fame, Ozzie Smith, St. Louis Cardinals
@@ -177,8 +179,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Ma Rainey, Mother of the Blues, Died December 22, 1939](https://history.theotgnetwork.com/2026/12/blog-post_541.html) | 2026-12-22 | Labels: 1939, Blues, Columbus Georgia, Ma Rainey, Mother of the Blues
 - [South Point Opened as the South Coast on December 22, 2005](https://history.theotgnetwork.com/2026/12/blog-post_514.html) | 2026-12-22 | Labels: 2005, Coast Casinos, Las Vegas, Michael Gaughan, South Point
 - [Encore Las Vegas Opened on December 22, 2008](https://history.theotgnetwork.com/2026/12/blog-post_221.html) | 2026-12-22 | Labels: 2008, Encore Las Vegas, Las Vegas Strip, Steve Wynn, Wynn Resorts
-- [Kuwasi Balagoon: Born December 22, 1946](https://history.theotgnetwork.com/2026/12/blog-post_600.html) | 2026-12-22 | Labels: Black History, Black Liberation Army, Black Panther Party, December 22, Kuwasi Balagoon
-- [Jean-Michel Basquiat: Born December 22, 1960](https://history.theotgnetwork.com/2026/12/blog-post_792.html) | 2026-12-22 | Labels: Art, Brooklyn, December 22, Jean-Michel Basquiat, Neo-expressionism
 
 ## O.T.G Sports (Lane blog)
 
@@ -331,6 +331,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Earl Carroll Theatre: Opened December 26, 1938 in Hollywood](https://music.theotgnetwork.com/2026/12/blog-post_677.html) | 2026-12-26 | Labels: December 26, Earl Carroll Theatre, Hollywood, Streamline Moderne, Sunset Boulevard
 - [Solange, Solo Star: Japan Release December 26, 2002](https://music.theotgnetwork.com/2026/12/solange-solo-star-japan-2002.html) | 2026-12-26 | Labels: Album Anniversary, December 26, r&b, Solange, Solo Star
 - [G Herbo, Pistol P Project: Released December 26, 2014](https://music.theotgnetwork.com/2026/12/blog-post_676.html) | 2026-12-26 | Labels: Chicago Rap, December 26, G Herbo, Mixtape, Pistol P Project
 - [Deion Sanders, Prime Time: Released December 26, 1994](https://music.theotgnetwork.com/2026/12/deion-sanders-prime-time-1994.html) | 2026-12-26 | Labels: Album Anniversary, Bust It Records, Deion Sanders, Hip-Hop, Prime Time
@@ -380,7 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Capital Steez — Died December 23, 2012, Aged 19](https://music.theotgnetwork.com/2026/12/capital-steez-died-december-23-2012.html) | 2026-12-23 | Labels: 2012-12-23, Brooklyn, Capital Steez, Music, Pro Era
 - [B Boy Baby — Mutya Buena featuring Amy Winehouse (December 23, 2007)](https://music.theotgnetwork.com/2026/12/b-boy-baby-mutya-buena-featuring-amy.html) | 2026-12-23 | Labels: 2007-12-23, B Boy Baby, Music
 - [Lyrics of a Pimp — 8Ball &amp; MJG (December 23, 1997)](https://music.theotgnetwork.com/2026/12/lyrics-of-pimp-8ball-mjg-december-23.html) | 2026-12-23 | Labels: 1997-12-23, Lyrics of a Pimp, Music
-- [Crashin’ a Party — Lumidee featuring N.O.R.E. (December 23, 2003)](https://music.theotgnetwork.com/2026/12/crashin-party-lumidee-featuring-nore.html) | 2026-12-23 | Labels: 2003-12-23, Crashin' a Party, Music
 
 ## O.T.G Shoes (Lane blog)
 
