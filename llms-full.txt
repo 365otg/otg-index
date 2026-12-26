@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T07:04:05Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T08:03:04Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -240,7 +240,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 32.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
 - [Abby: The Blaxploitation Horror of December 25, 1974](https://movies.theotgnetwork.com/2026/12/abby-movie-december-1974.html) | 2026-12-25 | Labels: Abby, Blaxploitation, Carol Speed, December 25, William Girdler
 - [Stepmom: Roberts and Sarandon, Released December 25, 1998](https://movies.theotgnetwork.com/2026/12/stepmom-movie-december-1998.html) | 2026-12-25 | Labels: Chris Columbus, December 25, Julia Roberts, Stepmom, Susan Sarandon
@@ -273,7 +273,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Waiting to Exhale: Released December 22, 1995](https://movies.theotgnetwork.com/2026/12/blog-post_489.html) | 2026-12-22 | Labels: Angela Bassett, Forest Whitaker, Terry McMillan, Waiting to Exhale, Whitney Houston
 - [Little Fockers: Released December 22, 2010](https://movies.theotgnetwork.com/2026/12/blog-post_199.html) | 2026-12-22 | Labels: Ben Stiller, Comedy, December 22, Little Fockers, Robert De Niro
 - [Any Given Sunday: Released December 22, 1999](https://movies.theotgnetwork.com/2026/12/blog-post_868.html) | 2026-12-22 | Labels: Al Pacino, Any Given Sunday, Jamie Foxx, Oliver Stone, Sports Drama
-- [Music for Millions Was Released December 21, 1944](https://movies.theotgnetwork.com/2026/12/music-for-millions-released-december-1944.html) | 2026-12-21 | Labels: December 21, Film Anniversary, Jimmy Durante, Margaret O'Brien, Music for Millions
 
 ## The Journeyman Guild (Lane blog)
 
@@ -289,8 +288,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 24.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 25.
 
+- [Ricky Harris: Died December 26, 2016 in Los Angeles](https://culture.theotgnetwork.com/2026/12/ricky-harris-died-december-2016.html) | 2026-12-26 | Labels: Comedy, December 26, O.T.G Culture, Ricky Harris, Snoop Dogg
 - [Kwanzaa: First Celebrated December 26, 1966](https://culture.theotgnetwork.com/2026/12/kwanzaa-first-celebrated-1966.html) | 2026-12-26 | Labels: December 26, Holidays, Kwanzaa, Maulana Karenga, Nguzo Saba
 - [Jimmy Buffett: Born on Christmas Day in Pascagoula](https://culture.theotgnetwork.com/2026/12/jimmy-buffett-born-christmas-day.html) | 2026-12-25 | Labels: December 25, Gulf Coast, Jimmy Buffett, Margaritaville, Pascagoula
 - [Eartha Kitt: Died in Weston, Connecticut December 25, 2008](https://culture.theotgnetwork.com/2026/12/eartha-kitt-dies-christmas-2008.html) | 2026-12-25 | Labels: Actresses, December 25, Eartha Kitt, Santa Baby, Singers
@@ -331,6 +331,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Fontella Bass: Died December 26, 2012 in St. Louis](https://music.theotgnetwork.com/2026/12/fontella-bass-died-december-2012.html) | 2026-12-26 | Labels: December 26, Fontella Bass, O.T.G Music, Rescue Me, Soul Music
+- [Teena Marie: Died December 26, 2010 in Pasadena, California](https://music.theotgnetwork.com/2026/12/teena-marie-died-december-2010.html) | 2026-12-26 | Labels: December 26, O.T.G Music, Rick James, Soul Music, Teena Marie
+- [Curtis Mayfield: Died December 26, 1999 in Roswell, Georgia](https://music.theotgnetwork.com/2026/12/curtis-mayfield-died-december-1999.html) | 2026-12-26 | Labels: Curtis Mayfield, December 26, O.T.G Music, Soul Music, Super Fly
 - [Made in the Streets: Fredro Starr, December 25, 2013](https://music.theotgnetwork.com/2026/12/made-in-the-streets-2013.html) | 2026-12-25 | Labels: Albums, December 25, Fredro Starr, Mad Money Movement, Onyx
 - [Hey Baby (Jump Off): The Single Released December 25, 2007](https://music.theotgnetwork.com/2026/12/hey-baby-jump-off-2007.html) | 2026-12-25 | Labels: Bow Wow, December 25, Face Off, Omarion, Singles
 - [Welcome 2 Cashville: Young Buck's Mixtape of December 25, 2012](https://music.theotgnetwork.com/2026/12/welcome-2-cashville-december-2012.html) | 2026-12-25 | Labels: Cashville Records, December 25, Mixtapes, The Outlawz, Young Buck
@@ -378,9 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Tim Whitsett: Born December 23, 1943](https://music.theotgnetwork.com/2026/12/tim-whitsett-born-1943.html) | 2026-12-23 | Labels: Imperial Show Band, Jackson Mississippi, Music Publishing, Stax Records, Tim Whitsett
 - [Quincy Jones III: Born December 23, 1968](https://music.theotgnetwork.com/2026/12/quincy-jones-iii-born-1968.html) | 2026-12-23 | Labels: Beef Documentary, Hip Hop Producer, QD3, Quincy Jones III, Qwest Records
 - [Eugene Record Born in Chicago on December 23, 1940](https://music.theotgnetwork.com/2026/12/eugene-record-born-december-1940.html) | 2026-12-23 | Labels: Chicago Soul, December 23, Eugene Record, Soul Music, The Chi-Lites
-- [Eddie Vedder Born in Evanston on December 23, 1964](https://music.theotgnetwork.com/2026/12/eddie-vedder-born-december-1964.html) | 2026-12-23 | Labels: Birthdays, December 23, Eddie Vedder, Pearl Jam, Rock Music
-- [Ghostly Swim 2 Released as a Free Download on December 23, 2014](https://music.theotgnetwork.com/2026/12/ghostly-swim-2-free-download-2014.html) | 2026-12-23 | Labels: Adult Swim, Compilations, Electronic Music, Ghostly International, Ghostly Swim 2
-- [Juve the Great: Juvenile's Album Released December 23, 2003](https://music.theotgnetwork.com/2026/12/juve-the-great-juvenile-december-2003.html) | 2026-12-23 | Labels: Cash Money Records, Hip Hop Albums, Juve the Great, Juvenile, Slow Motion
 
 ## O.T.G Shoes (Lane blog)
 

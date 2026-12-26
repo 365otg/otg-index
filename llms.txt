@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-26T07:04:05Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-26T08:03:04Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Ricky Harris: Died December 26, 2016 in Los Angeles](https://culture.theotgnetwork.com/2026/12/ricky-harris-died-december-2016.html): O.T.G Culture, 2026-12-26. Labels: Comedy, December 26, O.T.G Culture, Ricky Harris, Snoop Dogg
+- [Fontella Bass: Died December 26, 2012 in St. Louis](https://music.theotgnetwork.com/2026/12/fontella-bass-died-december-2012.html): O.T.G Music, 2026-12-26. Labels: December 26, Fontella Bass, O.T.G Music, Rescue Me, Soul Music
+- [Teena Marie: Died December 26, 2010 in Pasadena, California](https://music.theotgnetwork.com/2026/12/teena-marie-died-december-2010.html): O.T.G Music, 2026-12-26. Labels: December 26, O.T.G Music, Rick James, Soul Music, Teena Marie
+- [Curtis Mayfield: Died December 26, 1999 in Roswell, Georgia](https://music.theotgnetwork.com/2026/12/curtis-mayfield-died-december-1999.html): O.T.G Music, 2026-12-26. Labels: Curtis Mayfield, December 26, O.T.G Music, Soul Music, Super Fly
 - [Jack Johnson: Won the Heavyweight Title December 26, 1908](https://history.theotgnetwork.com/2026/12/jack-johnson-wins-title-december-1908.html): O.T.G History, 2026-12-26. Labels: Black History, Boxing, December 26, Jack Johnson, O.T.G History
 - [Ozzie Smith: Born December 26, 1954](https://history.theotgnetwork.com/2026/12/ozzie-smith-born-1954.html): O.T.G History, 2026-12-26. Labels: Baseball, December 26, Hall of Fame, Ozzie Smith, St. Louis Cardinals
 - [Reggie White: Died December 26, 2004](https://history.theotgnetwork.com/2026/12/reggie-white-died-2004.html): O.T.G History, 2026-12-26. Labels: December 26, Green Bay Packers, NFL, Philadelphia Eagles, Reggie White
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Made in the Streets: Fredro Starr, December 25, 2013](https://music.theotgnetwork.com/2026/12/made-in-the-streets-2013.html): O.T.G Music, 2026-12-25. Labels: Albums, December 25, Fredro Starr, Mad Money Movement, Onyx
 - [Hey Baby (Jump Off): The Single Released December 25, 2007](https://music.theotgnetwork.com/2026/12/hey-baby-jump-off-2007.html): O.T.G Music, 2026-12-25. Labels: Bow Wow, December 25, Face Off, Omarion, Singles
 - [Welcome 2 Cashville: Young Buck's Mixtape of December 25, 2012](https://music.theotgnetwork.com/2026/12/welcome-2-cashville-december-2012.html): O.T.G Music, 2026-12-25. Labels: Cashville Records, December 25, Mixtapes, The Outlawz, Young Buck
-- [The Member of the Wedding: The Christmas Opening](https://movies.theotgnetwork.com/2026/12/the-member-of-the-wedding-opening.html): O.T.G Movies, 2026-12-25. Labels: Carson McCullers, December 25, Ethel Waters, Julie Harris, The Member of the Wedding
-- [Rich Than Famous: Rich the Kid's Christmas Tape](https://music.theotgnetwork.com/2026/12/rich-than-famous-christmas-tape.html): O.T.G Music, 2026-12-25. Labels: December 25, Mixtapes, Quality Control, Rich Than Famous, Rich the Kid
-- [The Faculty: Rodriguez's Christmas Day Horror](https://movies.theotgnetwork.com/2026/12/the-faculty-christmas-day-horror.html): O.T.G Movies, 2026-12-25. Labels: Christmas Day Releases, December 25, Kevin Williamson, Robert Rodriguez, The Faculty
-- [Rap vs. Grime: Chip's Christmas Day Mixtape](https://music.theotgnetwork.com/2026/12/rap-vs-grime-christmas-day-mixtape.html): O.T.G Music, 2026-12-25. Labels: Chip, December 25, Grime, Mixtapes, Rap vs. Grime
 
 ## Optional
 
