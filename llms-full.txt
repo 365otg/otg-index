@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T08:03:04Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T09:05:44Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -143,8 +143,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 35.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 36.
 
+- [Percy Sutton: Died December 26, 2009 in New York City](https://history.theotgnetwork.com/2026/12/blog-post_690.html) | 2026-12-26 | Labels: Apollo Theater, Black History, Harlem, Inner City Broadcasting, Percy Sutton
 - [Jack Johnson: Won the Heavyweight Title December 26, 1908](https://history.theotgnetwork.com/2026/12/jack-johnson-wins-title-december-1908.html) | 2026-12-26 | Labels: Black History, Boxing, December 26, Jack Johnson, O.T.G History
 - [Ozzie Smith: Born December 26, 1954](https://history.theotgnetwork.com/2026/12/ozzie-smith-born-1954.html) | 2026-12-26 | Labels: Baseball, December 26, Hall of Fame, Ozzie Smith, St. Louis Cardinals
 - [Reggie White: Died December 26, 2004](https://history.theotgnetwork.com/2026/12/reggie-white-died-2004.html) | 2026-12-26 | Labels: December 26, Green Bay Packers, NFL, Philadelphia Eagles, Reggie White
@@ -240,7 +241,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
 - [Abby: The Blaxploitation Horror of December 25, 1974](https://movies.theotgnetwork.com/2026/12/abby-movie-december-1974.html) | 2026-12-25 | Labels: Abby, Blaxploitation, Carol Speed, December 25, William Girdler
 - [Stepmom: Roberts and Sarandon, Released December 25, 1998](https://movies.theotgnetwork.com/2026/12/stepmom-movie-december-1998.html) | 2026-12-25 | Labels: Chris Columbus, December 25, Julia Roberts, Stepmom, Susan Sarandon
@@ -272,7 +273,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Meet the Fockers: Released December 22, 2004](https://movies.theotgnetwork.com/2026/12/blog-post_50.html) | 2026-12-22 | Labels: Ben Stiller, Comedy Films, Jay Roach, Meet the Fockers, Robert De Niro
 - [Waiting to Exhale: Released December 22, 1995](https://movies.theotgnetwork.com/2026/12/blog-post_489.html) | 2026-12-22 | Labels: Angela Bassett, Forest Whitaker, Terry McMillan, Waiting to Exhale, Whitney Houston
 - [Little Fockers: Released December 22, 2010](https://movies.theotgnetwork.com/2026/12/blog-post_199.html) | 2026-12-22 | Labels: Ben Stiller, Comedy, December 22, Little Fockers, Robert De Niro
-- [Any Given Sunday: Released December 22, 1999](https://movies.theotgnetwork.com/2026/12/blog-post_868.html) | 2026-12-22 | Labels: Al Pacino, Any Given Sunday, Jamie Foxx, Oliver Stone, Sports Drama
 
 ## The Journeyman Guild (Lane blog)
 
@@ -331,6 +331,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [London Palladium: Opened December 26, 1910 in London](https://music.theotgnetwork.com/2026/12/london-palladium-opened-december-1910.html) | 2026-12-26 | Labels: December 26, London Palladium, Music History, O.T.G Music, The Beatles
 - [Fontella Bass: Died December 26, 2012 in St. Louis](https://music.theotgnetwork.com/2026/12/fontella-bass-died-december-2012.html) | 2026-12-26 | Labels: December 26, Fontella Bass, O.T.G Music, Rescue Me, Soul Music
 - [Teena Marie: Died December 26, 2010 in Pasadena, California](https://music.theotgnetwork.com/2026/12/teena-marie-died-december-2010.html) | 2026-12-26 | Labels: December 26, O.T.G Music, Rick James, Soul Music, Teena Marie
 - [Curtis Mayfield: Died December 26, 1999 in Roswell, Georgia](https://music.theotgnetwork.com/2026/12/curtis-mayfield-died-december-1999.html) | 2026-12-26 | Labels: Curtis Mayfield, December 26, O.T.G Music, Soul Music, Super Fly
@@ -380,7 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [The Natch'l Blues: Released December 23, 1968](https://music.theotgnetwork.com/2026/12/the-natchl-blues-1968.html) | 2026-12-23 | Labels: Blues, Columbia Records, She Caught the Katy, Taj Mahal, The Natch'l Blues
 - [Tim Whitsett: Born December 23, 1943](https://music.theotgnetwork.com/2026/12/tim-whitsett-born-1943.html) | 2026-12-23 | Labels: Imperial Show Band, Jackson Mississippi, Music Publishing, Stax Records, Tim Whitsett
 - [Quincy Jones III: Born December 23, 1968](https://music.theotgnetwork.com/2026/12/quincy-jones-iii-born-1968.html) | 2026-12-23 | Labels: Beef Documentary, Hip Hop Producer, QD3, Quincy Jones III, Qwest Records
-- [Eugene Record Born in Chicago on December 23, 1940](https://music.theotgnetwork.com/2026/12/eugene-record-born-december-1940.html) | 2026-12-23 | Labels: Chicago Soul, December 23, Eugene Record, Soul Music, The Chi-Lites
 
 ## O.T.G Shoes (Lane blog)
 
