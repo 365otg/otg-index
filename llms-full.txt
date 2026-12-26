@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T05:06:04Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T06:00:48Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -144,8 +144,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
+- [Frank S. Greene Jr.: Died December 26, 2009](https://history.theotgnetwork.com/2026/12/frank-s-greene-jr-died-2009.html) | 2026-12-26 | Labels: Black History, December 26, Frank S. Greene, Silicon Valley, Technology
 - [CCH Pounder Born in Georgetown on December 25, 1952](https://history.theotgnetwork.com/2026/12/cch-pounder-born-georgetown-guyana.html) | 2026-12-25 | Labels: Black Actresses, Black History, December 25, Guyana, Television History
 - [Joan Myers Brown Born in Philadelphia on December 25, 1931](https://history.theotgnetwork.com/2026/12/joan-myers-brown-born-philadelphia.html) | 2026-12-25 | Labels: Black Dance History, Black History, December 25, PHILADANCO, Philadelphia
 - [Cab Calloway: Born December 25, 1907 in Rochester, New York](https://history.theotgnetwork.com/2026/12/cab-calloway-december-1907.html) | 2026-12-25 | Labels: Big Band, Cab Calloway, Cotton Club, Harlem, Minnie the Moocher
@@ -220,8 +221,9 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
+- [Flamingo Las Vegas: The Casino Opened December 26, 1946](https://travel.theotgnetwork.com/2026/12/flamingo-las-vegas-opened-1946.html) | 2026-12-26 | Labels: Bugsy Siegel, Casinos, December 26, Flamingo Las Vegas, Las Vegas Strip
 - [Shenandoah National Park: Established December 26, 1935](https://travel.theotgnetwork.com/2026/12/shenandoah-national-park-established-1935.html) | 2026-12-26 | Labels: December 26, National Parks, Shenandoah National Park, Skyline Drive, Virginia
 
 ## O.T.G Cars (Lane blog)
@@ -235,7 +237,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 36.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 35.
 
 - [Abby: The Blaxploitation Horror of December 25, 1974](https://movies.theotgnetwork.com/2026/12/abby-movie-december-1974.html) | 2026-12-25 | Labels: Abby, Blaxploitation, Carol Speed, December 25, William Girdler
 - [Stepmom: Roberts and Sarandon, Released December 25, 1998](https://movies.theotgnetwork.com/2026/12/stepmom-movie-december-1998.html) | 2026-12-25 | Labels: Chris Columbus, December 25, Julia Roberts, Stepmom, Susan Sarandon
@@ -272,7 +274,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Flying Down to Rio: Premiered December 21, 1933](https://movies.theotgnetwork.com/2026/12/blog-post_294.html) | 2026-12-21 | Labels: December 21, Flying Down to Rio, Fred Astaire, Ginger Rogers, Musical Film
 - [Monster Trucks: First Released December 21, 2016](https://movies.theotgnetwork.com/2026/12/blog-post_773.html) | 2026-12-21 | Labels: Chris Wedge, December 21, Family Film, Monster Trucks, Paramount Pictures
 - [St Trinian's: Released December 21, 2007](https://movies.theotgnetwork.com/2026/12/blog-post_944.html) | 2026-12-21 | Labels: British Film, Comedy Film, December 21, Rupert Everett, St Trinian's
-- [China Strike Force: Released December 21, 2000](https://movies.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-21 | Labels: Aaron Kwok, Action Film, China Strike Force, December 21, Hong Kong Cinema
 
 ## The Journeyman Guild (Lane blog)
 
@@ -288,8 +289,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 25.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 24.
 
+- [Kwanzaa: First Celebrated December 26, 1966](https://culture.theotgnetwork.com/2026/12/kwanzaa-first-celebrated-1966.html) | 2026-12-26 | Labels: December 26, Holidays, Kwanzaa, Maulana Karenga, Nguzo Saba
 - [Jimmy Buffett: Born on Christmas Day in Pascagoula](https://culture.theotgnetwork.com/2026/12/jimmy-buffett-born-christmas-day.html) | 2026-12-25 | Labels: December 25, Gulf Coast, Jimmy Buffett, Margaritaville, Pascagoula
 - [Eartha Kitt: Died in Weston, Connecticut December 25, 2008](https://culture.theotgnetwork.com/2026/12/eartha-kitt-dies-christmas-2008.html) | 2026-12-25 | Labels: Actresses, December 25, Eartha Kitt, Santa Baby, Singers
 - [Damita Jo DeBlanc: Died in Baltimore December 25, 1998](https://culture.theotgnetwork.com/2026/12/damita-jo-dies-christmas-1998.html) | 2026-12-25 | Labels: Answer Songs, Damita Jo, December 25, Mercury Records, R&B
@@ -313,8 +315,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Diane Sawyer: Born December 22, 1945](https://culture.theotgnetwork.com/2026/12/blog-post_133.html) | 2026-12-22 | Labels: Birthday, Broadcast News, December 22, Diane Sawyer, Kentucky
 - [KPIX-TV Signed On in San Francisco December 22, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_794.html) | 2026-12-22 | Labels: 1948, CBS, KPIX-TV, San Francisco, Television History
 - [Jeris Lee Poindexter: Born December 22, 1950](https://culture.theotgnetwork.com/2026/12/blog-post_922.html) | 2026-12-22 | Labels: Actor, Comedy, December 22, Everybody Hates Chris, Jeris Lee Poindexter
-- [Samuel L. Jackson: Born December 21, 1948](https://culture.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-21 | Labels: Actor, Birthday, December 21, Pulp Fiction, Samuel L. Jackson
-- [Ray Romano: Born December 21, 1957](https://culture.theotgnetwork.com/2026/12/ray-romano-born-1957.html) | 2026-12-21 | Labels: Birthday, Comedy, December 21, Everybody Loves Raymond, Ray Romano
 
 ## O.T.G Games (Lane blog)
 
