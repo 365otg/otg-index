@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T10:02:37Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T10:27:47Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -143,7 +143,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 35.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 34.
 
 - [Percy Sutton: Died December 26, 2009 in New York City](https://history.theotgnetwork.com/2026/12/blog-post_690.html) | 2026-12-26 | Labels: Apollo Theater, Black History, Harlem, Inner City Broadcasting, Percy Sutton
 - [Jack Johnson: Won the Heavyweight Title December 26, 1908](https://history.theotgnetwork.com/2026/12/jack-johnson-wins-title-december-1908.html) | 2026-12-26 | Labels: Black History, Boxing, December 26, Jack Johnson, O.T.G History
@@ -179,7 +179,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Encore Las Vegas Opened on December 22, 2008](https://history.theotgnetwork.com/2026/12/blog-post_221.html) | 2026-12-22 | Labels: 2008, Encore Las Vegas, Las Vegas Strip, Steve Wynn, Wynn Resorts
 - [Kuwasi Balagoon: Born December 22, 1946](https://history.theotgnetwork.com/2026/12/blog-post_600.html) | 2026-12-22 | Labels: Black History, Black Liberation Army, Black Panther Party, December 22, Kuwasi Balagoon
 - [Jean-Michel Basquiat: Born December 22, 1960](https://history.theotgnetwork.com/2026/12/blog-post_792.html) | 2026-12-22 | Labels: Art, Brooklyn, December 22, Jean-Michel Basquiat, Neo-expressionism
-- [Bill Russell's NBA Debut: December 22, 1956](https://history.theotgnetwork.com/2026/12/blog-post_294.html) | 2026-12-22 | Labels: Basketball, Bill Russell, Boston Celtics, December 22, NBA
 
 ## O.T.G Sports (Lane blog)
 
@@ -240,8 +239,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 32.
 
+- [Monterey Pop: Opened December 26, 1968 at Lincoln Center](https://movies.theotgnetwork.com/2026/12/monterey-pop-opened-1968.html) | 2026-12-26 | Labels: Concert Film, D. A. Pennebaker, December 26, Documentary, Monterey Pop
 - [Dolly Parton: Here I Am: Released December 26, 2019](https://movies.theotgnetwork.com/2026/12/dolly-parton-here-i-am.html) | 2026-12-26 | Labels: Country Music, December 26, Documentary, Dolly Parton, Netflix
 - [Abby: The Blaxploitation Horror of December 25, 1974](https://movies.theotgnetwork.com/2026/12/abby-movie-december-1974.html) | 2026-12-25 | Labels: Abby, Blaxploitation, Carol Speed, December 25, William Girdler
 - [Stepmom: Roberts and Sarandon, Released December 25, 1998](https://movies.theotgnetwork.com/2026/12/stepmom-movie-december-1998.html) | 2026-12-25 | Labels: Chris Columbus, December 25, Julia Roberts, Stepmom, Susan Sarandon

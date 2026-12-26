@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-26T10:02:37Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-26T10:27:47Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Monterey Pop: Opened December 26, 1968 at Lincoln Center](https://movies.theotgnetwork.com/2026/12/monterey-pop-opened-1968.html): O.T.G Movies, 2026-12-26. Labels: Concert Film, D. A. Pennebaker, December 26, Documentary, Monterey Pop
 - [Dolly Parton: Here I Am: Released December 26, 2019](https://movies.theotgnetwork.com/2026/12/dolly-parton-here-i-am.html): O.T.G Movies, 2026-12-26. Labels: Country Music, December 26, Documentary, Dolly Parton, Netflix
 - [Solange, Solo Star: Japan Release December 26, 2002](https://music.theotgnetwork.com/2026/12/solange-solo-star-japan-2002.html): O.T.G Music, 2026-12-26. Labels: Album Anniversary, December 26, r&b, Solange, Solo Star
 - [G Herbo, Pistol P Project: Released December 26, 2014](https://music.theotgnetwork.com/2026/12/blog-post_676.html): O.T.G Music, 2026-12-26. Labels: Chicago Rap, December 26, G Herbo, Mixtape, Pistol P Project
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Made in the Streets Turns 13 — Fredro Starr's Album, December 25, 2013](https://www.pariseighty.blog/2026/12/made-in-the-streets-fredro-starr-december-.html): PARIS EIGHTY, 2026-12-25. Labels: Fredro Starr, Hip-Hop, Made in the Streets, Onyx
 - [Abby: The Blaxploitation Horror of December 25, 1974](https://movies.theotgnetwork.com/2026/12/abby-movie-december-1974.html): O.T.G Movies, 2026-12-25. Labels: Abby, Blaxploitation, Carol Speed, December 25, William Girdler
 - [Stepmom: Roberts and Sarandon, Released December 25, 1998](https://movies.theotgnetwork.com/2026/12/stepmom-movie-december-1998.html): O.T.G Movies, 2026-12-25. Labels: Chris Columbus, December 25, Julia Roberts, Stepmom, Susan Sarandon
-- [Kate & Leopold: Released on December 25, 2001](https://movies.theotgnetwork.com/2026/12/kate-and-leopold-december-2001.html): O.T.G Movies, 2026-12-25. Labels: December 25, Hugh Jackman, Kate & Leopold, Meg Ryan, Miramax
 
 ## Optional
 
