@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-27T10:59:29Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-27T11:08:04Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Shirley Petway: Negro League Catcher Died December 27, 1984](https://sports.theotgnetwork.com/2026/12/shirley-petway-died-december-1984.html): O.T.G Sports, 2026-12-27. Labels: Baseball, Catcher, December 27, Negro Leagues, Shirley Petway
+- [Here We Go Again: Governor and 50 Cent Released December 27, 2010](https://music.theotgnetwork.com/2026/12/here-we-go-again-governor-and-50-cent.html): O.T.G Music, 2026-12-27. Labels: 50 Cent, December 27, G-Note, G-Unit, Governor
 - [Lefty Holmes: Negro League Pitcher Died December 27, 1987](https://sports.theotgnetwork.com/2026/12/lefty-holmes-died-december-1987.html): O.T.G Sports, 2026-12-27. Labels: Baseball, December 27, Lefty Holmes, Negro Leagues, Pitcher
 - [Julio Rojo: Cuban Catcher Died December 27, 1958](https://sports.theotgnetwork.com/2026/12/julio-rojo-died-december-1958.html): O.T.G Sports, 2026-12-27. Labels: Catcher, Cuban Baseball, December 27, Julio Rojo, Negro Leagues
 - [Peter Sinfield: King Crimson Lyricist Born December 27, 1943](https://music.theotgnetwork.com/2026/12/peter-sinfield-born-december-1943.html): O.T.G Music, 2026-12-27. Labels: December 27, King Crimson, Lyricist, Peter Sinfield, Progressive Rock
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [John Tapley: Died December 26, 1956](https://sports.theotgnetwork.com/2026/12/john-tapley-died-december-1956.html): O.T.G Sports, 2026-12-26. Labels: Akron Black Tyrites, Baseball History, December 26, John Tapley, Negro Leagues
 - [Phil Spector: Born December 26, 1939](https://music.theotgnetwork.com/2026/12/phil-spector-born-december-1939.html): O.T.G Music, 2026-12-26. Labels: Birthday, Music History, Phil Spector, Philles Records, Wall of Sound
 - [OG Maco: Atlanta Rapper Died December 26, 2024](https://music.theotgnetwork.com/2026/12/og-maco-died-december-2024.html): O.T.G Music, 2026-12-26. Labels: Atlanta Hip Hop, December 26, OG Maco, Quality Control Music, U Guessed It
-- [Apache: Flavor Unit Rapper Born December 26, 1964](https://music.theotgnetwork.com/2026/12/apache-rapper-born-december-1964.html): O.T.G Music, 2026-12-26. Labels: Apache, December 26, Flavor Unit, Hip Hop History, Tommy Boy Records
-- [Sleepy LaBeef: Rockabilly Singer Died December 26, 2019](https://music.theotgnetwork.com/2026/12/sleepy-labeef-died-december-2019.html): O.T.G Music, 2026-12-26. Labels: Arkansas Music, December 26, Rockabilly, Sleepy LaBeef, Sun Records
 
 ## Optional
 
