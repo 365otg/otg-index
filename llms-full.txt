@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T22:06:16Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T22:59:27Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Bob Evans Was Born December 27, 1910 — The Negro League Pitcher From Richmond](https://www.otgdailynews.com/2026/12/bob-evans-born-december-27-1910.html) | 2026-12-27 | Labels: Baseball, Bob Evans, Negro Leagues, Philadelphia Stars
 - [Connie Johnson Was Born December 27, 1922 — From the Kansas City Monarchs to the Major Leagues](https://www.otgdailynews.com/2026/12/connie-johnson-born-december-27-1922.html) | 2026-12-27 | Labels: Baseball, Connie Johnson, Kansas City Monarchs, Negro Leagues
 - [George Mayo Was Born December 27, 1893 — The Negro League First Baseman of the Hilldale Club](https://www.otgdailynews.com/2026/12/george-mayo-born-december-27-1893.html) | 2026-12-27 | Labels: Baseball, George Mayo, Hilldale Club, Negro Leagues
 - [Spot Poles Was Born December 27, 1887 — The Black Ty Cobb of the Negro Leagues](https://www.otgdailynews.com/2026/12/spot-poles-born-december-27-1887.html) | 2026-12-27 | Labels: Baseball, Negro Leagues, New York Lincoln Giants, Spot Poles
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Dave Bartholomew Was Born December 24, 1918 — The Architect of New Orleans R&B](https://www.otgdailynews.com/2026/12/dave-bartholomew-born-december-24-1918.html) | 2026-12-24 | Labels: Black History, Dave Bartholomew, Fats Domino, New Orleans
 - [The London Coliseum Opened Christmas Eve, 1904 — Horses on a Revolving Stage](https://www.otgdailynews.com/2026/12/london-coliseum-opened-december-24-1904.html) | 2026-12-24 | Labels: Frank Matcham, London, London Coliseum, Theatre
 - [The Tallyho Opened Christmas Eve, 1962 — The Hotel That Became the Aladdin](https://www.otgdailynews.com/2026/12/tallyho-hotel-opened-december-24-1962.html) | 2026-12-24 | Labels: Aladdin, Las Vegas, Las Vegas Strip, Tallyho Hotel
-- [There's That Woman Again Opened December 24, 1938](https://www.otgdailynews.com/2026/12/theres-that-woman-again-december-24-1938.html) | 2026-12-24 | Labels: Film, Melvyn Douglas, There's That Woman Again, Virginia Bruce
 
 ## Paris Eighty (House blog)
 
