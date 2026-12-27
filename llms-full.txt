@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T18:59:27Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T20:01:55Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Greg Gumbel Died December 27, 2024 — The CBS Sports Voice of March Madness Was 78](https://www.otgdailynews.com/2026/12/greg-gumbel-died-december-27-2024.html) | 2026-12-27 | Labels: Black History, CBS Sports, Greg Gumbel, March Madness
+- [Fried Green Tomatoes Opened December 27, 1991 — Kathy Bates and Jessica Tandy's Whistle Stop Classic](https://www.otgdailynews.com/2026/12/fried-green-tomatoes-opened-december-27-1991.html) | 2026-12-27 | Labels: Film, Fried Green Tomatoes, Jessica Tandy, Kathy Bates
 - [The American Association for State and Local History Was Born December 27, 1940](https://www.otgdailynews.com/2026/12/american-association-state-local-history-founded-december-27-1940.html) | 2026-12-27 | Labels: AASLH, American Association for State and Local History, Local History, Museums
 - [Mysterious Crossing Opened December 27, 1936 — Murder on the Mississippi](https://www.otgdailynews.com/2026/12/mysterious-crossing-released-december-27-1936.html) | 2026-12-27 | Labels: Andy Devine, Film, James Dunn, Mysterious Crossing
 - [Death to 2020 Turns Six — The Mockumentary That Buried the Worst Year on Record](https://www.otgdailynews.com/2026/12/death-to-2020-released-december-27-2020.html) | 2026-12-27 | Labels: Charlie Brooker, Death to 2020, Film, Netflix
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [True Confession Opened December 24, 1937 — Lombard and MacMurray's Last Pairing](https://www.otgdailynews.com/2026/12/true-confession-december-24-1937.html) | 2026-12-24 | Labels: Carole Lombard, Film, Fred MacMurray, True Confession
 - [I'm Not Rappaport Opened December 24, 1996 — Matthau and Davis on the Bench](https://www.otgdailynews.com/2026/12/im-not-rappaport-december-24-1996.html) | 2026-12-24 | Labels: Film, I'm Not Rappaport, Ossie Davis, Walter Matthau
 - [Ida B. Wells Won Her Railroad Case on Christmas Eve, 1884](https://www.otgdailynews.com/2026/12/ida-b-wells-railroad-case-december-24-1884.html) | 2026-12-24 | Labels: Black History, Chesapeake and Ohio Railroad, Civil Rights, Ida B. Wells
-- [O.T.G Daily News Reports — December 24, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-24-2026.html) | 2026-12-24 | Labels: Almanac, December 24, O.T.G Daily News, Podcast
-- [T.J. Oshie Turns 40 — The Stanley Cup Champion Born December 23, 1986](https://www.otgdailynews.com/2026/12/tj-oshie-born-december-23-1986.html) | 2026-12-24 | Labels: Hockey, NHL, T.J. Oshie, Washington Capitals
 
 ## Paris Eighty (House blog)
 
