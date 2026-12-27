@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-27T18:02:32Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-27T18:59:27Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Don Toliver Released 'Had Enough' With Quavo and Offset December 27, 2019 — JackBoys Lead Single](https://www.pariseighty.blog/2026/12/don-toliver-had-enough-quavo-offset-december-27-2019.html): PARIS EIGHTY, 2026-12-27. Labels: Don Toliver, JackBoys, Offset, Quavo, Travis Scott
+- [B.o.B's "Play the Guitar" Featuring André 3000 Arrived December 27, 2011](https://www.pariseighty.blog/2026/12/b-o-b-play-the-guitar-andre-3000-december-27-2011.html): PARIS EIGHTY, 2026-12-27. Labels: André 3000, B.o.B, Grand Hustle Records, Music
 - [Governor's "Here We Go Again" Featuring 50 Cent Dropped December 27, 2010](https://www.pariseighty.blog/2026/12/governor-here-we-go-again-50-cent-december-27-2010.html): PARIS EIGHTY, 2026-12-27. Labels: 50 Cent, G-Unit Records, Governor, Music
 - [Radio City Music Hall Opened December 27, 1932 — The Showplace of the Nation](https://www.pariseighty.blog/2026/12/radio-city-music-hall-opened-december-27-1932.html): PARIS EIGHTY, 2026-12-27. Labels: Music, Radio City Music Hall, Rockefeller Center, Rockettes
 - [The American Association for State and Local History Was Born December 27, 1940](https://www.otgdailynews.com/2026/12/american-association-state-local-history-founded-december-27-1940.html): O.T.G Daily News, 2026-12-27. Labels: AASLH, American Association for State and Local History, Local History, Museums
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Orville Singer: Born December 27, 1898](https://sports.theotgnetwork.com/2026/12/orville-singer-born-december-1898.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, December 27, Lincoln Giants, Negro Leagues, Orville Singer
 - [Marlin Carter: Born December 27, 1912](https://sports.theotgnetwork.com/2026/12/marlin-carter-born-december-1912.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, December 27, Marlin Carter, Memphis Red Sox, Negro Leagues
 - [Shirley Petway: Negro League Catcher Died December 27, 1984](https://sports.theotgnetwork.com/2026/12/shirley-petway-died-december-1984.html): O.T.G Sports, 2026-12-27. Labels: Baseball, Catcher, December 27, Negro Leagues, Shirley Petway
-- [Here We Go Again: Governor and 50 Cent Released December 27, 2010](https://music.theotgnetwork.com/2026/12/here-we-go-again-governor-and-50-cent.html): O.T.G Music, 2026-12-27. Labels: 50 Cent, December 27, G-Note, G-Unit, Governor
-- [Lefty Holmes: Negro League Pitcher Died December 27, 1987](https://sports.theotgnetwork.com/2026/12/lefty-holmes-died-december-1987.html): O.T.G Sports, 2026-12-27. Labels: Baseball, December 27, Lefty Holmes, Negro Leagues, Pitcher
 
 ## Optional
 
