@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-27T10:07:02Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-27T10:59:29Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Lefty Holmes: Negro League Pitcher Died December 27, 1987](https://sports.theotgnetwork.com/2026/12/lefty-holmes-died-december-1987.html): O.T.G Sports, 2026-12-27. Labels: Baseball, December 27, Lefty Holmes, Negro Leagues, Pitcher
+- [Julio Rojo: Cuban Catcher Died December 27, 1958](https://sports.theotgnetwork.com/2026/12/julio-rojo-died-december-1958.html): O.T.G Sports, 2026-12-27. Labels: Catcher, Cuban Baseball, December 27, Julio Rojo, Negro Leagues
+- [Peter Sinfield: King Crimson Lyricist Born December 27, 1943](https://music.theotgnetwork.com/2026/12/peter-sinfield-born-december-1943.html): O.T.G Music, 2026-12-27. Labels: December 27, King Crimson, Lyricist, Peter Sinfield, Progressive Rock
 - [Jack McVea: Saxophonist Died December 27, 2000](https://music.theotgnetwork.com/2026/12/jack-mcvea-died-december-2000.html): O.T.G Music, 2026-12-27. Labels: December 27, Jack McVea, Jazz, Rhythm and Blues, Saxophone
 - [JackBoys: Travis Scott Album Released December 27, 2019](https://music.theotgnetwork.com/2026/12/travis-scott-jackboys-december-2019.html): O.T.G Music, 2026-12-27. Labels: Cactus Jack Records, December 27, Hip Hop Albums, JackBoys, Travis Scott
 - [Ben Kinchlow: Born December 27, 1936 in Uvalde, Texas](https://history.theotgnetwork.com/2026/12/ben-kinchlow-born-december-1936.html): O.T.G History, 2026-12-27. Labels: Ben Kinchlow, Black History, December 27, Evangelist, The 700 Club
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [OG Maco: Atlanta Rapper Died December 26, 2024](https://music.theotgnetwork.com/2026/12/og-maco-died-december-2024.html): O.T.G Music, 2026-12-26. Labels: Atlanta Hip Hop, December 26, OG Maco, Quality Control Music, U Guessed It
 - [Apache: Flavor Unit Rapper Born December 26, 1964](https://music.theotgnetwork.com/2026/12/apache-rapper-born-december-1964.html): O.T.G Music, 2026-12-26. Labels: Apache, December 26, Flavor Unit, Hip Hop History, Tommy Boy Records
 - [Sleepy LaBeef: Rockabilly Singer Died December 26, 2019](https://music.theotgnetwork.com/2026/12/sleepy-labeef-died-december-2019.html): O.T.G Music, 2026-12-26. Labels: Arkansas Music, December 26, Rockabilly, Sleepy LaBeef, Sun Records
-- [Don Bryant: Memphis Songwriter Died December 26, 2025](https://music.theotgnetwork.com/2026/12/don-bryant-died-december-2025.html): O.T.G Music, 2026-12-26. Labels: Ann Peebles, December 26, Don Bryant, Hi Records, Memphis Soul
-- [The Best of N.W.A: Released December 26, 2006](https://music.theotgnetwork.com/2026/12/best-of-nwa-december-2006.html): O.T.G Music, 2026-12-26. Labels: December 26, Hip Hop Compilations, N.W.A, Priority Records, The Best of N.W.A
-- [15 Years on Death Row: Released December 26, 2006](https://music.theotgnetwork.com/2026/12/15-years-death-row-december-2006.html): O.T.G Music, 2026-12-26. Labels: 15 Years on Death Row, Death Row Records, December 26, Hip Hop Compilations, Snoop Dogg
 
 ## Optional
 
