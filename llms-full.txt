@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T13:58:42Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T15:05:15Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [John Amos Was Born December 27, 1939 — James Evans Sr. and the Adult Kunta Kinte](https://www.otgdailynews.com/2026/12/john-amos-born-december-27-1939-good-times.html) | 2026-12-27 | Labels: Good Times, John Amos, Roots, Television
+- [Shelly-Ann Fraser-Pryce Turns 40 — Born December 27, 1986, Jamaica's Pocket Rocket](https://www.otgdailynews.com/2026/12/shelly-ann-fraser-pryce-born-december-27-1986.html) | 2026-12-27 | Labels: Jamaica, Shelly-Ann Fraser-Pryce, Sports, Sprinting
+- [Marjorie Joyner Died December 27, 1994 — The Woman Who Patented the Permanent Wave](https://www.otgdailynews.com/2026/12/marjorie-joyner-died-december-27-1994-permanent-wave.html) | 2026-12-27 | Labels: Black History, Inventors, Marjorie Joyner, Permanent Wave Machine
 - [O.T.G Daily News Reports — December 27, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-27-2026.html) | 2026-12-27 | Labels: Almanac, December 27, O.T.G Daily News, Podcast
 - [O.T.G Daily News Reports — December 26, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-26-2026.html) | 2026-12-26 | Labels: Almanac, December 26, O.T.G Daily News, Podcast
 - [Sex and the Single Girl Turns 62 — Natalie Wood and Tony Curtis, December 25, 1964](https://www.otgdailynews.com/2026/12/blog-post_382.html) | 2026-12-26 | Labels: Film, Natalie Wood, Sex and the Single Girl, Tony Curtis
@@ -60,9 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Susan Lucci Turns 80 — The All My Children Star Born December 23, 1946](https://www.otgdailynews.com/2026/12/susan-lucci-born-december-23-1946.html) | 2026-12-24 | Labels: All My Children, Erica Kane, Soap Operas, Susan Lucci
 - [Finn Wolfhard Turns 24 — The Stranger Things Star Born December 23, 2002](https://www.otgdailynews.com/2026/12/finn-wolfhard-born-december-23-2002.html) | 2026-12-24 | Labels: Actors, Finn Wolfhard, Mike Wheeler, Stranger Things
 - [The Good, the Bad and the Ugly Turns 60 — Sergio Leone's Western, Released December 23, 1966](https://www.otgdailynews.com/2026/12/the-good-the-bad-and-the-ugly-december-23-1966.html) | 2026-12-24 | Labels: Clint Eastwood, Sergio Leone, the Bad and the Ugly, The Good, Westerns
-- [Dan Wilson Died December 23, 1986 — The Negro Leagues Outfielder, Remembered](https://www.otgdailynews.com/2026/12/dan-wilson-died-december-23-1986.html) | 2026-12-23 | Labels: Baseball, Dan Wilson, Homestead Grays, Negro Leagues
-- [Bienvenido Jiménez Died December 23, 1951 — The Cuban Second Baseman, Remembered](https://www.otgdailynews.com/2026/12/bienvenido-jimenez-died-december-23-1951.html) | 2026-12-23 | Labels: Baseball, Bienvenido Jiménez, Cuban League, Negro Leagues
-- [Bruce Petway Turns 141 — The Negro Leagues Catcher With the Rifle Arm, Born December 23, 1885](https://www.otgdailynews.com/2026/12/bruce-petway-born-december-23-1885.html) | 2026-12-23 | Labels: Baseball, Bruce Petway, Detroit Stars, Negro Leagues
 
 ## Paris Eighty (House blog)
 
@@ -226,12 +226,9 @@ Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](h
 
 ## O.T.G Cars (Lane blog)
 
-Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 4.
+Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](https://cars.theotgnetwork.com/). [sitemap.xml](https://cars.theotgnetwork.com/sitemap.xml) | [atom.xml](https://cars.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
 - [Sikorsky S-92: First Flight December 23, 1998](https://cars.theotgnetwork.com/2026/12/sikorsky-first-flight-december-1998.html) | 2026-12-23 | Labels: December 23, First Flight, Helicopter, Sikorsky, Sikorsky S-92
-- [SR-71 Blackbird: First Flight on December 22, 1964](https://cars.theotgnetwork.com/2026/12/blog-post_18.html) | 2026-12-22 | Labels: First Flight, Lockheed, Mach 3, Palmdale, SR-71 Blackbird
-- [Sopwith Camel: First Flight December 22, 1916](https://cars.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-22 | Labels: Aviation History, December 22, Fighter Aircraft, Sopwith Camel, World War I
-- [Beechcraft Bonanza: First Flight December 22, 1945](https://cars.theotgnetwork.com/2026/12/beechcraft-bonanza-.html) | 2026-12-22 | Labels: Aviation History, Beechcraft, Beechcraft Bonanza, December 22, V-Tail
 
 ## O.T.G Movies (Lane blog)
 
@@ -286,8 +283,12 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 27.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
+- [Timothée Chalamet: Born December 27, 1995](https://culture.theotgnetwork.com/2026/12/timothee-chalamet-born-1995.html) | 2026-12-27 | Labels: Call Me by Your Name, December 27, Dune, New York City, Timothée Chalamet
+- [Marlene Dietrich: Born December 27, 1901](https://culture.theotgnetwork.com/2026/12/marlene-dietrich-born-1901.html) | 2026-12-27 | Labels: Berlin, December 27, Hollywood, Marlene Dietrich, The Blue Angel
+- [Louis Pasteur: Born December 27, 1822](https://culture.theotgnetwork.com/2026/12/louis-pasteur-born-1822.html) | 2026-12-27 | Labels: December 27, France, Louis Pasteur, Microbiology, Science
+- [Hayley Williams: Born December 27, 1988](https://culture.theotgnetwork.com/2026/12/hayley-williams-born-1988.html) | 2026-12-27 | Labels: December 27, Hayley Williams, Mississippi, Paramore, Rock Music
 - [Carrie Fisher: Died December 27, 2016](https://culture.theotgnetwork.com/2026/12/carrie-fisher-died-2016.html) | 2026-12-27 | Labels: Carrie Fisher, December 27, Hollywood, Princess Leia, Star Wars
 - [John Amos: Good Times Star Born December 27, 1939](https://culture.theotgnetwork.com/2026/12/blog-post_163.html) | 2026-12-27 | Labels: Actors, December 27, Good Times, Roots, Television
 - [Martin Cooper: Born December 26, 1928](https://culture.theotgnetwork.com/2026/12/blog-post_677.html) | 2026-12-26 | Labels: Birthday, Cell Phone History, Inventors, Martin Cooper, Motorola
@@ -314,7 +315,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Ralph Fiennes: Born December 22, 1962](https://culture.theotgnetwork.com/2026/12/blog-post_895.html) | 2026-12-22 | Labels: Birthday, December 22, Harry Potter, Ralph Fiennes, Schindler's List
 - [Joe Strummer: Died December 22, 2002](https://culture.theotgnetwork.com/2026/12/blog-post_565.html) | 2026-12-22 | Labels: December 22, Joe Strummer, London Calling, Punk Rock, The Clash
 - [Giacomo Puccini: Born December 22, 1858](https://culture.theotgnetwork.com/2026/12/giacomo-puccini-born-1.html) | 2026-12-22 | Labels: Birthday, Giacomo Puccini, Italian Composers, Lucca, Opera
-- [Diane Sawyer: Born December 22, 1945](https://culture.theotgnetwork.com/2026/12/blog-post_133.html) | 2026-12-22 | Labels: Birthday, Broadcast News, December 22, Diane Sawyer, Kentucky
 
 ## O.T.G Games (Lane blog)
 
@@ -331,6 +331,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Platinum Pyramids: Curren$y Video Released December 27, 2015](https://music.theotgnetwork.com/2026/12/platinum-pyramids-curreny-video.html) | 2026-12-27 | Labels: Canal Street Confidential, Curren$y, December 27, HIP HOP, Jet Life, Music History, On This Day, Platinum Pyramids
+- [Roni: Bobby Brown Released December 27, 1988](https://music.theotgnetwork.com/2026/12/roni-bobby-brown-released-december-27.html) | 2026-12-27 | Labels: Babyface, Bobby Brown, December 27, Don't Be Cruel, Music History, On This Day, r&b, Roni
 - [King Kong: Jibbs and Chamillionaire Released December 27, 2006](https://music.theotgnetwork.com/2026/12/king-kong-jibbs-and-chamillionaire.html) | 2026-12-27 | Labels: Chamillionaire, David Banner, December 27, HIP HOP, Jibbs, King Kong, Music History, On This Day
 - [It's OK: CeeLo Green Released December 27, 2010](https://music.theotgnetwork.com/2026/12/its-ok-ceelo-green-released-december-27.html) | 2026-12-27 | Labels: CeeLo Green, December 27, Elektra, It's OK, Music History, On This Day, Soul, The Lady Killer
 - [Here We Go Again: Governor and 50 Cent Released December 27, 2010](https://music.theotgnetwork.com/2026/12/here-we-go-again-governor-and-50-cent.html) | 2026-12-27 | Labels: 50 Cent, December 27, G-Note, G-Unit, Governor, Here We Go Again, HIP HOP, Music History, On This Day, r&b
@@ -379,8 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Love by Musiq Soulchild: Released December 25, 2000](https://music.theotgnetwork.com/2026/12/musiq-soulchild-love-december-2000.html) | 2026-12-25 | Labels: Aijuswanaseing, Def Soul, Musiq Soulchild, r&b, Singles
 - [George Michael: Died at Goring-on-Thames December 25, 2016](https://music.theotgnetwork.com/2026/12/george-michael-dies-christmas-2016.html) | 2026-12-25 | Labels: 1980s Music, December 25, George Michael, Pop Music, Wham!
 - [Merry Clayton: Born in New Orleans December 25, 1948](https://music.theotgnetwork.com/2026/12/merry-clayton-born-christmas-1948.html) | 2026-12-25 | Labels: Background Singers, December 25, Merry Clayton, New Orleans, Soul Music
-- [Johnny Ace: Died in Houston December 25, 1954](https://music.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-25 | Labels: 1950s Music, December 25, Duke Records, Johnny Ace, r&b
-- [Folarin: Wale Mixtape Released December 24, 2012](https://music.theotgnetwork.com/2026/12/folarin-wale-mixtape-2012.html) | 2026-12-24 | Labels: DJ Clark Kent, Folarin, Mixtapes, Rick Ross, Wale
 
 ## O.T.G Shoes (Lane blog)
 
