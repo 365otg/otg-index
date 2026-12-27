@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T08:04:07Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T09:07:29Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,7 +66,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 47.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 46.
 
 - [Rap vs. Grime Turns 11 — Chip's Christmas Day Mixtape, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_601.html) | 2026-12-25 | Labels: Chip, Grime, Rap vs. Grime, Stormzy
 - [Made in the Streets Turns 13 — Fredro Starr's Album, December 25, 2013](https://www.pariseighty.blog/2026/12/made-in-the-streets-fredro-starr-december-.html) | 2026-12-25 | Labels: Fredro Starr, Hip-Hop, Made in the Streets, Onyx
@@ -114,7 +114,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Ray Pennington Was Born December 22, 1933 — The Songwriter Behind I'm a Ramblin' Man](https://www.pariseighty.blog/2026/12/ray-pennington-born-december-22-1933.html) | 2026-12-22 | Labels: Country Music, Ray Pennington, Songwriter, Waylon Jennings
 - [Marva Whitney Died December 22, 2012 — Soul Sister #1 of the James Brown Revue, Remembered](https://www.pariseighty.blog/2026/12/marva-whitney-died-december-22-2012.html) | 2026-12-22 | Labels: Funk, James Brown, Marva Whitney, Soul
 - [Hawkshaw Hawkins Was Born December 22, 1921 — Eleven Yards of Personality](https://www.pariseighty.blog/2026/12/hawkshaw-hawkins-born-december-22-1921.html) | 2026-12-22 | Labels: Country Music, Grand Ole Opry, Hawkshaw Hawkins, Patsy Cline
-- [Bartier Cardi Turns 9 — Cardi B and 21 Savage's Second Single, Released December 22, 2017](https://www.pariseighty.blog/2026/12/bartier-cardi-cardi-b-december-22-2017.html) | 2026-12-22 | Labels: 21 Savage, Bartier Cardi, Cardi B, Hip-Hop
 
 ## Supply The Work (House blog)
 
@@ -237,8 +236,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 33.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 34.
 
+- [Fried Green Tomatoes: Limited Release December 27, 1991](https://movies.theotgnetwork.com/2026/12/fried-green-tomatoes-december-1991.html) | 2026-12-27 | Labels: 1991 Films, December 27, Drama Films, Fannie Flagg, Fried Green Tomatoes
 - [Mysterious Crossing: Universal Film Released December 27, 1936](https://movies.theotgnetwork.com/2026/12/blog-post_619.html) | 2026-12-27 | Labels: 1930s, Classic Film, December 27, Mystery, Universal Pictures
 - [Death to 2020: Netflix Special Released December 27, 2020](https://movies.theotgnetwork.com/2026/12/death-to-2020-netflix-december-2020.html) | 2026-12-27 | Labels: Charlie Brooker, Comedy, December 27, Mockumentary, Netflix
 - [Wild Strawberries: Released December 26, 1957](https://movies.theotgnetwork.com/2026/12/wild-strawberries-released-december-1957.html) | 2026-12-26 | Labels: December 26, Ingmar Bergman, Swedish Film, Victor Sjöström, Wild Strawberries
@@ -331,6 +331,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Had Enough: Don Toliver, Quavo and Offset, December 27, 2019](https://music.theotgnetwork.com/2026/12/had-enough-don-toliver-jackboys.html) | 2026-12-27 | Labels: Cactus Jack, December 27, Don Toliver, HIP HOP, JackBoys
 - [Play the Guitar: B.o.B, André 3000 Single, December 27, 2011](https://music.theotgnetwork.com/2026/12/play-the-guitar-bob-andre-3000.html) | 2026-12-27 | Labels: André 3000, B.o.B, December 27, HIP HOP, Singles
 - [The Cellar Door Sessions 1970: Miles Davis, December 27, 2005](https://music.theotgnetwork.com/2026/12/miles-davis-cellar-door-sessions-1970.html) | 2026-12-27 | Labels: Box Sets, December 27, Jazz Fusion, Live Albums, Miles Davis
 - [Radio City Music Hall: Opened December 27, 1932](https://music.theotgnetwork.com/2026/12/radio-city-music-hall-opened-1932.html) | 2026-12-27 | Labels: December 27, Landmarks, Live Music, New York City, Venues
@@ -380,7 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Carl Brisson: Born December 24, 1893 in Copenhagen](https://music.theotgnetwork.com/2026/12/carl-brisson-born-december-1893.html) | 2026-12-24 | Labels: 1930s, Carl Brisson, film, Music, Singers
 - [Run the Jewels 3: Surprise Release on December 24, 2016](https://music.theotgnetwork.com/2026/12/run-the-jewels-3-december-2016.html) | 2026-12-24 | Labels: Albums, December 24, El-P, Killer Mike, Run the Jewels
 - [Wow.: Post Malone's Single Released December 24, 2018](https://music.theotgnetwork.com/2026/12/post-malone-wow-december-2018.html) | 2026-12-24 | Labels: Billboard Hot 100, December 24, Post Malone, Republic Records, Singles
-- [Ashes to Ashes: Rick Ross Mixtape, December 24, 2010](https://music.theotgnetwork.com/2026/12/rick-ross-ashes-to-ashes-2010.html) | 2026-12-24 | Labels: December 24, Maybach Music Group, Meek Mill, Mixtapes, Rick Ross
 
 ## O.T.G Shoes (Lane blog)
 

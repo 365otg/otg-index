@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-27T08:04:07Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-27T09:07:29Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Fried Green Tomatoes: Limited Release December 27, 1991](https://movies.theotgnetwork.com/2026/12/fried-green-tomatoes-december-1991.html): O.T.G Movies, 2026-12-27. Labels: 1991 Films, December 27, Drama Films, Fannie Flagg, Fried Green Tomatoes
+- [Had Enough: Don Toliver, Quavo and Offset, December 27, 2019](https://music.theotgnetwork.com/2026/12/had-enough-don-toliver-jackboys.html): O.T.G Music, 2026-12-27. Labels: Cactus Jack, December 27, Don Toliver, HIP HOP, JackBoys
 - [Play the Guitar: B.o.B, André 3000 Single, December 27, 2011](https://music.theotgnetwork.com/2026/12/play-the-guitar-bob-andre-3000.html): O.T.G Music, 2026-12-27. Labels: André 3000, B.o.B, December 27, HIP HOP, Singles
 - [The Cellar Door Sessions 1970: Miles Davis, December 27, 2005](https://music.theotgnetwork.com/2026/12/miles-davis-cellar-door-sessions-1970.html): O.T.G Music, 2026-12-27. Labels: Box Sets, December 27, Jazz Fusion, Live Albums, Miles Davis
 - [Radio City Music Hall: Opened December 27, 1932](https://music.theotgnetwork.com/2026/12/radio-city-music-hall-opened-1932.html): O.T.G Music, 2026-12-27. Labels: December 27, Landmarks, Live Music, New York City, Venues
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Barbara Jacket: Born December 26, 1934 in Port Arthur](https://history.theotgnetwork.com/2026/12/barbara-jacket-born-december-1934.html): O.T.G History, 2026-12-26. Labels: Barbara Jacket, Black History, December 26, Prairie View A&M, Track and Field
 - [LaGrange College: Chartered December 26, 1831 in Georgia](https://history.theotgnetwork.com/2026/12/lagrange-college-chartered-1831.html): O.T.G History, 2026-12-26. Labels: 1831, College History, December 26, Georgia, LaGrange College
 - [Earl Carroll Theatre: Opened December 26, 1938 in Hollywood](https://music.theotgnetwork.com/2026/12/blog-post_677.html): O.T.G Music, 2026-12-26. Labels: December 26, Earl Carroll Theatre, Hollywood, Streamline Moderne, Sunset Boulevard
-- [Monterey Pop: Opened December 26, 1968 at Lincoln Center](https://movies.theotgnetwork.com/2026/12/monterey-pop-opened-1968.html): O.T.G Movies, 2026-12-26. Labels: Concert Film, D. A. Pennebaker, December 26, Documentary, Monterey Pop
-- [Dolly Parton: Here I Am: Released December 26, 2019](https://movies.theotgnetwork.com/2026/12/dolly-parton-here-i-am.html): O.T.G Movies, 2026-12-26. Labels: Country Music, December 26, Documentary, Dolly Parton, Netflix
 
 ## Optional
 
