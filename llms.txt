@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-27T20:58:29Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-27T21:31:10Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Roland VerseLab MV-1](https://gear.theotgnetwork.com/2026/12/roland-verselab-mv-1.html): O.T.G Gear, 2026-12-27. Labels: Roland VerseLab MV-1
+- [Mary J. Blige](https://music.theotgnetwork.com/2026/12/mary-j-blige.html): O.T.G Music, 2026-12-27. Labels: Mary J. Blige
+- [Kim Coles](https://culture.theotgnetwork.com/2026/12/kim-coles.html): O.T.G Culture, 2026-12-27. Labels: Kim Coles
+- [Bo Jackson](https://sports.theotgnetwork.com/2026/12/bo-jackson.html): O.T.G Sports, 2026-12-27. Labels: Bo Jackson
+- [Spot Poles Was Born December 27, 1887 — The Black Ty Cobb of the Negro Leagues](https://www.otgdailynews.com/2026/12/spot-poles-born-december-27-1887.html): O.T.G Daily News, 2026-12-27. Labels: Baseball, Negro Leagues, New York Lincoln Giants, Spot Poles
 - [Peter Sinfield Was Born December 27, 1943 — The Poet Behind King Crimson](https://www.pariseighty.blog/2026/12/peter-sinfield-born-december-27-1943.html): PARIS EIGHTY, 2026-12-27. Labels: King Crimson, Peter Sinfield, Progressive Rock
 - [JackBoys Dropped December 27, 2019 — Travis Scott's Cactus Jack Compilation Hit No. 1](https://www.pariseighty.blog/2026/12/jackboys-dropped-december-27-2019.html): PARIS EIGHTY, 2026-12-27. Labels: Cactus Jack Records, JackBoys, Music, Travis Scott
 - [Greg Gumbel Died December 27, 2024 — The CBS Sports Voice of March Madness Was 78](https://www.otgdailynews.com/2026/12/greg-gumbel-died-december-27-2024.html): O.T.G Daily News, 2026-12-27. Labels: Black History, CBS Sports, Greg Gumbel, March Madness
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Larisa Latynina: Born December 27, 1934](https://sports.theotgnetwork.com/2026/12/larisa-latynina-born-1934.html): O.T.G Sports, 2026-12-27. Labels: December 27, Gymnastics, Larisa Latynina, Olympic Games, Soviet Union
 - [Bob Evans: Born December 27, 1910](https://sports.theotgnetwork.com/2026/12/bob-evans-born-december-1910.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, Bob Evans, December 27, Negro Leagues, Newark Eagles
 - [King Kong: Jibbs and Chamillionaire Released December 27, 2006](https://music.theotgnetwork.com/2026/12/king-kong-jibbs-and-chamillionaire.html): O.T.G Music, 2026-12-27. Labels: Chamillionaire, David Banner, December 27, HIP HOP, Jibbs
-- [Connie Johnson: Born December 27, 1922](https://sports.theotgnetwork.com/2026/12/connie-johnson-born-december-1922.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, Chicago White Sox, Connie Johnson, Kansas City Monarchs, Negro Leagues
-- [George Mayo: Born December 27, 1893](https://sports.theotgnetwork.com/2026/12/george-mayo-born-december-1893.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, December 27, George Mayo, Hilldale Club, Negro Leagues
-- [Tom Young: Died December 27, 1964](https://sports.theotgnetwork.com/2026/12/tom-young-died-december-1964.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, December 27, Kansas City Monarchs, Negro Leagues, Tom Young
-- [Spot Poles: Born December 27, 1887 in Winchester, Virginia](https://sports.theotgnetwork.com/2026/12/spot-poles-born-december-27-1887-in.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, Black Baseball, December 27, Lincoln Giants, Negro Leagues
-- [It's OK: CeeLo Green Released December 27, 2010](https://music.theotgnetwork.com/2026/12/its-ok-ceelo-green-released-december-27.html): O.T.G Music, 2026-12-27. Labels: CeeLo Green, December 27, Elektra, It's OK, Music History
 
 ## Optional
 
