@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-27T20:01:55Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-27T20:58:29Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Peter Sinfield Was Born December 27, 1943 — The Poet Behind King Crimson](https://www.pariseighty.blog/2026/12/peter-sinfield-born-december-27-1943.html): PARIS EIGHTY, 2026-12-27. Labels: King Crimson, Peter Sinfield, Progressive Rock
+- [JackBoys Dropped December 27, 2019 — Travis Scott's Cactus Jack Compilation Hit No. 1](https://www.pariseighty.blog/2026/12/jackboys-dropped-december-27-2019.html): PARIS EIGHTY, 2026-12-27. Labels: Cactus Jack Records, JackBoys, Music, Travis Scott
 - [Greg Gumbel Died December 27, 2024 — The CBS Sports Voice of March Madness Was 78](https://www.otgdailynews.com/2026/12/greg-gumbel-died-december-27-2024.html): O.T.G Daily News, 2026-12-27. Labels: Black History, CBS Sports, Greg Gumbel, March Madness
 - [Fried Green Tomatoes Opened December 27, 1991 — Kathy Bates and Jessica Tandy's Whistle Stop Classic](https://www.otgdailynews.com/2026/12/fried-green-tomatoes-opened-december-27-1991.html): O.T.G Daily News, 2026-12-27. Labels: Film, Fried Green Tomatoes, Jessica Tandy, Kathy Bates
 - [Don Toliver Released 'Had Enough' With Quavo and Offset December 27, 2019 — JackBoys Lead Single](https://www.pariseighty.blog/2026/12/don-toliver-had-enough-quavo-offset-december-27-2019.html): PARIS EIGHTY, 2026-12-27. Labels: Don Toliver, JackBoys, Offset, Quavo, Travis Scott
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Tom Young: Died December 27, 1964](https://sports.theotgnetwork.com/2026/12/tom-young-died-december-1964.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, December 27, Kansas City Monarchs, Negro Leagues, Tom Young
 - [Spot Poles: Born December 27, 1887 in Winchester, Virginia](https://sports.theotgnetwork.com/2026/12/spot-poles-born-december-27-1887-in.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, Black Baseball, December 27, Lincoln Giants, Negro Leagues
 - [It's OK: CeeLo Green Released December 27, 2010](https://music.theotgnetwork.com/2026/12/its-ok-ceelo-green-released-december-27.html): O.T.G Music, 2026-12-27. Labels: CeeLo Green, December 27, Elektra, It's OK, Music History
-- [Hank Presswood: Died December 27, 2014](https://sports.theotgnetwork.com/2026/12/hank-presswood-died-december-2014.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, Cleveland Buckeyes, Hank Presswood, Kansas City Monarchs, Negro Leagues
-- [Orville Singer: Born December 27, 1898](https://sports.theotgnetwork.com/2026/12/orville-singer-born-december-1898.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, December 27, Lincoln Giants, Negro Leagues, Orville Singer
 
 ## Optional
 
