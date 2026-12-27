@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T06:03:40Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T07:07:54Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,7 +66,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 48.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 47.
 
 - [Rap vs. Grime Turns 11 — Chip's Christmas Day Mixtape, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_601.html) | 2026-12-25 | Labels: Chip, Grime, Rap vs. Grime, Stormzy
 - [Made in the Streets Turns 13 — Fredro Starr's Album, December 25, 2013](https://www.pariseighty.blog/2026/12/made-in-the-streets-fredro-starr-december-.html) | 2026-12-25 | Labels: Fredro Starr, Hip-Hop, Made in the Streets, Onyx
@@ -115,7 +115,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Marva Whitney Died December 22, 2012 — Soul Sister #1 of the James Brown Revue, Remembered](https://www.pariseighty.blog/2026/12/marva-whitney-died-december-22-2012.html) | 2026-12-22 | Labels: Funk, James Brown, Marva Whitney, Soul
 - [Hawkshaw Hawkins Was Born December 22, 1921 — Eleven Yards of Personality](https://www.pariseighty.blog/2026/12/hawkshaw-hawkins-born-december-22-1921.html) | 2026-12-22 | Labels: Country Music, Grand Ole Opry, Hawkshaw Hawkins, Patsy Cline
 - [Bartier Cardi Turns 9 — Cardi B and 21 Savage's Second Single, Released December 22, 2017](https://www.pariseighty.blog/2026/12/bartier-cardi-cardi-b-december-22-2017.html) | 2026-12-22 | Labels: 21 Savage, Bartier Cardi, Cardi B, Hip-Hop
-- [La Modelo Turns 9 — Ozuna and Cardi B's Bilingual Hit, Released December 22, 2017](https://www.pariseighty.blog/2026/12/la-modelo-ozuna-cardi-b-december-22-2017.html) | 2026-12-22 | Labels: Cardi B, La Modelo, Ozuna, Reggaeton
 
 ## Supply The Work (House blog)
 
@@ -143,6 +142,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 32.
 
+- [AASLH: History Association Founded December 27, 1940](https://history.theotgnetwork.com/2026/12/aaslh-founded-december-1940.html) | 2026-12-27 | Labels: American History, December 27, Historic Preservation, Museums, Nashville
 - [Ben Ammi Ben-Israel: Hebrew Leader Died December 27, 2014](https://history.theotgnetwork.com/2026/12/blog-post_32.html) | 2026-12-27 | Labels: African Hebrew Israelites, Black History, Chicago, December 27, Israel
 - [Marjorie Joyner: Beauty Pioneer Died December 27, 1994](https://history.theotgnetwork.com/2026/12/blog-post_416.html) | 2026-12-27 | Labels: Beauty Culture, Black History, Chicago, December 27, Inventors
 - [Lonne Elder III: Born December 26 in Americus, Georgia](https://history.theotgnetwork.com/2026/12/lonne-elder-iii-born-december-26.html) | 2026-12-26 | Labels: Black History, December 26, Lonne Elder III, Playwrights, Sounder
@@ -174,7 +174,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Henry Highland Garnet: Born December 23, 1815](https://history.theotgnetwork.com/2026/12/henry-highland-garnet-born-.html) | 2026-12-23 | Labels: Abolitionist, Birthday, Black History, Henry Highland Garnet, Kent County
 - [Madam C.J. Walker: Born December 23, 1867](https://history.theotgnetwork.com/2026/12/blog-post_612.html) | 2026-12-23 | Labels: Beauty Industry, Birthday, Black History, Louisiana, Madam C.J. Walker
 - [Arthur Wergs Mitchell, Born December 22, 1883 in Alabama](https://history.theotgnetwork.com/2026/12/blog-post_636.html) | 2026-12-22 | Labels: 1883, Black History, Chicago, Civil Rights, Congress
-- [Butterfly McQueen Died December 22, 1995 in Augusta, Georgia](https://history.theotgnetwork.com/2026/12/blog-post_839.html) | 2026-12-22 | Labels: 1995, Actresses, Black History, Film History, Gone with the Wind
 
 ## O.T.G Sports (Lane blog)
 
@@ -238,8 +237,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 32.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 33.
 
+- [Mysterious Crossing: Universal Film Released December 27, 1936](https://movies.theotgnetwork.com/2026/12/blog-post_619.html) | 2026-12-27 | Labels: 1930s, Classic Film, December 27, Mystery, Universal Pictures
 - [Death to 2020: Netflix Special Released December 27, 2020](https://movies.theotgnetwork.com/2026/12/death-to-2020-netflix-december-2020.html) | 2026-12-27 | Labels: Charlie Brooker, Comedy, December 27, Mockumentary, Netflix
 - [Wild Strawberries: Released December 26, 1957](https://movies.theotgnetwork.com/2026/12/wild-strawberries-released-december-1957.html) | 2026-12-26 | Labels: December 26, Ingmar Bergman, Swedish Film, Victor Sjöström, Wild Strawberries
 - [The Exorcist: Released December 26, 1973](https://movies.theotgnetwork.com/2026/12/blog-post_769.html) | 2026-12-26 | Labels: 1970s Film, December 26, Horror Films, The Exorcist, William Friedkin
@@ -331,6 +331,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Radio City Music Hall: Opened December 27, 1932](https://music.theotgnetwork.com/2026/12/radio-city-music-hall-opened-1932.html) | 2026-12-27 | Labels: December 27, Landmarks, Live Music, New York City, Venues
 - [Phil Spector: Born December 26, 1939](https://music.theotgnetwork.com/2026/12/phil-spector-born-december-1939.html) | 2026-12-26 | Labels: Birthday, Music History, Phil Spector, Philles Records, Wall of Sound
 - [OG Maco: Atlanta Rapper Died December 26, 2024](https://music.theotgnetwork.com/2026/12/og-maco-died-december-2024.html) | 2026-12-26 | Labels: Atlanta Hip Hop, December 26, OG Maco, Quality Control Music, U Guessed It
 - [Apache: Flavor Unit Rapper Born December 26, 1964](https://music.theotgnetwork.com/2026/12/apache-rapper-born-december-1964.html) | 2026-12-26 | Labels: Apache, December 26, Flavor Unit, Hip Hop History, Tommy Boy Records
@@ -380,7 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Ashes to Ashes: Rick Ross Mixtape, December 24, 2010](https://music.theotgnetwork.com/2026/12/rick-ross-ashes-to-ashes-2010.html) | 2026-12-24 | Labels: December 24, Maybach Music Group, Meek Mill, Mixtapes, Rick Ross
 - [Magic: Nas's Surprise Album Released December 24, 2021](https://music.theotgnetwork.com/2026/12/nas-magic-december-2021.html) | 2026-12-24 | Labels: Albums, December 24, Hit-Boy, Mass Appeal Records, Nas
 - [I'm Me: Lil Wayne's Single Released December 24, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-im-me-december-2007.html) | 2026-12-24 | Labels: Cash Money Records, December 24, Lil Wayne, Singles, Tha Carter III
-- [Don't Go 2 Sleep: Makaveli and Daz EP, December 24, 2001](https://music.theotgnetwork.com/2026/12/dont-go-2-sleep-december-2001.html) | 2026-12-24 | Labels: Daz Dillinger, Death Row Records, December 24, Tupac Shakur, West Coast Hip Hop
 
 ## O.T.G Shoes (Lane blog)
 
