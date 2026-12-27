@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T09:07:29Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T10:07:02Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,7 +66,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 46.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 45.
 
 - [Rap vs. Grime Turns 11 — Chip's Christmas Day Mixtape, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_601.html) | 2026-12-25 | Labels: Chip, Grime, Rap vs. Grime, Stormzy
 - [Made in the Streets Turns 13 — Fredro Starr's Album, December 25, 2013](https://www.pariseighty.blog/2026/12/made-in-the-streets-fredro-starr-december-.html) | 2026-12-25 | Labels: Fredro Starr, Hip-Hop, Made in the Streets, Onyx
@@ -113,7 +113,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Joshua Bassett Turns 26 — The High School Musical Star Born December 22, 2000](https://www.pariseighty.blog/2026/12/joshua-bassett-born-december-22-2000.html) | 2026-12-22 | Labels: Disney, High School Musical, Joshua Bassett, Pop
 - [Ray Pennington Was Born December 22, 1933 — The Songwriter Behind I'm a Ramblin' Man](https://www.pariseighty.blog/2026/12/ray-pennington-born-december-22-1933.html) | 2026-12-22 | Labels: Country Music, Ray Pennington, Songwriter, Waylon Jennings
 - [Marva Whitney Died December 22, 2012 — Soul Sister #1 of the James Brown Revue, Remembered](https://www.pariseighty.blog/2026/12/marva-whitney-died-december-22-2012.html) | 2026-12-22 | Labels: Funk, James Brown, Marva Whitney, Soul
-- [Hawkshaw Hawkins Was Born December 22, 1921 — Eleven Yards of Personality](https://www.pariseighty.blog/2026/12/hawkshaw-hawkins-born-december-22-1921.html) | 2026-12-22 | Labels: Country Music, Grand Ole Opry, Hawkshaw Hawkins, Patsy Cline
 
 ## Supply The Work (House blog)
 
@@ -139,8 +138,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 32.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 33.
 
+- [Ben Kinchlow: Born December 27, 1936 in Uvalde, Texas](https://history.theotgnetwork.com/2026/12/ben-kinchlow-born-december-1936.html) | 2026-12-27 | Labels: Ben Kinchlow, Black History, December 27, Evangelist, The 700 Club
+- [Greg Gumbel: CBS Sportscaster Died December 27, 2024](https://history.theotgnetwork.com/2026/12/greg-gumbel-died-december-2024.html) | 2026-12-27 | Labels: Black History, CBS Sports, December 27, Greg Gumbel, Sports Broadcasting
 - [AASLH: History Association Founded December 27, 1940](https://history.theotgnetwork.com/2026/12/aaslh-founded-december-1940.html) | 2026-12-27 | Labels: American History, December 27, Historic Preservation, Museums, Nashville
 - [Ben Ammi Ben-Israel: Hebrew Leader Died December 27, 2014](https://history.theotgnetwork.com/2026/12/blog-post_32.html) | 2026-12-27 | Labels: African Hebrew Israelites, Black History, Chicago, December 27, Israel
 - [Marjorie Joyner: Beauty Pioneer Died December 27, 1994](https://history.theotgnetwork.com/2026/12/blog-post_416.html) | 2026-12-27 | Labels: Beauty Culture, Black History, Chicago, December 27, Inventors
@@ -172,7 +173,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Ben Crump: Daunte Wright Verdict, December 23, 2021](https://history.theotgnetwork.com/2026/12/blog-post_700.html) | 2026-12-23 | Labels: Ben Crump, Civil Rights, Daunte Wright, Kim Potter, Minnesota
 - [Henry Highland Garnet: Born December 23, 1815](https://history.theotgnetwork.com/2026/12/henry-highland-garnet-born-.html) | 2026-12-23 | Labels: Abolitionist, Birthday, Black History, Henry Highland Garnet, Kent County
 - [Madam C.J. Walker: Born December 23, 1867](https://history.theotgnetwork.com/2026/12/blog-post_612.html) | 2026-12-23 | Labels: Beauty Industry, Birthday, Black History, Louisiana, Madam C.J. Walker
-- [Arthur Wergs Mitchell, Born December 22, 1883 in Alabama](https://history.theotgnetwork.com/2026/12/blog-post_636.html) | 2026-12-22 | Labels: 1883, Black History, Chicago, Civil Rights, Congress
 
 ## O.T.G Sports (Lane blog)
 
@@ -331,6 +331,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Jack McVea: Saxophonist Died December 27, 2000](https://music.theotgnetwork.com/2026/12/jack-mcvea-died-december-2000.html) | 2026-12-27 | Labels: December 27, Jack McVea, Jazz, Rhythm and Blues, Saxophone
+- [JackBoys: Travis Scott Album Released December 27, 2019](https://music.theotgnetwork.com/2026/12/travis-scott-jackboys-december-2019.html) | 2026-12-27 | Labels: Cactus Jack Records, December 27, Hip Hop Albums, JackBoys, Travis Scott
 - [Had Enough: Don Toliver, Quavo and Offset, December 27, 2019](https://music.theotgnetwork.com/2026/12/had-enough-don-toliver-jackboys.html) | 2026-12-27 | Labels: Cactus Jack, December 27, Don Toliver, HIP HOP, JackBoys
 - [Play the Guitar: B.o.B, André 3000 Single, December 27, 2011](https://music.theotgnetwork.com/2026/12/play-the-guitar-bob-andre-3000.html) | 2026-12-27 | Labels: André 3000, B.o.B, December 27, HIP HOP, Singles
 - [The Cellar Door Sessions 1970: Miles Davis, December 27, 2005](https://music.theotgnetwork.com/2026/12/miles-davis-cellar-door-sessions-1970.html) | 2026-12-27 | Labels: Box Sets, December 27, Jazz Fusion, Live Albums, Miles Davis
@@ -379,8 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Walter B. Rogers: Victor Arranger Died December 24, 1939](https://music.theotgnetwork.com/2026/12/walter-rogers-died-december-1939.html) | 2026-12-24 | Labels: Arrangers, Cornet, Music, Victor Records, Walter B. Rogers
 - [Vernon Green: Medallions Leader Died December 24, 2000](https://music.theotgnetwork.com/2026/12/vernon-green-died-december-2000.html) | 2026-12-24 | Labels: Doo-Wop, Music, r&b, The Medallions, Vernon Green
 - [Carl Brisson: Born December 24, 1893 in Copenhagen](https://music.theotgnetwork.com/2026/12/carl-brisson-born-december-1893.html) | 2026-12-24 | Labels: 1930s, Carl Brisson, film, Music, Singers
-- [Run the Jewels 3: Surprise Release on December 24, 2016](https://music.theotgnetwork.com/2026/12/run-the-jewels-3-december-2016.html) | 2026-12-24 | Labels: Albums, December 24, El-P, Killer Mike, Run the Jewels
-- [Wow.: Post Malone's Single Released December 24, 2018](https://music.theotgnetwork.com/2026/12/post-malone-wow-december-2018.html) | 2026-12-24 | Labels: Billboard Hot 100, December 24, Post Malone, Republic Records, Singles
 
 ## O.T.G Shoes (Lane blog)
 
