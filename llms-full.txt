@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-26T14:59:19Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T05:05:51Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [O.T.G Daily News Reports — December 27, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-27-2026.html) | 2026-12-27 | Labels: Almanac, December 27, O.T.G Daily News, Podcast
 - [O.T.G Daily News Reports — December 26, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-26-2026.html) | 2026-12-26 | Labels: Almanac, December 26, O.T.G Daily News, Podcast
 - [Sex and the Single Girl Turns 62 — Natalie Wood and Tony Curtis, December 25, 1964](https://www.otgdailynews.com/2026/12/blog-post_382.html) | 2026-12-26 | Labels: Film, Natalie Wood, Sex and the Single Girl, Tony Curtis
 - [Extremely Loud & Incredibly Close Turns 15 — A Boy, a Key, and 9/11, December 25, 2011](https://www.otgdailynews.com/2026/12/extremely-loud-incredibly-close-turns.html) | 2026-12-26 | Labels: Extremely Loud & Incredibly Close, Film, Sandra Bullock, Tom Hanks
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Dan Wilson Died December 23, 1986 — The Negro Leagues Outfielder, Remembered](https://www.otgdailynews.com/2026/12/dan-wilson-died-december-23-1986.html) | 2026-12-23 | Labels: Baseball, Dan Wilson, Homestead Grays, Negro Leagues
 - [Bienvenido Jiménez Died December 23, 1951 — The Cuban Second Baseman, Remembered](https://www.otgdailynews.com/2026/12/bienvenido-jimenez-died-december-23-1951.html) | 2026-12-23 | Labels: Baseball, Bienvenido Jiménez, Cuban League, Negro Leagues
 - [Bruce Petway Turns 141 — The Negro Leagues Catcher With the Rifle Arm, Born December 23, 1885](https://www.otgdailynews.com/2026/12/bruce-petway-born-december-23-1885.html) | 2026-12-23 | Labels: Baseball, Bruce Petway, Detroit Stars, Negro Leagues
-- [Clint Eastwood Dies at 96](https://www.otgdailynews.com/2026/12/clint-eastwood-dies-at-96.html) | 2026-12-23 | Labels: Breaking News, Clint Eastwood, Film, Hollywood, Obituary
 
 ## Paris Eighty (House blog)
 
@@ -145,6 +145,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 33.
 
+- [Marjorie Joyner: Beauty Pioneer Died December 27, 1994](https://history.theotgnetwork.com/2026/12/blog-post_416.html) | 2026-12-27 | Labels: Beauty Culture, Black History, Chicago, December 27, Inventors
 - [Lonne Elder III: Born December 26 in Americus, Georgia](https://history.theotgnetwork.com/2026/12/lonne-elder-iii-born-december-26.html) | 2026-12-26 | Labels: Black History, December 26, Lonne Elder III, Playwrights, Sounder
 - [Barbara Jacket: Born December 26, 1934 in Port Arthur](https://history.theotgnetwork.com/2026/12/barbara-jacket-born-december-1934.html) | 2026-12-26 | Labels: Barbara Jacket, Black History, December 26, Prairie View A&M, Track and Field
 - [LaGrange College: Chartered December 26, 1831 in Georgia](https://history.theotgnetwork.com/2026/12/lagrange-college-chartered-1831.html) | 2026-12-26 | Labels: 1831, College History, December 26, Georgia, LaGrange College
@@ -177,7 +178,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Butterfly McQueen Died December 22, 1995 in Augusta, Georgia](https://history.theotgnetwork.com/2026/12/blog-post_839.html) | 2026-12-22 | Labels: 1995, Actresses, Black History, Film History, Gone with the Wind
 - [Mabel Houze Hubbard, Born December 22, 1936 in Detroit](https://history.theotgnetwork.com/2026/12/blog-post_101.html) | 2026-12-22 | Labels: 1936, Baltimore, Black History, Judges, Maryland
 - [James W. Ford: Born December 22, 1893](https://history.theotgnetwork.com/2026/12/james-w.html) | 2026-12-22 | Labels: 1893, Communist Party USA, Harlem, James W. Ford, Presidential History
-- [Ma Rainey, Mother of the Blues, Died December 22, 1939](https://history.theotgnetwork.com/2026/12/blog-post_541.html) | 2026-12-22 | Labels: 1939, Blues, Columbus Georgia, Ma Rainey, Mother of the Blues
 
 ## O.T.G Sports (Lane blog)
 

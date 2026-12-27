@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-26T14:59:19Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-27T05:05:51Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [O.T.G Daily News Reports — December 27, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-27-2026.html): O.T.G Daily News, 2026-12-27. Labels: Almanac, December 27, O.T.G Daily News, Podcast
+- [Marjorie Joyner: Beauty Pioneer Died December 27, 1994](https://history.theotgnetwork.com/2026/12/blog-post_416.html): O.T.G History, 2026-12-27. Labels: Beauty Culture, Black History, Chicago, December 27, Inventors
 - [Martin Cooper: Born December 26, 1928](https://culture.theotgnetwork.com/2026/12/blog-post_677.html): O.T.G Culture, 2026-12-26. Labels: Birthday, Cell Phone History, Inventors, Martin Cooper, Motorola
 - [Jared Leto: Born December 26, 1971](https://culture.theotgnetwork.com/2026/12/blog-post_19.html): O.T.G Culture, 2026-12-26. Labels: Academy Award Winners, Birthday, December 26, Jared Leto, Thirty Seconds to Mars
 - [Wild Strawberries: Released December 26, 1957](https://movies.theotgnetwork.com/2026/12/wild-strawberries-released-december-1957.html): O.T.G Movies, 2026-12-26. Labels: December 26, Ingmar Bergman, Swedish Film, Victor Sjöström, Wild Strawberries
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Fontella Bass: Died December 26, 2012 in St. Louis](https://music.theotgnetwork.com/2026/12/fontella-bass-died-december-2012.html): O.T.G Music, 2026-12-26. Labels: December 26, Fontella Bass, O.T.G Music, Rescue Me, Soul Music
 - [Teena Marie: Died December 26, 2010 in Pasadena, California](https://music.theotgnetwork.com/2026/12/teena-marie-died-december-2010.html): O.T.G Music, 2026-12-26. Labels: December 26, O.T.G Music, Rick James, Soul Music, Teena Marie
 - [Curtis Mayfield: Died December 26, 1999 in Roswell, Georgia](https://music.theotgnetwork.com/2026/12/curtis-mayfield-died-december-1999.html): O.T.G Music, 2026-12-26. Labels: Curtis Mayfield, December 26, O.T.G Music, Soul Music, Super Fly
-- [Jack Johnson: Won the Heavyweight Title December 26, 1908](https://history.theotgnetwork.com/2026/12/jack-johnson-wins-title-december-1908.html): O.T.G History, 2026-12-26. Labels: Black History, Boxing, December 26, Jack Johnson, O.T.G History
-- [Ozzie Smith: Born December 26, 1954](https://history.theotgnetwork.com/2026/12/ozzie-smith-born-1954.html): O.T.G History, 2026-12-26. Labels: Baseball, December 26, Hall of Fame, Ozzie Smith, St. Louis Cardinals
 
 ## Optional
 
