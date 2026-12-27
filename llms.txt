@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-27T11:08:04Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-27T12:02:14Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Spot Poles: Born December 27, 1887 in Winchester, Virginia](https://sports.theotgnetwork.com/2026/12/spot-poles-born-december-27-1887-in.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, Black Baseball, December 27, Lincoln Giants, Negro Leagues
+- [It's OK: CeeLo Green Released December 27, 2010](https://music.theotgnetwork.com/2026/12/its-ok-ceelo-green-released-december-27.html): O.T.G Music, 2026-12-27. Labels: CeeLo Green, December 27, Elektra, It's OK, Music History
+- [Hank Presswood: Died December 27, 2014](https://sports.theotgnetwork.com/2026/12/hank-presswood-died-december-2014.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, Cleveland Buckeyes, Hank Presswood, Kansas City Monarchs, Negro Leagues
+- [Orville Singer: Born December 27, 1898](https://sports.theotgnetwork.com/2026/12/orville-singer-born-december-1898.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, December 27, Lincoln Giants, Negro Leagues, Orville Singer
+- [Marlin Carter: Born December 27, 1912](https://sports.theotgnetwork.com/2026/12/marlin-carter-born-december-1912.html): O.T.G Sports, 2026-12-27. Labels: Baseball History, December 27, Marlin Carter, Memphis Red Sox, Negro Leagues
 - [Shirley Petway: Negro League Catcher Died December 27, 1984](https://sports.theotgnetwork.com/2026/12/shirley-petway-died-december-1984.html): O.T.G Sports, 2026-12-27. Labels: Baseball, Catcher, December 27, Negro Leagues, Shirley Petway
 - [Here We Go Again: Governor and 50 Cent Released December 27, 2010](https://music.theotgnetwork.com/2026/12/here-we-go-again-governor-and-50-cent.html): O.T.G Music, 2026-12-27. Labels: 50 Cent, December 27, G-Note, G-Unit, Governor
 - [Lefty Holmes: Negro League Pitcher Died December 27, 1987](https://sports.theotgnetwork.com/2026/12/lefty-holmes-died-december-1987.html): O.T.G Sports, 2026-12-27. Labels: Baseball, December 27, Lefty Holmes, Negro Leagues, Pitcher
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Martin Cooper: Born December 26, 1928](https://culture.theotgnetwork.com/2026/12/blog-post_677.html): O.T.G Culture, 2026-12-26. Labels: Birthday, Cell Phone History, Inventors, Martin Cooper, Motorola
 - [Jared Leto: Born December 26, 1971](https://culture.theotgnetwork.com/2026/12/blog-post_19.html): O.T.G Culture, 2026-12-26. Labels: Academy Award Winners, Birthday, December 26, Jared Leto, Thirty Seconds to Mars
 - [Wild Strawberries: Released December 26, 1957](https://movies.theotgnetwork.com/2026/12/wild-strawberries-released-december-1957.html): O.T.G Movies, 2026-12-26. Labels: December 26, Ingmar Bergman, Swedish Film, Victor Sjöström, Wild Strawberries
-- [The Exorcist: Released December 26, 1973](https://movies.theotgnetwork.com/2026/12/blog-post_769.html): O.T.G Movies, 2026-12-26. Labels: 1970s Film, December 26, Horror Films, The Exorcist, William Friedkin
-- [Milt Laurent: Born December 26, 1901](https://sports.theotgnetwork.com/2026/12/milt-laurent-born-december-1901.html): O.T.G Sports, 2026-12-26. Labels: Baseball History, December 26, Milt Laurent, Negro Leagues, New Orleans Crescent Stars
-- [John Tapley: Died December 26, 1956](https://sports.theotgnetwork.com/2026/12/john-tapley-died-december-1956.html): O.T.G Sports, 2026-12-26. Labels: Akron Black Tyrites, Baseball History, December 26, John Tapley, Negro Leagues
-- [Phil Spector: Born December 26, 1939](https://music.theotgnetwork.com/2026/12/phil-spector-born-december-1939.html): O.T.G Music, 2026-12-26. Labels: Birthday, Music History, Phil Spector, Philles Records, Wall of Sound
-- [OG Maco: Atlanta Rapper Died December 26, 2024](https://music.theotgnetwork.com/2026/12/og-maco-died-december-2024.html): O.T.G Music, 2026-12-26. Labels: Atlanta Hip Hop, December 26, OG Maco, Quality Control Music, U Guessed It
 
 ## Optional
 
