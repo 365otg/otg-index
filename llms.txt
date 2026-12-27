@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-27T07:07:54Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-27T08:04:07Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Play the Guitar: B.o.B, André 3000 Single, December 27, 2011](https://music.theotgnetwork.com/2026/12/play-the-guitar-bob-andre-3000.html): O.T.G Music, 2026-12-27. Labels: André 3000, B.o.B, December 27, HIP HOP, Singles
+- [The Cellar Door Sessions 1970: Miles Davis, December 27, 2005](https://music.theotgnetwork.com/2026/12/miles-davis-cellar-door-sessions-1970.html): O.T.G Music, 2026-12-27. Labels: Box Sets, December 27, Jazz Fusion, Live Albums, Miles Davis
 - [Radio City Music Hall: Opened December 27, 1932](https://music.theotgnetwork.com/2026/12/radio-city-music-hall-opened-1932.html): O.T.G Music, 2026-12-27. Labels: December 27, Landmarks, Live Music, New York City, Venues
 - [AASLH: History Association Founded December 27, 1940](https://history.theotgnetwork.com/2026/12/aaslh-founded-december-1940.html): O.T.G History, 2026-12-27. Labels: American History, December 27, Historic Preservation, Museums, Nashville
 - [Mysterious Crossing: Universal Film Released December 27, 1936](https://movies.theotgnetwork.com/2026/12/blog-post_619.html): O.T.G Movies, 2026-12-27. Labels: 1930s, Classic Film, December 27, Mystery, Universal Pictures
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Earl Carroll Theatre: Opened December 26, 1938 in Hollywood](https://music.theotgnetwork.com/2026/12/blog-post_677.html): O.T.G Music, 2026-12-26. Labels: December 26, Earl Carroll Theatre, Hollywood, Streamline Moderne, Sunset Boulevard
 - [Monterey Pop: Opened December 26, 1968 at Lincoln Center](https://movies.theotgnetwork.com/2026/12/monterey-pop-opened-1968.html): O.T.G Movies, 2026-12-26. Labels: Concert Film, D. A. Pennebaker, December 26, Documentary, Monterey Pop
 - [Dolly Parton: Here I Am: Released December 26, 2019](https://movies.theotgnetwork.com/2026/12/dolly-parton-here-i-am.html): O.T.G Movies, 2026-12-26. Labels: Country Music, December 26, Documentary, Dolly Parton, Netflix
-- [Solange, Solo Star: Japan Release December 26, 2002](https://music.theotgnetwork.com/2026/12/solange-solo-star-japan-2002.html): O.T.G Music, 2026-12-26. Labels: Album Anniversary, December 26, r&b, Solange, Solo Star
-- [G Herbo, Pistol P Project: Released December 26, 2014](https://music.theotgnetwork.com/2026/12/blog-post_676.html): O.T.G Music, 2026-12-26. Labels: Chicago Rap, December 26, G Herbo, Mixtape, Pistol P Project
 
 ## Optional
 

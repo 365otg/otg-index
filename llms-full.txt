@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T07:07:54Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T08:04:07Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -331,6 +331,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Play the Guitar: B.o.B, André 3000 Single, December 27, 2011](https://music.theotgnetwork.com/2026/12/play-the-guitar-bob-andre-3000.html) | 2026-12-27 | Labels: André 3000, B.o.B, December 27, HIP HOP, Singles
+- [The Cellar Door Sessions 1970: Miles Davis, December 27, 2005](https://music.theotgnetwork.com/2026/12/miles-davis-cellar-door-sessions-1970.html) | 2026-12-27 | Labels: Box Sets, December 27, Jazz Fusion, Live Albums, Miles Davis
 - [Radio City Music Hall: Opened December 27, 1932](https://music.theotgnetwork.com/2026/12/radio-city-music-hall-opened-1932.html) | 2026-12-27 | Labels: December 27, Landmarks, Live Music, New York City, Venues
 - [Phil Spector: Born December 26, 1939](https://music.theotgnetwork.com/2026/12/phil-spector-born-december-1939.html) | 2026-12-26 | Labels: Birthday, Music History, Phil Spector, Philles Records, Wall of Sound
 - [OG Maco: Atlanta Rapper Died December 26, 2024](https://music.theotgnetwork.com/2026/12/og-maco-died-december-2024.html) | 2026-12-26 | Labels: Atlanta Hip Hop, December 26, OG Maco, Quality Control Music, U Guessed It
@@ -379,8 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Run the Jewels 3: Surprise Release on December 24, 2016](https://music.theotgnetwork.com/2026/12/run-the-jewels-3-december-2016.html) | 2026-12-24 | Labels: Albums, December 24, El-P, Killer Mike, Run the Jewels
 - [Wow.: Post Malone's Single Released December 24, 2018](https://music.theotgnetwork.com/2026/12/post-malone-wow-december-2018.html) | 2026-12-24 | Labels: Billboard Hot 100, December 24, Post Malone, Republic Records, Singles
 - [Ashes to Ashes: Rick Ross Mixtape, December 24, 2010](https://music.theotgnetwork.com/2026/12/rick-ross-ashes-to-ashes-2010.html) | 2026-12-24 | Labels: December 24, Maybach Music Group, Meek Mill, Mixtapes, Rick Ross
-- [Magic: Nas's Surprise Album Released December 24, 2021](https://music.theotgnetwork.com/2026/12/nas-magic-december-2021.html) | 2026-12-24 | Labels: Albums, December 24, Hit-Boy, Mass Appeal Records, Nas
-- [I'm Me: Lil Wayne's Single Released December 24, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-im-me-december-2007.html) | 2026-12-24 | Labels: Cash Money Records, December 24, Lil Wayne, Singles, Tha Carter III
 
 ## O.T.G Shoes (Lane blog)
 
