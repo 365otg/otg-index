@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T17:19:28Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T18:02:32Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 40.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 41.
 
+- [Governor's "Here We Go Again" Featuring 50 Cent Dropped December 27, 2010](https://www.pariseighty.blog/2026/12/governor-here-we-go-again-50-cent-december-27-2010.html) | 2026-12-27 | Labels: 50 Cent, G-Unit Records, Governor, Music
 - [Radio City Music Hall Opened December 27, 1932 — The Showplace of the Nation](https://www.pariseighty.blog/2026/12/radio-city-music-hall-opened-december-27-1932.html) | 2026-12-27 | Labels: Music, Radio City Music Hall, Rockefeller Center, Rockettes
 - [Rap vs. Grime Turns 11 — Chip's Christmas Day Mixtape, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_601.html) | 2026-12-25 | Labels: Chip, Grime, Rap vs. Grime, Stormzy
 - [Made in the Streets Turns 13 — Fredro Starr's Album, December 25, 2013](https://www.pariseighty.blog/2026/12/made-in-the-streets-fredro-starr-december-.html) | 2026-12-25 | Labels: Fredro Starr, Hip-Hop, Made in the Streets, Onyx
@@ -283,7 +284,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 30.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 29.
 
 - [Timothée Chalamet: Born December 27, 1995](https://culture.theotgnetwork.com/2026/12/timothee-chalamet-born-1995.html) | 2026-12-27 | Labels: Call Me by Your Name, December 27, Dune, New York City, Timothée Chalamet
 - [Marlene Dietrich: Born December 27, 1901](https://culture.theotgnetwork.com/2026/12/marlene-dietrich-born-1901.html) | 2026-12-27 | Labels: Berlin, December 27, Hollywood, Marlene Dietrich, The Blue Angel
@@ -314,7 +315,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Brandon Montrell: Died December 23, 2022](https://culture.theotgnetwork.com/2026/12/blog-post_518.html) | 2026-12-23 | Labels: Boogie B, Brandon Montrell, Comedian, Hood History, New Orleans
 - [Ralph Fiennes: Born December 22, 1962](https://culture.theotgnetwork.com/2026/12/blog-post_895.html) | 2026-12-22 | Labels: Birthday, December 22, Harry Potter, Ralph Fiennes, Schindler's List
 - [Joe Strummer: Died December 22, 2002](https://culture.theotgnetwork.com/2026/12/blog-post_565.html) | 2026-12-22 | Labels: December 22, Joe Strummer, London Calling, Punk Rock, The Clash
-- [Giacomo Puccini: Born December 22, 1858](https://culture.theotgnetwork.com/2026/12/giacomo-puccini-born-1.html) | 2026-12-22 | Labels: Birthday, Giacomo Puccini, Italian Composers, Lucca, Opera
 
 ## O.T.G Games (Lane blog)
 
