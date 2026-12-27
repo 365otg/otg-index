@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T16:59:30Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-27T17:19:28Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 39.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 40.
 
+- [Radio City Music Hall Opened December 27, 1932 — The Showplace of the Nation](https://www.pariseighty.blog/2026/12/radio-city-music-hall-opened-december-27-1932.html) | 2026-12-27 | Labels: Music, Radio City Music Hall, Rockefeller Center, Rockettes
 - [Rap vs. Grime Turns 11 — Chip's Christmas Day Mixtape, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_601.html) | 2026-12-25 | Labels: Chip, Grime, Rap vs. Grime, Stormzy
 - [Made in the Streets Turns 13 — Fredro Starr's Album, December 25, 2013](https://www.pariseighty.blog/2026/12/made-in-the-streets-fredro-starr-december-.html) | 2026-12-25 | Labels: Fredro Starr, Hip-Hop, Made in the Streets, Onyx
 - [Atmosphere's Strictly Leakage Turns 19 — The Christmas Day Free Download From 2007](https://www.pariseighty.blog/2026/12/blog-post_390.html) | 2026-12-25 | Labels: Atmosphere, Rhymesayers, Slug, Strictly Leakage
@@ -125,10 +126,9 @@ The tech lane: gear, software and tools for working creators. Home: [https://www
 
 ## O.T.G Deals (House blog)
 
-Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](https://deals.theotgnetwork.com/). [sitemap.xml](https://deals.theotgnetwork.com/sitemap.xml) | [atom.xml](https://deals.theotgnetwork.com/atom.xml). Stories listed here: 2.
+Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](https://deals.theotgnetwork.com/). [sitemap.xml](https://deals.theotgnetwork.com/sitemap.xml) | [atom.xml](https://deals.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
 - [Mega Man 2 Launched December 24, 1988 — Capcom's Christmas Eve Classic](https://deals.theotgnetwork.com/2026/12/blog-post.html) | 2026-12-24 | Labels: Capcom, Mega Man 2, Nintendo, Video Games
-- [Kingdom Hearts II Turns 21 — The PlayStation 2 Classic, Released in Japan December 22, 2005](https://deals.theotgnetwork.com/2026/12/kingdom-hearts-ii-december-22-2005.html) | 2026-12-22 | Labels: Games, Kingdom Hearts II, PlayStation 2, Square Enix
 
 ## O.T.G History (Lane blog)
 
