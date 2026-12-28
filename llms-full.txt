@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T22:06:15Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T23:00:14Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -129,13 +129,13 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 35.
 
-- [Jennifer McClellan: Born December 28, 1972](https://history.theotgnetwork.com/2026/12/jennifer-mcclellan-born-december-1972.html) | 2026-12-28 | Labels: Black History, Congress, December 28, Virginia, Women in History
-- [Earl Hines: Born December 28, 1903 in Duquesne](https://history.theotgnetwork.com/2026/12/earl-hines-born-december-1903.html) | 2026-12-28 | Labels: Big Band, December 28, Earl Hines, Jazz, Jazz Pianist
-- [Jayne Cortez: Poet Died December 28, 2012 in New York](https://history.theotgnetwork.com/2026/12/jayne-cortez-poet-died-2012.html) | 2026-12-28 | Labels: Black Arts Movement, Bola Press, December 28, Jayne Cortez, Poetry
-- [Billy Taylor: Jazz Pianist Died December 28, 2010](https://history.theotgnetwork.com/2026/12/billy-taylor-jazz-pianist-2010.html) | 2026-12-28 | Labels: Billy Taylor, December 28, Jazz, Jazz Pianist, Kennedy Center
-- [Gayle King: Born December 28, 1954 in Chevy Chase](https://history.theotgnetwork.com/2026/12/gayle-king-born-december-1954.html) | 2026-12-28 | Labels: Birthday, CBS Mornings, December 28, Gayle King, Television
-- [Elizabeth Freeman: Died December 28, 1829 in Stockbridge](https://history.theotgnetwork.com/2026/12/elizabeth-freeman-died-december-1829.html) | 2026-12-28 | Labels: Abolition, December 28, Elizabeth Freeman, Freedom Suit, Massachusetts
-- [Denzel Washington: Born December 28, 1954](https://history.theotgnetwork.com/2026/12/denzel-washington-born-december-1954.html) | 2026-12-28 | Labels: Actors, Birthday, Black History, December 28, Denzel Washington
+- [Jennifer McClellan: Born December 28, 1972](https://history.theotgnetwork.com/2026/12/jennifer-mcclellan-born-december-1972.html) | 2026-12-28 | Labels: Black History, Congress, December 28, History, Virginia, Women in History
+- [Earl Hines: Born December 28, 1903 in Duquesne](https://history.theotgnetwork.com/2026/12/earl-hines-born-december-1903.html) | 2026-12-28 | Labels: Big Band, December 28, Earl Hines, History, Jazz, Jazz Pianist
+- [Jayne Cortez: Poet Died December 28, 2012 in New York](https://history.theotgnetwork.com/2026/12/jayne-cortez-poet-died-2012.html) | 2026-12-28 | Labels: Black Arts Movement, Bola Press, December 28, History, Jayne Cortez, Poetry
+- [Billy Taylor: Jazz Pianist Died December 28, 2010](https://history.theotgnetwork.com/2026/12/billy-taylor-jazz-pianist-2010.html) | 2026-12-28 | Labels: Billy Taylor, December 28, History, Jazz, Jazz Pianist, Kennedy Center
+- [Gayle King: Born December 28, 1954 in Chevy Chase](https://history.theotgnetwork.com/2026/12/gayle-king-born-december-1954.html) | 2026-12-28 | Labels: Birthday, CBS Mornings, December 28, Gayle King, History, Television
+- [Elizabeth Freeman: Died December 28, 1829 in Stockbridge](https://history.theotgnetwork.com/2026/12/elizabeth-freeman-died-december-1829.html) | 2026-12-28 | Labels: Abolition, December 28, Elizabeth Freeman, Freedom Suit, History, Massachusetts
+- [Denzel Washington: Born December 28, 1954](https://history.theotgnetwork.com/2026/12/denzel-washington-born-december-1954.html) | 2026-12-28 | Labels: Actors, Birthday, Black History, December 28, Denzel Washington, History
 - [Ben Kinchlow: Born December 27, 1936 in Uvalde, Texas](https://history.theotgnetwork.com/2026/12/ben-kinchlow-born-december-1936.html) | 2026-12-27 | Labels: Ben Kinchlow, Black History, December 27, Evangelist, The 700 Club
 - [Greg Gumbel: CBS Sportscaster Died December 27, 2024](https://history.theotgnetwork.com/2026/12/greg-gumbel-died-december-2024.html) | 2026-12-27 | Labels: Black History, CBS Sports, December 27, Greg Gumbel, Sports Broadcasting
 - [AASLH: History Association Founded December 27, 1940](https://history.theotgnetwork.com/2026/12/aaslh-founded-december-1940.html) | 2026-12-27 | Labels: American History, December 27, Historic Preservation, Museums, Nashville
@@ -343,10 +343,10 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [George Michael, Father Figure: Released December 28, 1987](https://music.theotgnetwork.com/2026/12/george-michael-father-figure-1987.html) | 2026-12-28 | Labels: December 28, Faith, Father Figure, George Michael, Pop Music
 - [DMX, What's My Name?: Released December 28, 1999](https://music.theotgnetwork.com/2026/12/dmx-whats-my-name-1999.html) | 2026-12-28 | Labels: ...And Then There Was X, Def Jam, DMX, Ruff Ryders, What's My Name?
 - [Lil Wayne, Drop the World: Released December 28, 2009](https://music.theotgnetwork.com/2026/12/lil-wayne-drop-the-world-2009.html) | 2026-12-28 | Labels: Cash Money Records, Drop the World, Eminem, Lil Wayne, Young Money
-- [Vol. 3... Life and Times of S. Carter: December 28, 1999](https://music.theotgnetwork.com/2026/12/vol-3-life-times-carter-1999.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Hip-Hop, Jay-Z, Vol. 3
-- [With a Song in My Heart: Stevie Wonder, December 28, 1963](https://music.theotgnetwork.com/2026/12/with-a-song-in-my-heart-1963.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Motown, Stevie Wonder, With a Song in My Heart
-- [John Legend, Get Lifted: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/get-lifted-john-legend-2004.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Get Lifted, John Legend, r&b
-- [John Legend: Born December 28, 1978 in Springfield, Ohio](https://music.theotgnetwork.com/2026/12/john-legend-born-december-1978.html) | 2026-12-28 | Labels: Birthday, December 28, John Legend, r&b, Soul Music
+- [Vol. 3... Life and Times of S. Carter: December 28, 1999](https://music.theotgnetwork.com/2026/12/vol-3-life-times-carter-1999.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Hip-Hop, Jay-Z, Music, Vol. 3
+- [With a Song in My Heart: Stevie Wonder, December 28, 1963](https://music.theotgnetwork.com/2026/12/with-a-song-in-my-heart-1963.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Motown, Music, Stevie Wonder, With a Song in My Heart
+- [John Legend, Get Lifted: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/get-lifted-john-legend-2004.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Get Lifted, John Legend, Music, r&b
+- [John Legend: Born December 28, 1978 in Springfield, Ohio](https://music.theotgnetwork.com/2026/12/john-legend-born-december-1978.html) | 2026-12-28 | Labels: Birthday, December 28, John Legend, Music, r&b, Soul Music
 - [Mary J. Blige](https://music.theotgnetwork.com/2026/12/mary-j-blige.html) | 2026-12-27 | Labels: Mary J. Blige
 - [Platinum Pyramids: Curren$y Video Released December 27, 2015](https://music.theotgnetwork.com/2026/12/platinum-pyramids-curreny-video.html) | 2026-12-27 | Labels: Canal Street Confidential, Curren$y, December 27, HIP HOP, Jet Life, Music History, On This Day, Platinum Pyramids
 - [Roni: Bobby Brown Released December 27, 1988](https://music.theotgnetwork.com/2026/12/roni-bobby-brown-released-december-27.html) | 2026-12-27 | Labels: Babyface, Bobby Brown, December 27, Don't Be Cruel, Music History, On This Day, r&b, Roni
