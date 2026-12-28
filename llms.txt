@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-28T10:00:24Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-28T11:06:49Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [The Burns-Johnson Fight: The 1908 Film of Jack Johnson's Title Win](https://www.otgdailynews.com/2026/12/blog-post_28.html): O.T.G Daily News, 2026-12-28. Labels: boxing, Jack Johnson, The Burns-Johnson Fight, Tommy Burns
+- [Sa-Roc: Born December 28, 1981](https://music.theotgnetwork.com/2026/12/sa-roc-born-december-1981.html): O.T.G Music, 2026-12-28. Labels: December 28, HIP HOP, Rhymesayers, Sa-Roc, Women in Hip Hop
+- [Terrace Martin: Born December 28, 1978](https://music.theotgnetwork.com/2026/12/terrace-martin-born-december-1978.html): O.T.G Music, 2026-12-28. Labels: December 28, Jazz, Producers, Terrace Martin, West Coast
+- [Freddie King: Died December 28, 1976](https://music.theotgnetwork.com/2026/12/freddie-king-died-december-1976.html): O.T.G Music, 2026-12-28. Labels: Blues, December 28, Freddie King, Guitarists, Texas Blues
+- [Sam Levenson: Born December 28, 1911](https://music.theotgnetwork.com/2026/12/sam-levenson-born-december-1911.html): O.T.G Music, 2026-12-28. Labels: Apollo Records, Comedy, December 28, Sam Levenson, Television
 - [Freddie Spruell: Born December 28, 1893](https://music.theotgnetwork.com/2026/12/freddie-spruell-born-december-1893.html): O.T.G Music, 2026-12-28. Labels: Blues, December 28, Delta Blues, Freddie Spruell, Okeh Records
 - [Sarah Vaughan, Love Songs: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/sarah-vaughan-love-songs-2004.html): O.T.G Music, 2026-12-28. Labels: Albums, December 28, Jazz, Legacy Recordings, Sarah Vaughan
 - [Jennifer McClellan: Born December 28, 1972](https://history.theotgnetwork.com/2026/12/jennifer-mcclellan-born-december-1972.html): O.T.G History, 2026-12-28. Labels: Black History, Congress, December 28, Virginia, Women in History
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [O.T.G Daily News Reports — December 28, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-28-2026.html): O.T.G Daily News, 2026-12-28. Labels: Almanac, December 28, O.T.G Daily News, Podcast
 - [Stan Lee: Born December 28, 1922 in New York City](https://comics.theotgnetwork.com/2026/12/stan-lee-born-december-1922.html): O.T.G Comics, 2026-12-28. Labels: Birthday, Comic Books, December 28, Marvel Comics, Stan Lee
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html): PARIS EIGHTY, 2026-12-28. Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
-- [Marlene Dietrich Was Born December 27, 1901 — The Blue Angel Star From Berlin](https://www.otgdailynews.com/2026/12/marlene-dietrich-born-december-27-1901.html): O.T.G Daily News, 2026-12-28. Labels: Classic Film, Culture, Marlene Dietrich, The Blue Angel
-- [Louis Pasteur Was Born December 27, 1822 — The Father of Germ Theory](https://www.otgdailynews.com/2026/12/louis-pasteur-born-december-27-1822.html): O.T.G Daily News, 2026-12-28. Labels: History, Louis Pasteur, Science
-- [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html): PARIS EIGHTY, 2026-12-28. Labels: Hayley Williams, Music, Paramore
-- [Carrie Fisher Died December 27, 2016 — Princess Leia, Writer, and Force of Nature](https://www.otgdailynews.com/2026/12/carrie-fisher-died-december-27-2016.html): O.T.G Daily News, 2026-12-28. Labels: Carrie Fisher, Princess Leia, Star Wars
-- [Traffic Opened December 27, 2000 — Soderbergh's Oscar-Winning Drug War Epic](https://www.otgdailynews.com/2026/12/traffic-opened-december-27-2000.html): O.T.G Daily News, 2026-12-27. Labels: Benicio del Toro, Film, Steven Soderbergh, Traffic
 
 ## Optional
 
