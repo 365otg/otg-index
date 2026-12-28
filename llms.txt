@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-28T12:06:36Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-28T13:00:17Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Ollie West: Grays Pitcher Born December 28, 1913](https://sports.theotgnetwork.com/2026/12/ollie-west-born-december-1913.html): O.T.G Sports, 2026-12-28. Labels: Chicago American Giants, December 28, Homestead Grays, Negro Leagues, Ollie West
+- [Rosey Davis: Stars Pitcher Died December 28, 1968](https://sports.theotgnetwork.com/2026/12/rosey-davis-died-december-1968.html): O.T.G Sports, 2026-12-28. Labels: December 28, Negro Leagues, Pitchers, Rosey Davis, St. Louis Stars
+- [Billy Taylor Died December 28, 2010 — The Jazz Pianist Who Taught America to Listen](https://www.otgdailynews.com/2026/12/blog-post_192.html): O.T.G Daily News, 2026-12-28. Labels: Billy Taylor, Jazz, Piano
+- [Harry Else: All-Star Died December 28, 1986](https://sports.theotgnetwork.com/2026/12/harry-else-died-december-1986.html): O.T.G Sports, 2026-12-28. Labels: Chicago American Giants, December 28, Harry Else, Kansas City Monarchs, Negro Leagues
+- [Arthur Gilliard: Pitcher Died December 28, 1950](https://sports.theotgnetwork.com/2026/12/arthur-gilliard-died-december-1950.html): O.T.G Sports, 2026-12-28. Labels: Alabama, Arthur Gilliard, Birmingham Giants, December 28, Negro Leagues
 - [Gayle King Was Born December 28, 1954 — From Local News to CBS Mornings](https://www.otgdailynews.com/2026/12/blog-post_181.html): O.T.G Daily News, 2026-12-28. Labels: Broadcasting, CBS Mornings, Gayle King
 - [Hipolito Arenas: Died December 28, 1995 in Tampa](https://sports.theotgnetwork.com/2026/12/hipolito-arenas-died-december-1995.html): O.T.G Sports, 2026-12-28. Labels: Atlanta Black Crackers, December 28, Hipolito Arenas, Negro Leagues, Tampa
 - [Amir Esmailian: XO Co-Founder Born December 28, 1983](https://music.theotgnetwork.com/2026/12/amir-esmailian-born-december-1983.html): O.T.G Music, 2026-12-28. Labels: Amir Esmailian, December 28, Music Executive, The Weeknd, XO Records
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [DMX, What's My Name?: Released December 28, 1999](https://music.theotgnetwork.com/2026/12/dmx-whats-my-name-1999.html): O.T.G Music, 2026-12-28. Labels: ...And Then There Was X, Def Jam, DMX, Ruff Ryders, What's My Name?
 - [Lil Wayne, Drop the World: Released December 28, 2009](https://music.theotgnetwork.com/2026/12/lil-wayne-drop-the-world-2009.html): O.T.G Music, 2026-12-28. Labels: Cash Money Records, Drop the World, Eminem, Lil Wayne, Young Money
 - [Vol. 3... Life and Times of S. Carter: December 28, 1999](https://music.theotgnetwork.com/2026/12/vol-3-life-times-carter-1999.html): O.T.G Music, 2026-12-28. Labels: Album Anniversary, December 28, Hip-Hop, Jay-Z, Vol. 3
-- [With a Song in My Heart: Stevie Wonder, December 28, 1963](https://music.theotgnetwork.com/2026/12/with-a-song-in-my-heart-1963.html): O.T.G Music, 2026-12-28. Labels: Album Anniversary, December 28, Motown, Stevie Wonder, With a Song in My Heart
-- [O. J. Simpson: Juice on the Loose Aired December 28, 1974](https://movies.theotgnetwork.com/2026/12/juice-on-the-loose-1974.html): O.T.G Movies, 2026-12-28. Labels: December 28, Documentary, George A. Romero, Juice on the Loose, O. J. Simpson
-- [Wake Up, Ron Burgundy: Released December 28, 2004](https://movies.theotgnetwork.com/2026/12/wake-up-ron-burgundy-2004.html): O.T.G Movies, 2026-12-28. Labels: Anchorman, Comedy Films, December 28, Wake Up Ron Burgundy, Will Ferrell
-- [Denzel Washington Turns 72 — Born December 28, 1954, in Mount Vernon](https://www.otgdailynews.com/2026/12/denzel-washington-turns-72-born-december-28-1954.html): O.T.G Daily News, 2026-12-28. Labels: Academy Awards, Actor, Denzel Washington, Film
-- [John Legend, Get Lifted: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/get-lifted-john-legend-2004.html): O.T.G Music, 2026-12-28. Labels: Album Anniversary, December 28, Get Lifted, John Legend, r&b
 
 ## Optional
 
