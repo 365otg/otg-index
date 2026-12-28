@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-28T11:06:49Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-28T12:06:36Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Gayle King Was Born December 28, 1954 — From Local News to CBS Mornings](https://www.otgdailynews.com/2026/12/blog-post_181.html): O.T.G Daily News, 2026-12-28. Labels: Broadcasting, CBS Mornings, Gayle King
+- [Hipolito Arenas: Died December 28, 1995 in Tampa](https://sports.theotgnetwork.com/2026/12/hipolito-arenas-died-december-1995.html): O.T.G Sports, 2026-12-28. Labels: Atlanta Black Crackers, December 28, Hipolito Arenas, Negro Leagues, Tampa
+- [Amir Esmailian: XO Co-Founder Born December 28, 1983](https://music.theotgnetwork.com/2026/12/amir-esmailian-born-december-1983.html): O.T.G Music, 2026-12-28. Labels: Amir Esmailian, December 28, Music Executive, The Weeknd, XO Records
+- [Elizabeth Freeman Died December 28, 1829 — Mum Bett, Who Sued for Her Freedom and Won](https://www.otgdailynews.com/2026/12/elizabeth-freeman-mum-bett-died-.html): O.T.G Daily News, 2026-12-28. Labels: Black History, Elizabeth Freeman, Mum Bett
+- [Johnny Otis: Born December 28, 1921](https://music.theotgnetwork.com/2026/12/johnny-otis-born-december-1921.html): O.T.G Music, 2026-12-28. Labels: Bandleaders, December 28, Johnny Otis, Rhythm and Blues, Rock and Roll Hall of Fame
+- [Mr. Lif: Born December 28, 1977](https://music.theotgnetwork.com/2026/12/mr-lif-born-december-1977.html): O.T.G Music, 2026-12-28. Labels: Boston, December 28, Definitive Jux, HIP HOP, Mr. Lif
 - [The Burns-Johnson Fight: The 1908 Film of Jack Johnson's Title Win](https://www.otgdailynews.com/2026/12/blog-post_28.html): O.T.G Daily News, 2026-12-28. Labels: boxing, Jack Johnson, The Burns-Johnson Fight, Tommy Burns
 - [Sa-Roc: Born December 28, 1981](https://music.theotgnetwork.com/2026/12/sa-roc-born-december-1981.html): O.T.G Music, 2026-12-28. Labels: December 28, HIP HOP, Rhymesayers, Sa-Roc, Women in Hip Hop
 - [Terrace Martin: Born December 28, 1978](https://music.theotgnetwork.com/2026/12/terrace-martin-born-december-1978.html): O.T.G Music, 2026-12-28. Labels: December 28, Jazz, Producers, Terrace Martin, West Coast
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Wake Up, Ron Burgundy: Released December 28, 2004](https://movies.theotgnetwork.com/2026/12/wake-up-ron-burgundy-2004.html): O.T.G Movies, 2026-12-28. Labels: Anchorman, Comedy Films, December 28, Wake Up Ron Burgundy, Will Ferrell
 - [Denzel Washington Turns 72 — Born December 28, 1954, in Mount Vernon](https://www.otgdailynews.com/2026/12/denzel-washington-turns-72-born-december-28-1954.html): O.T.G Daily News, 2026-12-28. Labels: Academy Awards, Actor, Denzel Washington, Film
 - [John Legend, Get Lifted: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/get-lifted-john-legend-2004.html): O.T.G Music, 2026-12-28. Labels: Album Anniversary, December 28, Get Lifted, John Legend, r&b
-- [John Legend: Born December 28, 1978 in Springfield, Ohio](https://music.theotgnetwork.com/2026/12/john-legend-born-december-1978.html): O.T.G Music, 2026-12-28. Labels: Birthday, December 28, John Legend, r&b, Soul Music
-- [Henry Highland Garnet Reached Liberia December 28, 1881 — And Died There](https://www.otgdailynews.com/2026/12/henry-highland-garnet-reached-liberia-december-28-1881.html): O.T.G Daily News, 2026-12-28. Labels: Abolitionist, Black History, Henry Highland Garnet, Liberia
-- [Denzel Washington: Born December 28, 1954](https://history.theotgnetwork.com/2026/12/denzel-washington-born-december-1954.html): O.T.G History, 2026-12-28. Labels: Actors, Birthday, Black History, December 28, Denzel Washington
-- [O.T.G Daily News Reports — December 28, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-28-2026.html): O.T.G Daily News, 2026-12-28. Labels: Almanac, December 28, O.T.G Daily News, Podcast
-- [Stan Lee: Born December 28, 1922 in New York City](https://comics.theotgnetwork.com/2026/12/stan-lee-born-december-1922.html): O.T.G Comics, 2026-12-28. Labels: Birthday, Comic Books, December 28, Marvel Comics, Stan Lee
-- [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html): PARIS EIGHTY, 2026-12-28. Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 
 ## Optional
 

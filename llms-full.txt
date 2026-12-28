@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T11:06:49Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T12:06:36Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Gayle King Was Born December 28, 1954 — From Local News to CBS Mornings](https://www.otgdailynews.com/2026/12/blog-post_181.html) | 2026-12-28 | Labels: Broadcasting, CBS Mornings, Gayle King
+- [Elizabeth Freeman Died December 28, 1829 — Mum Bett, Who Sued for Her Freedom and Won](https://www.otgdailynews.com/2026/12/elizabeth-freeman-mum-bett-died-.html) | 2026-12-28 | Labels: Black History, Elizabeth Freeman, Mum Bett
 - [The Burns-Johnson Fight: The 1908 Film of Jack Johnson's Title Win](https://www.otgdailynews.com/2026/12/blog-post_28.html) | 2026-12-28 | Labels: boxing, Jack Johnson, The Burns-Johnson Fight, Tommy Burns
 - [Wake Up, Ron Burgundy Turns 22 — The Lost Movie, Released December 28, 2004](https://www.otgdailynews.com/2026/12/blog-post_27.html) | 2026-12-28 | Labels: Anchorman, Film, Ron Burgundy, Wake Up, Will Ferrell
 - [Denzel Washington Turns 72 — Born December 28, 1954, in Mount Vernon](https://www.otgdailynews.com/2026/12/denzel-washington-turns-72-born-december-28-1954.html) | 2026-12-28 | Labels: Academy Awards, Actor, Denzel Washington, Film
@@ -61,12 +63,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Dreamgirls Turns 20 — Beyoncé, Jennifer Hudson and the December 25, 2006 Opening](https://www.otgdailynews.com/2026/12/dreamgirls-december-25-2006.html) | 2026-12-25 | Labels: Beyoncé, Dreamgirls, Film, Jennifer Hudson
 - [Christmas Day — The December 25 Celebration First Recorded in Rome in 336](https://www.otgdailynews.com/2026/12/christmas-day-december-25.html) | 2026-12-25 | Labels: Christmas, Christmas Day, Holidays
 - [O.T.G Daily News Reports — December 25, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-25-2026.html) | 2026-12-25 | Labels: Almanac, December 25, O.T.G Daily News, Podcast
-- [Jack London Opened December 24, 1943 — The Biopic of the Call of the Wild Author](https://www.otgdailynews.com/2026/12/blog-post_888.html) | 2026-12-25 | Labels: Film, Jack London, Michael O'Shea, Susan Hayward
-- [Ryan Seacrest Was Born December 24, 1974 — From Atlanta Radio to American Idol](https://www.otgdailynews.com/2026/12/blog-post_925.html) | 2026-12-25 | Labels: American Idol, Radio, Ryan Seacrest, Wheel of Fortune
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 44.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 43.
 
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
@@ -111,7 +111,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [B Boy Baby Turns 19 — Mutya Buena and Amy Winehouse, Released December 23, 2007](https://www.pariseighty.blog/2026/12/b-boy-baby-mutya-buena-december-23-2007.html) | 2026-12-23 | Labels: Amy Winehouse, B Boy Baby, Mutya Buena, r&b
 - [Earned It Turns 12 — The Weeknd's Fifty Shades Single, Released December 23, 2014](https://www.pariseighty.blog/2026/12/earned-it-the-weeknd-december-23-2014.html) | 2026-12-23 | Labels: Earned It, Fifty Shades of Grey, r&b, The Weeknd
 - [Lost Files Turns 4 — YoungBoy Never Broke Again's Compilation, Released December 23, 2022](https://www.pariseighty.blog/2026/12/lost-files-youngboy-never-broke-again-december-23-2022.html) | 2026-12-23 | Labels: Hip-Hop, Lost Files, NBA YoungBoy, YoungBoy Never Broke Again
-- [Mic Check Turns 22 — Juelz Santana's Lead Single, Released December 23, 2004](https://www.pariseighty.blog/2026/12/mic-check-juelz-santana-december-23-2004.html) | 2026-12-23 | Labels: Dipset, Hip-Hop, Juelz Santana, Mic Check
 
 ## Supply The Work (House blog)
 
@@ -172,8 +171,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 44.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 45.
 
+- [Hipolito Arenas: Died December 28, 1995 in Tampa](https://sports.theotgnetwork.com/2026/12/hipolito-arenas-died-december-1995.html) | 2026-12-28 | Labels: Atlanta Black Crackers, December 28, Hipolito Arenas, Negro Leagues, Tampa
 - [Bo Jackson](https://sports.theotgnetwork.com/2026/12/bo-jackson.html) | 2026-12-27 | Labels: Bo Jackson
 - [Larisa Latynina: Born December 27, 1934](https://sports.theotgnetwork.com/2026/12/larisa-latynina-born-1934.html) | 2026-12-27 | Labels: December 27, Gymnastics, Larisa Latynina, Olympic Games, Soviet Union
 - [Bob Evans: Born December 27, 1910](https://sports.theotgnetwork.com/2026/12/bob-evans-born-december-1910.html) | 2026-12-27 | Labels: Baseball History, Bob Evans, December 27, Negro Leagues, Newark Eagles
@@ -331,6 +331,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Amir Esmailian: XO Co-Founder Born December 28, 1983](https://music.theotgnetwork.com/2026/12/amir-esmailian-born-december-1983.html) | 2026-12-28 | Labels: Amir Esmailian, December 28, Music Executive, The Weeknd, XO Records
+- [Johnny Otis: Born December 28, 1921](https://music.theotgnetwork.com/2026/12/johnny-otis-born-december-1921.html) | 2026-12-28 | Labels: Bandleaders, December 28, Johnny Otis, Rhythm and Blues, Rock and Roll Hall of Fame
+- [Mr. Lif: Born December 28, 1977](https://music.theotgnetwork.com/2026/12/mr-lif-born-december-1977.html) | 2026-12-28 | Labels: Boston, December 28, Definitive Jux, HIP HOP, Mr. Lif
 - [Sa-Roc: Born December 28, 1981](https://music.theotgnetwork.com/2026/12/sa-roc-born-december-1981.html) | 2026-12-28 | Labels: December 28, HIP HOP, Rhymesayers, Sa-Roc, Women in Hip Hop
 - [Terrace Martin: Born December 28, 1978](https://music.theotgnetwork.com/2026/12/terrace-martin-born-december-1978.html) | 2026-12-28 | Labels: December 28, Jazz, Producers, Terrace Martin, West Coast
 - [Freddie King: Died December 28, 1976](https://music.theotgnetwork.com/2026/12/freddie-king-died-december-1976.html) | 2026-12-28 | Labels: Blues, December 28, Freddie King, Guitarists, Texas Blues
@@ -378,9 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Rich Than Famous: Rich the Kid's Christmas Tape](https://music.theotgnetwork.com/2026/12/rich-than-famous-christmas-tape.html) | 2026-12-25 | Labels: December 25, Mixtapes, Quality Control, Rich Than Famous, Rich the Kid
 - [Rap vs. Grime: Chip's Christmas Day Mixtape](https://music.theotgnetwork.com/2026/12/rap-vs-grime-christmas-day-mixtape.html) | 2026-12-25 | Labels: Chip, December 25, Grime, Mixtapes, Rap vs. Grime
 - [Belle Baker Born in New York on December 25, 1893](https://music.theotgnetwork.com/2026/12/belle-baker-born-new-york-1893.html) | 2026-12-25 | Labels: Broadway, December 25, Irving Berlin, Jazz Age Singers, Vaudeville
-- [Eddie Taylor Dies on December 25, 1985 in Chicago](https://music.theotgnetwork.com/2026/12/eddie-taylor-dies-december-1985.html) | 2026-12-25 | Labels: Blues Guitarists, Chicago Blues, December 25, Jimmy Reed, Obituaries
-- [Alberta Adams, Detroit's Queen of the Blues, Dies at 97](https://music.theotgnetwork.com/2026/12/alberta-adams-dies-december-2014.html) | 2026-12-25 | Labels: Chess Records, December 25, Detroit, Detroit Blues, Obituaries
-- [London Boy: Chip's Christmas Day 2012 Grand Hustle Mixtape](https://music.theotgnetwork.com/2026/12/london-boy-chip-christmas-2012.html) | 2026-12-25 | Labels: Chip, December 25, Grand Hustle, Mixtapes, UK Rap
 
 ## O.T.G Shoes (Lane blog)
 
