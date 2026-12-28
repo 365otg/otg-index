@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T01:01:39Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T01:42:39Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Marlene Dietrich Was Born December 27, 1901 — The Blue Angel Star From Berlin](https://www.otgdailynews.com/2026/12/marlene-dietrich-born-december-27-1901.html) | 2026-12-28 | Labels: Classic Film, Culture, Marlene Dietrich, The Blue Angel
+- [Louis Pasteur Was Born December 27, 1822 — The Father of Germ Theory](https://www.otgdailynews.com/2026/12/louis-pasteur-born-december-27-1822.html) | 2026-12-28 | Labels: History, Louis Pasteur, Science
 - [Carrie Fisher Died December 27, 2016 — Princess Leia, Writer, and Force of Nature](https://www.otgdailynews.com/2026/12/carrie-fisher-died-december-27-2016.html) | 2026-12-28 | Labels: Carrie Fisher, Princess Leia, Star Wars
 - [Traffic Opened December 27, 2000 — Soderbergh's Oscar-Winning Drug War Epic](https://www.otgdailynews.com/2026/12/traffic-opened-december-27-2000.html) | 2026-12-27 | Labels: Benicio del Toro, Film, Steven Soderbergh, Traffic
 - [Larisa Latynina Was Born December 27, 1934 — The Gymnast With 18 Olympic Medals](https://www.otgdailynews.com/2026/12/larisa-latynina-born-december-27-1934.html) | 2026-12-27 | Labels: Gymnastics, Larisa Latynina, Olympics, Soviet Union
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Anthony Fauci Was Born December 24, 1940 — From a Brooklyn Pharmacy to NIAID](https://www.otgdailynews.com/2026/12/blog-post_372.html) | 2026-12-24 | Labels: Anthony Fauci, Medicine, NIAID, Public Health
 - [Herman Purcell Died December 24, 2005 — Memphis Red Sox Pitcher of 1947](https://www.otgdailynews.com/2026/12/blog-post_80.html) | 2026-12-24 | Labels: Baseball, Herman Purcell, Memphis Red Sox, Negro Leagues
 - [Wesley Barrow Died Christmas Eve, 1965 — 'The Skipper' of Black Baseball](https://www.otgdailynews.com/2026/12/blog-post_24.html) | 2026-12-24 | Labels: Black Baseball, Negro Leagues, New Orleans, Wesley Barrow
-- [Walter B. Rogers Died December 24, 1939 — The Man Behind Victor's Sound](https://www.otgdailynews.com/2026/12/walter-b-rogers-died-december-24-1939.html) | 2026-12-24 | Labels: Conductors, John Philip Sousa, Victor Talking Machine Company, Walter B. Rogers
-- [Carl Brisson Was Born December 24, 1893 — The Dane Who Dazzled Hitchcock](https://www.otgdailynews.com/2026/12/carl-brisson-born-december-24-1893.html) | 2026-12-24 | Labels: Alfred Hitchcock, Carl Brisson, Danish Cinema, The Manxman
 
 ## Paris Eighty (House blog)
 
