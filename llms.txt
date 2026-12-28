@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-28T13:00:17Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-28T14:06:26Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Jennifer McClellan Was Born December 28, 1972 — Virginia's First Black Woman in Congress](https://www.otgdailynews.com/2026/12/jennifer-mcclellan-born-december-28-1972.html): O.T.G Daily News, 2026-12-28. Labels: Black History, Congress, Jennifer McClellan, Virginia
+- [John Veney: Homestead Grays Catcher Died December 28, 1955](https://sports.theotgnetwork.com/2026/12/john-veney-died-december-1955.html): O.T.G Sports, 2026-12-28. Labels: Baseball History, December 28, Homestead Grays, Negro Leagues, O.T.G Sports
+- [Cotton Williams: Eagles Arm Died December 28, 2000](https://sports.theotgnetwork.com/2026/12/cotton-williams-died-december-2000.html): O.T.G Sports, 2026-12-28. Labels: Cotton Williams, December 28, Negro Leagues, Newark Eagles, Philadelphia
+- [Earl Hines Was Born December 28, 1903 — Fatha, the Father of Modern Jazz Piano](https://www.otgdailynews.com/2026/12/blog-post_466.html): O.T.G Daily News, 2026-12-28. Labels: Earl Hines, Jazz, Piano
+- [Cocaína García: Cuban Ace Born December 28, 1905](https://sports.theotgnetwork.com/2026/12/cocaina-garcia-born-december-1905.html): O.T.G Sports, 2026-12-28. Labels: Cocaína García, Cuban Stars, December 28, Negro Leagues, New York Cubans
+- [Joe Ranson: Elites Catcher Born December 28, 1900](https://sports.theotgnetwork.com/2026/12/joe-ranson-born-december-1900.html): O.T.G Sports, 2026-12-28. Labels: Cleveland Elites, December 28, Joe Ranson, Negro Leagues, New Orleans
 - [Ollie West: Grays Pitcher Born December 28, 1913](https://sports.theotgnetwork.com/2026/12/ollie-west-born-december-1913.html): O.T.G Sports, 2026-12-28. Labels: Chicago American Giants, December 28, Homestead Grays, Negro Leagues, Ollie West
 - [Rosey Davis: Stars Pitcher Died December 28, 1968](https://sports.theotgnetwork.com/2026/12/rosey-davis-died-december-1968.html): O.T.G Sports, 2026-12-28. Labels: December 28, Negro Leagues, Pitchers, Rosey Davis, St. Louis Stars
 - [Billy Taylor Died December 28, 2010 — The Jazz Pianist Who Taught America to Listen](https://www.otgdailynews.com/2026/12/blog-post_192.html): O.T.G Daily News, 2026-12-28. Labels: Billy Taylor, Jazz, Piano
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Billy Taylor: Jazz Pianist Died December 28, 2010](https://history.theotgnetwork.com/2026/12/billy-taylor-jazz-pianist-2010.html): O.T.G History, 2026-12-28. Labels: Billy Taylor, December 28, Jazz, Jazz Pianist, Kennedy Center
 - [Gayle King: Born December 28, 1954 in Chevy Chase](https://history.theotgnetwork.com/2026/12/gayle-king-born-december-1954.html): O.T.G History, 2026-12-28. Labels: Birthday, CBS Mornings, December 28, Gayle King, Television
 - [Elizabeth Freeman: Died December 28, 1829 in Stockbridge](https://history.theotgnetwork.com/2026/12/elizabeth-freeman-died-december-1829.html): O.T.G History, 2026-12-28. Labels: Abolition, December 28, Elizabeth Freeman, Freedom Suit, Massachusetts
-- [The Burns-Johnson Fight: First Shown December 28, 1908](https://movies.theotgnetwork.com/2026/12/burns-johnson-fight-film-1908.html): O.T.G Movies, 2026-12-28. Labels: Boxing, December 28, Documentary Film, Jack Johnson, The Burns-Johnson Fight
-- [George Michael, Father Figure: Released December 28, 1987](https://music.theotgnetwork.com/2026/12/george-michael-father-figure-1987.html): O.T.G Music, 2026-12-28. Labels: December 28, Faith, Father Figure, George Michael, Pop Music
-- [Wake Up, Ron Burgundy Turns 22 — The Lost Movie, Released December 28, 2004](https://www.otgdailynews.com/2026/12/blog-post_27.html): O.T.G Daily News, 2026-12-28. Labels: Anchorman, Film, Ron Burgundy, Wake Up, Will Ferrell
-- [DMX, What's My Name?: Released December 28, 1999](https://music.theotgnetwork.com/2026/12/dmx-whats-my-name-1999.html): O.T.G Music, 2026-12-28. Labels: ...And Then There Was X, Def Jam, DMX, Ruff Ryders, What's My Name?
-- [Lil Wayne, Drop the World: Released December 28, 2009](https://music.theotgnetwork.com/2026/12/lil-wayne-drop-the-world-2009.html): O.T.G Music, 2026-12-28. Labels: Cash Money Records, Drop the World, Eminem, Lil Wayne, Young Money
-- [Vol. 3... Life and Times of S. Carter: December 28, 1999](https://music.theotgnetwork.com/2026/12/vol-3-life-times-carter-1999.html): O.T.G Music, 2026-12-28. Labels: Album Anniversary, December 28, Hip-Hop, Jay-Z, Vol. 3
 
 ## Optional
 
