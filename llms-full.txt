@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T14:06:26Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T15:11:15Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -168,8 +168,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 48.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 45.
 
+- [Douglas Sydnor: Negro League Outfielder Born December 28, 1919](https://sports.theotgnetwork.com/2026/12/douglas-sydnor-born-december-1919.html) | 2026-12-28 | Labels: Baseball History, December 28, Negro Leagues, New York Black Yankees, O.T.G Sports
 - [John Veney: Homestead Grays Catcher Died December 28, 1955](https://sports.theotgnetwork.com/2026/12/john-veney-died-december-1955.html) | 2026-12-28 | Labels: Baseball History, December 28, Homestead Grays, Negro Leagues, O.T.G Sports
 - [Cotton Williams: Eagles Arm Died December 28, 2000](https://sports.theotgnetwork.com/2026/12/cotton-williams-died-december-2000.html) | 2026-12-28 | Labels: Cotton Williams, December 28, Negro Leagues, Newark Eagles, Philadelphia
 - [Cocaína García: Cuban Ace Born December 28, 1905](https://sports.theotgnetwork.com/2026/12/cocaina-garcia-born-december-1905.html) | 2026-12-28 | Labels: Cocaína García, Cuban Stars, December 28, Negro Leagues, New York Cubans
@@ -214,10 +215,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Jabbo Andrews: Born December 23, 1907 in Burnsville](https://sports.theotgnetwork.com/2026/12/jabbo-andrews-born-1907.html) | 2026-12-23 | Labels: Birmingham Black Barons, Indianapolis ABCs, Jabbo Andrews, Negro Leagues, Negro National League
 - [Wilmer Harris: Died December 23, 2004](https://sports.theotgnetwork.com/2026/12/wilmer-harris-died-december-2004.html) | 2026-12-23 | Labels: Baseball History, December 23, Negro Leagues, Philadelphia Stars, Wilmer Harris
 - [Lincoln Williams: Born December 23, 1917](https://sports.theotgnetwork.com/2026/12/lincoln-williams-born-december-1917.html) | 2026-12-23 | Labels: Baseball History, December 23, Lincoln Williams, Negro Leagues, New York Cubans
-- [Vet Barnes: Born December 23, 1911](https://sports.theotgnetwork.com/2026/12/vet-barnes-born-december-1911.html) | 2026-12-23 | Labels: Baseball History, December 23, Kansas City Monarchs, Negro Leagues, Vet Barnes
-- [Victoriano Sosa: Born December 23, 1918](https://sports.theotgnetwork.com/2026/12/victoriano-sosa-born-december-1918.html) | 2026-12-23 | Labels: Baseball History, December 23, Homestead Grays, Negro Leagues, Victoriano Sosa
-- [Dan Wilson: Died December 23, 1986](https://sports.theotgnetwork.com/2026/12/dan-wilson-died-1986.html) | 2026-12-23 | Labels: Dan Wilson, December 23, Negro Leagues, Outfielder, Pittsburgh Crawfords
-- [Bienvenido Jiménez: Died December 23, 1951](https://sports.theotgnetwork.com/2026/12/bienvenido-jimenez-died-1951.html) | 2026-12-23 | Labels: Bienvenido Jiménez, Cuba, Cuban Stars, Negro Leagues, Second Baseman
 
 ## O.T.G Travel (Lane blog)
 
@@ -285,8 +282,11 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 27.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
+- [Lemmy Kilmister: Motörhead Founder Died December 28, 2015](https://culture.theotgnetwork.com/2026/12/lemmy-kilmister-died-december-2015.html) | 2026-12-28 | Labels: December 28, Heavy Metal, Motörhead, O.T.G Culture, Rock Music
+- [Dennis Wilson: Beach Boys Drummer Died December 28, 1983](https://culture.theotgnetwork.com/2026/12/dennis-wilson-died-december-1983.html) | 2026-12-28 | Labels: December 28, Drummers, O.T.G Culture, Rock Music, The Beach Boys
+- [Brigitte Bardot: French Screen Icon Died December 28, 2025](https://culture.theotgnetwork.com/2026/12/brigitte-bardot-died-december-2025.html) | 2026-12-28 | Labels: Animal Rights, December 28, Film History, French Cinema, O.T.G Culture
 - [Kim Coles](https://culture.theotgnetwork.com/2026/12/kim-coles.html) | 2026-12-27 | Labels: Kim Coles
 - [Timothée Chalamet: Born December 27, 1995](https://culture.theotgnetwork.com/2026/12/timothee-chalamet-born-1995.html) | 2026-12-27 | Labels: Call Me by Your Name, December 27, Dune, New York City, Timothée Chalamet
 - [Marlene Dietrich: Born December 27, 1901](https://culture.theotgnetwork.com/2026/12/marlene-dietrich-born-1901.html) | 2026-12-27 | Labels: Berlin, December 27, Hollywood, Marlene Dietrich, The Blue Angel
