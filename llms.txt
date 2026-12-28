@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-28T02:06:45Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-28T06:00:40Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [John Legend, Get Lifted: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/get-lifted-john-legend-2004.html): O.T.G Music, 2026-12-28. Labels: Album Anniversary, December 28, Get Lifted, John Legend, r&b
+- [John Legend: Born December 28, 1978 in Springfield, Ohio](https://music.theotgnetwork.com/2026/12/john-legend-born-december-1978.html): O.T.G Music, 2026-12-28. Labels: Birthday, December 28, John Legend, r&b, Soul Music
+- [Henry Highland Garnet Reached Liberia December 28, 1881 — And Died There](https://www.otgdailynews.com/2026/12/henry-highland-garnet-reached-liberia-december-28-1881.html): O.T.G Daily News, 2026-12-28. Labels: Abolitionist, Black History, Henry Highland Garnet, Liberia
+- [Denzel Washington: Born December 28, 1954](https://history.theotgnetwork.com/2026/12/denzel-washington-born-december-1954.html): O.T.G History, 2026-12-28. Labels: Actors, Birthday, Black History, December 28, Denzel Washington
+- [O.T.G Daily News Reports — December 28, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-28-2026.html): O.T.G Daily News, 2026-12-28. Labels: Almanac, December 28, O.T.G Daily News, Podcast
+- [Stan Lee: Born December 28, 1922 in New York City](https://comics.theotgnetwork.com/2026/12/stan-lee-born-december-1922.html): O.T.G Comics, 2026-12-28. Labels: Birthday, Comic Books, December 28, Marvel Comics, Stan Lee
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html): PARIS EIGHTY, 2026-12-28. Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Marlene Dietrich Was Born December 27, 1901 — The Blue Angel Star From Berlin](https://www.otgdailynews.com/2026/12/marlene-dietrich-born-december-27-1901.html): O.T.G Daily News, 2026-12-28. Labels: Classic Film, Culture, Marlene Dietrich, The Blue Angel
 - [Louis Pasteur Was Born December 27, 1822 — The Father of Germ Theory](https://www.otgdailynews.com/2026/12/louis-pasteur-born-december-27-1822.html): O.T.G Daily News, 2026-12-28. Labels: History, Louis Pasteur, Science
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Governor's "Here We Go Again" Featuring 50 Cent Dropped December 27, 2010](https://www.pariseighty.blog/2026/12/governor-here-we-go-again-50-cent-december-27-2010.html): PARIS EIGHTY, 2026-12-27. Labels: 50 Cent, G-Unit Records, Governor, Music
 - [Radio City Music Hall Opened December 27, 1932 — The Showplace of the Nation](https://www.pariseighty.blog/2026/12/radio-city-music-hall-opened-december-27-1932.html): PARIS EIGHTY, 2026-12-27. Labels: Music, Radio City Music Hall, Rockefeller Center, Rockettes
 - [The American Association for State and Local History Was Born December 27, 1940](https://www.otgdailynews.com/2026/12/american-association-state-local-history-founded-december-27-1940.html): O.T.G Daily News, 2026-12-27. Labels: AASLH, American Association for State and Local History, Local History, Museums
-- [Mysterious Crossing Opened December 27, 1936 — Murder on the Mississippi](https://www.otgdailynews.com/2026/12/mysterious-crossing-released-december-27-1936.html): O.T.G Daily News, 2026-12-27. Labels: Andy Devine, Film, James Dunn, Mysterious Crossing
-- [Death to 2020 Turns Six — The Mockumentary That Buried the Worst Year on Record](https://www.otgdailynews.com/2026/12/death-to-2020-released-december-27-2020.html): O.T.G Daily News, 2026-12-27. Labels: Charlie Brooker, Death to 2020, Film, Netflix
-- [John Amos Was Born December 27, 1939 — James Evans Sr. and the Adult Kunta Kinte](https://www.otgdailynews.com/2026/12/john-amos-born-december-27-1939-good-times.html): O.T.G Daily News, 2026-12-27. Labels: Good Times, John Amos, Roots, Television
-- [Platinum Pyramids: Curren$y Video Released December 27, 2015](https://music.theotgnetwork.com/2026/12/platinum-pyramids-curreny-video.html): O.T.G Music, 2026-12-27. Labels: Canal Street Confidential, Curren$y, December 27, HIP HOP, Jet Life
-- [Timothée Chalamet: Born December 27, 1995](https://culture.theotgnetwork.com/2026/12/timothee-chalamet-born-1995.html): O.T.G Culture, 2026-12-27. Labels: Call Me by Your Name, December 27, Dune, New York City, Timothée Chalamet
-- [Shelly-Ann Fraser-Pryce Turns 40 — Born December 27, 1986, Jamaica's Pocket Rocket](https://www.otgdailynews.com/2026/12/shelly-ann-fraser-pryce-born-december-27-1986.html): O.T.G Daily News, 2026-12-27. Labels: Jamaica, Shelly-Ann Fraser-Pryce, Sports, Sprinting
 
 ## Optional
 

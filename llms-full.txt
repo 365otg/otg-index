@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T02:06:45Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T06:00:40Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Henry Highland Garnet Reached Liberia December 28, 1881 — And Died There](https://www.otgdailynews.com/2026/12/henry-highland-garnet-reached-liberia-december-28-1881.html) | 2026-12-28 | Labels: Abolitionist, Black History, Henry Highland Garnet, Liberia
+- [O.T.G Daily News Reports — December 28, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-28-2026.html) | 2026-12-28 | Labels: Almanac, December 28, O.T.G Daily News, Podcast
 - [Marlene Dietrich Was Born December 27, 1901 — The Blue Angel Star From Berlin](https://www.otgdailynews.com/2026/12/marlene-dietrich-born-december-27-1901.html) | 2026-12-28 | Labels: Classic Film, Culture, Marlene Dietrich, The Blue Angel
 - [Louis Pasteur Was Born December 27, 1822 — The Father of Germ Theory](https://www.otgdailynews.com/2026/12/louis-pasteur-born-december-27-1822.html) | 2026-12-28 | Labels: History, Louis Pasteur, Science
 - [Carrie Fisher Died December 27, 2016 — Princess Leia, Writer, and Force of Nature](https://www.otgdailynews.com/2026/12/carrie-fisher-died-december-27-2016.html) | 2026-12-28 | Labels: Carrie Fisher, Princess Leia, Star Wars
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Ricky Martin Was Born December 24, 1971 — From Menudo to 'Livin' la Vida Loca'](https://www.otgdailynews.com/2026/12/blog-post_495.html) | 2026-12-25 | Labels: Latin Pop, Menudo, Puerto Rico, Ricky Martin
 - [Ava Gardner Was Born December 24, 1922 — From Grabtown to Hollywood Stardom](https://www.otgdailynews.com/2026/12/blog-post_674.html) | 2026-12-24 | Labels: Ava Gardner, Hollywood, MGM, The Killers
 - [Anthony Fauci Was Born December 24, 1940 — From a Brooklyn Pharmacy to NIAID](https://www.otgdailynews.com/2026/12/blog-post_372.html) | 2026-12-24 | Labels: Anthony Fauci, Medicine, NIAID, Public Health
-- [Herman Purcell Died December 24, 2005 — Memphis Red Sox Pitcher of 1947](https://www.otgdailynews.com/2026/12/blog-post_80.html) | 2026-12-24 | Labels: Baseball, Herman Purcell, Memphis Red Sox, Negro Leagues
-- [Wesley Barrow Died Christmas Eve, 1965 — 'The Skipper' of Black Baseball](https://www.otgdailynews.com/2026/12/blog-post_24.html) | 2026-12-24 | Labels: Black Baseball, Negro Leagues, New Orleans, Wesley Barrow
 
 ## Paris Eighty (House blog)
 
@@ -135,8 +135,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 32.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
+- [Denzel Washington: Born December 28, 1954](https://history.theotgnetwork.com/2026/12/denzel-washington-born-december-1954.html) | 2026-12-28 | Labels: Actors, Birthday, Black History, December 28, Denzel Washington
 - [Ben Kinchlow: Born December 27, 1936 in Uvalde, Texas](https://history.theotgnetwork.com/2026/12/ben-kinchlow-born-december-1936.html) | 2026-12-27 | Labels: Ben Kinchlow, Black History, December 27, Evangelist, The 700 Club
 - [Greg Gumbel: CBS Sportscaster Died December 27, 2024](https://history.theotgnetwork.com/2026/12/greg-gumbel-died-december-2024.html) | 2026-12-27 | Labels: Black History, CBS Sports, December 27, Greg Gumbel, Sports Broadcasting
 - [AASLH: History Association Founded December 27, 1940](https://history.theotgnetwork.com/2026/12/aaslh-founded-december-1940.html) | 2026-12-27 | Labels: American History, December 27, Historic Preservation, Museums, Nashville
@@ -167,8 +168,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Ida B. Wells: Won Her Railroad Suit December 24, 1884](https://history.theotgnetwork.com/2026/12/ida-b-wells-railroad-suit-1884.html) | 2026-12-24 | Labels: Chesapeake and Ohio Railroad, Civil Rights, December 24, Ida B. Wells, Memphis
 - [Fredi Washington Born in Savannah on December 23, 1903](https://history.theotgnetwork.com/2026/12/fredi-washington-born-december-1903.html) | 2026-12-23 | Labels: Black History, Fredi Washington, Harlem Renaissance, Imitation of Life, Negro Actors Guild
 - [Alice H. Parker: Furnace Patent Granted December 23, 1919](https://history.theotgnetwork.com/2026/12/alice-parke.html) | 2026-12-23 | Labels: Alice H. Parker, Black History, Inventor, Morristown, Patent
-- [Ben Crump: Daunte Wright Verdict, December 23, 2021](https://history.theotgnetwork.com/2026/12/blog-post_700.html) | 2026-12-23 | Labels: Ben Crump, Civil Rights, Daunte Wright, Kim Potter, Minnesota
-- [Henry Highland Garnet: Born December 23, 1815](https://history.theotgnetwork.com/2026/12/henry-highland-garnet-born-.html) | 2026-12-23 | Labels: Abolitionist, Birthday, Black History, Henry Highland Garnet, Kent County
 
 ## O.T.G Sports (Lane blog)
 
@@ -278,8 +277,9 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
+- [Stan Lee: Born December 28, 1922 in New York City](https://comics.theotgnetwork.com/2026/12/stan-lee-born-december-1922.html) | 2026-12-28 | Labels: Birthday, Comic Books, December 28, Marvel Comics, Stan Lee
 - [Mega Man 2: Released in Japan December 24, 1988](https://comics.theotgnetwork.com/2026/12/mega-man-2-japan-1988.html) | 2026-12-24 | Labels: Capcom, Famicom, Mega Man 2, Nintendo Entertainment System, Video Games
 
 ## O.T.G Culture (Lane blog)
@@ -331,6 +331,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [John Legend, Get Lifted: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/get-lifted-john-legend-2004.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Get Lifted, John Legend, r&b
+- [John Legend: Born December 28, 1978 in Springfield, Ohio](https://music.theotgnetwork.com/2026/12/john-legend-born-december-1978.html) | 2026-12-28 | Labels: Birthday, December 28, John Legend, r&b, Soul Music
 - [Mary J. Blige](https://music.theotgnetwork.com/2026/12/mary-j-blige.html) | 2026-12-27 | Labels: Mary J. Blige
 - [Platinum Pyramids: Curren$y Video Released December 27, 2015](https://music.theotgnetwork.com/2026/12/platinum-pyramids-curreny-video.html) | 2026-12-27 | Labels: Canal Street Confidential, Curren$y, December 27, HIP HOP, Jet Life, Music History, On This Day, Platinum Pyramids
 - [Roni: Bobby Brown Released December 27, 1988](https://music.theotgnetwork.com/2026/12/roni-bobby-brown-released-december-27.html) | 2026-12-27 | Labels: Babyface, Bobby Brown, December 27, Don't Be Cruel, Music History, On This Day, r&b, Roni
@@ -379,8 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Gucci Mane's The State vs. Radric Davis II: December 25, 2013](https://music.theotgnetwork.com/2026/12/gucci-mane-caged-bird-december-2013.html) | 2026-12-25 | Labels: 1017 Records, December 25, Gucci Mane, Mixtapes, The State vs. Radric Davis
 - [Bastard: Tyler, the Creator Debut Released December 25, 2009](https://music.theotgnetwork.com/2026/12/tyler-creator-bastard-december-2009.html) | 2026-12-25 | Labels: Bastard, Debut Album, December 25, Odd Future, the Creator, Tyler
 - [The Leak: Lil Wayne EP Released December 25, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-the-leak-december-2007.html) | 2026-12-25 | Labels: Cash Money Records, December 25, Lil Wayne, Tha Carter III, The Leak
-- [Love by Musiq Soulchild: Released December 25, 2000](https://music.theotgnetwork.com/2026/12/musiq-soulchild-love-december-2000.html) | 2026-12-25 | Labels: Aijuswanaseing, Def Soul, Musiq Soulchild, r&b, Singles
-- [George Michael: Died at Goring-on-Thames December 25, 2016](https://music.theotgnetwork.com/2026/12/george-michael-dies-christmas-2016.html) | 2026-12-25 | Labels: 1980s Music, December 25, George Michael, Pop Music, Wham!
 
 ## O.T.G Shoes (Lane blog)
 
