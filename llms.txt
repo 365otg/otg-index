@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-28T15:11:15Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-28T16:03:42Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Scarlet Street: U.S. Release December 28, 1945](https://movies.theotgnetwork.com/2026/12/scarlet-street-us-release-1945.html): O.T.G Movies, 2026-12-28. Labels: Classic Film, December 28, Film Noir, Fritz Lang, O.T.G Movies
+- [The Class of Miss MacMichael: Australia, December 28, 1978](https://movies.theotgnetwork.com/2026/12/class-of-miss-macmichael-australia-1978.html): O.T.G Movies, 2026-12-28. Labels: British Film, Comedy Drama, December 28, Glenda Jackson, O.T.G Movies
+- [Sam Levenson Was Born December 28, 1911 — The Teacher Who Became America's Folk Humorist](https://www.otgdailynews.com/2026/12/sam-levenson-born-december-28-1911.html): O.T.G Daily News, 2026-12-28. Labels: Brooklyn, Humorist, Sam Levenson, Television
+- [Shotgun Wedding: Opened December 28, 2022 in Singapore](https://movies.theotgnetwork.com/2026/12/shotgun-wedding-singapore-december-2022.html): O.T.G Movies, 2026-12-28. Labels: 2022 Films, Comedy Films, December 28, Jennifer Lopez, O.T.G Movies
+- [Woodrow Wilson: 28th President Born December 28, 1856](https://culture.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1856.html): O.T.G Culture, 2026-12-28. Labels: American History, December 28, O.T.G Culture, U.S. Presidents, World War I
 - [Lemmy Kilmister: Motörhead Founder Died December 28, 2015](https://culture.theotgnetwork.com/2026/12/lemmy-kilmister-died-december-2015.html): O.T.G Culture, 2026-12-28. Labels: December 28, Heavy Metal, Motörhead, O.T.G Culture, Rock Music
 - [Dennis Wilson: Beach Boys Drummer Died December 28, 1983](https://culture.theotgnetwork.com/2026/12/dennis-wilson-died-december-1983.html): O.T.G Culture, 2026-12-28. Labels: December 28, Drummers, O.T.G Culture, Rock Music, The Beach Boys
 - [Brigitte Bardot: French Screen Icon Died December 28, 2025](https://culture.theotgnetwork.com/2026/12/brigitte-bardot-died-december-2025.html): O.T.G Culture, 2026-12-28. Labels: Animal Rights, December 28, Film History, French Cinema, O.T.G Culture
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Sa-Roc: Born December 28, 1981](https://music.theotgnetwork.com/2026/12/sa-roc-born-december-1981.html): O.T.G Music, 2026-12-28. Labels: December 28, HIP HOP, Rhymesayers, Sa-Roc, Women in Hip Hop
 - [Terrace Martin: Born December 28, 1978](https://music.theotgnetwork.com/2026/12/terrace-martin-born-december-1978.html): O.T.G Music, 2026-12-28. Labels: December 28, Jazz, Producers, Terrace Martin, West Coast
 - [Freddie King: Died December 28, 1976](https://music.theotgnetwork.com/2026/12/freddie-king-died-december-1976.html): O.T.G Music, 2026-12-28. Labels: Blues, December 28, Freddie King, Guitarists, Texas Blues
-- [Sam Levenson: Born December 28, 1911](https://music.theotgnetwork.com/2026/12/sam-levenson-born-december-1911.html): O.T.G Music, 2026-12-28. Labels: Apollo Records, Comedy, December 28, Sam Levenson, Television
-- [Freddie Spruell: Born December 28, 1893](https://music.theotgnetwork.com/2026/12/freddie-spruell-born-december-1893.html): O.T.G Music, 2026-12-28. Labels: Blues, December 28, Delta Blues, Freddie Spruell, Okeh Records
-- [Sarah Vaughan, Love Songs: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/sarah-vaughan-love-songs-2004.html): O.T.G Music, 2026-12-28. Labels: Albums, December 28, Jazz, Legacy Recordings, Sarah Vaughan
-- [Jennifer McClellan: Born December 28, 1972](https://history.theotgnetwork.com/2026/12/jennifer-mcclellan-born-december-1972.html): O.T.G History, 2026-12-28. Labels: Black History, Congress, December 28, Virginia, Women in History
-- [Earl Hines: Born December 28, 1903 in Duquesne](https://history.theotgnetwork.com/2026/12/earl-hines-born-december-1903.html): O.T.G History, 2026-12-28. Labels: Big Band, December 28, Earl Hines, Jazz, Jazz Pianist
 
 ## Optional
 

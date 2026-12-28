@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T15:11:15Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T16:03:42Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Sam Levenson Was Born December 28, 1911 — The Teacher Who Became America's Folk Humorist](https://www.otgdailynews.com/2026/12/sam-levenson-born-december-28-1911.html) | 2026-12-28 | Labels: Brooklyn, Humorist, Sam Levenson, Television
 - [Jennifer McClellan Was Born December 28, 1972 — Virginia's First Black Woman in Congress](https://www.otgdailynews.com/2026/12/jennifer-mcclellan-born-december-28-1972.html) | 2026-12-28 | Labels: Black History, Congress, Jennifer McClellan, Virginia
 - [Earl Hines Was Born December 28, 1903 — Fatha, the Father of Modern Jazz Piano](https://www.otgdailynews.com/2026/12/blog-post_466.html) | 2026-12-28 | Labels: Earl Hines, Jazz, Piano
 - [Billy Taylor Died December 28, 2010 — The Jazz Pianist Who Taught America to Listen](https://www.otgdailynews.com/2026/12/blog-post_192.html) | 2026-12-28 | Labels: Billy Taylor, Jazz, Piano
@@ -62,11 +63,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Ellen and William Craft Reached Philadelphia on Christmas Day 1848](https://www.otgdailynews.com/2026/12/ellen-and-william-craft-christmas-day-1848.html) | 2026-12-25 | Labels: Black History, Ellen and William Craft, Underground Railroad
 - [James Brown Died December 25, 2006 — The Godfather of Soul at 73](https://www.otgdailynews.com/2026/12/james-brown-died-december-25-2006.html) | 2026-12-25 | Labels: Black History, Godfather of Soul, James Brown
 - [Rickey Henderson Was Born December 25, 1958 — Baseball's Man of Steal](https://www.otgdailynews.com/2026/12/rickey-henderson-born-december-25-1958.html) | 2026-12-25 | Labels: Baseball, Black History, Rickey Henderson
-- [Selma Turns 12 — The December 25, 2014 Opening That Put the March on Screen](https://www.otgdailynews.com/2026/12/selma-december-25-2014.html) | 2026-12-25 | Labels: Ava DuVernay, David Oyelowo, Film, Selma
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 40.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 39.
 
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
@@ -107,7 +107,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Eddie Vedder Turns 62 — The Pearl Jam Singer Born December 23, 1964](https://www.pariseighty.blog/2026/12/eddie-vedder-born-december-23-1964.html) | 2026-12-23 | Labels: Birthdays, Eddie Vedder, Pearl Jam, Rock
 - [Ghostly Swim 2 Turns 12 — Adult Swim and Ghostly International's Free Compilation, Released December 23, 2014](https://www.pariseighty.blog/2026/12/ghostly-swim-2-december-23-2014.html) | 2026-12-23 | Labels: Adult Swim, Electronic, Ghostly International, Ghostly Swim 2
 - [Juve the Great Turns 23 — Juvenile's Platinum Album, Released December 23, 2003](https://www.pariseighty.blog/2026/12/juve-the-great-juvenile-december-23-2003.html) | 2026-12-23 | Labels: albums, Hip-Hop, Juve the Great, Juvenile
-- [Bravehearted Turns 23 — The Bravehearts' Debut Album, Released December 23, 2003](https://www.pariseighty.blog/2026/12/bravehearted-bravehearts-december-23-2003.html) | 2026-12-23 | Labels: Bravehearted, Bravehearts, Hip-Hop, Nas
 
 ## Supply The Work (House blog)
 
@@ -168,7 +167,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 45.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 43.
 
 - [Douglas Sydnor: Negro League Outfielder Born December 28, 1919](https://sports.theotgnetwork.com/2026/12/douglas-sydnor-born-december-1919.html) | 2026-12-28 | Labels: Baseball History, December 28, Negro Leagues, New York Black Yankees, O.T.G Sports
 - [John Veney: Homestead Grays Catcher Died December 28, 1955](https://sports.theotgnetwork.com/2026/12/john-veney-died-december-1955.html) | 2026-12-28 | Labels: Baseball History, December 28, Homestead Grays, Negro Leagues, O.T.G Sports
@@ -213,8 +212,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Tex Burnett: Born December 24, 1899 in Houston](https://sports.theotgnetwork.com/2026/12/tex-burnett-born-december-1899.html) | 2026-12-24 | Labels: Baseball, Catchers, Negro Leagues, Sports, Tex Burnett
 - [Jimmy Smith: Negro Leagues Infielder Died December 24, 1960](https://sports.theotgnetwork.com/2026/12/jimmy-smith-died-december-1960.html) | 2026-12-24 | Labels: Baseball, Jimmy Smith, Leland Giants, Negro Leagues, Sports
 - [Jabbo Andrews: Born December 23, 1907 in Burnsville](https://sports.theotgnetwork.com/2026/12/jabbo-andrews-born-1907.html) | 2026-12-23 | Labels: Birmingham Black Barons, Indianapolis ABCs, Jabbo Andrews, Negro Leagues, Negro National League
-- [Wilmer Harris: Died December 23, 2004](https://sports.theotgnetwork.com/2026/12/wilmer-harris-died-december-2004.html) | 2026-12-23 | Labels: Baseball History, December 23, Negro Leagues, Philadelphia Stars, Wilmer Harris
-- [Lincoln Williams: Born December 23, 1917](https://sports.theotgnetwork.com/2026/12/lincoln-williams-born-december-1917.html) | 2026-12-23 | Labels: Baseball History, December 23, Lincoln Williams, Negro Leagues, New York Cubans
 
 ## O.T.G Travel (Lane blog)
 
@@ -231,8 +228,11 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 34.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
+- [Scarlet Street: U.S. Release December 28, 1945](https://movies.theotgnetwork.com/2026/12/scarlet-street-us-release-1945.html) | 2026-12-28 | Labels: Classic Film, December 28, Film Noir, Fritz Lang, O.T.G Movies
+- [The Class of Miss MacMichael: Australia, December 28, 1978](https://movies.theotgnetwork.com/2026/12/class-of-miss-macmichael-australia-1978.html) | 2026-12-28 | Labels: British Film, Comedy Drama, December 28, Glenda Jackson, O.T.G Movies
+- [Shotgun Wedding: Opened December 28, 2022 in Singapore](https://movies.theotgnetwork.com/2026/12/shotgun-wedding-singapore-december-2022.html) | 2026-12-28 | Labels: 2022 Films, Comedy Films, December 28, Jennifer Lopez, O.T.G Movies
 - [The Burns-Johnson Fight: First Shown December 28, 1908](https://movies.theotgnetwork.com/2026/12/burns-johnson-fight-film-1908.html) | 2026-12-28 | Labels: Boxing, December 28, Documentary Film, Jack Johnson, The Burns-Johnson Fight
 - [O. J. Simpson: Juice on the Loose Aired December 28, 1974](https://movies.theotgnetwork.com/2026/12/juice-on-the-loose-1974.html) | 2026-12-28 | Labels: December 28, Documentary, George A. Romero, Juice on the Loose, O. J. Simpson
 - [Wake Up, Ron Burgundy: Released December 28, 2004](https://movies.theotgnetwork.com/2026/12/wake-up-ron-burgundy-2004.html) | 2026-12-28 | Labels: Anchorman, Comedy Films, December 28, Wake Up Ron Burgundy, Will Ferrell
@@ -284,6 +284,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
+- [Woodrow Wilson: 28th President Born December 28, 1856](https://culture.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1856.html) | 2026-12-28 | Labels: American History, December 28, O.T.G Culture, U.S. Presidents, World War I
 - [Lemmy Kilmister: Motörhead Founder Died December 28, 2015](https://culture.theotgnetwork.com/2026/12/lemmy-kilmister-died-december-2015.html) | 2026-12-28 | Labels: December 28, Heavy Metal, Motörhead, O.T.G Culture, Rock Music
 - [Dennis Wilson: Beach Boys Drummer Died December 28, 1983](https://culture.theotgnetwork.com/2026/12/dennis-wilson-died-december-1983.html) | 2026-12-28 | Labels: December 28, Drummers, O.T.G Culture, Rock Music, The Beach Boys
 - [Brigitte Bardot: French Screen Icon Died December 28, 2025](https://culture.theotgnetwork.com/2026/12/brigitte-bardot-died-december-2025.html) | 2026-12-28 | Labels: Animal Rights, December 28, Film History, French Cinema, O.T.G Culture
@@ -313,7 +314,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Susan Lucci: Born December 23, 1946 in Scarsdale](https://culture.theotgnetwork.com/2026/12/susan-lucci-born-1946.html) | 2026-12-23 | Labels: All My Children, Daytime Emmy Awards, Erica Kane, Soap Opera, Susan Lucci
 - [Finn Wolfhard: Born December 23, 2002](https://culture.theotgnetwork.com/2026/12/finn-wolfhard-born-december-2002.html) | 2026-12-23 | Labels: Actor Birthday, Canadian Actors, December 23, Finn Wolfhard, Stranger Things
 - [Chet Baker: Born December 23, 1929](https://culture.theotgnetwork.com/2026/12/chet-baker-born-december-1929.html) | 2026-12-23 | Labels: Chet Baker, Cool Jazz, December 23, Jazz, Trumpet
-- [Nigo: Born December 23, 1970](https://culture.theotgnetwork.com/2026/12/nigo-born-december-1970.html) | 2026-12-23 | Labels: BAPE, December 23, Japanese Fashion, Nigo, Streetwear
 
 ## O.T.G Games (Lane blog)
 
