@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T06:00:40Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T07:05:39Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Denzel Washington Turns 72 — Born December 28, 1954, in Mount Vernon](https://www.otgdailynews.com/2026/12/denzel-washington-turns-72-born-december-28-1954.html) | 2026-12-28 | Labels: Academy Awards, Actor, Denzel Washington, Film
 - [Henry Highland Garnet Reached Liberia December 28, 1881 — And Died There](https://www.otgdailynews.com/2026/12/henry-highland-garnet-reached-liberia-december-28-1881.html) | 2026-12-28 | Labels: Abolitionist, Black History, Henry Highland Garnet, Liberia
 - [O.T.G Daily News Reports — December 28, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-28-2026.html) | 2026-12-28 | Labels: Almanac, December 28, O.T.G Daily News, Podcast
 - [Marlene Dietrich Was Born December 27, 1901 — The Blue Angel Star From Berlin](https://www.otgdailynews.com/2026/12/marlene-dietrich-born-december-27-1901.html) | 2026-12-28 | Labels: Classic Film, Culture, Marlene Dietrich, The Blue Angel
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Ryan Seacrest Was Born December 24, 1974 — From Atlanta Radio to American Idol](https://www.otgdailynews.com/2026/12/blog-post_925.html) | 2026-12-25 | Labels: American Idol, Radio, Ryan Seacrest, Wheel of Fortune
 - [Ricky Martin Was Born December 24, 1971 — From Menudo to 'Livin' la Vida Loca'](https://www.otgdailynews.com/2026/12/blog-post_495.html) | 2026-12-25 | Labels: Latin Pop, Menudo, Puerto Rico, Ricky Martin
 - [Ava Gardner Was Born December 24, 1922 — From Grabtown to Hollywood Stardom](https://www.otgdailynews.com/2026/12/blog-post_674.html) | 2026-12-24 | Labels: Ava Gardner, Hollywood, MGM, The Killers
-- [Anthony Fauci Was Born December 24, 1940 — From a Brooklyn Pharmacy to NIAID](https://www.otgdailynews.com/2026/12/blog-post_372.html) | 2026-12-24 | Labels: Anthony Fauci, Medicine, NIAID, Public Health
 
 ## Paris Eighty (House blog)
 
@@ -135,7 +135,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 31.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
 - [Denzel Washington: Born December 28, 1954](https://history.theotgnetwork.com/2026/12/denzel-washington-born-december-1954.html) | 2026-12-28 | Labels: Actors, Birthday, Black History, December 28, Denzel Washington
 - [Ben Kinchlow: Born December 27, 1936 in Uvalde, Texas](https://history.theotgnetwork.com/2026/12/ben-kinchlow-born-december-1936.html) | 2026-12-27 | Labels: Ben Kinchlow, Black History, December 27, Evangelist, The 700 Club
@@ -167,7 +167,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Aladdin: The Las Vegas Hotel That Opened as the Tallyho in 1962](https://history.theotgnetwork.com/2026/12/aladdin-tallyho-las-vegas-1962.html) | 2026-12-24 | Labels: Aladdin Hotel, December 24, Hotel History, Las Vegas, Las Vegas Strip
 - [Ida B. Wells: Won Her Railroad Suit December 24, 1884](https://history.theotgnetwork.com/2026/12/ida-b-wells-railroad-suit-1884.html) | 2026-12-24 | Labels: Chesapeake and Ohio Railroad, Civil Rights, December 24, Ida B. Wells, Memphis
 - [Fredi Washington Born in Savannah on December 23, 1903](https://history.theotgnetwork.com/2026/12/fredi-washington-born-december-1903.html) | 2026-12-23 | Labels: Black History, Fredi Washington, Harlem Renaissance, Imitation of Life, Negro Actors Guild
-- [Alice H. Parker: Furnace Patent Granted December 23, 1919](https://history.theotgnetwork.com/2026/12/alice-parke.html) | 2026-12-23 | Labels: Alice H. Parker, Black History, Inventor, Morristown, Patent
 
 ## O.T.G Sports (Lane blog)
 
@@ -233,8 +232,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 34.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 36.
 
+- [O. J. Simpson: Juice on the Loose Aired December 28, 1974](https://movies.theotgnetwork.com/2026/12/juice-on-the-loose-1974.html) | 2026-12-28 | Labels: December 28, Documentary, George A. Romero, Juice on the Loose, O. J. Simpson
+- [Wake Up, Ron Burgundy: Released December 28, 2004](https://movies.theotgnetwork.com/2026/12/wake-up-ron-burgundy-2004.html) | 2026-12-28 | Labels: Anchorman, Comedy Films, December 28, Wake Up Ron Burgundy, Will Ferrell
 - [Traffic: Limited Release on December 27, 2000](https://movies.theotgnetwork.com/2026/12/traffic-limited-release-2000.html) | 2026-12-27 | Labels: Academy Awards, Benicio del Toro, December 27, Steven Soderbergh, Traffic
 - [Fried Green Tomatoes: Limited Release December 27, 1991](https://movies.theotgnetwork.com/2026/12/fried-green-tomatoes-december-1991.html) | 2026-12-27 | Labels: 1991 Films, December 27, Drama Films, Fannie Flagg, Fried Green Tomatoes
 - [Mysterious Crossing: Universal Film Released December 27, 1936](https://movies.theotgnetwork.com/2026/12/blog-post_619.html) | 2026-12-27 | Labels: 1930s, Classic Film, December 27, Mystery, Universal Pictures
@@ -284,7 +285,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 28.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
 - [Kim Coles](https://culture.theotgnetwork.com/2026/12/kim-coles.html) | 2026-12-27 | Labels: Kim Coles
 - [Timothée Chalamet: Born December 27, 1995](https://culture.theotgnetwork.com/2026/12/timothee-chalamet-born-1995.html) | 2026-12-27 | Labels: Call Me by Your Name, December 27, Dune, New York City, Timothée Chalamet
@@ -313,7 +314,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Finn Wolfhard: Born December 23, 2002](https://culture.theotgnetwork.com/2026/12/finn-wolfhard-born-december-2002.html) | 2026-12-23 | Labels: Actor Birthday, Canadian Actors, December 23, Finn Wolfhard, Stranger Things
 - [Chet Baker: Born December 23, 1929](https://culture.theotgnetwork.com/2026/12/chet-baker-born-december-1929.html) | 2026-12-23 | Labels: Chet Baker, Cool Jazz, December 23, Jazz, Trumpet
 - [Nigo: Born December 23, 1970](https://culture.theotgnetwork.com/2026/12/nigo-born-december-1970.html) | 2026-12-23 | Labels: BAPE, December 23, Japanese Fashion, Nigo, Streetwear
-- [Brandon Montrell: Died December 23, 2022](https://culture.theotgnetwork.com/2026/12/blog-post_518.html) | 2026-12-23 | Labels: Boogie B, Brandon Montrell, Comedian, Hood History, New Orleans
 
 ## O.T.G Games (Lane blog)
 
@@ -331,6 +331,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Vol. 3... Life and Times of S. Carter: December 28, 1999](https://music.theotgnetwork.com/2026/12/vol-3-life-times-carter-1999.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Hip-Hop, Jay-Z, Vol. 3
+- [With a Song in My Heart: Stevie Wonder, December 28, 1963](https://music.theotgnetwork.com/2026/12/with-a-song-in-my-heart-1963.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Motown, Stevie Wonder, With a Song in My Heart
 - [John Legend, Get Lifted: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/get-lifted-john-legend-2004.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Get Lifted, John Legend, r&b
 - [John Legend: Born December 28, 1978 in Springfield, Ohio](https://music.theotgnetwork.com/2026/12/john-legend-born-december-1978.html) | 2026-12-28 | Labels: Birthday, December 28, John Legend, r&b, Soul Music
 - [Mary J. Blige](https://music.theotgnetwork.com/2026/12/mary-j-blige.html) | 2026-12-27 | Labels: Mary J. Blige
@@ -379,8 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Fabolous, There Is No Competition 3: Released December 25, 2011](https://music.theotgnetwork.com/2026/12/there-is-no-competition-3.html) | 2026-12-25 | Labels: December 25, Desert Storm Records, Fabolous, Mixtape, There Is No Competition 3
 - [Fabolous, The Young OG Project: Released December 25, 2014](https://music.theotgnetwork.com/2026/12/fabolous-young-og-project-2014.html) | 2026-12-25 | Labels: December 25, Desert Storm Records, Fabolous, Hip-Hop Albums, The Young OG Project
 - [Gucci Mane's The State vs. Radric Davis II: December 25, 2013](https://music.theotgnetwork.com/2026/12/gucci-mane-caged-bird-december-2013.html) | 2026-12-25 | Labels: 1017 Records, December 25, Gucci Mane, Mixtapes, The State vs. Radric Davis
-- [Bastard: Tyler, the Creator Debut Released December 25, 2009](https://music.theotgnetwork.com/2026/12/tyler-creator-bastard-december-2009.html) | 2026-12-25 | Labels: Bastard, Debut Album, December 25, Odd Future, the Creator, Tyler
-- [The Leak: Lil Wayne EP Released December 25, 2007](https://music.theotgnetwork.com/2026/12/lil-wayne-the-leak-december-2007.html) | 2026-12-25 | Labels: Cash Money Records, December 25, Lil Wayne, Tha Carter III, The Leak
 
 ## O.T.G Shoes (Lane blog)
 

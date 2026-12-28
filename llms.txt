@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-28T06:00:40Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-28T07:05:39Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Vol. 3... Life and Times of S. Carter: December 28, 1999](https://music.theotgnetwork.com/2026/12/vol-3-life-times-carter-1999.html): O.T.G Music, 2026-12-28. Labels: Album Anniversary, December 28, Hip-Hop, Jay-Z, Vol. 3
+- [With a Song in My Heart: Stevie Wonder, December 28, 1963](https://music.theotgnetwork.com/2026/12/with-a-song-in-my-heart-1963.html): O.T.G Music, 2026-12-28. Labels: Album Anniversary, December 28, Motown, Stevie Wonder, With a Song in My Heart
+- [O. J. Simpson: Juice on the Loose Aired December 28, 1974](https://movies.theotgnetwork.com/2026/12/juice-on-the-loose-1974.html): O.T.G Movies, 2026-12-28. Labels: December 28, Documentary, George A. Romero, Juice on the Loose, O. J. Simpson
+- [Wake Up, Ron Burgundy: Released December 28, 2004](https://movies.theotgnetwork.com/2026/12/wake-up-ron-burgundy-2004.html): O.T.G Movies, 2026-12-28. Labels: Anchorman, Comedy Films, December 28, Wake Up Ron Burgundy, Will Ferrell
+- [Denzel Washington Turns 72 — Born December 28, 1954, in Mount Vernon](https://www.otgdailynews.com/2026/12/denzel-washington-turns-72-born-december-28-1954.html): O.T.G Daily News, 2026-12-28. Labels: Academy Awards, Actor, Denzel Washington, Film
 - [John Legend, Get Lifted: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/get-lifted-john-legend-2004.html): O.T.G Music, 2026-12-28. Labels: Album Anniversary, December 28, Get Lifted, John Legend, r&b
 - [John Legend: Born December 28, 1978 in Springfield, Ohio](https://music.theotgnetwork.com/2026/12/john-legend-born-december-1978.html): O.T.G Music, 2026-12-28. Labels: Birthday, December 28, John Legend, r&b, Soul Music
 - [Henry Highland Garnet Reached Liberia December 28, 1881 — And Died There](https://www.otgdailynews.com/2026/12/henry-highland-garnet-reached-liberia-december-28-1881.html): O.T.G Daily News, 2026-12-28. Labels: Abolitionist, Black History, Henry Highland Garnet, Liberia
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [JackBoys Dropped December 27, 2019 — Travis Scott's Cactus Jack Compilation Hit No. 1](https://www.pariseighty.blog/2026/12/jackboys-dropped-december-27-2019.html): PARIS EIGHTY, 2026-12-27. Labels: Cactus Jack Records, JackBoys, Music, Travis Scott
 - [Greg Gumbel Died December 27, 2024 — The CBS Sports Voice of March Madness Was 78](https://www.otgdailynews.com/2026/12/greg-gumbel-died-december-27-2024.html): O.T.G Daily News, 2026-12-27. Labels: Black History, CBS Sports, Greg Gumbel, March Madness
 - [Fried Green Tomatoes Opened December 27, 1991 — Kathy Bates and Jessica Tandy's Whistle Stop Classic](https://www.otgdailynews.com/2026/12/fried-green-tomatoes-opened-december-27-1991.html): O.T.G Daily News, 2026-12-27. Labels: Film, Fried Green Tomatoes, Jessica Tandy, Kathy Bates
-- [Don Toliver Released 'Had Enough' With Quavo and Offset December 27, 2019 — JackBoys Lead Single](https://www.pariseighty.blog/2026/12/don-toliver-had-enough-quavo-offset-december-27-2019.html): PARIS EIGHTY, 2026-12-27. Labels: Don Toliver, JackBoys, Offset, Quavo, Travis Scott
-- [B.o.B's "Play the Guitar" Featuring André 3000 Arrived December 27, 2011](https://www.pariseighty.blog/2026/12/b-o-b-play-the-guitar-andre-3000-december-27-2011.html): PARIS EIGHTY, 2026-12-27. Labels: André 3000, B.o.B, Grand Hustle Records, Music
-- [Governor's "Here We Go Again" Featuring 50 Cent Dropped December 27, 2010](https://www.pariseighty.blog/2026/12/governor-here-we-go-again-50-cent-december-27-2010.html): PARIS EIGHTY, 2026-12-27. Labels: 50 Cent, G-Unit Records, Governor, Music
-- [Radio City Music Hall Opened December 27, 1932 — The Showplace of the Nation](https://www.pariseighty.blog/2026/12/radio-city-music-hall-opened-december-27-1932.html): PARIS EIGHTY, 2026-12-27. Labels: Music, Radio City Music Hall, Rockefeller Center, Rockettes
-- [The American Association for State and Local History Was Born December 27, 1940](https://www.otgdailynews.com/2026/12/american-association-state-local-history-founded-december-27-1940.html): O.T.G Daily News, 2026-12-27. Labels: AASLH, American Association for State and Local History, Local History, Museums
 
 ## Optional
 
