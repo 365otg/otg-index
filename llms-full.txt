@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T23:00:14Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T23:58:38Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -169,16 +169,16 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 43.
 
-- [Douglas Sydnor: Negro League Outfielder Born December 28, 1919](https://sports.theotgnetwork.com/2026/12/douglas-sydnor-born-december-1919.html) | 2026-12-28 | Labels: Baseball History, December 28, Negro Leagues, New York Black Yankees, O.T.G Sports
-- [John Veney: Homestead Grays Catcher Died December 28, 1955](https://sports.theotgnetwork.com/2026/12/john-veney-died-december-1955.html) | 2026-12-28 | Labels: Baseball History, December 28, Homestead Grays, Negro Leagues, O.T.G Sports
-- [Cotton Williams: Eagles Arm Died December 28, 2000](https://sports.theotgnetwork.com/2026/12/cotton-williams-died-december-2000.html) | 2026-12-28 | Labels: Cotton Williams, December 28, Negro Leagues, Newark Eagles, Philadelphia
-- [Cocaína García: Cuban Ace Born December 28, 1905](https://sports.theotgnetwork.com/2026/12/cocaina-garcia-born-december-1905.html) | 2026-12-28 | Labels: Cocaína García, Cuban Stars, December 28, Negro Leagues, New York Cubans
-- [Joe Ranson: Elites Catcher Born December 28, 1900](https://sports.theotgnetwork.com/2026/12/joe-ranson-born-december-1900.html) | 2026-12-28 | Labels: Cleveland Elites, December 28, Joe Ranson, Negro Leagues, New Orleans
-- [Ollie West: Grays Pitcher Born December 28, 1913](https://sports.theotgnetwork.com/2026/12/ollie-west-born-december-1913.html) | 2026-12-28 | Labels: Chicago American Giants, December 28, Homestead Grays, Negro Leagues, Ollie West
-- [Rosey Davis: Stars Pitcher Died December 28, 1968](https://sports.theotgnetwork.com/2026/12/rosey-davis-died-december-1968.html) | 2026-12-28 | Labels: December 28, Negro Leagues, Pitchers, Rosey Davis, St. Louis Stars
-- [Harry Else: All-Star Died December 28, 1986](https://sports.theotgnetwork.com/2026/12/harry-else-died-december-1986.html) | 2026-12-28 | Labels: Chicago American Giants, December 28, Harry Else, Kansas City Monarchs, Negro Leagues
-- [Arthur Gilliard: Pitcher Died December 28, 1950](https://sports.theotgnetwork.com/2026/12/arthur-gilliard-died-december-1950.html) | 2026-12-28 | Labels: Alabama, Arthur Gilliard, Birmingham Giants, December 28, Negro Leagues
-- [Hipolito Arenas: Died December 28, 1995 in Tampa](https://sports.theotgnetwork.com/2026/12/hipolito-arenas-died-december-1995.html) | 2026-12-28 | Labels: Atlanta Black Crackers, December 28, Hipolito Arenas, Negro Leagues, Tampa
+- [Douglas Sydnor: Negro League Outfielder Born December 28, 1919](https://sports.theotgnetwork.com/2026/12/douglas-sydnor-born-december-1919.html) | 2026-12-28 | Labels: Baseball History, December 28, Negro Leagues, New York Black Yankees, O.T.G Sports, Sports
+- [John Veney: Homestead Grays Catcher Died December 28, 1955](https://sports.theotgnetwork.com/2026/12/john-veney-died-december-1955.html) | 2026-12-28 | Labels: Baseball History, December 28, Homestead Grays, Negro Leagues, O.T.G Sports, Sports
+- [Cotton Williams: Eagles Arm Died December 28, 2000](https://sports.theotgnetwork.com/2026/12/cotton-williams-died-december-2000.html) | 2026-12-28 | Labels: Cotton Williams, December 28, Negro Leagues, Newark Eagles, Philadelphia, Sports
+- [Cocaína García: Cuban Ace Born December 28, 1905](https://sports.theotgnetwork.com/2026/12/cocaina-garcia-born-december-1905.html) | 2026-12-28 | Labels: Cocaína García, Cuban Stars, December 28, Negro Leagues, New York Cubans, Sports
+- [Joe Ranson: Elites Catcher Born December 28, 1900](https://sports.theotgnetwork.com/2026/12/joe-ranson-born-december-1900.html) | 2026-12-28 | Labels: Cleveland Elites, December 28, Joe Ranson, Negro Leagues, New Orleans, Sports
+- [Ollie West: Grays Pitcher Born December 28, 1913](https://sports.theotgnetwork.com/2026/12/ollie-west-born-december-1913.html) | 2026-12-28 | Labels: Chicago American Giants, December 28, Homestead Grays, Negro Leagues, Ollie West, Sports
+- [Rosey Davis: Stars Pitcher Died December 28, 1968](https://sports.theotgnetwork.com/2026/12/rosey-davis-died-december-1968.html) | 2026-12-28 | Labels: December 28, Negro Leagues, Pitchers, Rosey Davis, Sports, St. Louis Stars
+- [Harry Else: All-Star Died December 28, 1986](https://sports.theotgnetwork.com/2026/12/harry-else-died-december-1986.html) | 2026-12-28 | Labels: Chicago American Giants, December 28, Harry Else, Kansas City Monarchs, Negro Leagues, Sports
+- [Arthur Gilliard: Pitcher Died December 28, 1950](https://sports.theotgnetwork.com/2026/12/arthur-gilliard-died-december-1950.html) | 2026-12-28 | Labels: Alabama, Arthur Gilliard, Birmingham Giants, December 28, Negro Leagues, Sports
+- [Hipolito Arenas: Died December 28, 1995 in Tampa](https://sports.theotgnetwork.com/2026/12/hipolito-arenas-died-december-1995.html) | 2026-12-28 | Labels: Atlanta Black Crackers, December 28, Hipolito Arenas, Negro Leagues, Sports, Tampa
 - [Bo Jackson](https://sports.theotgnetwork.com/2026/12/bo-jackson.html) | 2026-12-27 | Labels: Bo Jackson
 - [Larisa Latynina: Born December 27, 1934](https://sports.theotgnetwork.com/2026/12/larisa-latynina-born-1934.html) | 2026-12-27 | Labels: December 27, Gymnastics, Larisa Latynina, Olympic Games, Soviet Union
 - [Bob Evans: Born December 27, 1910](https://sports.theotgnetwork.com/2026/12/bob-evans-born-december-1910.html) | 2026-12-27 | Labels: Baseball History, Bob Evans, December 27, Negro Leagues, Newark Eagles
@@ -232,9 +232,9 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 
 - [Scarlet Street: U.S. Release December 28, 1945](https://movies.theotgnetwork.com/2026/12/scarlet-street-us-release-1945.html) | 2026-12-28 | Labels: Classic Film, December 28, Film Noir, Fritz Lang, O.T.G Movies
 - [The Class of Miss MacMichael: Australia, December 28, 1978](https://movies.theotgnetwork.com/2026/12/class-of-miss-macmichael-australia-1978.html) | 2026-12-28 | Labels: British Film, Comedy Drama, December 28, Glenda Jackson, O.T.G Movies
-- [Shotgun Wedding: Opened December 28, 2022 in Singapore](https://movies.theotgnetwork.com/2026/12/shotgun-wedding-singapore-december-2022.html) | 2026-12-28 | Labels: 2022 Films, Comedy Films, December 28, Jennifer Lopez, O.T.G Movies
-- [The Burns-Johnson Fight: First Shown December 28, 1908](https://movies.theotgnetwork.com/2026/12/burns-johnson-fight-film-1908.html) | 2026-12-28 | Labels: Boxing, December 28, Documentary Film, Jack Johnson, The Burns-Johnson Fight
-- [O. J. Simpson: Juice on the Loose Aired December 28, 1974](https://movies.theotgnetwork.com/2026/12/juice-on-the-loose-1974.html) | 2026-12-28 | Labels: December 28, Documentary, George A. Romero, Juice on the Loose, O. J. Simpson
+- [Shotgun Wedding: Opened December 28, 2022 in Singapore](https://movies.theotgnetwork.com/2026/12/shotgun-wedding-singapore-december-2022.html) | 2026-12-28 | Labels: 2022 Films, Comedy Films, December 28, Jennifer Lopez, Movies, O.T.G Movies
+- [The Burns-Johnson Fight: First Shown December 28, 1908](https://movies.theotgnetwork.com/2026/12/burns-johnson-fight-film-1908.html) | 2026-12-28 | Labels: Boxing, December 28, Documentary Film, Jack Johnson, Movies, The Burns-Johnson Fight
+- [O. J. Simpson: Juice on the Loose Aired December 28, 1974](https://movies.theotgnetwork.com/2026/12/juice-on-the-loose-1974.html) | 2026-12-28 | Labels: December 28, Documentary, George A. Romero, Juice on the Loose, Movies, O. J. Simpson
 - [Wake Up, Ron Burgundy: Released December 28, 2004](https://movies.theotgnetwork.com/2026/12/wake-up-ron-burgundy-2004.html) | 2026-12-28 | Labels: Anchorman, Comedy Films, December 28, Wake Up Ron Burgundy, Will Ferrell
 - [Traffic: Limited Release on December 27, 2000](https://movies.theotgnetwork.com/2026/12/traffic-limited-release-2000.html) | 2026-12-27 | Labels: Academy Awards, Benicio del Toro, December 27, Steven Soderbergh, Traffic
 - [Fried Green Tomatoes: Limited Release December 27, 1991](https://movies.theotgnetwork.com/2026/12/fried-green-tomatoes-december-1991.html) | 2026-12-27 | Labels: 1991 Films, December 27, Drama Films, Fannie Flagg, Fried Green Tomatoes
