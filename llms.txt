@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-28T09:07:23Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-28T10:00:24Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Freddie Spruell: Born December 28, 1893](https://music.theotgnetwork.com/2026/12/freddie-spruell-born-december-1893.html): O.T.G Music, 2026-12-28. Labels: Blues, December 28, Delta Blues, Freddie Spruell, Okeh Records
+- [Sarah Vaughan, Love Songs: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/sarah-vaughan-love-songs-2004.html): O.T.G Music, 2026-12-28. Labels: Albums, December 28, Jazz, Legacy Recordings, Sarah Vaughan
+- [Jennifer McClellan: Born December 28, 1972](https://history.theotgnetwork.com/2026/12/jennifer-mcclellan-born-december-1972.html): O.T.G History, 2026-12-28. Labels: Black History, Congress, December 28, Virginia, Women in History
+- [Earl Hines: Born December 28, 1903 in Duquesne](https://history.theotgnetwork.com/2026/12/earl-hines-born-december-1903.html): O.T.G History, 2026-12-28. Labels: Big Band, December 28, Earl Hines, Jazz, Jazz Pianist
 - [Jayne Cortez: Poet Died December 28, 2012 in New York](https://history.theotgnetwork.com/2026/12/jayne-cortez-poet-died-2012.html): O.T.G History, 2026-12-28. Labels: Black Arts Movement, Bola Press, December 28, Jayne Cortez, Poetry
 - [Billy Taylor: Jazz Pianist Died December 28, 2010](https://history.theotgnetwork.com/2026/12/billy-taylor-jazz-pianist-2010.html): O.T.G History, 2026-12-28. Labels: Billy Taylor, December 28, Jazz, Jazz Pianist, Kennedy Center
 - [Gayle King: Born December 28, 1954 in Chevy Chase](https://history.theotgnetwork.com/2026/12/gayle-king-born-december-1954.html): O.T.G History, 2026-12-28. Labels: Birthday, CBS Mornings, December 28, Gayle King, Television
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html): PARIS EIGHTY, 2026-12-28. Labels: Hayley Williams, Music, Paramore
 - [Carrie Fisher Died December 27, 2016 — Princess Leia, Writer, and Force of Nature](https://www.otgdailynews.com/2026/12/carrie-fisher-died-december-27-2016.html): O.T.G Daily News, 2026-12-28. Labels: Carrie Fisher, Princess Leia, Star Wars
 - [Traffic Opened December 27, 2000 — Soderbergh's Oscar-Winning Drug War Epic](https://www.otgdailynews.com/2026/12/traffic-opened-december-27-2000.html): O.T.G Daily News, 2026-12-27. Labels: Benicio del Toro, Film, Steven Soderbergh, Traffic
-- [Larisa Latynina Was Born December 27, 1934 — The Gymnast With 18 Olympic Medals](https://www.otgdailynews.com/2026/12/larisa-latynina-born-december-27-1934.html): O.T.G Daily News, 2026-12-27. Labels: Gymnastics, Larisa Latynina, Olympics, Soviet Union
-- [Bob Evans Was Born December 27, 1910 — The Negro League Pitcher From Richmond](https://www.otgdailynews.com/2026/12/bob-evans-born-december-27-1910.html): O.T.G Daily News, 2026-12-27. Labels: Baseball, Bob Evans, Negro Leagues, Philadelphia Stars
-- [Connie Johnson Was Born December 27, 1922 — From the Kansas City Monarchs to the Major Leagues](https://www.otgdailynews.com/2026/12/connie-johnson-born-december-27-1922.html): O.T.G Daily News, 2026-12-27. Labels: Baseball, Connie Johnson, Kansas City Monarchs, Negro Leagues
-- [George Mayo Was Born December 27, 1893 — The Negro League First Baseman of the Hilldale Club](https://www.otgdailynews.com/2026/12/george-mayo-born-december-27-1893.html): O.T.G Daily News, 2026-12-27. Labels: Baseball, George Mayo, Hilldale Club, Negro Leagues
 
 ## Optional
 
