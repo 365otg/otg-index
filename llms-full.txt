@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T08:07:04Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T08:52:19Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -117,7 +117,7 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 7.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 6.
 
 - [Eartha Kitt Died December 25, 2008 — Santa Baby, Catwoman, and a Voice Like No Other](https://www.supplythework.xyz/2026/12/eartha-kitt-died-december-25-2008.html) | 2026-12-25 | Labels: Eartha Kitt, Music, Santa Baby
 - [Damita Jo Died December 25, 1998 — The Singer Behind I'll Be There](https://www.supplythework.xyz/2026/12/damita-jo-died-december-25-1998.html) | 2026-12-25 | Labels: Damita Jo, Damita Jo DeBlanc, Music
@@ -125,7 +125,6 @@ The tech lane: gear, software and tools for working creators. Home: [https://www
 - [Edison Filed the Phonograph Patent on Christmas Eve, 1877](https://www.supplythework.xyz/2026/12/edison-phonograph-patent-december-24-1877.html) | 2026-12-24 | Labels: Inventions, Phonograph, Sound Recording, Thomas Edison
 - [Sikorsky S-92 Turns 28 — First Flight December 23, 1998](https://www.supplythework.xyz/2026/12/sikorsky-s-92-first-flight-december-23-1998.html) | 2026-12-24 | Labels: Aviation, Helicopters, Sikorsky, Sikorsky S-92
 - [Nigo Turns 56 — The BAPE Founder Born December 23, 1970](https://www.supplythework.xyz/2026/12/nigo-born-december-23-1970.html) | 2026-12-23 | Labels: BAPE, Kenzo, Nigo, Streetwear
-- [Brian Babylon Turns 51 — The Chicago Comic Born December 23, 1975](https://www.supplythework.xyz/2026/12/brian-babylon-born-december-23-1975.html) | 2026-12-23 | Labels: Brian Babylon, chicago, Comedy, Radio
 
 ## O.T.G Deals (House blog)
 
@@ -135,8 +134,11 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 30.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 33.
 
+- [Billy Taylor: Jazz Pianist Died December 28, 2010](https://history.theotgnetwork.com/2026/12/billy-taylor-jazz-pianist-2010.html) | 2026-12-28 | Labels: Billy Taylor, December 28, Jazz, Jazz Pianist, Kennedy Center
+- [Gayle King: Born December 28, 1954 in Chevy Chase](https://history.theotgnetwork.com/2026/12/gayle-king-born-december-1954.html) | 2026-12-28 | Labels: Birthday, CBS Mornings, December 28, Gayle King, Television
+- [Elizabeth Freeman: Died December 28, 1829 in Stockbridge](https://history.theotgnetwork.com/2026/12/elizabeth-freeman-died-december-1829.html) | 2026-12-28 | Labels: Abolition, December 28, Elizabeth Freeman, Freedom Suit, Massachusetts
 - [Denzel Washington: Born December 28, 1954](https://history.theotgnetwork.com/2026/12/denzel-washington-born-december-1954.html) | 2026-12-28 | Labels: Actors, Birthday, Black History, December 28, Denzel Washington
 - [Ben Kinchlow: Born December 27, 1936 in Uvalde, Texas](https://history.theotgnetwork.com/2026/12/ben-kinchlow-born-december-1936.html) | 2026-12-27 | Labels: Ben Kinchlow, Black History, December 27, Evangelist, The 700 Club
 - [Greg Gumbel: CBS Sportscaster Died December 27, 2024](https://history.theotgnetwork.com/2026/12/greg-gumbel-died-december-2024.html) | 2026-12-27 | Labels: Black History, CBS Sports, December 27, Greg Gumbel, Sports Broadcasting
@@ -232,7 +234,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 36.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 34.
 
 - [The Burns-Johnson Fight: First Shown December 28, 1908](https://movies.theotgnetwork.com/2026/12/burns-johnson-fight-film-1908.html) | 2026-12-28 | Labels: Boxing, December 28, Documentary Film, Jack Johnson, The Burns-Johnson Fight
 - [O. J. Simpson: Juice on the Loose Aired December 28, 1974](https://movies.theotgnetwork.com/2026/12/juice-on-the-loose-1974.html) | 2026-12-28 | Labels: December 28, Documentary, George A. Romero, Juice on the Loose, O. J. Simpson
@@ -268,8 +270,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [True Confession: Released December 24, 1937](https://movies.theotgnetwork.com/2026/12/true-confession-1937-film.html) | 2026-12-24 | Labels: Carole Lombard, December 24, Fred MacMurray, Screwball Comedy, True Confession
 - [I'm Not Rappaport: Released December 24, 1996](https://movies.theotgnetwork.com/2026/12/blog-post_832.html) | 2026-12-24 | Labels: Comedy, December 24, I'm Not Rappaport, Ossie Davis, Walter Matthau
 - [The Good, the Bad and the Ugly: Released December 23, 1966](https://movies.theotgnetwork.com/2026/12/good-bad-ugly-released-1966.html) | 2026-12-23 | Labels: Clint Eastwood, December 23, Sergio Leone, Spaghetti Western, the Bad and the Ugly, The Good
-- [The Slender Thread Opened in New York on December 23, 1965](https://movies.theotgnetwork.com/2026/12/slender-thread-new-york-opening-1965.html) | 2026-12-23 | Labels: Anne Bancroft, Film History, Sidney Poitier, Sydney Pollack, The Slender Thread
-- [Extended Family: NBC Sitcom Premiered December 23, 2023](https://movies.theotgnetwork.com/2026/12/blog-post_656.html) | 2026-12-23 | Labels: Abigail Spencer, Donald Faison, Extended Family, Jon Cryer, NBC Sitcoms
 
 ## The Journeyman Guild (Lane blog)
 
