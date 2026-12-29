@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-29T15:10:04Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-29T16:03:13Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Head Office: Released December 29, 1985](https://movies.theotgnetwork.com/2026/12/head-office-released-december-1985.html): O.T.G Movies, 2026-12-29. Labels: Comedy, December 29, Head Office, Judge Reinhold, Movies
+- [The French Line: World Premiere December 29, 1953](https://movies.theotgnetwork.com/2026/12/french-line-premiere-december-1953.html): O.T.G Movies, 2026-12-29. Labels: December 29, Howard Hughes, Jane Russell, Movies, The French Line
+- [The Book of Boba Fett: Premiered December 29, 2021](https://movies.theotgnetwork.com/2026/12/book-of-boba-fett-premiered-2021.html): O.T.G Movies, 2026-12-29. Labels: December 29, Disney+, Movies, Star Wars, The Book of Boba Fett
+- [Ted Danson: Born December 29, 1947](https://culture.theotgnetwork.com/2026/12/ted-danson-born-december-1947.html): O.T.G Culture, 2026-12-29. Labels: Cheers, Culture, December 29, Ted Danson, Television
 - [Mary Tyler Moore: Born December 29, 1936](https://culture.theotgnetwork.com/2026/12/mary-tyler-moore-born-1936.html): O.T.G Culture, 2026-12-29. Labels: Culture, December 29, Mary Tyler Moore, Television, The Mary Tyler Moore Show
 - [Jude Law: Born December 29, 1972](https://culture.theotgnetwork.com/2026/12/jude-law-born-december-1972.html): O.T.G Culture, 2026-12-29. Labels: Actors, Culture, December 29, Jude Law, The Talented Mr. Ripley
 - [Jimmy Carter: Died December 29, 2024](https://culture.theotgnetwork.com/2026/12/jimmy-carter-died-december-2024.html): O.T.G Culture, 2026-12-29. Labels: Culture, December 29, Georgia, Jimmy Carter, Presidents
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Project Panther Bidco: Founded December 29, 2014 in London](https://culture.theotgnetwork.com/2026/12/project-panther-bidco-tidal-company.html): O.T.G Culture, 2026-12-29. Labels: Aspiro, Culture, December 29, Jay-Z, Project Panther Bidco
 - [Burn Radio Burn: MC Ren Single Released December 29, 2014](https://music.theotgnetwork.com/2026/12/burn-radio-burn-mc-ren.html): O.T.G Music, 2026-12-29. Labels: Burn Radio Burn, December 29, E-A-Ski, MC Ren, Music
 - [True Magic: Mos Def's Third Album, Released December 29, 2006](https://music.theotgnetwork.com/2026/12/true-magic-mos-def-2006.html): O.T.G Music, 2026-12-29. Labels: December 29, Geffen Records, Hip Hop Albums, Mos Def, Music
-- [I Will Get There: Boyz II Men Single Released December 29, 1998](https://music.theotgnetwork.com/2026/12/i-will-get-there-single-1998.html): O.T.G Music, 2026-12-29. Labels: Boyz II Men, December 29, I Will Get There, Music, R&B Singles
-- [Coach Prime: Deion Sanders Series Premiered December 29, 2022](https://movies.theotgnetwork.com/2026/12/coach-prime-premiered-december-2022.html): O.T.G Movies, 2026-12-29. Labels: Coach Prime, December 29, Deion Sanders, Jackson State, Movies
-- [Carmen de Lavallade, Dancer and Actress, Died December 29, 2025](https://history.theotgnetwork.com/2026/12/carmen-de-lavallade-died-december-2025.html): O.T.G History, 2026-12-29. Labels: Carmen de Lavallade, December 29, Geoffrey Holder, History, Kennedy Center Honors
-- [Robert C. Weaver Born December 29, 1907 in Washington](https://history.theotgnetwork.com/2026/12/robert-weaver-born-december-1907.html): O.T.G History, 2026-12-29. Labels: Black Cabinet, December 29, History, HUD, Robert C. Weaver
 
 ## Optional
 
