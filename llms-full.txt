@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T13:05:23Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T14:05:33Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Coach Prime — The Deion Sanders Docuseries That Premiered December 29, 2022](https://www.otgdailynews.com/2026/12/coach-prime-deion-sanders-docuseries-december-29-2022.html) | 2026-12-29 | Labels: Coach Prime, Deion Sanders, Prime Video
 - [Carmen de Lavallade — The Dancer Who Died December 29, 2025, at 94](https://www.otgdailynews.com/2026/12/carmen-de-lavallade-december-29-2025.html) | 2026-12-29 | Labels: Black History, Carmen de Lavallade, Dance
 - [Robert C. Weaver — Born December 29, 1907, the First African American Cabinet Secretary](https://www.otgdailynews.com/2026/12/robert-c-weaver-born-december-29-1907.html) | 2026-12-29 | Labels: Black History, HUD, Robert C. Weaver
 - [National Institute of Allergy and Infectious Diseases — Named December 29, 1955](https://www.otgdailynews.com/2026/12/national-institute-of-allergy-and-infectious-diseases-december-29-1955.html) | 2026-12-29 | Labels: National Institute of Allergy and Infectious Diseases, NIAID, NIH
@@ -62,11 +63,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [O.T.G Daily News Reports — December 26, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-26-2026.html) | 2026-12-26 | Labels: Almanac, December 26, O.T.G Daily News, Podcast
 - [Sex and the Single Girl Turns 62 — Natalie Wood and Tony Curtis, December 25, 1964](https://www.otgdailynews.com/2026/12/blog-post_382.html) | 2026-12-26 | Labels: Film, Natalie Wood, Sex and the Single Girl, Tony Curtis
 - [Extremely Loud & Incredibly Close Turns 15 — A Boy, a Key, and 9/11, December 25, 2011](https://www.otgdailynews.com/2026/12/extremely-loud-incredibly-close-turns.html) | 2026-12-26 | Labels: Extremely Loud & Incredibly Close, Film, Sandra Bullock, Tom Hanks
-- [Jimmy Buffett Was Born on Christmas Day 1946 — Margaritaville's Son, 80 Years Ago](https://www.otgdailynews.com/2026/12/jimmy-buffett-born-december-.html) | 2026-12-26 | Labels: Birthdays, Jimmy Buffett, Margaritaville, Music
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 32.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 31.
 
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
@@ -99,7 +99,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Nas Dropped Magic on Christmas Eve, 2021 — A Surprise Album With Hit-Boy](https://www.pariseighty.blog/2026/12/nas-magic-december-24-2021.html) | 2026-12-24 | Labels: Hit-Boy, Magic, Mass Appeal Records, Nas
 - [Lil Wayne's 'I'm Me' Dropped Christmas Eve, 2007](https://www.pariseighty.blog/2026/12/lil-wayne-im-me-december-24-2007.html) | 2026-12-24 | Labels: I'm Me, Lil Wayne, Tha Carter III, The Leak
 - [Don't Go 2 Sleep Arrived Christmas Eve, 2001 — Makaveli and Daz Dillinger](https://www.pariseighty.blog/2026/12/dont-go-2-sleep-december-24-2001.html) | 2026-12-24 | Labels: Daz Dillinger, Don't Go 2 Sleep, Makaveli, Tupac Shakur
-- [The Beacon Theatre Opened Christmas Eve, 1929 — Two Months After the Crash](https://www.pariseighty.blog/2026/12/beacon-theatre-opened-december-24-1929.html) | 2026-12-24 | Labels: Beacon Theatre, Broadway, Concert Halls, New York City
 
 ## Supply The Work (House blog)
 
@@ -118,7 +117,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 46.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 45.
 
 - [Les McCann: Soul Jazz Pianist Died December 29, 2023](https://history.theotgnetwork.com/2026/12/les-mccann-died-december-2023.html) | 2026-12-29 | Labels: Compared to What, December 29, Les McCann, Lexington, Soul Jazz
 - [Fletcher Henderson: Big Band Pioneer Died December 29, 1952](https://history.theotgnetwork.com/2026/12/blog-post_20.html) | 2026-12-29 | Labels: Benny Goodman, Big Band, December 29, Fletcher Henderson, Jazz
@@ -165,12 +164,12 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Stephanie St. Clair: Born December 25, 1897](https://history.theotgnetwork.com/2026/12/blog-post_837.html) | 2026-12-25 | Labels: Black History, Bumpy Johnson, Harlem, Numbers Game, Stephanie St. Clair
 - [Rickey Henderson: Born December 25, 1958 in Chicago](https://history.theotgnetwork.com/2026/12/blog-post_490.html) | 2026-12-25 | Labels: Baseball, December 25, History, Oakland Athletics, Rickey Henderson
 - [Christina Jenkins: Hair-Weev Inventor Born December 25, 1920](https://history.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-25 | Labels: Black Inventors, Christina Jenkins, December 25, Hair-Weev, History
-- [Dave Bartholomew: Born December 24, 1918 in Louisiana](https://history.theotgnetwork.com/2026/12/dave-bartholomew-born-1918.html) | 2026-12-24 | Labels: Dave Bartholomew, December 24, Fats Domino, New Orleans, Rock and Roll Hall of Fame
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 46.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 47.
 
+- [William Sublette: Died December 29, 1955 in Chicago](https://sports.theotgnetwork.com/2026/12/william-sublette-died-december-1955.html) | 2026-12-29 | Labels: December 29, Fisk University, Leland Giants, Negro Leagues, William Sublette
 - [Thomas Favors: Born December 29, 1920 in Atlanta](https://sports.theotgnetwork.com/2026/12/thomas-favors-born-december-1920.html) | 2026-12-29 | Labels: Atlanta, December 29, Kansas City Monarchs, Negro Leagues, Thomas Favors
 - [Richard King (King Tut): Died December 29, 1966](https://sports.theotgnetwork.com/2026/12/richard-king-died-december-1966.html) | 2026-12-29 | Labels: December 29, Indianapolis Clowns, King Tut, Negro Leagues, Richard King
 - [William F. Robinson: Born December 29, 1913](https://sports.theotgnetwork.com/2026/12/william-robinson-born-december-1913.html) | 2026-12-29 | Labels: Brooklyn Royals, Buffalo, December 29, Negro Leagues, William F. Robinson
@@ -286,8 +285,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 28.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 29.
 
+- [Vivienne Westwood: Died December 29, 2022](https://culture.theotgnetwork.com/2026/12/vivienne-westwood-died-december-2022.html) | 2026-12-29 | Labels: Culture, December 29, Fashion, Punk, Vivienne Westwood
 - [Project Panther Bidco: Founded December 29, 2014 in London](https://culture.theotgnetwork.com/2026/12/project-panther-bidco-tidal-company.html) | 2026-12-29 | Labels: Aspiro, Culture, December 29, Jay-Z, Project Panther Bidco, Tidal
 - [Mother Love, Forgive or Forget Host Born December 29, 1953](https://culture.theotgnetwork.com/2026/12/mother-love-forgive-or-forget-1953.html) | 2026-12-29 | Labels: Culture, Daytime Television, December 29, Forgive or Forget, Mother Love, Talk Shows
 - [Susie Garrett of Punky Brewster, Born December 29, 1929](https://culture.theotgnetwork.com/2026/12/susie-garrett-punky-brewster-december-1929.html) | 2026-12-29 | Labels: 1980s Television, Culture, December 29, Detroit Actors, Punky Brewster, Susie Garrett
@@ -332,6 +332,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Dallas Austin: Born December 29, 1970 in Columbus](https://music.theotgnetwork.com/2026/12/dallas-austin-born-december-1970.html) | 2026-12-29 | Labels: Atlanta, Dallas Austin, December 29, Rowdy Records, Songwriters Hall of Fame
 - [Mireille Hartuch: Died December 29, 1996 in Paris](https://music.theotgnetwork.com/2026/12/blog-post_289.html) | 2026-12-29 | Labels: December 29, French Chanson, Mireille Hartuch, Music History, Petit Conservatoire
 - [Changes: Christopher Williams Album Released December 29, 1992](https://music.theotgnetwork.com/2026/12/blog-post_20.html) | 2026-12-29 | Labels: Changes, Christopher Williams, December 29, New Jack Swing, Uptown Records
 - [Burn Radio Burn: MC Ren Single Released December 29, 2014](https://music.theotgnetwork.com/2026/12/burn-radio-burn-mc-ren.html) | 2026-12-29 | Labels: Burn Radio Burn, December 29, E-A-Ski, MC Ren, Music, West Coast Hip Hop
@@ -381,7 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [London Palladium: Opened December 26, 1910 in London](https://music.theotgnetwork.com/2026/12/london-palladium-opened-december-1910.html) | 2026-12-26 | Labels: December 26, London Palladium, Music History, O.T.G Music, The Beatles
 - [Fontella Bass: Died December 26, 2012 in St. Louis](https://music.theotgnetwork.com/2026/12/fontella-bass-died-december-2012.html) | 2026-12-26 | Labels: December 26, Fontella Bass, O.T.G Music, Rescue Me, Soul Music
 - [Teena Marie: Died December 26, 2010 in Pasadena, California](https://music.theotgnetwork.com/2026/12/teena-marie-died-december-2010.html) | 2026-12-26 | Labels: December 26, O.T.G Music, Rick James, Soul Music, Teena Marie
-- [Curtis Mayfield: Died December 26, 1999 in Roswell, Georgia](https://music.theotgnetwork.com/2026/12/curtis-mayfield-died-december-1999.html) | 2026-12-26 | Labels: Curtis Mayfield, December 26, O.T.G Music, Soul Music, Super Fly
 
 ## O.T.G Shoes (Lane blog)
 
