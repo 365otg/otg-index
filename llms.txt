@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-29T02:37:19Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-29T03:06:17Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Scarlet Street Was Released December 28, 1945 — Fritz Lang’s Film Noir](https://www.otgdailynews.com/2026/12/blog-post_309.html): O.T.G Daily News, 2026-12-29. Labels: Edward G. Robinson, Film, Fritz Lang, Scarlet Street
 - [The Class of Miss MacMichael Was Released December 28, 1978 — Glenda Jackson’s Inner-City Teacher](https://www.otgdailynews.com/2026/12/the-class-of-miss-macmichael-released-december.html): O.T.G Daily News, 2026-12-29. Labels: Film, Glenda Jackson, Oliver Reed, The Class of Miss MacMichael
 - [Shotgun Wedding Was Released December 28, 2022 — Jennifer Lopez and Josh Duhamel’s Island Wedding](https://www.otgdailynews.com/2026/12/blog-post_99.html): O.T.G Daily News, 2026-12-29. Labels: Film, Jennifer Lopez, Josh Duhamel, Shotgun Wedding
 - [Woodrow Wilson Was Born December 28, 1856 — The 28th President From Staunton, Virginia](https://www.otgdailynews.com/2026/12/blog-post_629.html): O.T.G Daily News, 2026-12-29. Labels: Culture, Presidents, Woodrow Wilson, World War I
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Gayle King Was Born December 28, 1954 — From Local News to CBS Mornings](https://www.otgdailynews.com/2026/12/blog-post_181.html): O.T.G Daily News, 2026-12-28. Labels: Broadcasting, CBS Mornings, Gayle King
 - [Hipolito Arenas: Died December 28, 1995 in Tampa](https://sports.theotgnetwork.com/2026/12/hipolito-arenas-died-december-1995.html): O.T.G Sports, 2026-12-28. Labels: Atlanta Black Crackers, December 28, Hipolito Arenas, Negro Leagues, Sports
 - [Amir Esmailian: XO Co-Founder Born December 28, 1983](https://music.theotgnetwork.com/2026/12/amir-esmailian-born-december-1983.html): O.T.G Music, 2026-12-28. Labels: Amir Esmailian, December 28, Music, Music Executive, The Weeknd
-- [Elizabeth Freeman Died December 28, 1829 — Mum Bett, Who Sued for Her Freedom and Won](https://www.otgdailynews.com/2026/12/elizabeth-freeman-mum-bett-died-.html): O.T.G Daily News, 2026-12-28. Labels: Black History, Elizabeth Freeman, Mum Bett
 
 ## Optional
 

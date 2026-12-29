@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T02:37:19Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T03:06:17Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Scarlet Street Was Released December 28, 1945 — Fritz Lang’s Film Noir](https://www.otgdailynews.com/2026/12/blog-post_309.html) | 2026-12-29 | Labels: Edward G. Robinson, Film, Fritz Lang, Scarlet Street
 - [The Class of Miss MacMichael Was Released December 28, 1978 — Glenda Jackson’s Inner-City Teacher](https://www.otgdailynews.com/2026/12/the-class-of-miss-macmichael-released-december.html) | 2026-12-29 | Labels: Film, Glenda Jackson, Oliver Reed, The Class of Miss MacMichael
 - [Shotgun Wedding Was Released December 28, 2022 — Jennifer Lopez and Josh Duhamel’s Island Wedding](https://www.otgdailynews.com/2026/12/blog-post_99.html) | 2026-12-29 | Labels: Film, Jennifer Lopez, Josh Duhamel, Shotgun Wedding
 - [Woodrow Wilson Was Born December 28, 1856 — The 28th President From Staunton, Virginia](https://www.otgdailynews.com/2026/12/blog-post_629.html) | 2026-12-29 | Labels: Culture, Presidents, Woodrow Wilson, World War I
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Cab Calloway Was Born December 25, 1907 — The Hi-De-Ho Man of the Cotton Club](https://www.otgdailynews.com/2026/12/blog-post_875.html) | 2026-12-25 | Labels: Cab Calloway, Cotton Club, Jazz, Minnie the Moocher
 - [Harry and Harriette Moore Were Murdered on Christmas Night 1951 — The Bombing in Mims, Florida](https://www.otgdailynews.com/2026/12/blog-post_785.html) | 2026-12-25 | Labels: Civil Rights, Harriette Moore, Harry T. Moore, NAACP
 - [Friday Foster Turns 51 — Pam Grier's Christmas Day 1975 Blaxploitation Classic](https://www.otgdailynews.com/2026/12/friday-foster-december-25-.html) | 2026-12-25 | Labels: Film, Friday Foster, Pam Grier
-- [Bedtime Stories Turns 18 — Adam Sandler's Tall Tales Opened December 25, 2008](https://www.otgdailynews.com/2026/12/blog-post_592.html) | 2026-12-25 | Labels: Adam Sandler, Bedtime Stories, Film
 
 ## Paris Eighty (House blog)
 
@@ -138,7 +138,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Denzel Washington: Born December 28, 1954](https://history.theotgnetwork.com/2026/12/denzel-washington-born-december-1954.html) | 2026-12-28 | Labels: Actors, Birthday, Black History, December 28, Denzel Washington, History
 - [Ben Kinchlow: Born December 27, 1936 in Uvalde, Texas](https://history.theotgnetwork.com/2026/12/ben-kinchlow-born-december-1936.html) | 2026-12-27 | Labels: Ben Kinchlow, Black History, December 27, Evangelist, The 700 Club
 - [Greg Gumbel: CBS Sportscaster Died December 27, 2024](https://history.theotgnetwork.com/2026/12/greg-gumbel-died-december-2024.html) | 2026-12-27 | Labels: Black History, CBS Sports, December 27, Greg Gumbel, History, Sports Broadcasting
-- [AASLH: History Association Founded December 27, 1940](https://history.theotgnetwork.com/2026/12/aaslh-founded-december-1940.html) | 2026-12-27 | Labels: American History, December 27, Historic Preservation, Museums, Nashville
+- [AASLH: History Association Founded December 27, 1940](https://history.theotgnetwork.com/2026/12/aaslh-founded-december-1940.html) | 2026-12-27 | Labels: AASLH, American History, December 27, Historic Preservation, History, Museums, Nashville
 - [Ben Ammi Ben-Israel: Hebrew Leader Died December 27, 2014](https://history.theotgnetwork.com/2026/12/blog-post_32.html) | 2026-12-27 | Labels: African Hebrew Israelites, Black History, Chicago, December 27, History, Israel
 - [Marjorie Joyner: Beauty Pioneer Died December 27, 1994](https://history.theotgnetwork.com/2026/12/blog-post_416.html) | 2026-12-27 | Labels: Beauty Culture, Black History, Chicago, December 27, History, Inventors
 - [Lonne Elder III: Born December 26 in Americus, Georgia](https://history.theotgnetwork.com/2026/12/lonne-elder-iii-born-december-26.html) | 2026-12-26 | Labels: Black History, December 26, Lonne Elder III, Playwrights, Sounder
@@ -180,7 +180,7 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Arthur Gilliard: Pitcher Died December 28, 1950](https://sports.theotgnetwork.com/2026/12/arthur-gilliard-died-december-1950.html) | 2026-12-28 | Labels: Alabama, Arthur Gilliard, Birmingham Giants, December 28, Negro Leagues, Sports
 - [Hipolito Arenas: Died December 28, 1995 in Tampa](https://sports.theotgnetwork.com/2026/12/hipolito-arenas-died-december-1995.html) | 2026-12-28 | Labels: Atlanta Black Crackers, December 28, Hipolito Arenas, Negro Leagues, Sports, Tampa
 - [Bo Jackson](https://sports.theotgnetwork.com/2026/12/bo-jackson.html) | 2026-12-27 | Labels: Bo Jackson
-- [Larisa Latynina: Born December 27, 1934](https://sports.theotgnetwork.com/2026/12/larisa-latynina-born-1934.html) | 2026-12-27 | Labels: December 27, Gymnastics, Larisa Latynina, Olympic Games, Soviet Union
+- [Larisa Latynina: Born December 27, 1934](https://sports.theotgnetwork.com/2026/12/larisa-latynina-born-1934.html) | 2026-12-27 | Labels: December 27, Gymnastics, Larisa Latynina, Olympic Games, Soviet Union, Sports
 - [Bob Evans: Born December 27, 1910](https://sports.theotgnetwork.com/2026/12/bob-evans-born-december-1910.html) | 2026-12-27 | Labels: Baseball History, Bob Evans, December 27, Negro Leagues, Newark Eagles, Sports
 - [Connie Johnson: Born December 27, 1922](https://sports.theotgnetwork.com/2026/12/connie-johnson-born-december-1922.html) | 2026-12-27 | Labels: Baseball History, Chicago White Sox, Connie Johnson, Kansas City Monarchs, Negro Leagues
 - [George Mayo: Born December 27, 1893](https://sports.theotgnetwork.com/2026/12/george-mayo-born-december-1893.html) | 2026-12-27 | Labels: Baseball History, December 27, George Mayo, Hilldale Club, Negro Leagues, Sports
@@ -238,7 +238,7 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Wake Up, Ron Burgundy: Released December 28, 2004](https://movies.theotgnetwork.com/2026/12/wake-up-ron-burgundy-2004.html) | 2026-12-28 | Labels: Anchorman, Comedy Films, December 28, Movies, Wake Up Ron Burgundy, Will Ferrell
 - [Traffic: Limited Release on December 27, 2000](https://movies.theotgnetwork.com/2026/12/traffic-limited-release-2000.html) | 2026-12-27 | Labels: Academy Awards, Benicio del Toro, December 27, Movies, Steven Soderbergh, Traffic
 - [Fried Green Tomatoes: Limited Release December 27, 1991](https://movies.theotgnetwork.com/2026/12/fried-green-tomatoes-december-1991.html) | 2026-12-27 | Labels: 1991 Films, Cicely Tyson, December 27, Drama Films, Fannie Flagg, Fried Green Tomatoes, Jon Avnet, Movies
-- [Mysterious Crossing: Universal Film Released December 27, 1936](https://movies.theotgnetwork.com/2026/12/blog-post_619.html) | 2026-12-27 | Labels: 1930s, Classic Film, December 27, Mystery, Universal Pictures
+- [Mysterious Crossing: Universal Film Released December 27, 1936](https://movies.theotgnetwork.com/2026/12/blog-post_619.html) | 2026-12-27 | Labels: 1930s, Arthur Lubin, Clarence Muse, Classic Film, December 27, Movies, Mystery, Universal Pictures
 - [Death to 2020: Netflix Special Released December 27, 2020](https://movies.theotgnetwork.com/2026/12/death-to-2020-netflix-december-2020.html) | 2026-12-27 | Labels: Charlie Brooker, Comedy, Death to 2020, December 27, Mockumentary, Movies, Netflix, Samuel L. Jackson
 - [Wild Strawberries: Released December 26, 1957](https://movies.theotgnetwork.com/2026/12/wild-strawberries-released-december-1957.html) | 2026-12-26 | Labels: December 26, Ingmar Bergman, Swedish Film, Victor Sjöström, Wild Strawberries
 - [The Exorcist: Released December 26, 1973](https://movies.theotgnetwork.com/2026/12/blog-post_769.html) | 2026-12-26 | Labels: 1970s Film, December 26, Horror Films, The Exorcist, William Friedkin
@@ -290,9 +290,9 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Brigitte Bardot: French Screen Icon Died December 28, 2025](https://culture.theotgnetwork.com/2026/12/brigitte-bardot-died-december-2025.html) | 2026-12-28 | Labels: Animal Rights, Culture, December 28, Film History, French Cinema, O.T.G Culture
 - [Kim Coles](https://culture.theotgnetwork.com/2026/12/kim-coles.html) | 2026-12-27 | Labels: Kim Coles
 - [Timothée Chalamet: Born December 27, 1995](https://culture.theotgnetwork.com/2026/12/timothee-chalamet-born-1995.html) | 2026-12-27 | Labels: Call Me by Your Name, Culture, December 27, Dune, New York City, Timothée Chalamet
-- [Marlene Dietrich: Born December 27, 1901](https://culture.theotgnetwork.com/2026/12/marlene-dietrich-born-1901.html) | 2026-12-27 | Labels: Berlin, December 27, Hollywood, Marlene Dietrich, The Blue Angel
-- [Louis Pasteur: Born December 27, 1822](https://culture.theotgnetwork.com/2026/12/louis-pasteur-born-1822.html) | 2026-12-27 | Labels: December 27, France, Louis Pasteur, Microbiology, Science
-- [Hayley Williams: Born December 27, 1988](https://culture.theotgnetwork.com/2026/12/hayley-williams-born-1988.html) | 2026-12-27 | Labels: December 27, Hayley Williams, Mississippi, Paramore, Rock Music
+- [Marlene Dietrich: Born December 27, 1901](https://culture.theotgnetwork.com/2026/12/marlene-dietrich-born-1901.html) | 2026-12-27 | Labels: Berlin, Culture, December 27, Hollywood, Marlene Dietrich, The Blue Angel
+- [Louis Pasteur: Born December 27, 1822](https://culture.theotgnetwork.com/2026/12/louis-pasteur-born-1822.html) | 2026-12-27 | Labels: Culture, December 27, France, Louis Pasteur, Microbiology, Science
+- [Hayley Williams: Born December 27, 1988](https://culture.theotgnetwork.com/2026/12/hayley-williams-born-1988.html) | 2026-12-27 | Labels: Culture, December 27, Hayley Williams, Mississippi, Paramore, Rock Music
 - [Carrie Fisher: Died December 27, 2016](https://culture.theotgnetwork.com/2026/12/carrie-fisher-died-2016.html) | 2026-12-27 | Labels: Carrie Fisher, Culture, December 27, Hollywood, Princess Leia, Star Wars
 - [John Amos: Good Times Star Born December 27, 1939](https://culture.theotgnetwork.com/2026/12/blog-post_163.html) | 2026-12-27 | Labels: Actors, Culture, December 27, Good Times, Roots, Television
 - [Martin Cooper: Born December 26, 1928](https://culture.theotgnetwork.com/2026/12/blog-post_677.html) | 2026-12-26 | Labels: Birthday, Cell Phone History, Inventors, Martin Cooper, Motorola
@@ -359,7 +359,7 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Had Enough: Don Toliver, Quavo and Offset, December 27, 2019](https://music.theotgnetwork.com/2026/12/had-enough-don-toliver-jackboys.html) | 2026-12-27 | Labels: Cactus Jack, December 27, Don Toliver, Hip Hop, JackBoys, Music
 - [Play the Guitar: B.o.B, André 3000 Single, December 27, 2011](https://music.theotgnetwork.com/2026/12/play-the-guitar-bob-andre-3000.html) | 2026-12-27 | Labels: André 3000, B.o.B, December 27, Hip Hop, Music, Singles
 - [The Cellar Door Sessions 1970: Miles Davis, December 27, 2005](https://music.theotgnetwork.com/2026/12/miles-davis-cellar-door-sessions-1970.html) | 2026-12-27 | Labels: Box Sets, December 27, Jazz Fusion, Live Albums, Miles Davis, Music
-- [Radio City Music Hall: Opened December 27, 1932](https://music.theotgnetwork.com/2026/12/radio-city-music-hall-opened-1932.html) | 2026-12-27 | Labels: December 27, Landmarks, Live Music, New York City, Venues
+- [Radio City Music Hall: Opened December 27, 1932](https://music.theotgnetwork.com/2026/12/radio-city-music-hall-opened-1932.html) | 2026-12-27 | Labels: December 27, Landmarks, Live Music, Music, New York City, Radio City Music Hall, Venues
 - [Phil Spector: Born December 26, 1939](https://music.theotgnetwork.com/2026/12/phil-spector-born-december-1939.html) | 2026-12-26 | Labels: Birthday, Music History, Phil Spector, Philles Records, Wall of Sound
 - [OG Maco: Atlanta Rapper Died December 26, 2024](https://music.theotgnetwork.com/2026/12/og-maco-died-december-2024.html) | 2026-12-26 | Labels: Atlanta Hip Hop, December 26, OG Maco, Quality Control Music, U Guessed It
 - [Apache: Flavor Unit Rapper Born December 26, 1964](https://music.theotgnetwork.com/2026/12/apache-rapper-born-december-1964.html) | 2026-12-26 | Labels: Apache, December 26, Flavor Unit, Hip Hop History, Tommy Boy Records
