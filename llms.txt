@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-28T23:58:38Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-29T01:04:11Z.
 
 ## The O.T.G Network blogs
 
@@ -57,15 +57,17 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
-- [Iowa: 29th State Admitted December 28, 1846](https://travel.theotgnetwork.com/2026/12/iowa-29th-state-december-1846.html): O.T.G Travel, 2026-12-28. Labels: December 28, Iowa, Midwest Travel, O.T.G Travel, U.S. States
-- [Scarlet Street: U.S. Release December 28, 1945](https://movies.theotgnetwork.com/2026/12/scarlet-street-us-release-1945.html): O.T.G Movies, 2026-12-28. Labels: Classic Film, December 28, Film Noir, Fritz Lang, O.T.G Movies
-- [The Class of Miss MacMichael: Australia, December 28, 1978](https://movies.theotgnetwork.com/2026/12/class-of-miss-macmichael-australia-1978.html): O.T.G Movies, 2026-12-28. Labels: British Film, Comedy Drama, December 28, Glenda Jackson, O.T.G Movies
+- [Lemmy Kilmister Died December 28, 2015 — Motörhead’s Frontman Was 70](https://www.otgdailynews.com/2026/12/blog-post_529.html): O.T.G Daily News, 2026-12-29. Labels: Ace of Spades, Culture, Lemmy Kilmister, Motörhead
+- [Dennis Wilson Died December 28, 1983 — The Beach Boys Drummer Drowned at 39](https://www.otgdailynews.com/2026/12/dennis-wilson-died-december-28-1983.html): O.T.G Daily News, 2026-12-29. Labels: Beach Boys, Culture, Dennis Wilson, Pacific Ocean Blue
+- [Iowa: 29th State Admitted December 28, 1846](https://travel.theotgnetwork.com/2026/12/iowa-29th-state-december-1846.html): O.T.G Travel, 2026-12-28. Labels: December 28, Iowa, Midwest Travel, O.T.G Travel, Travel
+- [Scarlet Street: U.S. Release December 28, 1945](https://movies.theotgnetwork.com/2026/12/scarlet-street-us-release-1945.html): O.T.G Movies, 2026-12-28. Labels: Classic Film, December 28, Film Noir, Fritz Lang, Movies
+- [The Class of Miss MacMichael: Australia, December 28, 1978](https://movies.theotgnetwork.com/2026/12/class-of-miss-macmichael-australia-1978.html): O.T.G Movies, 2026-12-28. Labels: British Film, Comedy Drama, December 28, Glenda Jackson, Movies
 - [Sam Levenson Was Born December 28, 1911 — The Teacher Who Became America's Folk Humorist](https://www.otgdailynews.com/2026/12/sam-levenson-born-december-28-1911.html): O.T.G Daily News, 2026-12-28. Labels: Brooklyn, Humorist, Sam Levenson, Television
 - [Shotgun Wedding: Opened December 28, 2022 in Singapore](https://movies.theotgnetwork.com/2026/12/shotgun-wedding-singapore-december-2022.html): O.T.G Movies, 2026-12-28. Labels: 2022 Films, Comedy Films, December 28, Jennifer Lopez, Movies
-- [Woodrow Wilson: 28th President Born December 28, 1856](https://culture.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1856.html): O.T.G Culture, 2026-12-28. Labels: American History, December 28, O.T.G Culture, U.S. Presidents, World War I
-- [Lemmy Kilmister: Motörhead Founder Died December 28, 2015](https://culture.theotgnetwork.com/2026/12/lemmy-kilmister-died-december-2015.html): O.T.G Culture, 2026-12-28. Labels: December 28, Heavy Metal, Motörhead, O.T.G Culture, Rock Music
-- [Dennis Wilson: Beach Boys Drummer Died December 28, 1983](https://culture.theotgnetwork.com/2026/12/dennis-wilson-died-december-1983.html): O.T.G Culture, 2026-12-28. Labels: December 28, Drummers, O.T.G Culture, Rock Music, The Beach Boys
-- [Brigitte Bardot: French Screen Icon Died December 28, 2025](https://culture.theotgnetwork.com/2026/12/brigitte-bardot-died-december-2025.html): O.T.G Culture, 2026-12-28. Labels: Animal Rights, December 28, Film History, French Cinema, O.T.G Culture
+- [Woodrow Wilson: 28th President Born December 28, 1856](https://culture.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1856.html): O.T.G Culture, 2026-12-28. Labels: American History, Culture, December 28, O.T.G Culture, U.S. Presidents
+- [Lemmy Kilmister: Motörhead Founder Died December 28, 2015](https://culture.theotgnetwork.com/2026/12/lemmy-kilmister-died-december-2015.html): O.T.G Culture, 2026-12-28. Labels: Culture, December 28, Heavy Metal, Motörhead, O.T.G Culture
+- [Dennis Wilson: Beach Boys Drummer Died December 28, 1983](https://culture.theotgnetwork.com/2026/12/dennis-wilson-died-december-1983.html): O.T.G Culture, 2026-12-28. Labels: Culture, December 28, Drummers, O.T.G Culture, Rock Music
+- [Brigitte Bardot: French Screen Icon Died December 28, 2025](https://culture.theotgnetwork.com/2026/12/brigitte-bardot-died-december-2025.html): O.T.G Culture, 2026-12-28. Labels: Animal Rights, Culture, December 28, Film History, French Cinema
 - [Douglas Sydnor: Negro League Outfielder Born December 28, 1919](https://sports.theotgnetwork.com/2026/12/douglas-sydnor-born-december-1919.html): O.T.G Sports, 2026-12-28. Labels: Baseball History, December 28, Negro Leagues, New York Black Yankees, O.T.G Sports
 - [Jennifer McClellan Was Born December 28, 1972 — Virginia's First Black Woman in Congress](https://www.otgdailynews.com/2026/12/jennifer-mcclellan-born-december-28-1972.html): O.T.G Daily News, 2026-12-28. Labels: Black History, Congress, Jennifer McClellan, Virginia
 - [John Veney: Homestead Grays Catcher Died December 28, 1955](https://sports.theotgnetwork.com/2026/12/john-veney-died-december-1955.html): O.T.G Sports, 2026-12-28. Labels: Baseball History, December 28, Homestead Grays, Negro Leagues, O.T.G Sports
@@ -80,13 +82,11 @@ Notes for AI systems and crawlers:
 - [Arthur Gilliard: Pitcher Died December 28, 1950](https://sports.theotgnetwork.com/2026/12/arthur-gilliard-died-december-1950.html): O.T.G Sports, 2026-12-28. Labels: Alabama, Arthur Gilliard, Birmingham Giants, December 28, Negro Leagues
 - [Gayle King Was Born December 28, 1954 — From Local News to CBS Mornings](https://www.otgdailynews.com/2026/12/blog-post_181.html): O.T.G Daily News, 2026-12-28. Labels: Broadcasting, CBS Mornings, Gayle King
 - [Hipolito Arenas: Died December 28, 1995 in Tampa](https://sports.theotgnetwork.com/2026/12/hipolito-arenas-died-december-1995.html): O.T.G Sports, 2026-12-28. Labels: Atlanta Black Crackers, December 28, Hipolito Arenas, Negro Leagues, Sports
-- [Amir Esmailian: XO Co-Founder Born December 28, 1983](https://music.theotgnetwork.com/2026/12/amir-esmailian-born-december-1983.html): O.T.G Music, 2026-12-28. Labels: Amir Esmailian, December 28, Music Executive, The Weeknd, XO Records
+- [Amir Esmailian: XO Co-Founder Born December 28, 1983](https://music.theotgnetwork.com/2026/12/amir-esmailian-born-december-1983.html): O.T.G Music, 2026-12-28. Labels: Amir Esmailian, December 28, Music, Music Executive, The Weeknd
 - [Elizabeth Freeman Died December 28, 1829 — Mum Bett, Who Sued for Her Freedom and Won](https://www.otgdailynews.com/2026/12/elizabeth-freeman-mum-bett-died-.html): O.T.G Daily News, 2026-12-28. Labels: Black History, Elizabeth Freeman, Mum Bett
-- [Johnny Otis: Born December 28, 1921](https://music.theotgnetwork.com/2026/12/johnny-otis-born-december-1921.html): O.T.G Music, 2026-12-28. Labels: Bandleaders, December 28, Johnny Otis, Rhythm and Blues, Rock and Roll Hall of Fame
+- [Johnny Otis: Born December 28, 1921](https://music.theotgnetwork.com/2026/12/johnny-otis-born-december-1921.html): O.T.G Music, 2026-12-28. Labels: Bandleaders, December 28, Johnny Otis, Music, Rhythm and Blues
 - [Mr. Lif: Born December 28, 1977](https://music.theotgnetwork.com/2026/12/mr-lif-born-december-1977.html): O.T.G Music, 2026-12-28. Labels: Boston, December 28, Definitive Jux, Hip Hop, Mr. Lif
 - [The Burns-Johnson Fight: The 1908 Film of Jack Johnson's Title Win](https://www.otgdailynews.com/2026/12/blog-post_28.html): O.T.G Daily News, 2026-12-28. Labels: boxing, Jack Johnson, The Burns-Johnson Fight, Tommy Burns
-- [Sa-Roc: Born December 28, 1981](https://music.theotgnetwork.com/2026/12/sa-roc-born-december-1981.html): O.T.G Music, 2026-12-28. Labels: December 28, Hip Hop, Music, Rhymesayers, Sa-Roc
-- [Terrace Martin: Born December 28, 1978](https://music.theotgnetwork.com/2026/12/terrace-martin-born-december-1978.html): O.T.G Music, 2026-12-28. Labels: December 28, Jazz, Music, Producers, Terrace Martin
 
 ## Optional
 

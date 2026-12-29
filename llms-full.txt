@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-28T23:58:38Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T01:04:11Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Lemmy Kilmister Died December 28, 2015 — Motörhead’s Frontman Was 70](https://www.otgdailynews.com/2026/12/blog-post_529.html) | 2026-12-29 | Labels: Ace of Spades, Culture, Lemmy Kilmister, Motörhead
+- [Dennis Wilson Died December 28, 1983 — The Beach Boys Drummer Drowned at 39](https://www.otgdailynews.com/2026/12/dennis-wilson-died-december-28-1983.html) | 2026-12-29 | Labels: Beach Boys, Culture, Dennis Wilson, Pacific Ocean Blue
 - [Sam Levenson Was Born December 28, 1911 — The Teacher Who Became America's Folk Humorist](https://www.otgdailynews.com/2026/12/sam-levenson-born-december-28-1911.html) | 2026-12-28 | Labels: Brooklyn, Humorist, Sam Levenson, Television
 - [Jennifer McClellan Was Born December 28, 1972 — Virginia's First Black Woman in Congress](https://www.otgdailynews.com/2026/12/jennifer-mcclellan-born-december-28-1972.html) | 2026-12-28 | Labels: Black History, Congress, Jennifer McClellan, Virginia
 - [Earl Hines Was Born December 28, 1903 — Fatha, the Father of Modern Jazz Piano](https://www.otgdailynews.com/2026/12/blog-post_466.html) | 2026-12-28 | Labels: Earl Hines, Jazz, Piano
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Grudge Match Turns 13 — De Niro and Stallone Settled It December 25, 2013](https://www.otgdailynews.com/2026/12/blog-post_709.html) | 2026-12-25 | Labels: Film, Grudge Match, Robert De Niro, Sylvester Stallone
 - [Fat Albert Turns 22 — Kenan Thompson Brought the Cartoon to Life December 25, 2004](https://www.otgdailynews.com/2026/12/fat-albert-december-25-2004.html) | 2026-12-25 | Labels: Fat Albert, Film, Kenan Thompson
 - [Ellen and William Craft Reached Philadelphia on Christmas Day 1848](https://www.otgdailynews.com/2026/12/ellen-and-william-craft-christmas-day-1848.html) | 2026-12-25 | Labels: Black History, Ellen and William Craft, Underground Railroad
-- [James Brown Died December 25, 2006 — The Godfather of Soul at 73](https://www.otgdailynews.com/2026/12/james-brown-died-december-25-2006.html) | 2026-12-25 | Labels: Black History, Godfather of Soul, James Brown
-- [Rickey Henderson Was Born December 25, 1958 — Baseball's Man of Steal](https://www.otgdailynews.com/2026/12/rickey-henderson-born-december-25-1958.html) | 2026-12-25 | Labels: Baseball, Black History, Rickey Henderson
 
 ## Paris Eighty (House blog)
 
@@ -217,7 +217,7 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
-- [Iowa: 29th State Admitted December 28, 1846](https://travel.theotgnetwork.com/2026/12/iowa-29th-state-december-1846.html) | 2026-12-28 | Labels: December 28, Iowa, Midwest Travel, O.T.G Travel, U.S. States
+- [Iowa: 29th State Admitted December 28, 1846](https://travel.theotgnetwork.com/2026/12/iowa-29th-state-december-1846.html) | 2026-12-28 | Labels: December 28, Iowa, Midwest Travel, O.T.G Travel, Travel, U.S. States
 - [Flamingo Las Vegas: The Casino Opened December 26, 1946](https://travel.theotgnetwork.com/2026/12/flamingo-las-vegas-opened-1946.html) | 2026-12-26 | Labels: Bugsy Siegel, Casinos, December 26, Flamingo Las Vegas, Las Vegas Strip
 - [Shenandoah National Park: Established December 26, 1935](https://travel.theotgnetwork.com/2026/12/shenandoah-national-park-established-1935.html) | 2026-12-26 | Labels: December 26, National Parks, Shenandoah National Park, Skyline Drive, Virginia
 
@@ -230,12 +230,12 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
-- [Scarlet Street: U.S. Release December 28, 1945](https://movies.theotgnetwork.com/2026/12/scarlet-street-us-release-1945.html) | 2026-12-28 | Labels: Classic Film, December 28, Film Noir, Fritz Lang, O.T.G Movies
-- [The Class of Miss MacMichael: Australia, December 28, 1978](https://movies.theotgnetwork.com/2026/12/class-of-miss-macmichael-australia-1978.html) | 2026-12-28 | Labels: British Film, Comedy Drama, December 28, Glenda Jackson, O.T.G Movies
+- [Scarlet Street: U.S. Release December 28, 1945](https://movies.theotgnetwork.com/2026/12/scarlet-street-us-release-1945.html) | 2026-12-28 | Labels: Classic Film, December 28, Film Noir, Fritz Lang, Movies, O.T.G Movies
+- [The Class of Miss MacMichael: Australia, December 28, 1978](https://movies.theotgnetwork.com/2026/12/class-of-miss-macmichael-australia-1978.html) | 2026-12-28 | Labels: British Film, Comedy Drama, December 28, Glenda Jackson, Movies, O.T.G Movies
 - [Shotgun Wedding: Opened December 28, 2022 in Singapore](https://movies.theotgnetwork.com/2026/12/shotgun-wedding-singapore-december-2022.html) | 2026-12-28 | Labels: 2022 Films, Comedy Films, December 28, Jennifer Lopez, Movies, O.T.G Movies
 - [The Burns-Johnson Fight: First Shown December 28, 1908](https://movies.theotgnetwork.com/2026/12/burns-johnson-fight-film-1908.html) | 2026-12-28 | Labels: Boxing, December 28, Documentary Film, Jack Johnson, Movies, The Burns-Johnson Fight
 - [O. J. Simpson: Juice on the Loose Aired December 28, 1974](https://movies.theotgnetwork.com/2026/12/juice-on-the-loose-1974.html) | 2026-12-28 | Labels: December 28, Documentary, George A. Romero, Juice on the Loose, Movies, O. J. Simpson
-- [Wake Up, Ron Burgundy: Released December 28, 2004](https://movies.theotgnetwork.com/2026/12/wake-up-ron-burgundy-2004.html) | 2026-12-28 | Labels: Anchorman, Comedy Films, December 28, Wake Up Ron Burgundy, Will Ferrell
+- [Wake Up, Ron Burgundy: Released December 28, 2004](https://movies.theotgnetwork.com/2026/12/wake-up-ron-burgundy-2004.html) | 2026-12-28 | Labels: Anchorman, Comedy Films, December 28, Movies, Wake Up Ron Burgundy, Will Ferrell
 - [Traffic: Limited Release on December 27, 2000](https://movies.theotgnetwork.com/2026/12/traffic-limited-release-2000.html) | 2026-12-27 | Labels: Academy Awards, Benicio del Toro, December 27, Steven Soderbergh, Traffic
 - [Fried Green Tomatoes: Limited Release December 27, 1991](https://movies.theotgnetwork.com/2026/12/fried-green-tomatoes-december-1991.html) | 2026-12-27 | Labels: 1991 Films, December 27, Drama Films, Fannie Flagg, Fried Green Tomatoes
 - [Mysterious Crossing: Universal Film Released December 27, 1936](https://movies.theotgnetwork.com/2026/12/blog-post_619.html) | 2026-12-27 | Labels: 1930s, Classic Film, December 27, Mystery, Universal Pictures
@@ -277,17 +277,17 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
-- [Stan Lee: Born December 28, 1922 in New York City](https://comics.theotgnetwork.com/2026/12/stan-lee-born-december-1922.html) | 2026-12-28 | Labels: Birthday, Comic Books, December 28, Marvel Comics, Stan Lee
+- [Stan Lee: Born December 28, 1922 in New York City](https://comics.theotgnetwork.com/2026/12/stan-lee-born-december-1922.html) | 2026-12-28 | Labels: Birthday, Comic Books, Comics, December 28, Marvel Comics, Stan Lee
 - [Mega Man 2: Released in Japan December 24, 1988](https://comics.theotgnetwork.com/2026/12/mega-man-2-japan-1988.html) | 2026-12-24 | Labels: Capcom, Famicom, Mega Man 2, Nintendo Entertainment System, Video Games
 
 ## O.T.G Culture (Lane blog)
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
-- [Woodrow Wilson: 28th President Born December 28, 1856](https://culture.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1856.html) | 2026-12-28 | Labels: American History, December 28, O.T.G Culture, U.S. Presidents, World War I
-- [Lemmy Kilmister: Motörhead Founder Died December 28, 2015](https://culture.theotgnetwork.com/2026/12/lemmy-kilmister-died-december-2015.html) | 2026-12-28 | Labels: December 28, Heavy Metal, Motörhead, O.T.G Culture, Rock Music
-- [Dennis Wilson: Beach Boys Drummer Died December 28, 1983](https://culture.theotgnetwork.com/2026/12/dennis-wilson-died-december-1983.html) | 2026-12-28 | Labels: December 28, Drummers, O.T.G Culture, Rock Music, The Beach Boys
-- [Brigitte Bardot: French Screen Icon Died December 28, 2025](https://culture.theotgnetwork.com/2026/12/brigitte-bardot-died-december-2025.html) | 2026-12-28 | Labels: Animal Rights, December 28, Film History, French Cinema, O.T.G Culture
+- [Woodrow Wilson: 28th President Born December 28, 1856](https://culture.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1856.html) | 2026-12-28 | Labels: American History, Culture, December 28, O.T.G Culture, U.S. Presidents, World War I
+- [Lemmy Kilmister: Motörhead Founder Died December 28, 2015](https://culture.theotgnetwork.com/2026/12/lemmy-kilmister-died-december-2015.html) | 2026-12-28 | Labels: Culture, December 28, Heavy Metal, Motörhead, O.T.G Culture, Rock Music
+- [Dennis Wilson: Beach Boys Drummer Died December 28, 1983](https://culture.theotgnetwork.com/2026/12/dennis-wilson-died-december-1983.html) | 2026-12-28 | Labels: Culture, December 28, Drummers, O.T.G Culture, Rock Music, The Beach Boys
+- [Brigitte Bardot: French Screen Icon Died December 28, 2025](https://culture.theotgnetwork.com/2026/12/brigitte-bardot-died-december-2025.html) | 2026-12-28 | Labels: Animal Rights, Culture, December 28, Film History, French Cinema, O.T.G Culture
 - [Kim Coles](https://culture.theotgnetwork.com/2026/12/kim-coles.html) | 2026-12-27 | Labels: Kim Coles
 - [Timothée Chalamet: Born December 27, 1995](https://culture.theotgnetwork.com/2026/12/timothee-chalamet-born-1995.html) | 2026-12-27 | Labels: Call Me by Your Name, December 27, Dune, New York City, Timothée Chalamet
 - [Marlene Dietrich: Born December 27, 1901](https://culture.theotgnetwork.com/2026/12/marlene-dietrich-born-1901.html) | 2026-12-27 | Labels: Berlin, December 27, Hollywood, Marlene Dietrich, The Blue Angel
@@ -331,16 +331,16 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
-- [Amir Esmailian: XO Co-Founder Born December 28, 1983](https://music.theotgnetwork.com/2026/12/amir-esmailian-born-december-1983.html) | 2026-12-28 | Labels: Amir Esmailian, December 28, Music Executive, The Weeknd, XO Records
-- [Johnny Otis: Born December 28, 1921](https://music.theotgnetwork.com/2026/12/johnny-otis-born-december-1921.html) | 2026-12-28 | Labels: Bandleaders, December 28, Johnny Otis, Rhythm and Blues, Rock and Roll Hall of Fame
+- [Amir Esmailian: XO Co-Founder Born December 28, 1983](https://music.theotgnetwork.com/2026/12/amir-esmailian-born-december-1983.html) | 2026-12-28 | Labels: Amir Esmailian, December 28, Music, Music Executive, The Weeknd, XO Records
+- [Johnny Otis: Born December 28, 1921](https://music.theotgnetwork.com/2026/12/johnny-otis-born-december-1921.html) | 2026-12-28 | Labels: Bandleaders, December 28, Johnny Otis, Music, Rhythm and Blues, Rock and Roll Hall of Fame
 - [Mr. Lif: Born December 28, 1977](https://music.theotgnetwork.com/2026/12/mr-lif-born-december-1977.html) | 2026-12-28 | Labels: Boston, December 28, Definitive Jux, Hip Hop, Mr. Lif, Music
 - [Sa-Roc: Born December 28, 1981](https://music.theotgnetwork.com/2026/12/sa-roc-born-december-1981.html) | 2026-12-28 | Labels: December 28, Hip Hop, Music, Rhymesayers, Sa-Roc, Women in Hip Hop
 - [Terrace Martin: Born December 28, 1978](https://music.theotgnetwork.com/2026/12/terrace-martin-born-december-1978.html) | 2026-12-28 | Labels: December 28, Jazz, Music, Producers, Terrace Martin, West Coast
 - [Freddie King: Died December 28, 1976](https://music.theotgnetwork.com/2026/12/freddie-king-died-december-1976.html) | 2026-12-28 | Labels: Blues, December 28, Freddie King, Guitarists, Music, Texas Blues
-- [Sam Levenson: Born December 28, 1911](https://music.theotgnetwork.com/2026/12/sam-levenson-born-december-1911.html) | 2026-12-28 | Labels: Apollo Records, Comedy, December 28, Sam Levenson, Television
+- [Sam Levenson: Born December 28, 1911](https://music.theotgnetwork.com/2026/12/sam-levenson-born-december-1911.html) | 2026-12-28 | Labels: Apollo Records, Comedy, December 28, Music, Sam Levenson, Television
 - [Freddie Spruell: Born December 28, 1893](https://music.theotgnetwork.com/2026/12/freddie-spruell-born-december-1893.html) | 2026-12-28 | Labels: Blues, December 28, Delta Blues, Freddie Spruell, Music, Okeh Records
 - [Sarah Vaughan, Love Songs: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/sarah-vaughan-love-songs-2004.html) | 2026-12-28 | Labels: Albums, December 28, Jazz, Legacy Recordings, Music, Sarah Vaughan
-- [George Michael, Father Figure: Released December 28, 1987](https://music.theotgnetwork.com/2026/12/george-michael-father-figure-1987.html) | 2026-12-28 | Labels: December 28, Faith, Father Figure, George Michael, Pop Music
+- [George Michael, Father Figure: Released December 28, 1987](https://music.theotgnetwork.com/2026/12/george-michael-father-figure-1987.html) | 2026-12-28 | Labels: December 28, Faith, Father Figure, George Michael, Music, Pop Music
 - [DMX, What's My Name?: Released December 28, 1999](https://music.theotgnetwork.com/2026/12/dmx-whats-my-name-1999.html) | 2026-12-28 | Labels: ...And Then There Was X, Def Jam, DMX, Ruff Ryders, What's My Name?
 - [Lil Wayne, Drop the World: Released December 28, 2009](https://music.theotgnetwork.com/2026/12/lil-wayne-drop-the-world-2009.html) | 2026-12-28 | Labels: Cash Money Records, Drop the World, Eminem, Lil Wayne, Young Money
 - [Vol. 3... Life and Times of S. Carter: December 28, 1999](https://music.theotgnetwork.com/2026/12/vol-3-life-times-carter-1999.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Hip-Hop, Jay-Z, Music, Vol. 3
