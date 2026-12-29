@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T07:04:24Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T08:01:54Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,7 +66,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 36.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 35.
 
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
@@ -103,7 +103,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Lee Dorsey Was Born December 24, 1924 — The Voice of 'Working in the Coal Mine'](https://www.pariseighty.blog/2026/12/lee-dorsey-born-december-24-1924.html) | 2026-12-24 | Labels: Allen Toussaint, Lee Dorsey, New Orleans, r&b
 - [The Natch'l Blues Turns 58 — Taj Mahal's Second Album, Released December 23, 1968](https://www.pariseighty.blog/2026/12/the-natchl-blues-taj-mahal-december-23-1968.html) | 2026-12-24 | Labels: albums, Blues, Taj Mahal, The Natch'l Blues
 - [Chet Baker Born December 23, 1929 — The Prince of Cool, Remembered](https://www.pariseighty.blog/2026/12/chet-baker-born-december-23-1929.html) | 2026-12-24 | Labels: Chet Baker, Cool Jazz, Jazz, Trumpet
-- [Quincy Jones III Turns 58 — The Producer Born December 23, 1968](https://www.pariseighty.blog/2026/12/quincy-jones-iii-born-december-23-1968.html) | 2026-12-23 | Labels: Hip-Hop, producers, QDIII, Quincy Jones III
 
 ## Supply The Work (House blog)
 
@@ -124,8 +123,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 40.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 41.
 
+- [Association of Research Libraries Formed December 29, 1932](https://history.theotgnetwork.com/2026/12/association-research-libraries-december-1932.html) | 2026-12-29 | Labels: Association of Research Libraries, Chicago, December 29, History, Libraries
 - [Kenneth J. Dunkley: Born December 29, 1939 in New York](https://history.theotgnetwork.com/2026/12/kenneth-dunkley-born-december-1939.html) | 2026-12-29 | Labels: Black History, December 29, History, Inventors, Kenneth J. Dunkley, Physics
 - [Fred Hampton Jr.: Born December 29, 1969 in Chicago](https://history.theotgnetwork.com/2026/12/fred-hampton-jr-born-1969.html) | 2026-12-29 | Labels: Black History, Black Panther Party, Chicago, December 29, Fred Hampton Jr., History
 - [Tom Bradley: Born December 29, 1917 in Calvert, Texas](https://history.theotgnetwork.com/2026/12/tom-bradley-born-december-1917.html) | 2026-12-29 | Labels: Black History, December 29, History, Los Angeles, Mayors, Tom Bradley
@@ -169,7 +169,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 44.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 43.
 
 - [Pelé: Died December 29, 2022 in São Paulo, Brazil](https://sports.theotgnetwork.com/2026/12/pele-died-december-2022.html) | 2026-12-29 | Labels: Brazil, December 29, Football, Pelé, Sports, World Cup
 - [Douglas Sydnor: Negro League Outfielder Born December 28, 1919](https://sports.theotgnetwork.com/2026/12/douglas-sydnor-born-december-1919.html) | 2026-12-28 | Labels: Baseball History, December 28, Negro Leagues, New York Black Yankees, O.T.G Sports, Sports
@@ -214,7 +214,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Thad Christopher: Born December 24, 1912 in Tampa](https://sports.theotgnetwork.com/2026/12/thad-christopher-born-december-1912.html) | 2026-12-24 | Labels: Baseball, Homestead Grays, Negro Leagues, Sports, Thad Christopher
 - [Tex Burnett: Born December 24, 1899 in Houston](https://sports.theotgnetwork.com/2026/12/tex-burnett-born-december-1899.html) | 2026-12-24 | Labels: Baseball, Catchers, Negro Leagues, Sports, Tex Burnett
 - [Jimmy Smith: Negro Leagues Infielder Died December 24, 1960](https://sports.theotgnetwork.com/2026/12/jimmy-smith-died-december-1960.html) | 2026-12-24 | Labels: Baseball, Jimmy Smith, Leland Giants, Negro Leagues, Sports
-- [Jabbo Andrews: Born December 23, 1907 in Burnsville](https://sports.theotgnetwork.com/2026/12/jabbo-andrews-born-1907.html) | 2026-12-23 | Labels: Birmingham Black Barons, Indianapolis ABCs, Jabbo Andrews, Negro Leagues, Negro National League
 
 ## O.T.G Travel (Lane blog)
 
@@ -231,8 +230,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 36.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
+- [Destry Rides Again: Released December 29, 1939](https://movies.theotgnetwork.com/2026/12/destry-rides-again-december-1939.html) | 2026-12-29 | Labels: December 29, Destry Rides Again, James Stewart, Marlene Dietrich, Movies, Westerns
 - [Scarlet Street: U.S. Release December 28, 1945](https://movies.theotgnetwork.com/2026/12/scarlet-street-us-release-1945.html) | 2026-12-28 | Labels: Classic Film, December 28, Film Noir, Fritz Lang, Movies, O.T.G Movies
 - [The Class of Miss MacMichael: Australia, December 28, 1978](https://movies.theotgnetwork.com/2026/12/class-of-miss-macmichael-australia-1978.html) | 2026-12-28 | Labels: British Film, Comedy Drama, December 28, Glenda Jackson, Movies, O.T.G Movies
 - [Shotgun Wedding: Opened December 28, 2022 in Singapore](https://movies.theotgnetwork.com/2026/12/shotgun-wedding-singapore-december-2022.html) | 2026-12-28 | Labels: 2022 Films, Comedy Films, December 28, Jennifer Lopez, Movies, O.T.G Movies
@@ -287,6 +287,8 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
+- [Mother Love, Forgive or Forget Host Born December 29, 1953](https://culture.theotgnetwork.com/2026/12/mother-love-forgive-or-forget-1953.html) | 2026-12-29 | Labels: Culture, Daytime Television, December 29, Forgive or Forget, Mother Love, Talk Shows
+- [Susie Garrett of Punky Brewster, Born December 29, 1929](https://culture.theotgnetwork.com/2026/12/susie-garrett-punky-brewster-december-1929.html) | 2026-12-29 | Labels: 1980s Television, Culture, December 29, Detroit Actors, Punky Brewster, Susie Garrett
 - [Baby Franklin Seals: Died December 29, 1915](https://culture.theotgnetwork.com/2026/12/baby-franklin-seals-died-1915.html) | 2026-12-29 | Labels: Alabama, Baby Franklin Seals, Blues, Culture, December 29, Vaudeville
 - [Woodrow Wilson: 28th President Born December 28, 1856](https://culture.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1856.html) | 2026-12-28 | Labels: American History, Culture, December 28, O.T.G Culture, U.S. Presidents, World War I
 - [Lemmy Kilmister: Motörhead Founder Died December 28, 2015](https://culture.theotgnetwork.com/2026/12/lemmy-kilmister-died-december-2015.html) | 2026-12-28 | Labels: Culture, December 28, Heavy Metal, Motörhead, O.T.G Culture, Rock Music
@@ -312,8 +314,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Howard Hughes: Born December 24, 1905 in Houston](https://culture.theotgnetwork.com/2026/12/howard-hughes-born-december-1905.html) | 2026-12-24 | Labels: Aviation, Houston, Howard Hughes, Hughes Aircraft, RKO Pictures
 - [Ava Gardner: Born December 24, 1922 in North Carolina](https://culture.theotgnetwork.com/2026/12/ava-gardner-born-december-1922.html) | 2026-12-24 | Labels: Ava Gardner, Classic Hollywood, MGM, North Carolina, The Killers
 - [Anthony Fauci: Born December 24, 1940 in Brooklyn](https://culture.theotgnetwork.com/2026/12/anthony-fauci-born-december-1940.html) | 2026-12-24 | Labels: Anthony Fauci, Brooklyn, National Institutes of Health, NIAID, Public Health
-- [Michelle Thomas, Died December 23, 1998](https://culture.theotgnetwork.com/2026/12/michelle-thomas-died-december-23-1998.html) | 2026-12-23 | Labels: Culture, December 23, Family Matters, Michelle Thomas, Television
-- [Brian Babylon, Born December 23, 1975](https://culture.theotgnetwork.com/2026/12/brian-babylon-born-december-23-1975.html) | 2026-12-23 | Labels: Brian Babylon, Chicago, Comedy, Culture, December 23
 
 ## O.T.G Games (Lane blog)
 

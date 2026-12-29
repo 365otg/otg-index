@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-29T07:04:24Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-29T08:01:54Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Association of Research Libraries Formed December 29, 1932](https://history.theotgnetwork.com/2026/12/association-research-libraries-december-1932.html): O.T.G History, 2026-12-29. Labels: Association of Research Libraries, Chicago, December 29, History, Libraries
+- [Destry Rides Again: Released December 29, 1939](https://movies.theotgnetwork.com/2026/12/destry-rides-again-december-1939.html): O.T.G Movies, 2026-12-29. Labels: December 29, Destry Rides Again, James Stewart, Marlene Dietrich, Movies
+- [Mother Love, Forgive or Forget Host Born December 29, 1953](https://culture.theotgnetwork.com/2026/12/mother-love-forgive-or-forget-1953.html): O.T.G Culture, 2026-12-29. Labels: Culture, Daytime Television, December 29, Forgive or Forget, Mother Love
+- [Susie Garrett of Punky Brewster, Born December 29, 1929](https://culture.theotgnetwork.com/2026/12/susie-garrett-punky-brewster-december-1929.html): O.T.G Culture, 2026-12-29. Labels: 1980s Television, Culture, December 29, Detroit Actors, Punky Brewster
 - [Fred Hampton Jr. Was Born December 29, 1969 — The Panther Cub Born 25 Days After His Father’s Death](https://www.otgdailynews.com/2026/12/fred-hampton-jr-born-december-29-1969.html): O.T.G Daily News, 2026-12-29. Labels: Black History, Black Panther Party, Chicago, Fred Hampton Jr.
 - [Baby Franklin Seals: Died December 29, 1915](https://culture.theotgnetwork.com/2026/12/baby-franklin-seals-died-1915.html): O.T.G Culture, 2026-12-29. Labels: Alabama, Baby Franklin Seals, Blues, Culture, December 29
 - [Pimp C: Born December 29, 1973 in Crowley, Louisiana](https://music.theotgnetwork.com/2026/12/pimp-c-born-december-1973.html): O.T.G Music, 2026-12-29. Labels: December 29, Music, Pimp C, Port Arthur, Southern Hip Hop
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Sam Levenson Was Born December 28, 1911 — The Teacher Who Became America's Folk Humorist](https://www.otgdailynews.com/2026/12/sam-levenson-born-december-28-1911.html): O.T.G Daily News, 2026-12-28. Labels: Brooklyn, Humorist, Sam Levenson, Television
 - [Shotgun Wedding: Opened December 28, 2022 in Singapore](https://movies.theotgnetwork.com/2026/12/shotgun-wedding-singapore-december-2022.html): O.T.G Movies, 2026-12-28. Labels: 2022 Films, Comedy Films, December 28, Jennifer Lopez, Movies
 - [Woodrow Wilson: 28th President Born December 28, 1856](https://culture.theotgnetwork.com/2026/12/woodrow-wilson-born-december-1856.html): O.T.G Culture, 2026-12-28. Labels: American History, Culture, December 28, O.T.G Culture, U.S. Presidents
-- [Lemmy Kilmister: Motörhead Founder Died December 28, 2015](https://culture.theotgnetwork.com/2026/12/lemmy-kilmister-died-december-2015.html): O.T.G Culture, 2026-12-28. Labels: Culture, December 28, Heavy Metal, Motörhead, O.T.G Culture
-- [Dennis Wilson: Beach Boys Drummer Died December 28, 1983](https://culture.theotgnetwork.com/2026/12/dennis-wilson-died-december-1983.html): O.T.G Culture, 2026-12-28. Labels: Culture, December 28, Drummers, O.T.G Culture, Rock Music
-- [Brigitte Bardot: French Screen Icon Died December 28, 2025](https://culture.theotgnetwork.com/2026/12/brigitte-bardot-died-december-2025.html): O.T.G Culture, 2026-12-28. Labels: Animal Rights, Culture, December 28, Film History, French Cinema
-- [Douglas Sydnor: Negro League Outfielder Born December 28, 1919](https://sports.theotgnetwork.com/2026/12/douglas-sydnor-born-december-1919.html): O.T.G Sports, 2026-12-28. Labels: Baseball History, December 28, Negro Leagues, New York Black Yankees, O.T.G Sports
 
 ## Optional
 
