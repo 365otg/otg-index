@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T19:06:51Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T21:01:13Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Tom Stirman Was Born December 29, 1879 — Negro Leagues Outfielder and Manager](https://www.otgdailynews.com/2026/12/tom-stirman-born-december-29-1879.html) | 2026-12-29 | Labels: Baseball, Negro Leagues, Tom Stirman
 - [Les McCann Died December 29, 2023 — The Soul-Jazz Pianist Behind ‘Compared to What’](https://www.otgdailynews.com/2026/12/les-mccann-died-december-29-2023.html) | 2026-12-29 | Labels: Black History, Compared to What, Jazz, Les McCann
 - [Fletcher Henderson Died December 29, 1952 — The Arranger Who Built Swing](https://www.otgdailynews.com/2026/12/fletcher-henderson-died-december-29-1952.html) | 2026-12-29 | Labels: Black History, Fletcher Henderson, Jazz, Louis Armstrong
 - [Freddie Hubbard Died December 29, 2008 — The Trumpeter Who Played on Everything](https://www.otgdailynews.com/2026/12/freddie-hubbard-died-december-29-2008.html) | 2026-12-29 | Labels: Black History, Blue Note, Freddie Hubbard, Jazz
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Death to 2020 Turns Six — The Mockumentary That Buried the Worst Year on Record](https://www.otgdailynews.com/2026/12/death-to-2020-released-december-27-2020.html) | 2026-12-27 | Labels: Charlie Brooker, Death to 2020, Film, Netflix
 - [John Amos Was Born December 27, 1939 — James Evans Sr. and the Adult Kunta Kinte](https://www.otgdailynews.com/2026/12/john-amos-born-december-27-1939-good-times.html) | 2026-12-27 | Labels: Good Times, John Amos, Roots, Television
 - [Shelly-Ann Fraser-Pryce Turns 40 — Born December 27, 1986, Jamaica's Pocket Rocket](https://www.otgdailynews.com/2026/12/shelly-ann-fraser-pryce-born-december-27-1986.html) | 2026-12-27 | Labels: Jamaica, Shelly-Ann Fraser-Pryce, Sports, Sprinting
-- [Marjorie Joyner Died December 27, 1994 — The Woman Who Patented the Permanent Wave](https://www.otgdailynews.com/2026/12/marjorie-joyner-died-december-27-1994-permanent-wave.html) | 2026-12-27 | Labels: Black History, Inventors, Marjorie Joyner, Permanent Wave Machine
 
 ## Paris Eighty (House blog)
 
