@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T08:01:54Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T09:00:17Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Pelé Died December 29, 2022 — The King of Football, Gone at 82](https://www.otgdailynews.com/2026/12/pele-died-december-29-2022.html) | 2026-12-29 | Labels: Brazil, Football, Pelé, Sports, World Cup
 - [Fred Hampton Jr. Was Born December 29, 1969 — The Panther Cub Born 25 Days After His Father’s Death](https://www.otgdailynews.com/2026/12/fred-hampton-jr-born-december-29-1969.html) | 2026-12-29 | Labels: Black History, Black Panther Party, Chicago, Fred Hampton Jr.
 - [Tom Bradley Was Born December 29, 1917 — The Sharecropper’s Son Who Led Los Angeles for 20 Years](https://www.otgdailynews.com/2026/12/tom-bradley-born-december-29-1917.html) | 2026-12-29 | Labels: Black History, Los Angeles, Mayor, Tom Bradley
 - [Stanley ‘Tookie’ Williams Was Born December 29, 1953 — The Crips Co-Founder Who Turned Against Gang Life](https://www.otgdailynews.com/2026/12/stanley-tookie-williams-born-december-29-1953.html) | 2026-12-29 | Labels: Black History, Crips, Los Angeles, Stanley Tookie Williams
@@ -62,11 +63,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Faculty Turns 28 — Robert Rodriguez's Alien High School, December 25, 1998](https://www.otgdailynews.com/2026/12/blog-post_79.html) | 2026-12-25 | Labels: Film, Josh Hartnett, Robert Rodriguez, The Faculty
 - [Belle Baker Was Born December 25, 1893 — The Vaudeville Star Who Gave the World Blue Skies](https://www.otgdailynews.com/2026/12/belle-baker-.html) | 2026-12-25 | Labels: Belle Baker, Blue Skies, Irving Berlin, Vaudeville
 - [CCH Pounder Turns 74 — Born December 25, 1952, From Guyana to The Shield and Avatar](https://www.otgdailynews.com/2026/12/blog-post_422.html) | 2026-12-25 | Labels: Avatar, CCH Pounder, NCIS: New Orleans, The Shield
-- [Trespass Turns 34 — Ice Cube, Ice-T and Bill Paxton in Walter Hill's Christmas Day Thriller](https://www.otgdailynews.com/2026/12/blog-post_25.html) | 2026-12-25 | Labels: Bill Paxton, Ice Cube, Ice-T, Trespass, Walter Hill
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 35.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 34.
 
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
@@ -102,18 +102,15 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [The Beacon Theatre Opened Christmas Eve, 1929 — Two Months After the Crash](https://www.pariseighty.blog/2026/12/beacon-theatre-opened-december-24-1929.html) | 2026-12-24 | Labels: Beacon Theatre, Broadway, Concert Halls, New York City
 - [Lee Dorsey Was Born December 24, 1924 — The Voice of 'Working in the Coal Mine'](https://www.pariseighty.blog/2026/12/lee-dorsey-born-december-24-1924.html) | 2026-12-24 | Labels: Allen Toussaint, Lee Dorsey, New Orleans, r&b
 - [The Natch'l Blues Turns 58 — Taj Mahal's Second Album, Released December 23, 1968](https://www.pariseighty.blog/2026/12/the-natchl-blues-taj-mahal-december-23-1968.html) | 2026-12-24 | Labels: albums, Blues, Taj Mahal, The Natch'l Blues
-- [Chet Baker Born December 23, 1929 — The Prince of Cool, Remembered](https://www.pariseighty.blog/2026/12/chet-baker-born-december-23-1929.html) | 2026-12-24 | Labels: Chet Baker, Cool Jazz, Jazz, Trumpet
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 6.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 4.
 
 - [Eartha Kitt Died December 25, 2008 — Santa Baby, Catwoman, and a Voice Like No Other](https://www.supplythework.xyz/2026/12/eartha-kitt-died-december-25-2008.html) | 2026-12-25 | Labels: Eartha Kitt, Music, Santa Baby
 - [Damita Jo Died December 25, 1998 — The Singer Behind I'll Be There](https://www.supplythework.xyz/2026/12/damita-jo-died-december-25-1998.html) | 2026-12-25 | Labels: Damita Jo, Damita Jo DeBlanc, Music
 - [The James Webb Space Telescope Turns 5 — Launched Christmas Day 2021](https://www.supplythework.xyz/2026/12/james-webb-space-telescope-launched-december-25-2021.html) | 2026-12-25 | Labels: James Webb Space Telescope, NASA, Space
 - [Edison Filed the Phonograph Patent on Christmas Eve, 1877](https://www.supplythework.xyz/2026/12/edison-phonograph-patent-december-24-1877.html) | 2026-12-24 | Labels: Inventions, Phonograph, Sound Recording, Thomas Edison
-- [Sikorsky S-92 Turns 28 — First Flight December 23, 1998](https://www.supplythework.xyz/2026/12/sikorsky-s-92-first-flight-december-23-1998.html) | 2026-12-24 | Labels: Aviation, Helicopters, Sikorsky, Sikorsky S-92
-- [Nigo Turns 56 — The BAPE Founder Born December 23, 1970](https://www.supplythework.xyz/2026/12/nigo-born-december-23-1970.html) | 2026-12-23 | Labels: BAPE, Kenzo, Nigo, Streetwear
 
 ## O.T.G Deals (House blog)
 
@@ -123,8 +120,11 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 41.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 44.
 
+- [Carmen de Lavallade, Dancer and Actress, Died December 29, 2025](https://history.theotgnetwork.com/2026/12/carmen-de-lavallade-died-december-2025.html) | 2026-12-29 | Labels: Carmen de Lavallade, December 29, Geoffrey Holder, History, Kennedy Center Honors, Modern Dance
+- [Robert C. Weaver Born December 29, 1907 in Washington](https://history.theotgnetwork.com/2026/12/robert-weaver-born-december-1907.html) | 2026-12-29 | Labels: Black Cabinet, December 29, History, HUD, Robert C. Weaver, Washington D.C.
+- [NIAID Took Its Name on December 29, 1955](https://history.theotgnetwork.com/2026/12/niaid-renamed-december-29-1955.html) | 2026-12-29 | Labels: Bethesda, December 29, History, National Institutes of Health, NIAID, Public Health
 - [Association of Research Libraries Formed December 29, 1932](https://history.theotgnetwork.com/2026/12/association-research-libraries-december-1932.html) | 2026-12-29 | Labels: Association of Research Libraries, Chicago, December 29, History, Libraries
 - [Kenneth J. Dunkley: Born December 29, 1939 in New York](https://history.theotgnetwork.com/2026/12/kenneth-dunkley-born-december-1939.html) | 2026-12-29 | Labels: Black History, December 29, History, Inventors, Kenneth J. Dunkley, Physics
 - [Fred Hampton Jr.: Born December 29, 1969 in Chicago](https://history.theotgnetwork.com/2026/12/fred-hampton-jr-born-1969.html) | 2026-12-29 | Labels: Black History, Black Panther Party, Chicago, December 29, Fred Hampton Jr., History
