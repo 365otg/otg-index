@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-29T10:06:00Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-29T11:03:26Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Fletcher Henderson: Big Band Pioneer Died December 29, 1952](https://history.theotgnetwork.com/2026/12/blog-post_20.html): O.T.G History, 2026-12-29. Labels: Benny Goodman, Big Band, December 29, Fletcher Henderson, Jazz
+- [Freddie Hubbard: Jazz Trumpeter Died December 29, 2008](https://history.theotgnetwork.com/2026/12/freddie-hubbard-died-december-2008.html): O.T.G History, 2026-12-29. Labels: December 29, Freddie Hubbard, History, Indianapolis, Jazz
+- [Destry Rides Again — Marlene Dietrich and James Stewart in the 1939 Western Comedy](https://www.otgdailynews.com/2026/12/destry-rides-again-1939.html): O.T.G Daily News, 2026-12-29. Labels: Destry Rides Again, James Stewart, Marlene Dietrich
+- [Vicksburg Campaign: Sherman Repulsed at Chickasaw Bayou, 1862](https://history.theotgnetwork.com/2026/12/vicksburg-campaign-chickasaw-bayou-1862.html): O.T.G History, 2026-12-29. Labels: Chickasaw Bayou, Civil War, December 29, History, Vicksburg Campaign
+- [Project Panther Bidco: Founded December 29, 2014 in London](https://culture.theotgnetwork.com/2026/12/project-panther-bidco-tidal-company.html): O.T.G Culture, 2026-12-29. Labels: Aspiro, Culture, December 29, Jay-Z, Project Panther Bidco
 - [Burn Radio Burn: MC Ren Single Released December 29, 2014](https://music.theotgnetwork.com/2026/12/burn-radio-burn-mc-ren.html): O.T.G Music, 2026-12-29. Labels: Burn Radio Burn, December 29, E-A-Ski, MC Ren, Music
 - [True Magic: Mos Def's Third Album, Released December 29, 2006](https://music.theotgnetwork.com/2026/12/true-magic-mos-def-2006.html): O.T.G Music, 2026-12-29. Labels: December 29, Geffen Records, Hip Hop Albums, Mos Def, Music
 - [I Will Get There: Boyz II Men Single Released December 29, 1998](https://music.theotgnetwork.com/2026/12/i-will-get-there-single-1998.html): O.T.G Music, 2026-12-29. Labels: Boyz II Men, December 29, I Will Get There, Music, R&B Singles
@@ -82,11 +87,6 @@ Notes for AI systems and crawlers:
 - [Stanley Tookie Williams: Born December 29, 1953](https://history.theotgnetwork.com/2026/12/stanley-tookie-williams-born-1953.html): O.T.G History, 2026-12-29. Labels: Black History, Children's Books, December 29, History, Los Angeles
 - [Thea Bowman: Born December 29, 1937 in Yazoo City](https://history.theotgnetwork.com/2026/12/thea-bowman-born-december-1937.html): O.T.G History, 2026-12-29. Labels: Black Catholic History, December 29, Franciscan Sisters, History, Mississippi
 - [O.T.G Daily News Reports — December 29, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-29-2026.html): O.T.G Daily News, 2026-12-29. Labels: Almanac, December 29, O.T.G Daily News, Podcast
-- [Justice League: First Appearance December 29, 1959](https://comics.theotgnetwork.com/2026/12/justice-league-first-appearance-1959.html): O.T.G Comics, 2026-12-29. Labels: Comic Books, Comics, DC Comics, December 29, First Appearance
-- [Scarlet Street Was Released December 28, 1945 — Fritz Lang’s Film Noir](https://www.otgdailynews.com/2026/12/blog-post_309.html): O.T.G Daily News, 2026-12-29. Labels: Edward G. Robinson, Film, Fritz Lang, Scarlet Street
-- [The Class of Miss MacMichael Was Released December 28, 1978 — Glenda Jackson’s Inner-City Teacher](https://www.otgdailynews.com/2026/12/the-class-of-miss-macmichael-released-december.html): O.T.G Daily News, 2026-12-29. Labels: Film, Glenda Jackson, Oliver Reed, The Class of Miss MacMichael
-- [Shotgun Wedding Was Released December 28, 2022 — Jennifer Lopez and Josh Duhamel’s Island Wedding](https://www.otgdailynews.com/2026/12/blog-post_99.html): O.T.G Daily News, 2026-12-29. Labels: Film, Jennifer Lopez, Josh Duhamel, Shotgun Wedding
-- [Woodrow Wilson Was Born December 28, 1856 — The 28th President From Staunton, Virginia](https://www.otgdailynews.com/2026/12/blog-post_629.html): O.T.G Daily News, 2026-12-29. Labels: Culture, Presidents, Woodrow Wilson, World War I
 
 ## Optional
 
