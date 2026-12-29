@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-29T09:00:17Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-29T10:01:23Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Burn Radio Burn: MC Ren Single Released December 29, 2014](https://music.theotgnetwork.com/2026/12/burn-radio-burn-mc-ren.html): O.T.G Music, 2026-12-29. Labels: Burn Radio Burn, December 29, E-A-Ski, MC Ren, Music
+- [True Magic: Mos Def's Third Album, Released December 29, 2006](https://music.theotgnetwork.com/2026/12/true-magic-mos-def-2006.html): O.T.G Music, 2026-12-29. Labels: December 29, Geffen Records, Hip Hop Albums, Mos Def, Music
+- [I Will Get There: Boyz II Men Single Released December 29, 1998](https://music.theotgnetwork.com/2026/12/i-will-get-there-single-1998.html): O.T.G Music, 2026-12-29. Labels: Boyz II Men, December 29, I Will Get There, Music, R&B Singles
+- [Coach Prime: Deion Sanders Series Premiered December 29, 2022](https://movies.theotgnetwork.com/2026/12/coach-prime-premiered-december-2022.html): O.T.G Movies, 2026-12-29. Labels: Coach Prime, December 29, Deion Sanders, Jackson State, Movies
 - [Carmen de Lavallade, Dancer and Actress, Died December 29, 2025](https://history.theotgnetwork.com/2026/12/carmen-de-lavallade-died-december-2025.html): O.T.G History, 2026-12-29. Labels: Carmen de Lavallade, December 29, Geoffrey Holder, History, Kennedy Center Honors
 - [Robert C. Weaver Born December 29, 1907 in Washington](https://history.theotgnetwork.com/2026/12/robert-weaver-born-december-1907.html): O.T.G History, 2026-12-29. Labels: Black Cabinet, December 29, History, HUD, Robert C. Weaver
 - [NIAID Took Its Name on December 29, 1955](https://history.theotgnetwork.com/2026/12/niaid-renamed-december-29-1955.html): O.T.G History, 2026-12-29. Labels: Bethesda, December 29, History, National Institutes of Health, NIAID
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [The Class of Miss MacMichael Was Released December 28, 1978 — Glenda Jackson’s Inner-City Teacher](https://www.otgdailynews.com/2026/12/the-class-of-miss-macmichael-released-december.html): O.T.G Daily News, 2026-12-29. Labels: Film, Glenda Jackson, Oliver Reed, The Class of Miss MacMichael
 - [Shotgun Wedding Was Released December 28, 2022 — Jennifer Lopez and Josh Duhamel’s Island Wedding](https://www.otgdailynews.com/2026/12/blog-post_99.html): O.T.G Daily News, 2026-12-29. Labels: Film, Jennifer Lopez, Josh Duhamel, Shotgun Wedding
 - [Woodrow Wilson Was Born December 28, 1856 — The 28th President From Staunton, Virginia](https://www.otgdailynews.com/2026/12/blog-post_629.html): O.T.G Daily News, 2026-12-29. Labels: Culture, Presidents, Woodrow Wilson, World War I
-- [Lemmy Kilmister Died December 28, 2015 — Motörhead’s Frontman Was 70](https://www.otgdailynews.com/2026/12/blog-post_529.html): O.T.G Daily News, 2026-12-29. Labels: Ace of Spades, Culture, Lemmy Kilmister, Motörhead
-- [Dennis Wilson Died December 28, 1983 — The Beach Boys Drummer Drowned at 39](https://www.otgdailynews.com/2026/12/dennis-wilson-died-december-28-1983.html): O.T.G Daily News, 2026-12-29. Labels: Beach Boys, Culture, Dennis Wilson, Pacific Ocean Blue
-- [Iowa: 29th State Admitted December 28, 1846](https://travel.theotgnetwork.com/2026/12/iowa-29th-state-december-1846.html): O.T.G Travel, 2026-12-28. Labels: December 28, Iowa, Midwest Travel, O.T.G Travel, Travel
-- [Scarlet Street: U.S. Release December 28, 1945](https://movies.theotgnetwork.com/2026/12/scarlet-street-us-release-1945.html): O.T.G Movies, 2026-12-28. Labels: Classic Film, December 28, Film Noir, Fritz Lang, Movies
 
 ## Optional
 

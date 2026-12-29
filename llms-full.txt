@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T09:00:17Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T10:01:23Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,7 +66,7 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 34.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 33.
 
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
@@ -101,7 +101,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Don't Go 2 Sleep Arrived Christmas Eve, 2001 — Makaveli and Daz Dillinger](https://www.pariseighty.blog/2026/12/dont-go-2-sleep-december-24-2001.html) | 2026-12-24 | Labels: Daz Dillinger, Don't Go 2 Sleep, Makaveli, Tupac Shakur
 - [The Beacon Theatre Opened Christmas Eve, 1929 — Two Months After the Crash](https://www.pariseighty.blog/2026/12/beacon-theatre-opened-december-24-1929.html) | 2026-12-24 | Labels: Beacon Theatre, Broadway, Concert Halls, New York City
 - [Lee Dorsey Was Born December 24, 1924 — The Voice of 'Working in the Coal Mine'](https://www.pariseighty.blog/2026/12/lee-dorsey-born-december-24-1924.html) | 2026-12-24 | Labels: Allen Toussaint, Lee Dorsey, New Orleans, r&b
-- [The Natch'l Blues Turns 58 — Taj Mahal's Second Album, Released December 23, 1968](https://www.pariseighty.blog/2026/12/the-natchl-blues-taj-mahal-december-23-1968.html) | 2026-12-24 | Labels: albums, Blues, Taj Mahal, The Natch'l Blues
 
 ## Supply The Work (House blog)
 
@@ -230,8 +229,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 38.
 
+- [Coach Prime: Deion Sanders Series Premiered December 29, 2022](https://movies.theotgnetwork.com/2026/12/coach-prime-premiered-december-2022.html) | 2026-12-29 | Labels: Coach Prime, December 29, Deion Sanders, Jackson State, Movies, Prime Video
 - [Destry Rides Again: Released December 29, 1939](https://movies.theotgnetwork.com/2026/12/destry-rides-again-december-1939.html) | 2026-12-29 | Labels: December 29, Destry Rides Again, James Stewart, Marlene Dietrich, Movies, Westerns
 - [Scarlet Street: U.S. Release December 28, 1945](https://movies.theotgnetwork.com/2026/12/scarlet-street-us-release-1945.html) | 2026-12-28 | Labels: Classic Film, December 28, Film Noir, Fritz Lang, Movies, O.T.G Movies
 - [The Class of Miss MacMichael: Australia, December 28, 1978](https://movies.theotgnetwork.com/2026/12/class-of-miss-macmichael-australia-1978.html) | 2026-12-28 | Labels: British Film, Comedy Drama, December 28, Glenda Jackson, Movies, O.T.G Movies
@@ -331,6 +331,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Burn Radio Burn: MC Ren Single Released December 29, 2014](https://music.theotgnetwork.com/2026/12/burn-radio-burn-mc-ren.html) | 2026-12-29 | Labels: Burn Radio Burn, December 29, E-A-Ski, MC Ren, Music, West Coast Hip Hop
+- [True Magic: Mos Def's Third Album, Released December 29, 2006](https://music.theotgnetwork.com/2026/12/true-magic-mos-def-2006.html) | 2026-12-29 | Labels: December 29, Geffen Records, Hip Hop Albums, Mos Def, Music, True Magic
+- [I Will Get There: Boyz II Men Single Released December 29, 1998](https://music.theotgnetwork.com/2026/12/i-will-get-there-single-1998.html) | 2026-12-29 | Labels: Boyz II Men, December 29, I Will Get There, Music, R&B Singles, The Prince of Egypt
 - [Pimp C: Born December 29, 1973 in Crowley, Louisiana](https://music.theotgnetwork.com/2026/12/pimp-c-born-december-1973.html) | 2026-12-29 | Labels: December 29, Music, Pimp C, Port Arthur, Southern Hip Hop, UGK
 - [Amir Esmailian: XO Co-Founder Born December 28, 1983](https://music.theotgnetwork.com/2026/12/amir-esmailian-born-december-1983.html) | 2026-12-28 | Labels: Amir Esmailian, December 28, Music, Music Executive, The Weeknd, XO Records
 - [Johnny Otis: Born December 28, 1921](https://music.theotgnetwork.com/2026/12/johnny-otis-born-december-1921.html) | 2026-12-28 | Labels: Bandleaders, December 28, Johnny Otis, Music, Rhythm and Blues, Rock and Roll Hall of Fame
@@ -378,9 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Curtis Mayfield: Died December 26, 1999 in Roswell, Georgia](https://music.theotgnetwork.com/2026/12/curtis-mayfield-died-december-1999.html) | 2026-12-26 | Labels: Curtis Mayfield, December 26, O.T.G Music, Soul Music, Super Fly
 - [Made in the Streets: Fredro Starr, December 25, 2013](https://music.theotgnetwork.com/2026/12/made-in-the-streets-2013.html) | 2026-12-25 | Labels: Albums, December 25, Fredro Starr, Mad Money Movement, Onyx
 - [Hey Baby (Jump Off): The Single Released December 25, 2007](https://music.theotgnetwork.com/2026/12/hey-baby-jump-off-2007.html) | 2026-12-25 | Labels: Bow Wow, December 25, Face Off, Omarion, Singles
-- [Welcome 2 Cashville: Young Buck's Mixtape of December 25, 2012](https://music.theotgnetwork.com/2026/12/welcome-2-cashville-december-2012.html) | 2026-12-25 | Labels: Cashville Records, December 25, Mixtapes, The Outlawz, Young Buck
-- [Rich Than Famous: Rich the Kid's Christmas Tape](https://music.theotgnetwork.com/2026/12/rich-than-famous-christmas-tape.html) | 2026-12-25 | Labels: December 25, Mixtapes, Quality Control, Rich Than Famous, Rich the Kid
-- [Rap vs. Grime: Chip's Christmas Day Mixtape](https://music.theotgnetwork.com/2026/12/rap-vs-grime-christmas-day-mixtape.html) | 2026-12-25 | Labels: Chip, December 25, Grime, Mixtapes, Rap vs. Grime
 
 ## O.T.G Shoes (Lane blog)
 
