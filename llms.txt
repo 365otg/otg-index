@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-29T23:04:24Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-29T23:58:14Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Diego Luna Was Born December 29, 1979 — From Y Tu Mamá También to Andor](https://www.otgdailynews.com/2026/12/diego-luna-born-december-29-1979.html): O.T.G Daily News, 2026-12-29. Labels: Andor, Culture, Diego Luna, Rogue One
 - [Vivienne Westwood Died December 29, 2022 — The Punk Designer Who Dressed a Rebellion](https://www.otgdailynews.com/2026/12/vivienne-westwood-died-december-29-2022.html): O.T.G Daily News, 2026-12-29. Labels: Culture, Fashion, Punk, Vivienne Westwood
 - [Lamborghini Huracán's Ten-Year Run Ends — December 29, 2024](https://www.supplythework.xyz/2026/12/lamborghini-huracan-ten-year-run-ends.html): Supply The Work, 2026-12-29. Labels: cars, Lamborghini, Lamborghini Huracán
 - [Tom Stirman Was Born December 29, 1879 — Negro Leagues Outfielder and Manager](https://www.otgdailynews.com/2026/12/tom-stirman-born-december-29-1879.html): O.T.G Daily News, 2026-12-29. Labels: Baseball, Negro Leagues, Tom Stirman
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Mireille Hartuch: Died December 29, 1996 in Paris](https://music.theotgnetwork.com/2026/12/blog-post_289.html): O.T.G Music, 2026-12-29. Labels: December 29, French Chanson, Mireille Hartuch, Music History, Petit Conservatoire
 - [National Institute of Allergy and Infectious Diseases — Named December 29, 1955](https://www.otgdailynews.com/2026/12/national-institute-of-allergy-and-infectious-diseases-december-29-1955.html): O.T.G Daily News, 2026-12-29. Labels: National Institute of Allergy and Infectious Diseases, NIAID, NIH
 - [Changes: Christopher Williams Album Released December 29, 1992](https://music.theotgnetwork.com/2026/12/blog-post_20.html): O.T.G Music, 2026-12-29. Labels: Changes, Christopher Williams, December 29, New Jack Swing, Uptown Records
-- [Les McCann: Soul Jazz Pianist Died December 29, 2023](https://history.theotgnetwork.com/2026/12/les-mccann-died-december-2023.html): O.T.G History, 2026-12-29. Labels: Compared to What, December 29, Les McCann, Lexington, Soul Jazz
 
 ## Optional
 
