@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-29T01:04:11Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-29T02:00:20Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Woodrow Wilson Was Born December 28, 1856 — The 28th President From Staunton, Virginia](https://www.otgdailynews.com/2026/12/blog-post_629.html): O.T.G Daily News, 2026-12-29. Labels: Culture, Presidents, Woodrow Wilson, World War I
 - [Lemmy Kilmister Died December 28, 2015 — Motörhead’s Frontman Was 70](https://www.otgdailynews.com/2026/12/blog-post_529.html): O.T.G Daily News, 2026-12-29. Labels: Ace of Spades, Culture, Lemmy Kilmister, Motörhead
 - [Dennis Wilson Died December 28, 1983 — The Beach Boys Drummer Drowned at 39](https://www.otgdailynews.com/2026/12/dennis-wilson-died-december-28-1983.html): O.T.G Daily News, 2026-12-29. Labels: Beach Boys, Culture, Dennis Wilson, Pacific Ocean Blue
 - [Iowa: 29th State Admitted December 28, 1846](https://travel.theotgnetwork.com/2026/12/iowa-29th-state-december-1846.html): O.T.G Travel, 2026-12-28. Labels: December 28, Iowa, Midwest Travel, O.T.G Travel, Travel
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Elizabeth Freeman Died December 28, 1829 — Mum Bett, Who Sued for Her Freedom and Won](https://www.otgdailynews.com/2026/12/elizabeth-freeman-mum-bett-died-.html): O.T.G Daily News, 2026-12-28. Labels: Black History, Elizabeth Freeman, Mum Bett
 - [Johnny Otis: Born December 28, 1921](https://music.theotgnetwork.com/2026/12/johnny-otis-born-december-1921.html): O.T.G Music, 2026-12-28. Labels: Bandleaders, December 28, Johnny Otis, Music, Rhythm and Blues
 - [Mr. Lif: Born December 28, 1977](https://music.theotgnetwork.com/2026/12/mr-lif-born-december-1977.html): O.T.G Music, 2026-12-28. Labels: Boston, December 28, Definitive Jux, Hip Hop, Mr. Lif
-- [The Burns-Johnson Fight: The 1908 Film of Jack Johnson's Title Win](https://www.otgdailynews.com/2026/12/blog-post_28.html): O.T.G Daily News, 2026-12-28. Labels: boxing, Jack Johnson, The Burns-Johnson Fight, Tommy Burns
 
 ## Optional
 

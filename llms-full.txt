@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T01:04:11Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T02:00:20Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Woodrow Wilson Was Born December 28, 1856 — The 28th President From Staunton, Virginia](https://www.otgdailynews.com/2026/12/blog-post_629.html) | 2026-12-29 | Labels: Culture, Presidents, Woodrow Wilson, World War I
 - [Lemmy Kilmister Died December 28, 2015 — Motörhead’s Frontman Was 70](https://www.otgdailynews.com/2026/12/blog-post_529.html) | 2026-12-29 | Labels: Ace of Spades, Culture, Lemmy Kilmister, Motörhead
 - [Dennis Wilson Died December 28, 1983 — The Beach Boys Drummer Drowned at 39](https://www.otgdailynews.com/2026/12/dennis-wilson-died-december-28-1983.html) | 2026-12-29 | Labels: Beach Boys, Culture, Dennis Wilson, Pacific Ocean Blue
 - [Sam Levenson Was Born December 28, 1911 — The Teacher Who Became America's Folk Humorist](https://www.otgdailynews.com/2026/12/sam-levenson-born-december-28-1911.html) | 2026-12-28 | Labels: Brooklyn, Humorist, Sam Levenson, Television
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Bedtime Stories Turns 18 — Adam Sandler's Tall Tales Opened December 25, 2008](https://www.otgdailynews.com/2026/12/blog-post_592.html) | 2026-12-25 | Labels: Adam Sandler, Bedtime Stories, Film
 - [Grudge Match Turns 13 — De Niro and Stallone Settled It December 25, 2013](https://www.otgdailynews.com/2026/12/blog-post_709.html) | 2026-12-25 | Labels: Film, Grudge Match, Robert De Niro, Sylvester Stallone
 - [Fat Albert Turns 22 — Kenan Thompson Brought the Cartoon to Life December 25, 2004](https://www.otgdailynews.com/2026/12/fat-albert-december-25-2004.html) | 2026-12-25 | Labels: Fat Albert, Film, Kenan Thompson
-- [Ellen and William Craft Reached Philadelphia on Christmas Day 1848](https://www.otgdailynews.com/2026/12/ellen-and-william-craft-christmas-day-1848.html) | 2026-12-25 | Labels: Black History, Ellen and William Craft, Underground Railroad
 
 ## Paris Eighty (House blog)
 
@@ -137,10 +137,10 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Elizabeth Freeman: Died December 28, 1829 in Stockbridge](https://history.theotgnetwork.com/2026/12/elizabeth-freeman-died-december-1829.html) | 2026-12-28 | Labels: Abolition, December 28, Elizabeth Freeman, Freedom Suit, History, Massachusetts
 - [Denzel Washington: Born December 28, 1954](https://history.theotgnetwork.com/2026/12/denzel-washington-born-december-1954.html) | 2026-12-28 | Labels: Actors, Birthday, Black History, December 28, Denzel Washington, History
 - [Ben Kinchlow: Born December 27, 1936 in Uvalde, Texas](https://history.theotgnetwork.com/2026/12/ben-kinchlow-born-december-1936.html) | 2026-12-27 | Labels: Ben Kinchlow, Black History, December 27, Evangelist, The 700 Club
-- [Greg Gumbel: CBS Sportscaster Died December 27, 2024](https://history.theotgnetwork.com/2026/12/greg-gumbel-died-december-2024.html) | 2026-12-27 | Labels: Black History, CBS Sports, December 27, Greg Gumbel, Sports Broadcasting
+- [Greg Gumbel: CBS Sportscaster Died December 27, 2024](https://history.theotgnetwork.com/2026/12/greg-gumbel-died-december-2024.html) | 2026-12-27 | Labels: Black History, CBS Sports, December 27, Greg Gumbel, History, Sports Broadcasting
 - [AASLH: History Association Founded December 27, 1940](https://history.theotgnetwork.com/2026/12/aaslh-founded-december-1940.html) | 2026-12-27 | Labels: American History, December 27, Historic Preservation, Museums, Nashville
-- [Ben Ammi Ben-Israel: Hebrew Leader Died December 27, 2014](https://history.theotgnetwork.com/2026/12/blog-post_32.html) | 2026-12-27 | Labels: African Hebrew Israelites, Black History, Chicago, December 27, Israel
-- [Marjorie Joyner: Beauty Pioneer Died December 27, 1994](https://history.theotgnetwork.com/2026/12/blog-post_416.html) | 2026-12-27 | Labels: Beauty Culture, Black History, Chicago, December 27, Inventors
+- [Ben Ammi Ben-Israel: Hebrew Leader Died December 27, 2014](https://history.theotgnetwork.com/2026/12/blog-post_32.html) | 2026-12-27 | Labels: African Hebrew Israelites, Black History, Chicago, December 27, History, Israel
+- [Marjorie Joyner: Beauty Pioneer Died December 27, 1994](https://history.theotgnetwork.com/2026/12/blog-post_416.html) | 2026-12-27 | Labels: Beauty Culture, Black History, Chicago, December 27, History, Inventors
 - [Lonne Elder III: Born December 26 in Americus, Georgia](https://history.theotgnetwork.com/2026/12/lonne-elder-iii-born-december-26.html) | 2026-12-26 | Labels: Black History, December 26, Lonne Elder III, Playwrights, Sounder
 - [Barbara Jacket: Born December 26, 1934 in Port Arthur](https://history.theotgnetwork.com/2026/12/barbara-jacket-born-december-1934.html) | 2026-12-26 | Labels: Barbara Jacket, Black History, December 26, Prairie View A&M, Track and Field
 - [LaGrange College: Chartered December 26, 1831 in Georgia](https://history.theotgnetwork.com/2026/12/lagrange-college-chartered-1831.html) | 2026-12-26 | Labels: 1831, College History, December 26, Georgia, LaGrange College
@@ -184,15 +184,15 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Bob Evans: Born December 27, 1910](https://sports.theotgnetwork.com/2026/12/bob-evans-born-december-1910.html) | 2026-12-27 | Labels: Baseball History, Bob Evans, December 27, Negro Leagues, Newark Eagles
 - [Connie Johnson: Born December 27, 1922](https://sports.theotgnetwork.com/2026/12/connie-johnson-born-december-1922.html) | 2026-12-27 | Labels: Baseball History, Chicago White Sox, Connie Johnson, Kansas City Monarchs, Negro Leagues
 - [George Mayo: Born December 27, 1893](https://sports.theotgnetwork.com/2026/12/george-mayo-born-december-1893.html) | 2026-12-27 | Labels: Baseball History, December 27, George Mayo, Hilldale Club, Negro Leagues
-- [Tom Young: Died December 27, 1964](https://sports.theotgnetwork.com/2026/12/tom-young-died-december-1964.html) | 2026-12-27 | Labels: Baseball History, December 27, Kansas City Monarchs, Negro Leagues, Tom Young
+- [Tom Young: Died December 27, 1964](https://sports.theotgnetwork.com/2026/12/tom-young-died-december-1964.html) | 2026-12-27 | Labels: Baseball History, December 27, Kansas City Monarchs, Negro Leagues, Sports, Tom Young
 - [Spot Poles: Born December 27, 1887 in Winchester, Virginia](https://sports.theotgnetwork.com/2026/12/spot-poles-born-december-27-1887-in.html) | 2026-12-27 | Labels: Baseball History, Black Baseball, December 27, Lincoln Giants, Negro Leagues, On This Day, Spot Poles
 - [Hank Presswood: Died December 27, 2014](https://sports.theotgnetwork.com/2026/12/hank-presswood-died-december-2014.html) | 2026-12-27 | Labels: Baseball History, Cleveland Buckeyes, Hank Presswood, Kansas City Monarchs, Negro Leagues
 - [Orville Singer: Born December 27, 1898](https://sports.theotgnetwork.com/2026/12/orville-singer-born-december-1898.html) | 2026-12-27 | Labels: Baseball History, December 27, Lincoln Giants, Negro Leagues, Orville Singer
 - [Marlin Carter: Born December 27, 1912](https://sports.theotgnetwork.com/2026/12/marlin-carter-born-december-1912.html) | 2026-12-27 | Labels: Baseball History, December 27, Marlin Carter, Memphis Red Sox, Negro Leagues
-- [Shirley Petway: Negro League Catcher Died December 27, 1984](https://sports.theotgnetwork.com/2026/12/shirley-petway-died-december-1984.html) | 2026-12-27 | Labels: Baseball, Catcher, December 27, Negro Leagues, Shirley Petway
-- [Lefty Holmes: Negro League Pitcher Died December 27, 1987](https://sports.theotgnetwork.com/2026/12/lefty-holmes-died-december-1987.html) | 2026-12-27 | Labels: Baseball, December 27, Lefty Holmes, Negro Leagues, Pitcher
+- [Shirley Petway: Negro League Catcher Died December 27, 1984](https://sports.theotgnetwork.com/2026/12/shirley-petway-died-december-1984.html) | 2026-12-27 | Labels: Baseball, Catcher, December 27, Negro Leagues, Shirley Petway, Sports
+- [Lefty Holmes: Negro League Pitcher Died December 27, 1987](https://sports.theotgnetwork.com/2026/12/lefty-holmes-died-december-1987.html) | 2026-12-27 | Labels: Baseball, December 27, Lefty Holmes, Negro Leagues, Pitcher, Sports
 - [Julio Rojo: Cuban Catcher Died December 27, 1958](https://sports.theotgnetwork.com/2026/12/julio-rojo-died-december-1958.html) | 2026-12-27 | Labels: Catcher, Cuban Baseball, December 27, Julio Rojo, Negro Leagues
-- [Shelly-Ann Fraser-Pryce: Born December 27, 1986 in Kingston](https://sports.theotgnetwork.com/2026/12/shelly-ann-fraser-pryce-born.html) | 2026-12-27 | Labels: December 27, Jamaica, Olympics, Track and Field, World Championships
+- [Shelly-Ann Fraser-Pryce: Born December 27, 1986 in Kingston](https://sports.theotgnetwork.com/2026/12/shelly-ann-fraser-pryce-born.html) | 2026-12-27 | Labels: December 27, Jamaica, Olympics, Sports, Track and Field, World Championships
 - [Milt Laurent: Born December 26, 1901](https://sports.theotgnetwork.com/2026/12/milt-laurent-born-december-1901.html) | 2026-12-26 | Labels: Baseball History, December 26, Milt Laurent, Negro Leagues, New Orleans Crescent Stars
 - [John Tapley: Died December 26, 1956](https://sports.theotgnetwork.com/2026/12/john-tapley-died-december-1956.html) | 2026-12-26 | Labels: Akron Black Tyrites, Baseball History, December 26, John Tapley, Negro Leagues
 - [James Lynch: Born December 25, 1888](https://sports.theotgnetwork.com/2026/12/james-lynch-born-1888.html) | 2026-12-25 | Labels: December 25, French Lick Plutos, James Lynch, Negro Leagues, San Antonio
@@ -293,8 +293,8 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Marlene Dietrich: Born December 27, 1901](https://culture.theotgnetwork.com/2026/12/marlene-dietrich-born-1901.html) | 2026-12-27 | Labels: Berlin, December 27, Hollywood, Marlene Dietrich, The Blue Angel
 - [Louis Pasteur: Born December 27, 1822](https://culture.theotgnetwork.com/2026/12/louis-pasteur-born-1822.html) | 2026-12-27 | Labels: December 27, France, Louis Pasteur, Microbiology, Science
 - [Hayley Williams: Born December 27, 1988](https://culture.theotgnetwork.com/2026/12/hayley-williams-born-1988.html) | 2026-12-27 | Labels: December 27, Hayley Williams, Mississippi, Paramore, Rock Music
-- [Carrie Fisher: Died December 27, 2016](https://culture.theotgnetwork.com/2026/12/carrie-fisher-died-2016.html) | 2026-12-27 | Labels: Carrie Fisher, December 27, Hollywood, Princess Leia, Star Wars
-- [John Amos: Good Times Star Born December 27, 1939](https://culture.theotgnetwork.com/2026/12/blog-post_163.html) | 2026-12-27 | Labels: Actors, December 27, Good Times, Roots, Television
+- [Carrie Fisher: Died December 27, 2016](https://culture.theotgnetwork.com/2026/12/carrie-fisher-died-2016.html) | 2026-12-27 | Labels: Carrie Fisher, Culture, December 27, Hollywood, Princess Leia, Star Wars
+- [John Amos: Good Times Star Born December 27, 1939](https://culture.theotgnetwork.com/2026/12/blog-post_163.html) | 2026-12-27 | Labels: Actors, Culture, December 27, Good Times, Roots, Television
 - [Martin Cooper: Born December 26, 1928](https://culture.theotgnetwork.com/2026/12/blog-post_677.html) | 2026-12-26 | Labels: Birthday, Cell Phone History, Inventors, Martin Cooper, Motorola
 - [Jared Leto: Born December 26, 1971](https://culture.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-26 | Labels: Academy Award Winners, Birthday, December 26, Jared Leto, Thirty Seconds to Mars
 - [Ricky Harris: Died December 26, 2016 in Los Angeles](https://culture.theotgnetwork.com/2026/12/ricky-harris-died-december-2016.html) | 2026-12-26 | Labels: Comedy, December 26, O.T.G Culture, Ricky Harris, Snoop Dogg
@@ -356,9 +356,9 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Peter Sinfield: King Crimson Lyricist Born December 27, 1943](https://music.theotgnetwork.com/2026/12/peter-sinfield-born-december-1943.html) | 2026-12-27 | Labels: December 27, King Crimson, Lyricist, Peter Sinfield, Progressive Rock
 - [Jack McVea: Saxophonist Died December 27, 2000](https://music.theotgnetwork.com/2026/12/jack-mcvea-died-december-2000.html) | 2026-12-27 | Labels: December 27, Jack McVea, Jazz, Rhythm and Blues, Saxophone
 - [JackBoys: Travis Scott Album Released December 27, 2019](https://music.theotgnetwork.com/2026/12/travis-scott-jackboys-december-2019.html) | 2026-12-27 | Labels: Cactus Jack Records, December 27, Hip Hop Albums, JackBoys, Travis Scott
-- [Had Enough: Don Toliver, Quavo and Offset, December 27, 2019](https://music.theotgnetwork.com/2026/12/had-enough-don-toliver-jackboys.html) | 2026-12-27 | Labels: Cactus Jack, December 27, Don Toliver, HIP HOP, JackBoys
-- [Play the Guitar: B.o.B, André 3000 Single, December 27, 2011](https://music.theotgnetwork.com/2026/12/play-the-guitar-bob-andre-3000.html) | 2026-12-27 | Labels: André 3000, B.o.B, December 27, HIP HOP, Singles
-- [The Cellar Door Sessions 1970: Miles Davis, December 27, 2005](https://music.theotgnetwork.com/2026/12/miles-davis-cellar-door-sessions-1970.html) | 2026-12-27 | Labels: Box Sets, December 27, Jazz Fusion, Live Albums, Miles Davis
+- [Had Enough: Don Toliver, Quavo and Offset, December 27, 2019](https://music.theotgnetwork.com/2026/12/had-enough-don-toliver-jackboys.html) | 2026-12-27 | Labels: Cactus Jack, December 27, Don Toliver, Hip Hop, JackBoys, Music
+- [Play the Guitar: B.o.B, André 3000 Single, December 27, 2011](https://music.theotgnetwork.com/2026/12/play-the-guitar-bob-andre-3000.html) | 2026-12-27 | Labels: André 3000, B.o.B, December 27, Hip Hop, Music, Singles
+- [The Cellar Door Sessions 1970: Miles Davis, December 27, 2005](https://music.theotgnetwork.com/2026/12/miles-davis-cellar-door-sessions-1970.html) | 2026-12-27 | Labels: Box Sets, December 27, Jazz Fusion, Live Albums, Miles Davis, Music
 - [Radio City Music Hall: Opened December 27, 1932](https://music.theotgnetwork.com/2026/12/radio-city-music-hall-opened-1932.html) | 2026-12-27 | Labels: December 27, Landmarks, Live Music, New York City, Venues
 - [Phil Spector: Born December 26, 1939](https://music.theotgnetwork.com/2026/12/phil-spector-born-december-1939.html) | 2026-12-26 | Labels: Birthday, Music History, Phil Spector, Philles Records, Wall of Sound
 - [OG Maco: Atlanta Rapper Died December 26, 2024](https://music.theotgnetwork.com/2026/12/og-maco-died-december-2024.html) | 2026-12-26 | Labels: Atlanta Hip Hop, December 26, OG Maco, Quality Control Music, U Guessed It
