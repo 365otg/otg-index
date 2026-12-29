@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T14:05:33Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T15:10:04Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -167,7 +167,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 47.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 43.
 
 - [William Sublette: Died December 29, 1955 in Chicago](https://sports.theotgnetwork.com/2026/12/william-sublette-died-december-1955.html) | 2026-12-29 | Labels: December 29, Fisk University, Leland Giants, Negro Leagues, William Sublette
 - [Thomas Favors: Born December 29, 1920 in Atlanta](https://sports.theotgnetwork.com/2026/12/thomas-favors-born-december-1920.html) | 2026-12-29 | Labels: Atlanta, December 29, Kansas City Monarchs, Negro Leagues, Thomas Favors
@@ -212,10 +212,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Country Brown: Died December 25, 1937](https://sports.theotgnetwork.com/2026/12/country-brown-died-december-1937.html) | 2026-12-25 | Labels: Bacharach Giants, Baseball Deaths, Country Brown, December 25, Negro Leagues
 - [Willie Bunn Born in Albany, Georgia on December 25, 1917](https://sports.theotgnetwork.com/2026/12/willie-bunn-born-albany-georgia-1917.html) | 2026-12-25 | Labels: Baseball History, December 25, Negro Leagues, New York Black Yankees, Philadelphia Stars
 - [Herman Purcell: Died December 24, 2005 in Michigan](https://sports.theotgnetwork.com/2026/12/herman-purcell-died-december-2005.html) | 2026-12-24 | Labels: Baseball, Herman Purcell, Memphis Red Sox, Negro Leagues, Sports
-- [Wesley Barrow: Died December 24, 1965 in Louisiana](https://sports.theotgnetwork.com/2026/12/wesley-barrow-died-december-1965.html) | 2026-12-24 | Labels: Baseball, Managers, Negro Leagues, Sports, Wesley Barrow
-- [Thad Christopher: Born December 24, 1912 in Tampa](https://sports.theotgnetwork.com/2026/12/thad-christopher-born-december-1912.html) | 2026-12-24 | Labels: Baseball, Homestead Grays, Negro Leagues, Sports, Thad Christopher
-- [Tex Burnett: Born December 24, 1899 in Houston](https://sports.theotgnetwork.com/2026/12/tex-burnett-born-december-1899.html) | 2026-12-24 | Labels: Baseball, Catchers, Negro Leagues, Sports, Tex Burnett
-- [Jimmy Smith: Negro Leagues Infielder Died December 24, 1960](https://sports.theotgnetwork.com/2026/12/jimmy-smith-died-december-1960.html) | 2026-12-24 | Labels: Baseball, Jimmy Smith, Leland Giants, Negro Leagues, Sports
 
 ## O.T.G Travel (Lane blog)
 
@@ -285,8 +281,12 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 29.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 33.
 
+- [Mary Tyler Moore: Born December 29, 1936](https://culture.theotgnetwork.com/2026/12/mary-tyler-moore-born-1936.html) | 2026-12-29 | Labels: Culture, December 29, Mary Tyler Moore, Television, The Mary Tyler Moore Show
+- [Jude Law: Born December 29, 1972](https://culture.theotgnetwork.com/2026/12/jude-law-born-december-1972.html) | 2026-12-29 | Labels: Actors, Culture, December 29, Jude Law, The Talented Mr. Ripley
+- [Jimmy Carter: Died December 29, 2024](https://culture.theotgnetwork.com/2026/12/jimmy-carter-died-december-2024.html) | 2026-12-29 | Labels: Culture, December 29, Georgia, Jimmy Carter, Presidents
+- [Diego Luna: Born December 29, 1979](https://culture.theotgnetwork.com/2026/12/diego-luna-born-december-1979.html) | 2026-12-29 | Labels: Actors, Andor, Culture, December 29, Diego Luna
 - [Vivienne Westwood: Died December 29, 2022](https://culture.theotgnetwork.com/2026/12/vivienne-westwood-died-december-2022.html) | 2026-12-29 | Labels: Culture, December 29, Fashion, Punk, Vivienne Westwood
 - [Project Panther Bidco: Founded December 29, 2014 in London](https://culture.theotgnetwork.com/2026/12/project-panther-bidco-tidal-company.html) | 2026-12-29 | Labels: Aspiro, Culture, December 29, Jay-Z, Project Panther Bidco, Tidal
 - [Mother Love, Forgive or Forget Host Born December 29, 1953](https://culture.theotgnetwork.com/2026/12/mother-love-forgive-or-forget-1953.html) | 2026-12-29 | Labels: Culture, Daytime Television, December 29, Forgive or Forget, Mother Love, Talk Shows

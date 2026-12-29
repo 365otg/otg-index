@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-29T14:05:33Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-29T15:10:04Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Mary Tyler Moore: Born December 29, 1936](https://culture.theotgnetwork.com/2026/12/mary-tyler-moore-born-1936.html): O.T.G Culture, 2026-12-29. Labels: Culture, December 29, Mary Tyler Moore, Television, The Mary Tyler Moore Show
+- [Jude Law: Born December 29, 1972](https://culture.theotgnetwork.com/2026/12/jude-law-born-december-1972.html): O.T.G Culture, 2026-12-29. Labels: Actors, Culture, December 29, Jude Law, The Talented Mr. Ripley
+- [Jimmy Carter: Died December 29, 2024](https://culture.theotgnetwork.com/2026/12/jimmy-carter-died-december-2024.html): O.T.G Culture, 2026-12-29. Labels: Culture, December 29, Georgia, Jimmy Carter, Presidents
+- [Diego Luna: Born December 29, 1979](https://culture.theotgnetwork.com/2026/12/diego-luna-born-december-1979.html): O.T.G Culture, 2026-12-29. Labels: Actors, Andor, Culture, December 29, Diego Luna
 - [Vivienne Westwood: Died December 29, 2022](https://culture.theotgnetwork.com/2026/12/vivienne-westwood-died-december-2022.html): O.T.G Culture, 2026-12-29. Labels: Culture, December 29, Fashion, Punk, Vivienne Westwood
 - [Coach Prime — The Deion Sanders Docuseries That Premiered December 29, 2022](https://www.otgdailynews.com/2026/12/coach-prime-deion-sanders-docuseries-december-29-2022.html): O.T.G Daily News, 2026-12-29. Labels: Coach Prime, Deion Sanders, Prime Video
 - [Dallas Austin: Born December 29, 1970 in Columbus](https://music.theotgnetwork.com/2026/12/dallas-austin-born-december-1970.html): O.T.G Music, 2026-12-29. Labels: Atlanta, Dallas Austin, December 29, Rowdy Records, Songwriters Hall of Fame
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Coach Prime: Deion Sanders Series Premiered December 29, 2022](https://movies.theotgnetwork.com/2026/12/coach-prime-premiered-december-2022.html): O.T.G Movies, 2026-12-29. Labels: Coach Prime, December 29, Deion Sanders, Jackson State, Movies
 - [Carmen de Lavallade, Dancer and Actress, Died December 29, 2025](https://history.theotgnetwork.com/2026/12/carmen-de-lavallade-died-december-2025.html): O.T.G History, 2026-12-29. Labels: Carmen de Lavallade, December 29, Geoffrey Holder, History, Kennedy Center Honors
 - [Robert C. Weaver Born December 29, 1907 in Washington](https://history.theotgnetwork.com/2026/12/robert-weaver-born-december-1907.html): O.T.G History, 2026-12-29. Labels: Black Cabinet, December 29, History, HUD, Robert C. Weaver
-- [NIAID Took Its Name on December 29, 1955](https://history.theotgnetwork.com/2026/12/niaid-renamed-december-29-1955.html): O.T.G History, 2026-12-29. Labels: Bethesda, December 29, History, National Institutes of Health, NIAID
-- [Pelé Died December 29, 2022 — The King of Football, Gone at 82](https://www.otgdailynews.com/2026/12/pele-died-december-29-2022.html): O.T.G Daily News, 2026-12-29. Labels: Brazil, Football, Pelé, Sports, World Cup
-- [Association of Research Libraries Formed December 29, 1932](https://history.theotgnetwork.com/2026/12/association-research-libraries-december-1932.html): O.T.G History, 2026-12-29. Labels: Association of Research Libraries, Chicago, December 29, History, Libraries
-- [Destry Rides Again: Released December 29, 1939](https://movies.theotgnetwork.com/2026/12/destry-rides-again-december-1939.html): O.T.G Movies, 2026-12-29. Labels: December 29, Destry Rides Again, James Stewart, Marlene Dietrich, Movies
 
 ## Optional
 
