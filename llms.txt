@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-29T11:03:26Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-29T12:04:50Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Planet Labs Founded December 29, 2010 — The Dove Satellites Imaging Earth Daily](https://www.supplythework.xyz/2026/12/planet-labs-founded-december-29-2010.html): Supply The Work, 2026-12-29. Labels: Dove Satellites, Planet Labs, Space
+- [Mireille Hartuch: Died December 29, 1996 in Paris](https://music.theotgnetwork.com/2026/12/blog-post_289.html): O.T.G Music, 2026-12-29. Labels: December 29, French Chanson, Mireille Hartuch, Music History, Petit Conservatoire
+- [National Institute of Allergy and Infectious Diseases — Named December 29, 1955](https://www.otgdailynews.com/2026/12/national-institute-of-allergy-and-infectious-diseases-december-29-1955.html): O.T.G Daily News, 2026-12-29. Labels: National Institute of Allergy and Infectious Diseases, NIAID, NIH
+- [Changes: Christopher Williams Album Released December 29, 1992](https://music.theotgnetwork.com/2026/12/blog-post_20.html): O.T.G Music, 2026-12-29. Labels: Changes, Christopher Williams, December 29, New Jack Swing, Uptown Records
+- [Les McCann: Soul Jazz Pianist Died December 29, 2023](https://history.theotgnetwork.com/2026/12/les-mccann-died-december-2023.html): O.T.G History, 2026-12-29. Labels: Compared to What, December 29, Les McCann, Lexington, Soul Jazz
+- [Association of Research Libraries Founded December 29, 1932 — 42 Libraries Met in Chicago](https://www.otgdailynews.com/2026/12/blog-post_29.html): O.T.G Daily News, 2026-12-29. Labels: Association of Research Libraries, Howard University, Research Libraries
 - [Fletcher Henderson: Big Band Pioneer Died December 29, 1952](https://history.theotgnetwork.com/2026/12/blog-post_20.html): O.T.G History, 2026-12-29. Labels: Benny Goodman, Big Band, December 29, Fletcher Henderson, Jazz
 - [Freddie Hubbard: Jazz Trumpeter Died December 29, 2008](https://history.theotgnetwork.com/2026/12/freddie-hubbard-died-december-2008.html): O.T.G History, 2026-12-29. Labels: December 29, Freddie Hubbard, History, Indianapolis, Jazz
 - [Destry Rides Again — Marlene Dietrich and James Stewart in the 1939 Western Comedy](https://www.otgdailynews.com/2026/12/destry-rides-again-1939.html): O.T.G Daily News, 2026-12-29. Labels: Destry Rides Again, James Stewart, Marlene Dietrich
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Pelé: Died December 29, 2022 in São Paulo, Brazil](https://sports.theotgnetwork.com/2026/12/pele-died-december-2022.html): O.T.G Sports, 2026-12-29. Labels: Brazil, December 29, Football, Pelé, Sports
 - [Kenneth J. Dunkley: Born December 29, 1939 in New York](https://history.theotgnetwork.com/2026/12/kenneth-dunkley-born-december-1939.html): O.T.G History, 2026-12-29. Labels: Black History, December 29, History, Inventors, Kenneth J. Dunkley
 - [Stanley ‘Tookie’ Williams Was Born December 29, 1953 — The Crips Co-Founder Who Turned Against Gang Life](https://www.otgdailynews.com/2026/12/stanley-tookie-williams-born-december-29-1953.html): O.T.G Daily News, 2026-12-29. Labels: Black History, Crips, Los Angeles, Stanley Tookie Williams
-- [Fred Hampton Jr.: Born December 29, 1969 in Chicago](https://history.theotgnetwork.com/2026/12/fred-hampton-jr-born-1969.html): O.T.G History, 2026-12-29. Labels: Black History, Black Panther Party, Chicago, December 29, Fred Hampton Jr.
-- [Tom Bradley: Born December 29, 1917 in Calvert, Texas](https://history.theotgnetwork.com/2026/12/tom-bradley-born-december-1917.html): O.T.G History, 2026-12-29. Labels: Black History, December 29, History, Los Angeles, Mayors
-- [Thea Bowman Was Born December 29, 1937 — The Nun Who Brought Black Catholic Faith to the Whole Church](https://www.otgdailynews.com/2026/12/thea-bowman-born-december-29-1937.html): O.T.G Daily News, 2026-12-29. Labels: Black History, Catholic Church, Servant of God, Thea Bowman
-- [Stanley Tookie Williams: Born December 29, 1953](https://history.theotgnetwork.com/2026/12/stanley-tookie-williams-born-1953.html): O.T.G History, 2026-12-29. Labels: Black History, Children's Books, December 29, History, Los Angeles
-- [Thea Bowman: Born December 29, 1937 in Yazoo City](https://history.theotgnetwork.com/2026/12/thea-bowman-born-december-1937.html): O.T.G History, 2026-12-29. Labels: Black Catholic History, December 29, Franciscan Sisters, History, Mississippi
-- [O.T.G Daily News Reports — December 29, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-29-2026.html): O.T.G Daily News, 2026-12-29. Labels: Almanac, December 29, O.T.G Daily News, Podcast
 
 ## Optional
 

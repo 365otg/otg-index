@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T11:03:26Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T12:04:50Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [National Institute of Allergy and Infectious Diseases — Named December 29, 1955](https://www.otgdailynews.com/2026/12/national-institute-of-allergy-and-infectious-diseases-december-29-1955.html) | 2026-12-29 | Labels: National Institute of Allergy and Infectious Diseases, NIAID, NIH
+- [Association of Research Libraries Founded December 29, 1932 — 42 Libraries Met in Chicago](https://www.otgdailynews.com/2026/12/blog-post_29.html) | 2026-12-29 | Labels: Association of Research Libraries, Howard University, Research Libraries
 - [Destry Rides Again — Marlene Dietrich and James Stewart in the 1939 Western Comedy](https://www.otgdailynews.com/2026/12/destry-rides-again-1939.html) | 2026-12-29 | Labels: Destry Rides Again, James Stewart, Marlene Dietrich
 - [Pelé Died December 29, 2022 — The King of Football, Gone at 82](https://www.otgdailynews.com/2026/12/pele-died-december-29-2022.html) | 2026-12-29 | Labels: Brazil, Football, Pelé, Sports, World Cup
 - [Fred Hampton Jr. Was Born December 29, 1969 — The Panther Cub Born 25 Days After His Father’s Death](https://www.otgdailynews.com/2026/12/fred-hampton-jr-born-december-29-1969.html) | 2026-12-29 | Labels: Black History, Black Panther Party, Chicago, Fred Hampton Jr.
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Jimmy Buffett Was Born on Christmas Day 1946 — Margaritaville's Son, 80 Years Ago](https://www.otgdailynews.com/2026/12/jimmy-buffett-born-december-.html) | 2026-12-26 | Labels: Birthdays, Jimmy Buffett, Margaritaville, Music
 - [To Kill a Mockingbird Turns 64 — Gregory Peck as Atticus Finch, December 25, 1962](https://www.otgdailynews.com/2026/12/blog-post_820.html) | 2026-12-25 | Labels: Film, Gregory Peck, Harper Lee, To Kill a Mockingbird
 - [The Sting Turns 53 — Newman and Redford's Great Con, December 25, 1973](https://www.otgdailynews.com/2026/12/the-sting-decemb.html) | 2026-12-25 | Labels: Film, Paul Newman, Robert Redford, The Sting
-- [The Faculty Turns 28 — Robert Rodriguez's Alien High School, December 25, 1998](https://www.otgdailynews.com/2026/12/blog-post_79.html) | 2026-12-25 | Labels: Film, Josh Hartnett, Robert Rodriguez, The Faculty
-- [Belle Baker Was Born December 25, 1893 — The Vaudeville Star Who Gave the World Blue Skies](https://www.otgdailynews.com/2026/12/belle-baker-.html) | 2026-12-25 | Labels: Belle Baker, Blue Skies, Irving Berlin, Vaudeville
 
 ## Paris Eighty (House blog)
 
@@ -104,8 +104,9 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 3.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 4.
 
+- [Planet Labs Founded December 29, 2010 — The Dove Satellites Imaging Earth Daily](https://www.supplythework.xyz/2026/12/planet-labs-founded-december-29-2010.html) | 2026-12-29 | Labels: Dove Satellites, Planet Labs, Space
 - [Eartha Kitt Died December 25, 2008 — Santa Baby, Catwoman, and a Voice Like No Other](https://www.supplythework.xyz/2026/12/eartha-kitt-died-december-25-2008.html) | 2026-12-25 | Labels: Eartha Kitt, Music, Santa Baby
 - [Damita Jo Died December 25, 1998 — The Singer Behind I'll Be There](https://www.supplythework.xyz/2026/12/damita-jo-died-december-25-1998.html) | 2026-12-25 | Labels: Damita Jo, Damita Jo DeBlanc, Music
 - [The James Webb Space Telescope Turns 5 — Launched Christmas Day 2021](https://www.supplythework.xyz/2026/12/james-webb-space-telescope-launched-december-25-2021.html) | 2026-12-25 | Labels: James Webb Space Telescope, NASA, Space
@@ -118,8 +119,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 46.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 47.
 
+- [Les McCann: Soul Jazz Pianist Died December 29, 2023](https://history.theotgnetwork.com/2026/12/les-mccann-died-december-2023.html) | 2026-12-29 | Labels: Compared to What, December 29, Les McCann, Lexington, Soul Jazz
 - [Fletcher Henderson: Big Band Pioneer Died December 29, 1952](https://history.theotgnetwork.com/2026/12/blog-post_20.html) | 2026-12-29 | Labels: Benny Goodman, Big Band, December 29, Fletcher Henderson, Jazz
 - [Freddie Hubbard: Jazz Trumpeter Died December 29, 2008](https://history.theotgnetwork.com/2026/12/freddie-hubbard-died-december-2008.html) | 2026-12-29 | Labels: December 29, Freddie Hubbard, History, Indianapolis, Jazz, Trumpet
 - [Vicksburg Campaign: Sherman Repulsed at Chickasaw Bayou, 1862](https://history.theotgnetwork.com/2026/12/vicksburg-campaign-chickasaw-bayou-1862.html) | 2026-12-29 | Labels: Chickasaw Bayou, Civil War, December 29, History, Vicksburg Campaign, William T. Sherman
@@ -230,7 +232,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 38.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 36.
 
 - [Coach Prime: Deion Sanders Series Premiered December 29, 2022](https://movies.theotgnetwork.com/2026/12/coach-prime-premiered-december-2022.html) | 2026-12-29 | Labels: Coach Prime, December 29, Deion Sanders, Jackson State, Movies, Prime Video
 - [Destry Rides Again: Released December 29, 1939](https://movies.theotgnetwork.com/2026/12/destry-rides-again-december-1939.html) | 2026-12-29 | Labels: December 29, Destry Rides Again, James Stewart, Marlene Dietrich, Movies, Westerns
@@ -268,8 +270,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Dreamgirls: Film Opened Everywhere December 25, 2006](https://movies.theotgnetwork.com/2026/12/dreamgirls-film-december-25-2006.html) | 2026-12-25 | Labels: December 25, Dreamgirls, Jennifer Hudson, Movies, Musicals
 - [Jack London: Released December 24, 1943](https://movies.theotgnetwork.com/2026/12/jack-london-film-december-1943.html) | 2026-12-24 | Labels: 1940s Film, Jack London, Michael O'Shea, Susan Hayward, United Artists
 - [There's That Woman Again: Released December 24, 1938](https://movies.theotgnetwork.com/2026/12/theres-that-woman-again-1938.html) | 2026-12-24 | Labels: Comedy Mystery, December 24, Melvyn Douglas, There's That Woman Again, Virginia Bruce
-- [True Confession: Released December 24, 1937](https://movies.theotgnetwork.com/2026/12/true-confession-1937-film.html) | 2026-12-24 | Labels: Carole Lombard, December 24, Fred MacMurray, Screwball Comedy, True Confession
-- [I'm Not Rappaport: Released December 24, 1996](https://movies.theotgnetwork.com/2026/12/blog-post_832.html) | 2026-12-24 | Labels: Comedy, December 24, I'm Not Rappaport, Ossie Davis, Walter Matthau
 
 ## The Journeyman Guild (Lane blog)
 
@@ -332,6 +332,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Mireille Hartuch: Died December 29, 1996 in Paris](https://music.theotgnetwork.com/2026/12/blog-post_289.html) | 2026-12-29 | Labels: December 29, French Chanson, Mireille Hartuch, Music History, Petit Conservatoire
+- [Changes: Christopher Williams Album Released December 29, 1992](https://music.theotgnetwork.com/2026/12/blog-post_20.html) | 2026-12-29 | Labels: Changes, Christopher Williams, December 29, New Jack Swing, Uptown Records
 - [Burn Radio Burn: MC Ren Single Released December 29, 2014](https://music.theotgnetwork.com/2026/12/burn-radio-burn-mc-ren.html) | 2026-12-29 | Labels: Burn Radio Burn, December 29, E-A-Ski, MC Ren, Music, West Coast Hip Hop
 - [True Magic: Mos Def's Third Album, Released December 29, 2006](https://music.theotgnetwork.com/2026/12/true-magic-mos-def-2006.html) | 2026-12-29 | Labels: December 29, Geffen Records, Hip Hop Albums, Mos Def, Music, True Magic
 - [I Will Get There: Boyz II Men Single Released December 29, 1998](https://music.theotgnetwork.com/2026/12/i-will-get-there-single-1998.html) | 2026-12-29 | Labels: Boyz II Men, December 29, I Will Get There, Music, R&B Singles, The Prince of Egypt
@@ -380,8 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Fontella Bass: Died December 26, 2012 in St. Louis](https://music.theotgnetwork.com/2026/12/fontella-bass-died-december-2012.html) | 2026-12-26 | Labels: December 26, Fontella Bass, O.T.G Music, Rescue Me, Soul Music
 - [Teena Marie: Died December 26, 2010 in Pasadena, California](https://music.theotgnetwork.com/2026/12/teena-marie-died-december-2010.html) | 2026-12-26 | Labels: December 26, O.T.G Music, Rick James, Soul Music, Teena Marie
 - [Curtis Mayfield: Died December 26, 1999 in Roswell, Georgia](https://music.theotgnetwork.com/2026/12/curtis-mayfield-died-december-1999.html) | 2026-12-26 | Labels: Curtis Mayfield, December 26, O.T.G Music, Soul Music, Super Fly
-- [Made in the Streets: Fredro Starr, December 25, 2013](https://music.theotgnetwork.com/2026/12/made-in-the-streets-2013.html) | 2026-12-25 | Labels: Albums, December 25, Fredro Starr, Mad Money Movement, Onyx
-- [Hey Baby (Jump Off): The Single Released December 25, 2007](https://music.theotgnetwork.com/2026/12/hey-baby-jump-off-2007.html) | 2026-12-25 | Labels: Bow Wow, December 25, Face Off, Omarion, Singles
 
 ## O.T.G Shoes (Lane blog)
 
