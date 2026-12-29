@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-29T16:03:13Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-29T17:02:45Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Freddie Hubbard Died December 29, 2008 — The Trumpeter Who Played on Everything](https://www.otgdailynews.com/2026/12/freddie-hubbard-died-december-29-2008.html): O.T.G Daily News, 2026-12-29. Labels: Black History, Blue Note, Freddie Hubbard, Jazz
+- [Texas: Admitted to the Union December 29, 1845](https://travel.theotgnetwork.com/2026/12/texas-admitted-union-december-1845.html): O.T.G Travel, 2026-12-29. Labels: December 29, History, Lone Star State, Texas, Travel
+- [The Battle of Chickasaw Bayou Ended December 29, 1862 — The Opening Blow of the Vicksburg Campaign](https://www.otgdailynews.com/2026/12/battle-of-chickasaw-bayou-december-29-1862-vicksburg-campaign.html): O.T.G Daily News, 2026-12-29. Labels: Battle of Chickasaw Bayou, Black History, Vicksburg Campaign, William T. Sherman
 - [Head Office: Released December 29, 1985](https://movies.theotgnetwork.com/2026/12/head-office-released-december-1985.html): O.T.G Movies, 2026-12-29. Labels: Comedy, December 29, Head Office, Judge Reinhold, Movies
 - [The French Line: World Premiere December 29, 1953](https://movies.theotgnetwork.com/2026/12/french-line-premiere-december-1953.html): O.T.G Movies, 2026-12-29. Labels: December 29, Howard Hughes, Jane Russell, Movies, The French Line
 - [The Book of Boba Fett: Premiered December 29, 2021](https://movies.theotgnetwork.com/2026/12/book-of-boba-fett-premiered-2021.html): O.T.G Movies, 2026-12-29. Labels: December 29, Disney+, Movies, Star Wars, The Book of Boba Fett
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Freddie Hubbard: Jazz Trumpeter Died December 29, 2008](https://history.theotgnetwork.com/2026/12/freddie-hubbard-died-december-2008.html): O.T.G History, 2026-12-29. Labels: December 29, Freddie Hubbard, History, Indianapolis, Jazz
 - [Destry Rides Again — Marlene Dietrich and James Stewart in the 1939 Western Comedy](https://www.otgdailynews.com/2026/12/destry-rides-again-1939.html): O.T.G Daily News, 2026-12-29. Labels: Destry Rides Again, James Stewart, Marlene Dietrich
 - [Vicksburg Campaign: Sherman Repulsed at Chickasaw Bayou, 1862](https://history.theotgnetwork.com/2026/12/vicksburg-campaign-chickasaw-bayou-1862.html): O.T.G History, 2026-12-29. Labels: Chickasaw Bayou, Civil War, December 29, History, Vicksburg Campaign
-- [Project Panther Bidco: Founded December 29, 2014 in London](https://culture.theotgnetwork.com/2026/12/project-panther-bidco-tidal-company.html): O.T.G Culture, 2026-12-29. Labels: Aspiro, Culture, December 29, Jay-Z, Project Panther Bidco
-- [Burn Radio Burn: MC Ren Single Released December 29, 2014](https://music.theotgnetwork.com/2026/12/burn-radio-burn-mc-ren.html): O.T.G Music, 2026-12-29. Labels: Burn Radio Burn, December 29, E-A-Ski, MC Ren, Music
-- [True Magic: Mos Def's Third Album, Released December 29, 2006](https://music.theotgnetwork.com/2026/12/true-magic-mos-def-2006.html): O.T.G Music, 2026-12-29. Labels: December 29, Geffen Records, Hip Hop Albums, Mos Def, Music
 
 ## Optional
 

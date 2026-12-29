@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T16:03:13Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T17:02:45Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Freddie Hubbard Died December 29, 2008 — The Trumpeter Who Played on Everything](https://www.otgdailynews.com/2026/12/freddie-hubbard-died-december-29-2008.html) | 2026-12-29 | Labels: Black History, Blue Note, Freddie Hubbard, Jazz
+- [The Battle of Chickasaw Bayou Ended December 29, 1862 — The Opening Blow of the Vicksburg Campaign](https://www.otgdailynews.com/2026/12/battle-of-chickasaw-bayou-december-29-1862-vicksburg-campaign.html) | 2026-12-29 | Labels: Battle of Chickasaw Bayou, Black History, Vicksburg Campaign, William T. Sherman
 - [Coach Prime — The Deion Sanders Docuseries That Premiered December 29, 2022](https://www.otgdailynews.com/2026/12/coach-prime-deion-sanders-docuseries-december-29-2022.html) | 2026-12-29 | Labels: Coach Prime, Deion Sanders, Prime Video
 - [Carmen de Lavallade — The Dancer Who Died December 29, 2025, at 94](https://www.otgdailynews.com/2026/12/carmen-de-lavallade-december-29-2025.html) | 2026-12-29 | Labels: Black History, Carmen de Lavallade, Dance
 - [Robert C. Weaver — Born December 29, 1907, the First African American Cabinet Secretary](https://www.otgdailynews.com/2026/12/robert-c-weaver-born-december-29-1907.html) | 2026-12-29 | Labels: Black History, HUD, Robert C. Weaver
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Marjorie Joyner Died December 27, 1994 — The Woman Who Patented the Permanent Wave](https://www.otgdailynews.com/2026/12/marjorie-joyner-died-december-27-1994-permanent-wave.html) | 2026-12-27 | Labels: Black History, Inventors, Marjorie Joyner, Permanent Wave Machine
 - [O.T.G Daily News Reports — December 27, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-27-2026.html) | 2026-12-27 | Labels: Almanac, December 27, O.T.G Daily News, Podcast
 - [O.T.G Daily News Reports — December 26, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-26-2026.html) | 2026-12-26 | Labels: Almanac, December 26, O.T.G Daily News, Podcast
-- [Sex and the Single Girl Turns 62 — Natalie Wood and Tony Curtis, December 25, 1964](https://www.otgdailynews.com/2026/12/blog-post_382.html) | 2026-12-26 | Labels: Film, Natalie Wood, Sex and the Single Girl, Tony Curtis
-- [Extremely Loud & Incredibly Close Turns 15 — A Boy, a Key, and 9/11, December 25, 2011](https://www.otgdailynews.com/2026/12/extremely-loud-incredibly-close-turns.html) | 2026-12-26 | Labels: Extremely Loud & Incredibly Close, Film, Sandra Bullock, Tom Hanks
 
 ## Paris Eighty (House blog)
 
@@ -214,8 +214,9 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 3.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 4.
 
+- [Texas: Admitted to the Union December 29, 1845](https://travel.theotgnetwork.com/2026/12/texas-admitted-union-december-1845.html) | 2026-12-29 | Labels: December 29, History, Lone Star State, Texas, Travel
 - [Iowa: 29th State Admitted December 28, 1846](https://travel.theotgnetwork.com/2026/12/iowa-29th-state-december-1846.html) | 2026-12-28 | Labels: December 28, Iowa, Midwest Travel, O.T.G Travel, Travel, U.S. States
 - [Flamingo Las Vegas: The Casino Opened December 26, 1946](https://travel.theotgnetwork.com/2026/12/flamingo-las-vegas-opened-1946.html) | 2026-12-26 | Labels: Bugsy Siegel, Casinos, December 26, Flamingo Las Vegas, Las Vegas Strip
 - [Shenandoah National Park: Established December 26, 1935](https://travel.theotgnetwork.com/2026/12/shenandoah-national-park-established-1935.html) | 2026-12-26 | Labels: December 26, National Parks, Shenandoah National Park, Skyline Drive, Virginia
@@ -282,7 +283,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 32.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
 - [Ted Danson: Born December 29, 1947](https://culture.theotgnetwork.com/2026/12/ted-danson-born-december-1947.html) | 2026-12-29 | Labels: Cheers, Culture, December 29, Ted Danson, Television
 - [Mary Tyler Moore: Born December 29, 1936](https://culture.theotgnetwork.com/2026/12/mary-tyler-moore-born-1936.html) | 2026-12-29 | Labels: Culture, December 29, Mary Tyler Moore, Television, The Mary Tyler Moore Show
@@ -315,7 +316,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Christmas: December 25 in Rome's Calendar by AD 336](https://culture.theotgnetwork.com/2026/12/christmas-december-25-rome-336.html) | 2026-12-25 | Labels: Christmas, Christmas Day, December 25, History, Holidays
 - [Ryan Seacrest: Born December 24, 1974 in Atlanta](https://culture.theotgnetwork.com/2026/12/ryan-seacrest-born-december-1974.html) | 2026-12-24 | Labels: American Idol, Atlanta, Ryan Seacrest, Television, Wheel of Fortune
 - [Ricky Martin: Born December 24, 1971 in San Juan](https://culture.theotgnetwork.com/2026/12/ricky-martin-born-december-1971.html) | 2026-12-24 | Labels: Latin Pop, Livin' la Vida Loca, Menudo, Puerto Rico, Ricky Martin
-- [Howard Hughes: Born December 24, 1905 in Houston](https://culture.theotgnetwork.com/2026/12/howard-hughes-born-december-1905.html) | 2026-12-24 | Labels: Aviation, Houston, Howard Hughes, Hughes Aircraft, RKO Pictures
 
 ## O.T.G Games (Lane blog)
 
