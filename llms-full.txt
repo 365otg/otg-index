@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T21:01:13Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T23:04:24Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Vivienne Westwood Died December 29, 2022 — The Punk Designer Who Dressed a Rebellion](https://www.otgdailynews.com/2026/12/vivienne-westwood-died-december-29-2022.html) | 2026-12-29 | Labels: Culture, Fashion, Punk, Vivienne Westwood
 - [Tom Stirman Was Born December 29, 1879 — Negro Leagues Outfielder and Manager](https://www.otgdailynews.com/2026/12/tom-stirman-born-december-29-1879.html) | 2026-12-29 | Labels: Baseball, Negro Leagues, Tom Stirman
 - [Les McCann Died December 29, 2023 — The Soul-Jazz Pianist Behind ‘Compared to What’](https://www.otgdailynews.com/2026/12/les-mccann-died-december-29-2023.html) | 2026-12-29 | Labels: Black History, Compared to What, Jazz, Les McCann
 - [Fletcher Henderson Died December 29, 1952 — The Arranger Who Built Swing](https://www.otgdailynews.com/2026/12/fletcher-henderson-died-december-29-1952.html) | 2026-12-29 | Labels: Black History, Fletcher Henderson, Jazz, Louis Armstrong
@@ -62,11 +63,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Mysterious Crossing Opened December 27, 1936 — Murder on the Mississippi](https://www.otgdailynews.com/2026/12/mysterious-crossing-released-december-27-1936.html) | 2026-12-27 | Labels: Andy Devine, Film, James Dunn, Mysterious Crossing
 - [Death to 2020 Turns Six — The Mockumentary That Buried the Worst Year on Record](https://www.otgdailynews.com/2026/12/death-to-2020-released-december-27-2020.html) | 2026-12-27 | Labels: Charlie Brooker, Death to 2020, Film, Netflix
 - [John Amos Was Born December 27, 1939 — James Evans Sr. and the Adult Kunta Kinte](https://www.otgdailynews.com/2026/12/john-amos-born-december-27-1939-good-times.html) | 2026-12-27 | Labels: Good Times, John Amos, Roots, Television
-- [Shelly-Ann Fraser-Pryce Turns 40 — Born December 27, 1986, Jamaica's Pocket Rocket](https://www.otgdailynews.com/2026/12/shelly-ann-fraser-pryce-born-december-27-1986.html) | 2026-12-27 | Labels: Jamaica, Shelly-Ann Fraser-Pryce, Sports, Sprinting
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 31.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 30.
 
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
@@ -98,12 +98,12 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Rick Ross Dropped Ashes to Ashes on Christmas Eve, 2010](https://www.pariseighty.blog/2026/12/blog-post_24.html) | 2026-12-24 | Labels: Ashes to Ashes, Maybach Music Group, Mixtapes, Rick Ross
 - [Nas Dropped Magic on Christmas Eve, 2021 — A Surprise Album With Hit-Boy](https://www.pariseighty.blog/2026/12/nas-magic-december-24-2021.html) | 2026-12-24 | Labels: Hit-Boy, Magic, Mass Appeal Records, Nas
 - [Lil Wayne's 'I'm Me' Dropped Christmas Eve, 2007](https://www.pariseighty.blog/2026/12/lil-wayne-im-me-december-24-2007.html) | 2026-12-24 | Labels: I'm Me, Lil Wayne, Tha Carter III, The Leak
-- [Don't Go 2 Sleep Arrived Christmas Eve, 2001 — Makaveli and Daz Dillinger](https://www.pariseighty.blog/2026/12/dont-go-2-sleep-december-24-2001.html) | 2026-12-24 | Labels: Daz Dillinger, Don't Go 2 Sleep, Makaveli, Tupac Shakur
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 4.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 5.
 
+- [Lamborghini Huracán's Ten-Year Run Ends — December 29, 2024](https://www.supplythework.xyz/2026/12/lamborghini-huracan-ten-year-run-ends.html) | 2026-12-29 | Labels: cars, Lamborghini, Lamborghini Huracán
 - [Planet Labs Founded December 29, 2010 — The Dove Satellites Imaging Earth Daily](https://www.supplythework.xyz/2026/12/planet-labs-founded-december-29-2010.html) | 2026-12-29 | Labels: Dove Satellites, Planet Labs, Space
 - [Eartha Kitt Died December 25, 2008 — Santa Baby, Catwoman, and a Voice Like No Other](https://www.supplythework.xyz/2026/12/eartha-kitt-died-december-25-2008.html) | 2026-12-25 | Labels: Eartha Kitt, Music, Santa Baby
 - [Damita Jo Died December 25, 1998 — The Singer Behind I'll Be There](https://www.supplythework.xyz/2026/12/damita-jo-died-december-25-1998.html) | 2026-12-25 | Labels: Damita Jo, Damita Jo DeBlanc, Music
