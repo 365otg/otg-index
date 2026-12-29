@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T02:00:20Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T02:37:19Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The Class of Miss MacMichael Was Released December 28, 1978 — Glenda Jackson’s Inner-City Teacher](https://www.otgdailynews.com/2026/12/the-class-of-miss-macmichael-released-december.html) | 2026-12-29 | Labels: Film, Glenda Jackson, Oliver Reed, The Class of Miss MacMichael
+- [Shotgun Wedding Was Released December 28, 2022 — Jennifer Lopez and Josh Duhamel’s Island Wedding](https://www.otgdailynews.com/2026/12/blog-post_99.html) | 2026-12-29 | Labels: Film, Jennifer Lopez, Josh Duhamel, Shotgun Wedding
 - [Woodrow Wilson Was Born December 28, 1856 — The 28th President From Staunton, Virginia](https://www.otgdailynews.com/2026/12/blog-post_629.html) | 2026-12-29 | Labels: Culture, Presidents, Woodrow Wilson, World War I
 - [Lemmy Kilmister Died December 28, 2015 — Motörhead’s Frontman Was 70](https://www.otgdailynews.com/2026/12/blog-post_529.html) | 2026-12-29 | Labels: Ace of Spades, Culture, Lemmy Kilmister, Motörhead
 - [Dennis Wilson Died December 28, 1983 — The Beach Boys Drummer Drowned at 39](https://www.otgdailynews.com/2026/12/dennis-wilson-died-december-28-1983.html) | 2026-12-29 | Labels: Beach Boys, Culture, Dennis Wilson, Pacific Ocean Blue
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Harry and Harriette Moore Were Murdered on Christmas Night 1951 — The Bombing in Mims, Florida](https://www.otgdailynews.com/2026/12/blog-post_785.html) | 2026-12-25 | Labels: Civil Rights, Harriette Moore, Harry T. Moore, NAACP
 - [Friday Foster Turns 51 — Pam Grier's Christmas Day 1975 Blaxploitation Classic](https://www.otgdailynews.com/2026/12/friday-foster-december-25-.html) | 2026-12-25 | Labels: Film, Friday Foster, Pam Grier
 - [Bedtime Stories Turns 18 — Adam Sandler's Tall Tales Opened December 25, 2008](https://www.otgdailynews.com/2026/12/blog-post_592.html) | 2026-12-25 | Labels: Adam Sandler, Bedtime Stories, Film
-- [Grudge Match Turns 13 — De Niro and Stallone Settled It December 25, 2013](https://www.otgdailynews.com/2026/12/blog-post_709.html) | 2026-12-25 | Labels: Film, Grudge Match, Robert De Niro, Sylvester Stallone
-- [Fat Albert Turns 22 — Kenan Thompson Brought the Cartoon to Life December 25, 2004](https://www.otgdailynews.com/2026/12/fat-albert-december-25-2004.html) | 2026-12-25 | Labels: Fat Albert, Film, Kenan Thompson
 
 ## Paris Eighty (House blog)
 
@@ -181,14 +181,14 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Hipolito Arenas: Died December 28, 1995 in Tampa](https://sports.theotgnetwork.com/2026/12/hipolito-arenas-died-december-1995.html) | 2026-12-28 | Labels: Atlanta Black Crackers, December 28, Hipolito Arenas, Negro Leagues, Sports, Tampa
 - [Bo Jackson](https://sports.theotgnetwork.com/2026/12/bo-jackson.html) | 2026-12-27 | Labels: Bo Jackson
 - [Larisa Latynina: Born December 27, 1934](https://sports.theotgnetwork.com/2026/12/larisa-latynina-born-1934.html) | 2026-12-27 | Labels: December 27, Gymnastics, Larisa Latynina, Olympic Games, Soviet Union
-- [Bob Evans: Born December 27, 1910](https://sports.theotgnetwork.com/2026/12/bob-evans-born-december-1910.html) | 2026-12-27 | Labels: Baseball History, Bob Evans, December 27, Negro Leagues, Newark Eagles
+- [Bob Evans: Born December 27, 1910](https://sports.theotgnetwork.com/2026/12/bob-evans-born-december-1910.html) | 2026-12-27 | Labels: Baseball History, Bob Evans, December 27, Negro Leagues, Newark Eagles, Sports
 - [Connie Johnson: Born December 27, 1922](https://sports.theotgnetwork.com/2026/12/connie-johnson-born-december-1922.html) | 2026-12-27 | Labels: Baseball History, Chicago White Sox, Connie Johnson, Kansas City Monarchs, Negro Leagues
-- [George Mayo: Born December 27, 1893](https://sports.theotgnetwork.com/2026/12/george-mayo-born-december-1893.html) | 2026-12-27 | Labels: Baseball History, December 27, George Mayo, Hilldale Club, Negro Leagues
+- [George Mayo: Born December 27, 1893](https://sports.theotgnetwork.com/2026/12/george-mayo-born-december-1893.html) | 2026-12-27 | Labels: Baseball History, December 27, George Mayo, Hilldale Club, Negro Leagues, Sports
 - [Tom Young: Died December 27, 1964](https://sports.theotgnetwork.com/2026/12/tom-young-died-december-1964.html) | 2026-12-27 | Labels: Baseball History, December 27, Kansas City Monarchs, Negro Leagues, Sports, Tom Young
 - [Spot Poles: Born December 27, 1887 in Winchester, Virginia](https://sports.theotgnetwork.com/2026/12/spot-poles-born-december-27-1887-in.html) | 2026-12-27 | Labels: Baseball History, Black Baseball, December 27, Lincoln Giants, Negro Leagues, On This Day, Spot Poles
 - [Hank Presswood: Died December 27, 2014](https://sports.theotgnetwork.com/2026/12/hank-presswood-died-december-2014.html) | 2026-12-27 | Labels: Baseball History, Cleveland Buckeyes, Hank Presswood, Kansas City Monarchs, Negro Leagues
-- [Orville Singer: Born December 27, 1898](https://sports.theotgnetwork.com/2026/12/orville-singer-born-december-1898.html) | 2026-12-27 | Labels: Baseball History, December 27, Lincoln Giants, Negro Leagues, Orville Singer
-- [Marlin Carter: Born December 27, 1912](https://sports.theotgnetwork.com/2026/12/marlin-carter-born-december-1912.html) | 2026-12-27 | Labels: Baseball History, December 27, Marlin Carter, Memphis Red Sox, Negro Leagues
+- [Orville Singer: Born December 27, 1898](https://sports.theotgnetwork.com/2026/12/orville-singer-born-december-1898.html) | 2026-12-27 | Labels: Baseball History, December 27, Lincoln Giants, Negro Leagues, Orville Singer, Sports
+- [Marlin Carter: Born December 27, 1912](https://sports.theotgnetwork.com/2026/12/marlin-carter-born-december-1912.html) | 2026-12-27 | Labels: Baseball History, December 27, Marlin Carter, Memphis Red Sox, Negro Leagues, Sports
 - [Shirley Petway: Negro League Catcher Died December 27, 1984](https://sports.theotgnetwork.com/2026/12/shirley-petway-died-december-1984.html) | 2026-12-27 | Labels: Baseball, Catcher, December 27, Negro Leagues, Shirley Petway, Sports
 - [Lefty Holmes: Negro League Pitcher Died December 27, 1987](https://sports.theotgnetwork.com/2026/12/lefty-holmes-died-december-1987.html) | 2026-12-27 | Labels: Baseball, December 27, Lefty Holmes, Negro Leagues, Pitcher, Sports
 - [Julio Rojo: Cuban Catcher Died December 27, 1958](https://sports.theotgnetwork.com/2026/12/julio-rojo-died-december-1958.html) | 2026-12-27 | Labels: Catcher, Cuban Baseball, December 27, Julio Rojo, Negro Leagues
@@ -236,10 +236,10 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Burns-Johnson Fight: First Shown December 28, 1908](https://movies.theotgnetwork.com/2026/12/burns-johnson-fight-film-1908.html) | 2026-12-28 | Labels: Boxing, December 28, Documentary Film, Jack Johnson, Movies, The Burns-Johnson Fight
 - [O. J. Simpson: Juice on the Loose Aired December 28, 1974](https://movies.theotgnetwork.com/2026/12/juice-on-the-loose-1974.html) | 2026-12-28 | Labels: December 28, Documentary, George A. Romero, Juice on the Loose, Movies, O. J. Simpson
 - [Wake Up, Ron Burgundy: Released December 28, 2004](https://movies.theotgnetwork.com/2026/12/wake-up-ron-burgundy-2004.html) | 2026-12-28 | Labels: Anchorman, Comedy Films, December 28, Movies, Wake Up Ron Burgundy, Will Ferrell
-- [Traffic: Limited Release on December 27, 2000](https://movies.theotgnetwork.com/2026/12/traffic-limited-release-2000.html) | 2026-12-27 | Labels: Academy Awards, Benicio del Toro, December 27, Steven Soderbergh, Traffic
-- [Fried Green Tomatoes: Limited Release December 27, 1991](https://movies.theotgnetwork.com/2026/12/fried-green-tomatoes-december-1991.html) | 2026-12-27 | Labels: 1991 Films, December 27, Drama Films, Fannie Flagg, Fried Green Tomatoes
+- [Traffic: Limited Release on December 27, 2000](https://movies.theotgnetwork.com/2026/12/traffic-limited-release-2000.html) | 2026-12-27 | Labels: Academy Awards, Benicio del Toro, December 27, Movies, Steven Soderbergh, Traffic
+- [Fried Green Tomatoes: Limited Release December 27, 1991](https://movies.theotgnetwork.com/2026/12/fried-green-tomatoes-december-1991.html) | 2026-12-27 | Labels: 1991 Films, Cicely Tyson, December 27, Drama Films, Fannie Flagg, Fried Green Tomatoes, Jon Avnet, Movies
 - [Mysterious Crossing: Universal Film Released December 27, 1936](https://movies.theotgnetwork.com/2026/12/blog-post_619.html) | 2026-12-27 | Labels: 1930s, Classic Film, December 27, Mystery, Universal Pictures
-- [Death to 2020: Netflix Special Released December 27, 2020](https://movies.theotgnetwork.com/2026/12/death-to-2020-netflix-december-2020.html) | 2026-12-27 | Labels: Charlie Brooker, Comedy, December 27, Mockumentary, Netflix
+- [Death to 2020: Netflix Special Released December 27, 2020](https://movies.theotgnetwork.com/2026/12/death-to-2020-netflix-december-2020.html) | 2026-12-27 | Labels: Charlie Brooker, Comedy, Death to 2020, December 27, Mockumentary, Movies, Netflix, Samuel L. Jackson
 - [Wild Strawberries: Released December 26, 1957](https://movies.theotgnetwork.com/2026/12/wild-strawberries-released-december-1957.html) | 2026-12-26 | Labels: December 26, Ingmar Bergman, Swedish Film, Victor Sjöström, Wild Strawberries
 - [The Exorcist: Released December 26, 1973](https://movies.theotgnetwork.com/2026/12/blog-post_769.html) | 2026-12-26 | Labels: 1970s Film, December 26, Horror Films, The Exorcist, William Friedkin
 - [Monterey Pop: Opened December 26, 1968 at Lincoln Center](https://movies.theotgnetwork.com/2026/12/monterey-pop-opened-1968.html) | 2026-12-26 | Labels: Concert Film, D. A. Pennebaker, December 26, Documentary, Monterey Pop
@@ -289,7 +289,7 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Dennis Wilson: Beach Boys Drummer Died December 28, 1983](https://culture.theotgnetwork.com/2026/12/dennis-wilson-died-december-1983.html) | 2026-12-28 | Labels: Culture, December 28, Drummers, O.T.G Culture, Rock Music, The Beach Boys
 - [Brigitte Bardot: French Screen Icon Died December 28, 2025](https://culture.theotgnetwork.com/2026/12/brigitte-bardot-died-december-2025.html) | 2026-12-28 | Labels: Animal Rights, Culture, December 28, Film History, French Cinema, O.T.G Culture
 - [Kim Coles](https://culture.theotgnetwork.com/2026/12/kim-coles.html) | 2026-12-27 | Labels: Kim Coles
-- [Timothée Chalamet: Born December 27, 1995](https://culture.theotgnetwork.com/2026/12/timothee-chalamet-born-1995.html) | 2026-12-27 | Labels: Call Me by Your Name, December 27, Dune, New York City, Timothée Chalamet
+- [Timothée Chalamet: Born December 27, 1995](https://culture.theotgnetwork.com/2026/12/timothee-chalamet-born-1995.html) | 2026-12-27 | Labels: Call Me by Your Name, Culture, December 27, Dune, New York City, Timothée Chalamet
 - [Marlene Dietrich: Born December 27, 1901](https://culture.theotgnetwork.com/2026/12/marlene-dietrich-born-1901.html) | 2026-12-27 | Labels: Berlin, December 27, Hollywood, Marlene Dietrich, The Blue Angel
 - [Louis Pasteur: Born December 27, 1822](https://culture.theotgnetwork.com/2026/12/louis-pasteur-born-1822.html) | 2026-12-27 | Labels: December 27, France, Louis Pasteur, Microbiology, Science
 - [Hayley Williams: Born December 27, 1988](https://culture.theotgnetwork.com/2026/12/hayley-williams-born-1988.html) | 2026-12-27 | Labels: December 27, Hayley Williams, Mississippi, Paramore, Rock Music
