@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T04:07:28Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-29T05:00:43Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [O.T.G Daily News Reports — December 29, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-29-2026.html) | 2026-12-29 | Labels: Almanac, December 29, O.T.G Daily News, Podcast
 - [Scarlet Street Was Released December 28, 1945 — Fritz Lang’s Film Noir](https://www.otgdailynews.com/2026/12/blog-post_309.html) | 2026-12-29 | Labels: Edward G. Robinson, Film, Fritz Lang, Scarlet Street
 - [The Class of Miss MacMichael Was Released December 28, 1978 — Glenda Jackson’s Inner-City Teacher](https://www.otgdailynews.com/2026/12/the-class-of-miss-macmichael-released-december.html) | 2026-12-29 | Labels: Film, Glenda Jackson, Oliver Reed, The Class of Miss MacMichael
 - [Shotgun Wedding Was Released December 28, 2022 — Jennifer Lopez and Josh Duhamel’s Island Wedding](https://www.otgdailynews.com/2026/12/blog-post_99.html) | 2026-12-29 | Labels: Film, Jennifer Lopez, Josh Duhamel, Shotgun Wedding
@@ -62,11 +63,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Halley's Comet Returned on Christmas Day 1758 — The Farmer Who Proved Halley Right](https://www.otgdailynews.com/2026/12/blog-post_377.html) | 2026-12-25 | Labels: Astronomy, Edmond Halley, Halley's Comet, Johann Georg Palitzsch
 - [Cab Calloway Was Born December 25, 1907 — The Hi-De-Ho Man of the Cotton Club](https://www.otgdailynews.com/2026/12/blog-post_875.html) | 2026-12-25 | Labels: Cab Calloway, Cotton Club, Jazz, Minnie the Moocher
 - [Harry and Harriette Moore Were Murdered on Christmas Night 1951 — The Bombing in Mims, Florida](https://www.otgdailynews.com/2026/12/blog-post_785.html) | 2026-12-25 | Labels: Civil Rights, Harriette Moore, Harry T. Moore, NAACP
-- [Friday Foster Turns 51 — Pam Grier's Christmas Day 1975 Blaxploitation Classic](https://www.otgdailynews.com/2026/12/friday-foster-december-25-.html) | 2026-12-25 | Labels: Film, Friday Foster, Pam Grier
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 39.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 38.
 
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
@@ -106,7 +106,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Quincy Jones III Turns 58 — The Producer Born December 23, 1968](https://www.pariseighty.blog/2026/12/quincy-jones-iii-born-december-23-1968.html) | 2026-12-23 | Labels: Hip-Hop, producers, QDIII, Quincy Jones III
 - [Eddie Vedder Turns 62 — The Pearl Jam Singer Born December 23, 1964](https://www.pariseighty.blog/2026/12/eddie-vedder-born-december-23-1964.html) | 2026-12-23 | Labels: Birthdays, Eddie Vedder, Pearl Jam, Rock
 - [Ghostly Swim 2 Turns 12 — Adult Swim and Ghostly International's Free Compilation, Released December 23, 2014](https://www.pariseighty.blog/2026/12/ghostly-swim-2-december-23-2014.html) | 2026-12-23 | Labels: Adult Swim, Electronic, Ghostly International, Ghostly Swim 2
-- [Juve the Great Turns 23 — Juvenile's Platinum Album, Released December 23, 2003](https://www.pariseighty.blog/2026/12/juve-the-great-juvenile-december-23-2003.html) | 2026-12-23 | Labels: albums, Hip-Hop, Juve the Great, Juvenile
 
 ## Supply The Work (House blog)
 
@@ -266,7 +265,7 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [There's That Woman Again: Released December 24, 1938](https://movies.theotgnetwork.com/2026/12/theres-that-woman-again-1938.html) | 2026-12-24 | Labels: Comedy Mystery, December 24, Melvyn Douglas, There's That Woman Again, Virginia Bruce
 - [True Confession: Released December 24, 1937](https://movies.theotgnetwork.com/2026/12/true-confession-1937-film.html) | 2026-12-24 | Labels: Carole Lombard, December 24, Fred MacMurray, Screwball Comedy, True Confession
 - [I'm Not Rappaport: Released December 24, 1996](https://movies.theotgnetwork.com/2026/12/blog-post_832.html) | 2026-12-24 | Labels: Comedy, December 24, I'm Not Rappaport, Ossie Davis, Walter Matthau
-- [The Good, the Bad and the Ugly: Released December 23, 1966](https://movies.theotgnetwork.com/2026/12/good-bad-ugly-released-1966.html) | 2026-12-23 | Labels: Clint Eastwood, December 23, Sergio Leone, Spaghetti Western, the Bad and the Ugly, The Good
+- [The Good, the Bad and the Ugly: Released December 23, 1966](https://movies.theotgnetwork.com/2026/12/good-bad-ugly-released-1966.html) | 2026-12-23 | Labels: Clint Eastwood, December 23, Movies, Sergio Leone, Spaghetti Western, the Bad and the Ugly, The Good
 
 ## The Journeyman Guild (Lane blog)
 
@@ -275,8 +274,9 @@ Producers and independent working creators. Home: [https://journeyman.theotgnetw
 
 ## O.T.G Comics (Lane blog)
 
-Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 2.
+Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.com/). [sitemap.xml](https://comics.theotgnetwork.com/sitemap.xml) | [atom.xml](https://comics.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
+- [Justice League: First Appearance December 29, 1959](https://comics.theotgnetwork.com/2026/12/justice-league-first-appearance-1959.html) | 2026-12-29 | Labels: Comic Books, Comics, DC Comics, December 29, First Appearance, Justice League
 - [Stan Lee: Born December 28, 1922 in New York City](https://comics.theotgnetwork.com/2026/12/stan-lee-born-december-1922.html) | 2026-12-28 | Labels: Birthday, Comic Books, Comics, December 28, Marvel Comics, Stan Lee
 - [Mega Man 2: Released in Japan December 24, 1988](https://comics.theotgnetwork.com/2026/12/mega-man-2-japan-1988.html) | 2026-12-24 | Labels: Capcom, Famicom, Mega Man 2, Nintendo Entertainment System, Video Games
 
@@ -312,8 +312,8 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Brian Babylon, Born December 23, 1975](https://culture.theotgnetwork.com/2026/12/brian-babylon-born-december-23-1975.html) | 2026-12-23 | Labels: Brian Babylon, Chicago, Comedy, Culture, December 23
 - [T.J. Oshie: Born December 23, 1986 in Mount Vernon](https://culture.theotgnetwork.com/2026/12/tj-oshie-born-1986.html) | 2026-12-23 | Labels: NHL, St. Louis Blues, Stanley Cup, T.J. Oshie, Washington Capitals
 - [Susan Lucci: Born December 23, 1946 in Scarsdale](https://culture.theotgnetwork.com/2026/12/susan-lucci-born-1946.html) | 2026-12-23 | Labels: All My Children, Daytime Emmy Awards, Erica Kane, Soap Opera, Susan Lucci
-- [Finn Wolfhard: Born December 23, 2002](https://culture.theotgnetwork.com/2026/12/finn-wolfhard-born-december-2002.html) | 2026-12-23 | Labels: Actor Birthday, Canadian Actors, December 23, Finn Wolfhard, Stranger Things
-- [Chet Baker: Born December 23, 1929](https://culture.theotgnetwork.com/2026/12/chet-baker-born-december-1929.html) | 2026-12-23 | Labels: Chet Baker, Cool Jazz, December 23, Jazz, Trumpet
+- [Finn Wolfhard: Born December 23, 2002](https://culture.theotgnetwork.com/2026/12/finn-wolfhard-born-december-2002.html) | 2026-12-23 | Labels: Actor Birthday, Canadian Actors, Culture, December 23, Finn Wolfhard, Stranger Things
+- [Chet Baker: Born December 23, 1929](https://culture.theotgnetwork.com/2026/12/chet-baker-born-december-1929.html) | 2026-12-23 | Labels: Chet Baker, Cool Jazz, Culture, December 23, Jazz, Trumpet
 
 ## O.T.G Games (Lane blog)
 
