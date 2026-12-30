@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T20:04:26Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T21:02:41Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Swanee River Opened December 30, 1939 — Don Ameche as Songwriter Stephen Foster](https://www.otgdailynews.com/2026/12/swanee-river-opened-december-30-1939-don-ameche.html) | 2026-12-30 | Labels: Don Ameche, Film, Stephen Foster, Swanee River
+- [Of Mice and Men Opened December 30, 1939 — Burgess Meredith and Lon Chaney Jr. in Steinbeck's Classic](https://www.otgdailynews.com/2026/12/of-mice-and-men-opened-december-30-1939-burgess-meredith.html) | 2026-12-30 | Labels: Burgess Meredith, Film, Lon Chaney Jr., Of Mice and Men
 - [Leprechaun: Back 2 tha Hood Arrived December 30, 2003 — Warwick Davis's Last Turn as the Leprechaun](https://www.otgdailynews.com/2026/12/leprechaun-back-2-tha-hood-december-30-2003-warwick-davis.html) | 2026-12-30 | Labels: Film, Leprechaun: Back 2 tha Hood, Sticky Fingaz, Warwick Davis
 - [Skeeter Davis Was Born December 30, 1931 — The Voice of 'The End of the World'](https://www.otgdailynews.com/2026/12/skeeter-davis-born-december-30-1931.html) | 2026-12-30 | Labels: Country, Culture, Skeeter Davis, The End of the World
 - [Saddam Hussein Was Executed December 30, 2006 — The Fall of Iraq's Fifth President](https://www.otgdailynews.com/2026/12/saddam-hussein-executed-december-30-2006.html) | 2026-12-30 | Labels: Baghdad, Culture, Iraq, Saddam Hussein
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Stanley ‘Tookie’ Williams Was Born December 29, 1953 — The Crips Co-Founder Who Turned Against Gang Life](https://www.otgdailynews.com/2026/12/stanley-tookie-williams-born-december-29-1953.html) | 2026-12-29 | Labels: Black History, Crips, Los Angeles, Stanley Tookie Williams
 - [Thea Bowman Was Born December 29, 1937 — The Nun Who Brought Black Catholic Faith to the Whole Church](https://www.otgdailynews.com/2026/12/thea-bowman-born-december-29-1937.html) | 2026-12-29 | Labels: Black History, Catholic Church, Servant of God, Thea Bowman
 - [O.T.G Daily News Reports — December 29, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-29-2026.html) | 2026-12-29 | Labels: Almanac, December 29, O.T.G Daily News, Podcast
-- [Scarlet Street Was Released December 28, 1945 — Fritz Lang’s Film Noir](https://www.otgdailynews.com/2026/12/blog-post_309.html) | 2026-12-29 | Labels: Edward G. Robinson, Film, Fritz Lang, Scarlet Street
-- [The Class of Miss MacMichael Was Released December 28, 1978 — Glenda Jackson’s Inner-City Teacher](https://www.otgdailynews.com/2026/12/the-class-of-miss-macmichael-released-december.html) | 2026-12-29 | Labels: Film, Glenda Jackson, Oliver Reed, The Class of Miss MacMichael
 
 ## Paris Eighty (House blog)
 
@@ -92,14 +92,13 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 6.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 5.
 
 - [December 1982 Lunar Eclipse — The Super Blue Blood Moon of December 30, 1982](https://www.supplythework.xyz/2026/12/december-1982-lunar-eclipse-december-30-1982.html) | 2026-12-30 | Labels: Astronomy, Lunar Eclipse, Space
 - [December 1963 Lunar Eclipse — The Total Eclipse of December 30, 1963](https://www.supplythework.xyz/2026/12/december-1963-lunar-eclipse-december-30-1963.html) | 2026-12-30 | Labels: Astronomy, Lunar Eclipse, Space
 - [Lamborghini Huracán's Ten-Year Run Ends — December 29, 2024](https://www.supplythework.xyz/2026/12/lamborghini-huracan-ten-year-run-ends.html) | 2026-12-29 | Labels: cars, Lamborghini, Lamborghini Huracán
 - [Planet Labs Founded December 29, 2010 — The Dove Satellites Imaging Earth Daily](https://www.supplythework.xyz/2026/12/planet-labs-founded-december-29-2010.html) | 2026-12-29 | Labels: Dove Satellites, Planet Labs, Space
 - [Eartha Kitt Died December 25, 2008 — Santa Baby, Catwoman, and a Voice Like No Other](https://www.supplythework.xyz/2026/12/eartha-kitt-died-december-25-2008.html) | 2026-12-25 | Labels: Eartha Kitt, Music, Santa Baby
-- [Damita Jo Died December 25, 1998 — The Singer Behind I'll Be There](https://www.supplythework.xyz/2026/12/damita-jo-died-december-25-1998.html) | 2026-12-25 | Labels: Damita Jo, Damita Jo DeBlanc, Music
 
 ## O.T.G Deals (House blog)
 
@@ -108,8 +107,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 45.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 46.
 
+- [December 1963 lunar eclipse: December 30, 1963](https://history.theotgnetwork.com/2026/12/december-1963-lunar-eclipse-december-30.html) | 2026-12-30 | Labels: 1963, astronomy, December 1963 lunar eclipse, December 30
 - [Bo Diddley, Born December 30, 1928](https://history.theotgnetwork.com/2026/12/bo-diddley-born-december-30-1928.html) | 2026-12-30 | Labels: 1928, Black History, Bo Diddley, December 30
 - [Erica Garner, Died December 30, 2017](https://history.theotgnetwork.com/2026/12/erica-garner-died-december-30-2017.html) | 2026-12-30 | Labels: 2017, Black History, December 30, Erica Garner
 - [Griffith University, December 30, 1971](https://history.theotgnetwork.com/2026/12/griffith-university-december-30-1971.html) | 2026-12-30 | Labels: 1971, Black History, December 30, Griffith University
@@ -333,6 +333,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [R&B Junkie, Released December 30, 2004](https://music.theotgnetwork.com/2026/12/r-junkie-released-december-30-2004.html) | 2026-12-30 | Labels: 2004, December 30, Music, R&B Junkie
 - [Look at Me!, Released December 30, 2015](https://music.theotgnetwork.com/2026/12/look-at-me-released-december-30-2015.html) | 2026-12-30 | Labels: 2015, December 30, Look at Me!, Music
 - [Get It on the Floor, Released December 30, 2003](https://music.theotgnetwork.com/2026/12/get-it-on-floor-released-december-30.html) | 2026-12-30 | Labels: 2003, December 30, Get It on the Floor, Music
 - [Rubber Band Man, Released December 30, 2003](https://music.theotgnetwork.com/2026/12/rubber-band-man-released-december-30.html) | 2026-12-30 | Labels: 2003, December 30, Music, Rubber Band Man
@@ -382,7 +383,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [The Cellar Door Sessions 1970: Miles Davis, December 27, 2005](https://music.theotgnetwork.com/2026/12/miles-davis-cellar-door-sessions-1970.html) | 2026-12-27 | Labels: Box Sets, December 27, Jazz Fusion, Live Albums, Miles Davis, Music
 - [Radio City Music Hall: Opened December 27, 1932](https://music.theotgnetwork.com/2026/12/radio-city-music-hall-opened-1932.html) | 2026-12-27 | Labels: December 27, Landmarks, Live Music, Music, New York City, Radio City Music Hall, Venues
 - [Phil Spector: Born December 26, 1939](https://music.theotgnetwork.com/2026/12/phil-spector-born-december-1939.html) | 2026-12-26 | Labels: Birthday, Music History, Phil Spector, Philles Records, Wall of Sound
-- [OG Maco: Atlanta Rapper Died December 26, 2024](https://music.theotgnetwork.com/2026/12/og-maco-died-december-2024.html) | 2026-12-26 | Labels: Atlanta Hip Hop, December 26, OG Maco, Quality Control Music, U Guessed It
 
 ## O.T.G Shoes (Lane blog)
 

@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-30T20:04:26Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-30T21:02:41Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [December 1963 lunar eclipse: December 30, 1963](https://history.theotgnetwork.com/2026/12/december-1963-lunar-eclipse-december-30.html): O.T.G History, 2026-12-30. Labels: 1963, astronomy, December 1963 lunar eclipse, December 30
+- [R&B Junkie, Released December 30, 2004](https://music.theotgnetwork.com/2026/12/r-junkie-released-december-30-2004.html): O.T.G Music, 2026-12-30. Labels: 2004, December 30, Music, R&B Junkie
+- [Swanee River Opened December 30, 1939 — Don Ameche as Songwriter Stephen Foster](https://www.otgdailynews.com/2026/12/swanee-river-opened-december-30-1939-don-ameche.html): O.T.G Daily News, 2026-12-30. Labels: Don Ameche, Film, Stephen Foster, Swanee River
+- [Of Mice and Men Opened December 30, 1939 — Burgess Meredith and Lon Chaney Jr. in Steinbeck's Classic](https://www.otgdailynews.com/2026/12/of-mice-and-men-opened-december-30-1939-burgess-meredith.html): O.T.G Daily News, 2026-12-30. Labels: Burgess Meredith, Film, Lon Chaney Jr., Of Mice and Men
 - [Leprechaun: Back 2 tha Hood Arrived December 30, 2003 — Warwick Davis's Last Turn as the Leprechaun](https://www.otgdailynews.com/2026/12/leprechaun-back-2-tha-hood-december-30-2003-warwick-davis.html): O.T.G Daily News, 2026-12-30. Labels: Film, Leprechaun: Back 2 tha Hood, Sticky Fingaz, Warwick Davis
 - [Clyde Golden, Born December 30, 1928](https://sports.theotgnetwork.com/2026/12/clyde-golden-born-december-30-1928.html): O.T.G Sports, 2026-12-30. Labels: 1928, Clyde Golden, December 30, Sports
 - [Look at Me!, Released December 30, 2015](https://music.theotgnetwork.com/2026/12/look-at-me-released-december-30-2015.html): O.T.G Music, 2026-12-30. Labels: 2015, December 30, Look at Me!, Music
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Social Democrats, USA, Founded December 30, 1972](https://history.theotgnetwork.com/2026/12/social-democrats-usa-founded-december.html): O.T.G History, 2026-12-30. Labels: 1972, Black History, December 30, Social Democrats, USA
 - [Pee Wee Butts, Died December 30, 1972](https://sports.theotgnetwork.com/2026/12/pee-wee-butts-died-december-30-1972.html): O.T.G Sports, 2026-12-30. Labels: 1972, December 30, Pee Wee Butts, Sports
 - [Nir Felder Was Born December 30, 1982 — The Guitarist NPR Called the Next Big Thing](https://www.otgdailynews.com/2026/12/nir-felder-born-december-30-1982.html): O.T.G Daily News, 2026-12-30. Labels: Guitar, Jazz, Music, Nir Felder
-- [Twist Around the Clock Opened December 30, 1961 — Chubby Checker Rides the Twist](https://www.otgdailynews.com/2026/12/twist-around-the-clock-opened-december-30-1961.html): O.T.G Daily News, 2026-12-30. Labels: Chubby Checker, Dion, Film, Twist Around the Clock
-- [Tetelo Vargas, Died December 30, 1971](https://sports.theotgnetwork.com/2026/12/tetelo-vargas-died-december-30-1971.html): O.T.G Sports, 2026-12-30. Labels: 1971, December 30, Sports, Tetelo Vargas
-- [Star Spangled Rhythm, Released December 30, 1942](https://movies.theotgnetwork.com/2026/12/star-spangled-rhythm-released-december.html): O.T.G Movies, 2026-12-30. Labels: 1942, December 30, Film, Star Spangled Rhythm
-- [Paid, Released December 30, 1930](https://movies.theotgnetwork.com/2026/12/paid-released-december-30-1930.html): O.T.G Movies, 2026-12-30. Labels: 1930, December 30, Film, Paid
 
 ## Optional
 
