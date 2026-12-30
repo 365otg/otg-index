@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-30T09:04:03Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-30T09:59:01Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Bo Diddley Was Born December 30, 1928 — The Beat That Built Rock and Roll](https://www.otgdailynews.com/2026/12/bo-diddley-born-december-30-1928.html): O.T.G Daily News, 2026-12-30. Labels: Black History, Blues, Bo Diddley, Rock and Roll
 - [Erica Garner Died December 30, 2017 — The Activist Who Carried Her Father's Fight](https://www.otgdailynews.com/2026/12/erica-garner-died-december-30-2017.html): O.T.G Daily News, 2026-12-30. Labels: Black History, Eric Garner, Erica Garner, Police Reform
 - [Lorenzo's Oil, Released December 30, 1992](https://movies.theotgnetwork.com/2026/12/lorenzos-oil-released-december-30-1992.html): O.T.G Movies, 2026-12-30. Labels: 1992, December 30, Film, Lorenzo's Oil
 - [Of Mice and Men, Released December 30, 1939](https://movies.theotgnetwork.com/2026/12/of-mice-and-men-released-december-30.html): O.T.G Movies, 2026-12-30. Labels: 1939, December 30, Film, Of Mice and Men
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Head Office Opened December 29, 1985 — Judge Reinhold's Corporate Satire](https://www.otgdailynews.com/2026/12/head-office-opened-december-29-1985.html): O.T.G Daily News, 2026-12-30. Labels: Film, Head Office, Judge Reinhold, Ken Finkleman
 - [The French Line Premiered December 29, 1953 — Jane Russell's 3D Musical](https://www.otgdailynews.com/2026/12/the-french-line-premiered-december-29-1953.html): O.T.G Daily News, 2026-12-30. Labels: Film, Howard Hughes, Jane Russell, The French Line
 - [The Book of Boba Fett Premiered December 29, 2021 — Boba Fett Takes Tatooine](https://www.otgdailynews.com/2026/12/the-book-of-boba-fett-premiered-december-29-2021.html): O.T.G Daily News, 2026-12-30. Labels: Boba Fett, Film, Star Wars, The Book of Boba Fett
-- [Ted Danson Was Born December 29, 1947 — Cheers' Sam Malone](https://www.otgdailynews.com/2026/12/ted-danson-born-december-29-1947.html): O.T.G Daily News, 2026-12-30. Labels: Cheers, Culture, Sam Malone, Ted Danson
 
 ## Optional
 

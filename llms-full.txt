@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T09:04:03Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T09:59:01Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Bo Diddley Was Born December 30, 1928 — The Beat That Built Rock and Roll](https://www.otgdailynews.com/2026/12/bo-diddley-born-december-30-1928.html) | 2026-12-30 | Labels: Black History, Blues, Bo Diddley, Rock and Roll
 - [Erica Garner Died December 30, 2017 — The Activist Who Carried Her Father's Fight](https://www.otgdailynews.com/2026/12/erica-garner-died-december-30-2017.html) | 2026-12-30 | Labels: Black History, Eric Garner, Erica Garner, Police Reform
 - [Griffith University Was Founded December 30, 1971 — Queensland's Bushland Campus](https://www.otgdailynews.com/2026/12/griffith-university-founded-december-30-1971.html) | 2026-12-30 | Labels: Australia, Black History, Brisbane, Griffith University
 - [Social Democrats, USA Was Founded December 30, 1972 — From Party to Movement](https://www.otgdailynews.com/2026/12/social-democrats-usa-founded-december-30-1972.html) | 2026-12-30 | Labels: Bayard Rustin, Black History, Social Democrats, Socialist Party of America, USA
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Gayle King Was Born December 28, 1954 — From Local News to CBS Mornings](https://www.otgdailynews.com/2026/12/blog-post_181.html) | 2026-12-28 | Labels: Broadcasting, CBS Mornings, Gayle King
 - [Elizabeth Freeman Died December 28, 1829 — Mum Bett, Who Sued for Her Freedom and Won](https://www.otgdailynews.com/2026/12/elizabeth-freeman-mum-bett-died-.html) | 2026-12-28 | Labels: Black History, Elizabeth Freeman, Mum Bett
 - [The Burns-Johnson Fight: The 1908 Film of Jack Johnson's Title Win](https://www.otgdailynews.com/2026/12/blog-post_28.html) | 2026-12-28 | Labels: boxing, Jack Johnson, The Burns-Johnson Fight, Tommy Burns
-- [Wake Up, Ron Burgundy Turns 22 — The Lost Movie, Released December 28, 2004](https://www.otgdailynews.com/2026/12/blog-post_27.html) | 2026-12-28 | Labels: Anchorman, Film, Ron Burgundy, Wake Up, Will Ferrell
 
 ## Paris Eighty (House blog)
 
