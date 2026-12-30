@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T21:58:23Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T23:06:10Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -92,13 +92,12 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 5.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 4.
 
 - [December 1982 Lunar Eclipse — The Super Blue Blood Moon of December 30, 1982](https://www.supplythework.xyz/2026/12/december-1982-lunar-eclipse-december-30-1982.html) | 2026-12-30 | Labels: Astronomy, Lunar Eclipse, Space
 - [December 1963 Lunar Eclipse — The Total Eclipse of December 30, 1963](https://www.supplythework.xyz/2026/12/december-1963-lunar-eclipse-december-30-1963.html) | 2026-12-30 | Labels: Astronomy, Lunar Eclipse, Space
 - [Lamborghini Huracán's Ten-Year Run Ends — December 29, 2024](https://www.supplythework.xyz/2026/12/lamborghini-huracan-ten-year-run-ends.html) | 2026-12-29 | Labels: cars, Lamborghini, Lamborghini Huracán
 - [Planet Labs Founded December 29, 2010 — The Dove Satellites Imaging Earth Daily](https://www.supplythework.xyz/2026/12/planet-labs-founded-december-29-2010.html) | 2026-12-29 | Labels: Dove Satellites, Planet Labs, Space
-- [Eartha Kitt Died December 25, 2008 — Santa Baby, Catwoman, and a Voice Like No Other](https://www.supplythework.xyz/2026/12/eartha-kitt-died-december-25-2008.html) | 2026-12-25 | Labels: Eartha Kitt, Music, Santa Baby
 
 ## O.T.G Deals (House blog)
 
@@ -107,8 +106,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 46.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 47.
 
+- [December 1982 lunar eclipse: December 30, 1982](https://history.theotgnetwork.com/2026/12/december-1982-lunar-eclipse-december-30.html) | 2026-12-30 | Labels: 1982, astronomy, December 1982 lunar eclipse, December 30
 - [December 1963 lunar eclipse: December 30, 1963](https://history.theotgnetwork.com/2026/12/december-1963-lunar-eclipse-december-30.html) | 2026-12-30 | Labels: 1963, astronomy, December 1963 lunar eclipse, December 30
 - [Bo Diddley, Born December 30, 1928](https://history.theotgnetwork.com/2026/12/bo-diddley-born-december-30-1928.html) | 2026-12-30 | Labels: 1928, Black History, Bo Diddley, December 30
 - [Erica Garner, Died December 30, 2017](https://history.theotgnetwork.com/2026/12/erica-garner-died-december-30-2017.html) | 2026-12-30 | Labels: 2017, Black History, December 30, Erica Garner
@@ -227,8 +227,10 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 44.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 43.
 
+- [Siren of the Tropics, Released December 30, 1927](https://movies.theotgnetwork.com/2026/12/siren-of-tropics-released-december-30.html) | 2026-12-30 | Labels: 1927, December 30, Film, Siren of the Tropics
+- [The Square Jungle, Released December 30, 1955](https://movies.theotgnetwork.com/2026/12/the-square-jungle-released-december-30.html) | 2026-12-30 | Labels: 1955, December 30, Film, The Square Jungle
 - [Star Spangled Rhythm, Released December 30, 1942](https://movies.theotgnetwork.com/2026/12/star-spangled-rhythm-released-december.html) | 2026-12-30 | Labels: 1942, December 30, Film, Star Spangled Rhythm
 - [Paid, Released December 30, 1930](https://movies.theotgnetwork.com/2026/12/paid-released-december-30-1930.html) | 2026-12-30 | Labels: 1930, December 30, Film, Paid
 - [Kentucky, Released December 30, 1938](https://movies.theotgnetwork.com/2026/12/kentucky-released-december-30-1938.html) | 2026-12-30 | Labels: 1938, December 30, Film, Kentucky
@@ -270,9 +272,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Sting: Newman and Redford's Christmas Day Caper](https://movies.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-25 | Labels: Christmas Day Releases, December 25, Paul Newman, Robert Redford, The Sting
 - [Trespass: Walter Hill Film Released December 25, 1992](https://movies.theotgnetwork.com/2026/12/trespass-film-december-1992.html) | 2026-12-25 | Labels: Crime Thriller, Ice Cube, Ice-T, Trespass, Walter Hill
 - [Wapakman: Manny Pacquiao Film Released December 25, 2009](https://movies.theotgnetwork.com/2026/12/wapakman-film-december-2009.html) | 2026-12-25 | Labels: 2009 Film, Manny Pacquiao, Metro Manila Film Festival, Rufa Mae Quinto, Wapakman
-- [Friday Foster: Pam Grier Film Released December 25, 1975](https://movies.theotgnetwork.com/2026/12/friday-foster-december-1975.html) | 2026-12-25 | Labels: Arthur Marks, Eartha Kitt, Friday Foster, Pam Grier, Yaphet Kotto
-- [Bedtime Stories: Opened in Theaters December 25, 2008](https://movies.theotgnetwork.com/2026/12/bedtime-stories-opens-christmas-2008.html) | 2026-12-25 | Labels: 2008 Films, Adam Sandler, Bedtime Stories, Disney, Family Films
-- [Grudge Match: Opened in Theaters December 25, 2013](https://movies.theotgnetwork.com/2026/12/grudge-match-opens-christmas-2013.html) | 2026-12-25 | Labels: 2013 Films, Boxing Films, Grudge Match, Robert De Niro, Sylvester Stallone
 
 ## The Journeyman Guild (Lane blog)
 
@@ -288,8 +287,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 27.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 28.
 
+- [Austin Osman Spare, Born December 30, 1886](https://culture.theotgnetwork.com/2026/12/austin-osman-spare-born-december-30-1886.html) | 2026-12-30 | Labels: 1886, Austin Osman Spare, December 30, world culture
 - [Skeeter Davis, Born December 30, 1931](https://culture.theotgnetwork.com/2026/12/skeeter-davis-born-december-30-1931.html) | 2026-12-30 | Labels: 1931, Culture, December 30, Skeeter Davis
 - [Ted Danson: Born December 29, 1947](https://culture.theotgnetwork.com/2026/12/ted-danson-born-december-1947.html) | 2026-12-29 | Labels: Cheers, Culture, December 29, Ted Danson, Television
 - [Mary Tyler Moore: Born December 29, 1936](https://culture.theotgnetwork.com/2026/12/mary-tyler-moore-born-1936.html) | 2026-12-29 | Labels: Culture, December 29, Mary Tyler Moore, Television, The Mary Tyler Moore Show

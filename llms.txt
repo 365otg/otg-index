@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-30T21:58:23Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-30T23:06:10Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Siren of the Tropics, Released December 30, 1927](https://movies.theotgnetwork.com/2026/12/siren-of-tropics-released-december-30.html): O.T.G Movies, 2026-12-30. Labels: 1927, December 30, Film, Siren of the Tropics
+- [Austin Osman Spare, Born December 30, 1886](https://culture.theotgnetwork.com/2026/12/austin-osman-spare-born-december-30-1886.html): O.T.G Culture, 2026-12-30. Labels: 1886, Austin Osman Spare, December 30, world culture
+- [December 1982 lunar eclipse: December 30, 1982](https://history.theotgnetwork.com/2026/12/december-1982-lunar-eclipse-december-30.html): O.T.G History, 2026-12-30. Labels: 1982, astronomy, December 1982 lunar eclipse, December 30
+- [The Square Jungle, Released December 30, 1955](https://movies.theotgnetwork.com/2026/12/the-square-jungle-released-december-30.html): O.T.G Movies, 2026-12-30. Labels: 1955, December 30, Film, The Square Jungle
 - [Paid Opened December 30, 1930 — Joan Crawford's Wronged Ex-Convict Takes Her Revenge](https://www.otgdailynews.com/2026/12/paid-opened-december-30-1930-joan-crawford.html): O.T.G Daily News, 2026-12-30. Labels: Film, Joan Crawford, Paid, Robert Armstrong
 - [Frisco Jenny Premiered December 30, 1932 — Ruth Chatterton's Pre-Code Tragedy in San Francisco](https://www.otgdailynews.com/2026/12/frisco-jenny-premiered-december-30-1932-ruth-chatterton.html): O.T.G Daily News, 2026-12-30. Labels: Film, Frisco Jenny, Ruth Chatterton, William A. Wellman
 - [December 1963 lunar eclipse: December 30, 1963](https://history.theotgnetwork.com/2026/12/december-1963-lunar-eclipse-december-30.html): O.T.G History, 2026-12-30. Labels: 1963, astronomy, December 1963 lunar eclipse, December 30
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Connie Day (baseball), Born December 30, 1897](https://sports.theotgnetwork.com/2026/12/connie-day-baseball-born-december-30.html): O.T.G Sports, 2026-12-30. Labels: 1897, Connie Day (baseball), December 30, Sports
 - [Erica Garner, Died December 30, 2017](https://history.theotgnetwork.com/2026/12/erica-garner-died-december-30-2017.html): O.T.G History, 2026-12-30. Labels: 2017, Black History, December 30, Erica Garner
 - [Robert Yendes, Died December 30, 1980](https://sports.theotgnetwork.com/2026/12/robert-yendes-died-december-30-1980.html): O.T.G Sports, 2026-12-30. Labels: 1980, December 30, Robert Yendes, Sports
-- [Griffith University, December 30, 1971](https://history.theotgnetwork.com/2026/12/griffith-university-december-30-1971.html): O.T.G History, 2026-12-30. Labels: 1971, Black History, December 30, Griffith University
-- [Herman Howard, Died December 30, 1969](https://sports.theotgnetwork.com/2026/12/herman-howard-died-december-30-1969.html): O.T.G Sports, 2026-12-30. Labels: 1969, December 30, Herman Howard, Sports
-- [Artie Shaw Died December 30, 2004 — The Clarinetist Behind ‘Begin the Beguine’](https://www.otgdailynews.com/2026/12/artie-shaw-died-december-30-2004.html): O.T.G Daily News, 2026-12-30. Labels: Artie Shaw, Begin the Beguine, Jazz, Music
-- [Social Democrats, USA, Founded December 30, 1972](https://history.theotgnetwork.com/2026/12/social-democrats-usa-founded-december.html): O.T.G History, 2026-12-30. Labels: 1972, Black History, December 30, Social Democrats, USA
 
 ## Optional
 
