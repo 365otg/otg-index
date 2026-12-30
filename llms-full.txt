@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T02:02:46Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T03:06:44Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Head Office Opened December 29, 1985 — Judge Reinhold's Corporate Satire](https://www.otgdailynews.com/2026/12/head-office-opened-december-29-1985.html) | 2026-12-30 | Labels: Film, Head Office, Judge Reinhold, Ken Finkleman
+- [The French Line Premiered December 29, 1953 — Jane Russell's 3D Musical](https://www.otgdailynews.com/2026/12/the-french-line-premiered-december-29-1953.html) | 2026-12-30 | Labels: Film, Howard Hughes, Jane Russell, The French Line
+- [The Book of Boba Fett Premiered December 29, 2021 — Boba Fett Takes Tatooine](https://www.otgdailynews.com/2026/12/the-book-of-boba-fett-premiered-december-29-2021.html) | 2026-12-30 | Labels: Boba Fett, Film, Star Wars, The Book of Boba Fett
 - [Ted Danson Was Born December 29, 1947 — Cheers' Sam Malone](https://www.otgdailynews.com/2026/12/ted-danson-born-december-29-1947.html) | 2026-12-30 | Labels: Cheers, Culture, Sam Malone, Ted Danson
 - [Jude Law Was Born December 29, 1972 — From Ripley to Dumbledore](https://www.otgdailynews.com/2026/12/jude-law-born-december-29-1972.html) | 2026-12-30 | Labels: Culture, Jude Law, Sherlock Holmes, The Talented Mr. Ripley
 - [Jimmy Carter Died December 29, 2024 — The 39th President, Gone at 100](https://www.otgdailynews.com/2026/12/jimmy-carter-died-december-29-2024.html) | 2026-12-30 | Labels: 39th President, Culture, Jimmy Carter, Plains Georgia
@@ -60,9 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Bob Evans Was Born December 27, 1910 — The Negro League Pitcher From Richmond](https://www.otgdailynews.com/2026/12/bob-evans-born-december-27-1910.html) | 2026-12-27 | Labels: Baseball, Bob Evans, Negro Leagues, Philadelphia Stars
 - [Connie Johnson Was Born December 27, 1922 — From the Kansas City Monarchs to the Major Leagues](https://www.otgdailynews.com/2026/12/connie-johnson-born-december-27-1922.html) | 2026-12-27 | Labels: Baseball, Connie Johnson, Kansas City Monarchs, Negro Leagues
 - [George Mayo Was Born December 27, 1893 — The Negro League First Baseman of the Hilldale Club](https://www.otgdailynews.com/2026/12/george-mayo-born-december-27-1893.html) | 2026-12-27 | Labels: Baseball, George Mayo, Hilldale Club, Negro Leagues
-- [Spot Poles Was Born December 27, 1887 — The Black Ty Cobb of the Negro Leagues](https://www.otgdailynews.com/2026/12/spot-poles-born-december-27-1887.html) | 2026-12-27 | Labels: Baseball, Negro Leagues, New York Lincoln Giants, Spot Poles
-- [Greg Gumbel Died December 27, 2024 — The CBS Sports Voice of March Madness Was 78](https://www.otgdailynews.com/2026/12/greg-gumbel-died-december-27-2024.html) | 2026-12-27 | Labels: Black History, CBS Sports, Greg Gumbel, March Madness
-- [Fried Green Tomatoes Opened December 27, 1991 — Kathy Bates and Jessica Tandy's Whistle Stop Classic](https://www.otgdailynews.com/2026/12/fried-green-tomatoes-opened-december-27-1991.html) | 2026-12-27 | Labels: Film, Fried Green Tomatoes, Jessica Tandy, Kathy Bates
 
 ## Paris Eighty (House blog)
 

@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-30T02:02:46Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-30T03:06:44Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Head Office Opened December 29, 1985 — Judge Reinhold's Corporate Satire](https://www.otgdailynews.com/2026/12/head-office-opened-december-29-1985.html): O.T.G Daily News, 2026-12-30. Labels: Film, Head Office, Judge Reinhold, Ken Finkleman
+- [The French Line Premiered December 29, 1953 — Jane Russell's 3D Musical](https://www.otgdailynews.com/2026/12/the-french-line-premiered-december-29-1953.html): O.T.G Daily News, 2026-12-30. Labels: Film, Howard Hughes, Jane Russell, The French Line
+- [The Book of Boba Fett Premiered December 29, 2021 — Boba Fett Takes Tatooine](https://www.otgdailynews.com/2026/12/the-book-of-boba-fett-premiered-december-29-2021.html): O.T.G Daily News, 2026-12-30. Labels: Boba Fett, Film, Star Wars, The Book of Boba Fett
 - [Ted Danson Was Born December 29, 1947 — Cheers' Sam Malone](https://www.otgdailynews.com/2026/12/ted-danson-born-december-29-1947.html): O.T.G Daily News, 2026-12-30. Labels: Cheers, Culture, Sam Malone, Ted Danson
 - [Jude Law Was Born December 29, 1972 — From Ripley to Dumbledore](https://www.otgdailynews.com/2026/12/jude-law-born-december-29-1972.html): O.T.G Daily News, 2026-12-30. Labels: Culture, Jude Law, Sherlock Holmes, The Talented Mr. Ripley
 - [Jimmy Carter Died December 29, 2024 — The 39th President, Gone at 100](https://www.otgdailynews.com/2026/12/jimmy-carter-died-december-29-2024.html): O.T.G Daily News, 2026-12-30. Labels: 39th President, Culture, Jimmy Carter, Plains Georgia
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Carmen de Lavallade — The Dancer Who Died December 29, 2025, at 94](https://www.otgdailynews.com/2026/12/carmen-de-lavallade-december-29-2025.html): O.T.G Daily News, 2026-12-29. Labels: Black History, Carmen de Lavallade, Dance
 - [Thomas Favors: Born December 29, 1920 in Atlanta](https://sports.theotgnetwork.com/2026/12/thomas-favors-born-december-1920.html): O.T.G Sports, 2026-12-29. Labels: Atlanta, December 29, Kansas City Monarchs, Negro Leagues, Thomas Favors
 - [Robert C. Weaver — Born December 29, 1907, the First African American Cabinet Secretary](https://www.otgdailynews.com/2026/12/robert-c-weaver-born-december-29-1907.html): O.T.G Daily News, 2026-12-29. Labels: Black History, HUD, Robert C. Weaver
-- [Richard King (King Tut): Died December 29, 1966](https://sports.theotgnetwork.com/2026/12/richard-king-died-december-1966.html): O.T.G Sports, 2026-12-29. Labels: December 29, Indianapolis Clowns, King Tut, Negro Leagues, Richard King
-- [William F. Robinson: Born December 29, 1913](https://sports.theotgnetwork.com/2026/12/william-robinson-born-december-1913.html): O.T.G Sports, 2026-12-29. Labels: Brooklyn Royals, Buffalo, December 29, Negro Leagues, William F. Robinson
-- [Planet Labs Founded December 29, 2010 — The Dove Satellites Imaging Earth Daily](https://www.supplythework.xyz/2026/12/planet-labs-founded-december-29-2010.html): Supply The Work, 2026-12-29. Labels: Dove Satellites, Planet Labs, Space
 
 ## Optional
 
