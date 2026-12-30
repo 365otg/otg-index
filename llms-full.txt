@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T16:01:12Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T17:01:38Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Bobby Williams Died December 30, 1978 — The American Giants Shortstop Voted Among the Negro Leagues' Best](https://www.otgdailynews.com/2026/12/bobby-williams-died-december-30-1978.html) | 2026-12-30 | Labels: Bobby Williams, Chicago American Giants, Negro Leagues
 - [Artie Shaw Died December 30, 2004 — The Clarinetist Behind ‘Begin the Beguine’](https://www.otgdailynews.com/2026/12/artie-shaw-died-december-30-2004.html) | 2026-12-30 | Labels: Artie Shaw, Begin the Beguine, Jazz, Music
 - [Nir Felder Was Born December 30, 1982 — The Guitarist NPR Called the Next Big Thing](https://www.otgdailynews.com/2026/12/nir-felder-born-december-30-1982.html) | 2026-12-30 | Labels: Guitar, Jazz, Music, Nir Felder
 - [Twist Around the Clock Opened December 30, 1961 — Chubby Checker Rides the Twist](https://www.otgdailynews.com/2026/12/twist-around-the-clock-opened-december-30-1961.html) | 2026-12-30 | Labels: Chubby Checker, Dion, Film, Twist Around the Clock
@@ -62,11 +63,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Lemmy Kilmister Died December 28, 2015 — Motörhead’s Frontman Was 70](https://www.otgdailynews.com/2026/12/blog-post_529.html) | 2026-12-29 | Labels: Ace of Spades, Culture, Lemmy Kilmister, Motörhead
 - [Dennis Wilson Died December 28, 1983 — The Beach Boys Drummer Drowned at 39](https://www.otgdailynews.com/2026/12/dennis-wilson-died-december-28-1983.html) | 2026-12-29 | Labels: Beach Boys, Culture, Dennis Wilson, Pacific Ocean Blue
 - [Sam Levenson Was Born December 28, 1911 — The Teacher Who Became America's Folk Humorist](https://www.otgdailynews.com/2026/12/sam-levenson-born-december-28-1911.html) | 2026-12-28 | Labels: Brooklyn, Humorist, Sam Levenson, Television
-- [Jennifer McClellan Was Born December 28, 1972 — Virginia's First Black Woman in Congress](https://www.otgdailynews.com/2026/12/jennifer-mcclellan-born-december-28-1972.html) | 2026-12-28 | Labels: Black History, Congress, Jennifer McClellan, Virginia
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 22.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 21.
 
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
@@ -89,7 +89,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Fabolous's The Young OG Project Turns 12 — The Christmas Day Album, December 25, 2014](https://www.pariseighty.blog/2026/12/blog-post_731.html) | 2026-12-25 | Labels: albums, Def Jam, Fabolous, The Young OG Project
 - [Gucci Mane's The State vs. Radric Davis II Turns 13 — The Caged Bird Sings, December 25, 2013](https://www.pariseighty.blog/2026/12/gucci-mane-the-state-vs-radric-davis-ii-december-.html) | 2026-12-25 | Labels: 1017 Records, Gucci Mane, Mixtapes, The State vs. Radric Davis II
 - [Tyler, the Creator's Bastard Turns 17 — The Mixtape That Launched Odd Future, December 25, 2009](https://www.pariseighty.blog/2026/12/blog-post_343.html) | 2026-12-25 | Labels: Bastard, Mixtapes, Odd Future, the Creator, Tyler
-- [George Michael Died December 25, 2016 — The Voice of Faith and Careless Whisper](https://www.pariseighty.blog/2026/12/george-michael-died-december-25-2016.html) | 2026-12-25 | Labels: George Michael, Music, Wham!
 
 ## Supply The Work (House blog)
 
@@ -157,8 +156,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 49.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Bobby Williams (baseball), Died December 30, 1978](https://sports.theotgnetwork.com/2026/12/bobby-williams-baseball-died-december.html) | 2026-12-30 | Labels: 1978, Bobby Williams (baseball), December 30, Sports
 - [Connie Day (baseball), Born December 30, 1897](https://sports.theotgnetwork.com/2026/12/connie-day-baseball-born-december-30.html) | 2026-12-30 | Labels: 1897, Connie Day (baseball), December 30, Sports
 - [Robert Yendes, Died December 30, 1980](https://sports.theotgnetwork.com/2026/12/robert-yendes-died-december-30-1980.html) | 2026-12-30 | Labels: 1980, December 30, Robert Yendes, Sports
 - [Herman Howard, Died December 30, 1969](https://sports.theotgnetwork.com/2026/12/herman-howard-died-december-30-1969.html) | 2026-12-30 | Labels: 1969, December 30, Herman Howard, Sports
@@ -333,6 +333,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [That Girl, Released December 30, 1981](https://music.theotgnetwork.com/2026/12/that-girl-released-december-30-1981.html) | 2026-12-30 | Labels: 1981, December 30, Music, That Girl
 - [St. Louis Jimmy Oden, Died December 30, 1977](https://music.theotgnetwork.com/2026/12/st-louis-jimmy-oden-died-december-30.html) | 2026-12-30 | Labels: 1977, December 30, Music, St. Louis Jimmy Oden
 - [Reef the Lost Cauze, Born December 30, 1981](https://music.theotgnetwork.com/2026/12/reef-lost-cauze-born-december-30-1981.html) | 2026-12-30 | Labels: 1981, December 30, Music, Reef the Lost Cauze
 - [Artie Shaw, Died December 30, 2004](https://music.theotgnetwork.com/2026/12/artie-shaw-died-december-30-2004.html) | 2026-12-30 | Labels: 2004, Artie Shaw, December 30, Music
@@ -382,7 +383,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Apache: Flavor Unit Rapper Born December 26, 1964](https://music.theotgnetwork.com/2026/12/apache-rapper-born-december-1964.html) | 2026-12-26 | Labels: Apache, December 26, Flavor Unit, Hip Hop History, Tommy Boy Records
 - [Sleepy LaBeef: Rockabilly Singer Died December 26, 2019](https://music.theotgnetwork.com/2026/12/sleepy-labeef-died-december-2019.html) | 2026-12-26 | Labels: Arkansas Music, December 26, Rockabilly, Sleepy LaBeef, Sun Records
 - [Don Bryant: Memphis Songwriter Died December 26, 2025](https://music.theotgnetwork.com/2026/12/don-bryant-died-december-2025.html) | 2026-12-26 | Labels: Ann Peebles, December 26, Don Bryant, Hi Records, Memphis Soul
-- [The Best of N.W.A: Released December 26, 2006](https://music.theotgnetwork.com/2026/12/best-of-nwa-december-2006.html) | 2026-12-26 | Labels: December 26, Hip Hop Compilations, N.W.A, Priority Records, The Best of N.W.A
 
 ## O.T.G Shoes (Lane blog)
 
