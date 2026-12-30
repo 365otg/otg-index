@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-30T11:05:49Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-30T11:59:17Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Siren of the Tropics Opened December 30, 1927 — Josephine Baker’s First Starring Role](https://www.otgdailynews.com/2026/12/siren-of-the-tropics-opened-december-30-1927.html): O.T.G Daily News, 2026-12-30. Labels: Film, Josephine Baker, Siren of the Tropics
+- [The Square Jungle Opened December 30, 1955 — Tony Curtis Fights His Way Out](https://www.otgdailynews.com/2026/12/the-square-jungle-opened-december-30-1955.html): O.T.G Daily News, 2026-12-30. Labels: Ernest Borgnine, Film, The Square Jungle, Tony Curtis
 - [Kentucky, Released December 30, 1938](https://movies.theotgnetwork.com/2026/12/kentucky-released-december-30-1938.html): O.T.G Movies, 2026-12-30. Labels: 1938, December 30, Film, Kentucky
 - [Frisco Jenny, Released December 30, 1932](https://movies.theotgnetwork.com/2026/12/frisco-jenny-released-december-30-1932.html): O.T.G Movies, 2026-12-30. Labels: 1932, December 30, Film, Frisco Jenny
 - [St. Louis Jimmy Oden, Died December 30, 1977](https://music.theotgnetwork.com/2026/12/st-louis-jimmy-oden-died-december-30.html): O.T.G Music, 2026-12-30. Labels: 1977, December 30, Music, St. Louis Jimmy Oden
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Skeeter Davis, Born December 30, 1931](https://culture.theotgnetwork.com/2026/12/skeeter-davis-born-december-30-1931.html): O.T.G Culture, 2026-12-30. Labels: 1931, Culture, December 30, Skeeter Davis
 - [Nir Felder, Born December 30, 1982](https://music.theotgnetwork.com/2026/12/nir-felder-born-december-30-1982.html): O.T.G Music, 2026-12-30. Labels: 1982, December 30, Music, Nir Felder
 - [Bessie Blount Griffin: Died December 30, 2009](https://history.theotgnetwork.com/2026/12/blog-post_21.html): O.T.G History, 2026-12-30. Labels: Bessie Blount Griffin, Black History, Black Inventors, December 30, Nursing
-- [LeBron James Turns 42 — Born December 30, 1984, the NBA's All-Time Leading Scorer](https://www.otgdailynews.com/2026/12/lebron-james-born-december-30-1984.html): O.T.G Daily News, 2026-12-30. Labels: Basketball, LeBron James, nba, Sports
-- [LeBron James: Born December 30, 1984](https://sports.theotgnetwork.com/2026/12/lebron-james-born-december-1984.html): O.T.G Sports, 2026-12-30. Labels: Basketball, Birthday, December 30, LeBron James, NBA
 
 ## Optional
 
