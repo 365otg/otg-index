@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T11:59:17Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T14:02:07Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Artie Shaw Died December 30, 2004 — The Clarinetist Behind ‘Begin the Beguine’](https://www.otgdailynews.com/2026/12/artie-shaw-died-december-30-2004.html) | 2026-12-30 | Labels: Artie Shaw, Begin the Beguine, Jazz, Music
+- [Nir Felder Was Born December 30, 1982 — The Guitarist NPR Called the Next Big Thing](https://www.otgdailynews.com/2026/12/nir-felder-born-december-30-1982.html) | 2026-12-30 | Labels: Guitar, Jazz, Music, Nir Felder
+- [Twist Around the Clock Opened December 30, 1961 — Chubby Checker Rides the Twist](https://www.otgdailynews.com/2026/12/twist-around-the-clock-opened-december-30-1961.html) | 2026-12-30 | Labels: Chubby Checker, Dion, Film, Twist Around the Clock
 - [Siren of the Tropics Opened December 30, 1927 — Josephine Baker’s First Starring Role](https://www.otgdailynews.com/2026/12/siren-of-the-tropics-opened-december-30-1927.html) | 2026-12-30 | Labels: Film, Josephine Baker, Siren of the Tropics
 - [The Square Jungle Opened December 30, 1955 — Tony Curtis Fights His Way Out](https://www.otgdailynews.com/2026/12/the-square-jungle-opened-december-30-1955.html) | 2026-12-30 | Labels: Ernest Borgnine, Film, The Square Jungle, Tony Curtis
 - [Bo Diddley Was Born December 30, 1928 — The Beat That Built Rock and Roll](https://www.otgdailynews.com/2026/12/bo-diddley-born-december-30-1928.html) | 2026-12-30 | Labels: Black History, Blues, Bo Diddley, Rock and Roll
@@ -60,9 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Dennis Wilson Died December 28, 1983 — The Beach Boys Drummer Drowned at 39](https://www.otgdailynews.com/2026/12/dennis-wilson-died-december-28-1983.html) | 2026-12-29 | Labels: Beach Boys, Culture, Dennis Wilson, Pacific Ocean Blue
 - [Sam Levenson Was Born December 28, 1911 — The Teacher Who Became America's Folk Humorist](https://www.otgdailynews.com/2026/12/sam-levenson-born-december-28-1911.html) | 2026-12-28 | Labels: Brooklyn, Humorist, Sam Levenson, Television
 - [Jennifer McClellan Was Born December 28, 1972 — Virginia's First Black Woman in Congress](https://www.otgdailynews.com/2026/12/jennifer-mcclellan-born-december-28-1972.html) | 2026-12-28 | Labels: Black History, Congress, Jennifer McClellan, Virginia
-- [Earl Hines Was Born December 28, 1903 — Fatha, the Father of Modern Jazz Piano](https://www.otgdailynews.com/2026/12/blog-post_466.html) | 2026-12-28 | Labels: Earl Hines, Jazz, Piano
-- [Billy Taylor Died December 28, 2010 — The Jazz Pianist Who Taught America to Listen](https://www.otgdailynews.com/2026/12/blog-post_192.html) | 2026-12-28 | Labels: Billy Taylor, Jazz, Piano
-- [Gayle King Was Born December 28, 1954 — From Local News to CBS Mornings](https://www.otgdailynews.com/2026/12/blog-post_181.html) | 2026-12-28 | Labels: Broadcasting, CBS Mornings, Gayle King
 
 ## Paris Eighty (House blog)
 
@@ -93,13 +93,12 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 5.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 4.
 
 - [Lamborghini Huracán's Ten-Year Run Ends — December 29, 2024](https://www.supplythework.xyz/2026/12/lamborghini-huracan-ten-year-run-ends.html) | 2026-12-29 | Labels: cars, Lamborghini, Lamborghini Huracán
 - [Planet Labs Founded December 29, 2010 — The Dove Satellites Imaging Earth Daily](https://www.supplythework.xyz/2026/12/planet-labs-founded-december-29-2010.html) | 2026-12-29 | Labels: Dove Satellites, Planet Labs, Space
 - [Eartha Kitt Died December 25, 2008 — Santa Baby, Catwoman, and a Voice Like No Other](https://www.supplythework.xyz/2026/12/eartha-kitt-died-december-25-2008.html) | 2026-12-25 | Labels: Eartha Kitt, Music, Santa Baby
 - [Damita Jo Died December 25, 1998 — The Singer Behind I'll Be There](https://www.supplythework.xyz/2026/12/damita-jo-died-december-25-1998.html) | 2026-12-25 | Labels: Damita Jo, Damita Jo DeBlanc, Music
-- [The James Webb Space Telescope Turns 5 — Launched Christmas Day 2021](https://www.supplythework.xyz/2026/12/james-webb-space-telescope-launched-december-25-2021.html) | 2026-12-25 | Labels: James Webb Space Telescope, NASA, Space
 
 ## O.T.G Deals (House blog)
 
@@ -108,8 +107,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 47.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 46.
 
+- [Griffith University, December 30, 1971](https://history.theotgnetwork.com/2026/12/griffith-university-december-30-1971.html) | 2026-12-30 | Labels: 1971, Black History, December 30, Griffith University
+- [Social Democrats, USA, Founded December 30, 1972](https://history.theotgnetwork.com/2026/12/social-democrats-usa-founded-december.html) | 2026-12-30 | Labels: 1972, Black History, December 30, Social Democrats, USA
 - [Laila Ali, Born December 30, 1977](https://history.theotgnetwork.com/2026/12/laila-ali-born-december-30-1977.html) | 2026-12-30 | Labels: 1977, Black History, December 30, Laila Ali
 - [Bessie Blount Griffin: Died December 30, 2009](https://history.theotgnetwork.com/2026/12/blog-post_21.html) | 2026-12-30 | Labels: Bessie Blount Griffin, Black History, Black Inventors, December 30, Nursing
 - [Les McCann: Soul Jazz Pianist Died December 29, 2023](https://history.theotgnetwork.com/2026/12/les-mccann-died-december-2023.html) | 2026-12-29 | Labels: Compared to What, December 29, Les McCann, Lexington, Soul Jazz
@@ -154,14 +155,14 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Ellen and William Craft: Reached Philadelphia December 25, 1848](https://history.theotgnetwork.com/2026/12/crafts-reach-philadelphia-christmas-.html) | 2026-12-25 | Labels: Abolition, Black History, December 25, Philadelphia, Slavery
 - [James Brown: Godfather of Soul Died December 25, 2006](https://history.theotgnetwork.com/2026/12/blog-post_205.html) | 2026-12-25 | Labels: December 25, Funk, History, James Brown, Soul Music
 - [Lorenzo Nichols: 'Fat Cat' Born December 25, 1958](https://history.theotgnetwork.com/2026/12/blog-post_321.html) | 2026-12-25 | Labels: December 25, History, Lorenzo Nichols, New York, Queens
-- [Stephanie St. Clair: Born December 25, 1897](https://history.theotgnetwork.com/2026/12/blog-post_837.html) | 2026-12-25 | Labels: Black History, Bumpy Johnson, Harlem, Numbers Game, Stephanie St. Clair
-- [Rickey Henderson: Born December 25, 1958 in Chicago](https://history.theotgnetwork.com/2026/12/blog-post_490.html) | 2026-12-25 | Labels: Baseball, December 25, History, Oakland Athletics, Rickey Henderson
-- [Christina Jenkins: Hair-Weev Inventor Born December 25, 1920](https://history.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-25 | Labels: Black Inventors, Christina Jenkins, December 25, Hair-Weev, History
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 44.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 47.
 
+- [Herman Howard, Died December 30, 1969](https://sports.theotgnetwork.com/2026/12/herman-howard-died-december-30-1969.html) | 2026-12-30 | Labels: 1969, December 30, Herman Howard, Sports
+- [Pee Wee Butts, Died December 30, 1972](https://sports.theotgnetwork.com/2026/12/pee-wee-butts-died-december-30-1972.html) | 2026-12-30 | Labels: 1972, December 30, Pee Wee Butts, Sports
+- [Tetelo Vargas, Died December 30, 1971](https://sports.theotgnetwork.com/2026/12/tetelo-vargas-died-december-30-1971.html) | 2026-12-30 | Labels: 1971, December 30, Sports, Tetelo Vargas
 - [LeBron James: Born December 30, 1984](https://sports.theotgnetwork.com/2026/12/lebron-james-born-december-1984.html) | 2026-12-30 | Labels: Basketball, Birthday, December 30, LeBron James, NBA
 - [Tiger Woods: Born December 30, 1975](https://sports.theotgnetwork.com/2026/12/tiger-woods-born-december-1975.html) | 2026-12-30 | Labels: Birthday, December 30, Golf, PGA Tour, Tiger Woods
 - [William Sublette: Died December 29, 1955 in Chicago](https://sports.theotgnetwork.com/2026/12/william-sublette-died-december-1955.html) | 2026-12-29 | Labels: December 29, Fisk University, Leland Giants, Negro Leagues, William Sublette
@@ -225,6 +226,8 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 45.
 
+- [Star Spangled Rhythm, Released December 30, 1942](https://movies.theotgnetwork.com/2026/12/star-spangled-rhythm-released-december.html) | 2026-12-30 | Labels: 1942, December 30, Film, Star Spangled Rhythm
+- [Paid, Released December 30, 1930](https://movies.theotgnetwork.com/2026/12/paid-released-december-30-1930.html) | 2026-12-30 | Labels: 1930, December 30, Film, Paid
 - [Kentucky, Released December 30, 1938](https://movies.theotgnetwork.com/2026/12/kentucky-released-december-30-1938.html) | 2026-12-30 | Labels: 1938, December 30, Film, Kentucky
 - [Frisco Jenny, Released December 30, 1932](https://movies.theotgnetwork.com/2026/12/frisco-jenny-released-december-30-1932.html) | 2026-12-30 | Labels: 1932, December 30, Film, Frisco Jenny
 - [A Gem of a Jam, Released December 30, 1943](https://movies.theotgnetwork.com/2026/12/a-gem-of-jam-released-december-30-1943.html) | 2026-12-30 | Labels: 1943, A Gem of a Jam, December 30, Film
@@ -268,8 +271,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Bedtime Stories: Opened in Theaters December 25, 2008](https://movies.theotgnetwork.com/2026/12/bedtime-stories-opens-christmas-2008.html) | 2026-12-25 | Labels: 2008 Films, Adam Sandler, Bedtime Stories, Disney, Family Films
 - [Grudge Match: Opened in Theaters December 25, 2013](https://movies.theotgnetwork.com/2026/12/grudge-match-opens-christmas-2013.html) | 2026-12-25 | Labels: 2013 Films, Boxing Films, Grudge Match, Robert De Niro, Sylvester Stallone
 - [Fat Albert: Opened in Theaters December 25, 2004](https://movies.theotgnetwork.com/2026/12/fat-albert-opens-christmas-2004.html) | 2026-12-25 | Labels: 2004 Films, Bill Cosby, Family Films, Fat Albert, Kenan Thompson
-- [Selma: Limited Release Began December 25, 2014](https://movies.theotgnetwork.com/2026/12/selma-limited-release-december-2014.html) | 2026-12-25 | Labels: Ava DuVernay, Civil Rights, December 25, Movies, Selma
-- [Dreamgirls: Film Opened Everywhere December 25, 2006](https://movies.theotgnetwork.com/2026/12/dreamgirls-film-december-25-2006.html) | 2026-12-25 | Labels: December 25, Dreamgirls, Jennifer Hudson, Movies, Musicals
 
 ## The Journeyman Guild (Lane blog)
 
@@ -390,6 +391,5 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
 
-- [James Webb Space Telescope: Launched December 25, 2021](https://space.theotgnetwork.com/2026/12/james-webb-telescope-launched-2021.html) | 2026-12-25 | Labels: December 25, Hubble Space Telescope, James Webb Space Telescope, NASA, Space
