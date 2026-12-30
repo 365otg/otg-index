@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T17:01:38Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T18:06:03Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -92,8 +92,10 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 4.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 6.
 
+- [December 1982 Lunar Eclipse — The Super Blue Blood Moon of December 30, 1982](https://www.supplythework.xyz/2026/12/december-1982-lunar-eclipse-december-30-1982.html) | 2026-12-30 | Labels: Astronomy, Lunar Eclipse, Space
+- [December 1963 Lunar Eclipse — The Total Eclipse of December 30, 1963](https://www.supplythework.xyz/2026/12/december-1963-lunar-eclipse-december-30-1963.html) | 2026-12-30 | Labels: Astronomy, Lunar Eclipse, Space
 - [Lamborghini Huracán's Ten-Year Run Ends — December 29, 2024](https://www.supplythework.xyz/2026/12/lamborghini-huracan-ten-year-run-ends.html) | 2026-12-29 | Labels: cars, Lamborghini, Lamborghini Huracán
 - [Planet Labs Founded December 29, 2010 — The Dove Satellites Imaging Earth Daily](https://www.supplythework.xyz/2026/12/planet-labs-founded-december-29-2010.html) | 2026-12-29 | Labels: Dove Satellites, Planet Labs, Space
 - [Eartha Kitt Died December 25, 2008 — Santa Baby, Catwoman, and a Voice Like No Other](https://www.supplythework.xyz/2026/12/eartha-kitt-died-december-25-2008.html) | 2026-12-25 | Labels: Eartha Kitt, Music, Santa Baby
@@ -158,6 +160,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Robert Boone (baseball), Died December 30, 1954](https://sports.theotgnetwork.com/2026/12/robert-boone-baseball-died-december-30.html) | 2026-12-30 | Labels: 1954, December 30, Robert Boone (baseball), Sports
 - [Bobby Williams (baseball), Died December 30, 1978](https://sports.theotgnetwork.com/2026/12/bobby-williams-baseball-died-december.html) | 2026-12-30 | Labels: 1978, Bobby Williams (baseball), December 30, Sports
 - [Connie Day (baseball), Born December 30, 1897](https://sports.theotgnetwork.com/2026/12/connie-day-baseball-born-december-30.html) | 2026-12-30 | Labels: 1897, Connie Day (baseball), December 30, Sports
 - [Robert Yendes, Died December 30, 1980](https://sports.theotgnetwork.com/2026/12/robert-yendes-died-december-30-1980.html) | 2026-12-30 | Labels: 1980, December 30, Robert Yendes, Sports
@@ -207,7 +210,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Felton Stratton: Died December 25, 1974](https://sports.theotgnetwork.com/2026/12/felton-stratton-died-december-1974.html) | 2026-12-25 | Labels: Baseball Deaths, December 25, Felton Stratton, Milwaukee Bears, Negro Leagues
 - [Jimmy Fuller: Died December 25, 1987](https://sports.theotgnetwork.com/2026/12/jimmy-fuller-died-december-1987.html) | 2026-12-25 | Labels: Baseball Deaths, Cuban Giants, December 25, Jimmy Fuller, Negro Leagues
 - [Country Brown: Died December 25, 1937](https://sports.theotgnetwork.com/2026/12/country-brown-died-december-1937.html) | 2026-12-25 | Labels: Bacharach Giants, Baseball Deaths, Country Brown, December 25, Negro Leagues
-- [Willie Bunn Born in Albany, Georgia on December 25, 1917](https://sports.theotgnetwork.com/2026/12/willie-bunn-born-albany-georgia-1917.html) | 2026-12-25 | Labels: Baseball History, December 25, Negro Leagues, New York Black Yankees, Philadelphia Stars
 
 ## O.T.G Travel (Lane blog)
 
@@ -225,7 +227,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 45.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 44.
 
 - [Star Spangled Rhythm, Released December 30, 1942](https://movies.theotgnetwork.com/2026/12/star-spangled-rhythm-released-december.html) | 2026-12-30 | Labels: 1942, December 30, Film, Star Spangled Rhythm
 - [Paid, Released December 30, 1930](https://movies.theotgnetwork.com/2026/12/paid-released-december-30-1930.html) | 2026-12-30 | Labels: 1930, December 30, Film, Paid
@@ -271,7 +273,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Friday Foster: Pam Grier Film Released December 25, 1975](https://movies.theotgnetwork.com/2026/12/friday-foster-december-1975.html) | 2026-12-25 | Labels: Arthur Marks, Eartha Kitt, Friday Foster, Pam Grier, Yaphet Kotto
 - [Bedtime Stories: Opened in Theaters December 25, 2008](https://movies.theotgnetwork.com/2026/12/bedtime-stories-opens-christmas-2008.html) | 2026-12-25 | Labels: 2008 Films, Adam Sandler, Bedtime Stories, Disney, Family Films
 - [Grudge Match: Opened in Theaters December 25, 2013](https://movies.theotgnetwork.com/2026/12/grudge-match-opens-christmas-2013.html) | 2026-12-25 | Labels: 2013 Films, Boxing Films, Grudge Match, Robert De Niro, Sylvester Stallone
-- [Fat Albert: Opened in Theaters December 25, 2004](https://movies.theotgnetwork.com/2026/12/fat-albert-opens-christmas-2004.html) | 2026-12-25 | Labels: 2004 Films, Bill Cosby, Family Films, Fat Albert, Kenan Thompson
 
 ## The Journeyman Guild (Lane blog)
 
@@ -287,7 +288,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 28.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
 - [Skeeter Davis, Born December 30, 1931](https://culture.theotgnetwork.com/2026/12/skeeter-davis-born-december-30-1931.html) | 2026-12-30 | Labels: 1931, Culture, December 30, Skeeter Davis
 - [Ted Danson: Born December 29, 1947](https://culture.theotgnetwork.com/2026/12/ted-danson-born-december-1947.html) | 2026-12-29 | Labels: Cheers, Culture, December 29, Ted Danson, Television
@@ -316,7 +317,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Ricky Harris: Died December 26, 2016 in Los Angeles](https://culture.theotgnetwork.com/2026/12/ricky-harris-died-december-2016.html) | 2026-12-26 | Labels: Comedy, December 26, O.T.G Culture, Ricky Harris, Snoop Dogg
 - [Kwanzaa: First Celebrated December 26, 1966](https://culture.theotgnetwork.com/2026/12/kwanzaa-first-celebrated-1966.html) | 2026-12-26 | Labels: December 26, Holidays, Kwanzaa, Maulana Karenga, Nguzo Saba
 - [Jimmy Buffett: Born on Christmas Day in Pascagoula](https://culture.theotgnetwork.com/2026/12/jimmy-buffett-born-christmas-day.html) | 2026-12-25 | Labels: December 25, Gulf Coast, Jimmy Buffett, Margaritaville, Pascagoula
-- [Eartha Kitt: Died in Weston, Connecticut December 25, 2008](https://culture.theotgnetwork.com/2026/12/eartha-kitt-dies-christmas-2008.html) | 2026-12-25 | Labels: Actresses, December 25, Eartha Kitt, Santa Baby, Singers
 
 ## O.T.G Games (Lane blog)
 
@@ -333,6 +333,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Rubber Band Man, Released December 30, 2003](https://music.theotgnetwork.com/2026/12/rubber-band-man-released-december-30.html) | 2026-12-30 | Labels: 2003, December 30, Music, Rubber Band Man
 - [That Girl, Released December 30, 1981](https://music.theotgnetwork.com/2026/12/that-girl-released-december-30-1981.html) | 2026-12-30 | Labels: 1981, December 30, Music, That Girl
 - [St. Louis Jimmy Oden, Died December 30, 1977](https://music.theotgnetwork.com/2026/12/st-louis-jimmy-oden-died-december-30.html) | 2026-12-30 | Labels: 1977, December 30, Music, St. Louis Jimmy Oden
 - [Reef the Lost Cauze, Born December 30, 1981](https://music.theotgnetwork.com/2026/12/reef-lost-cauze-born-december-30-1981.html) | 2026-12-30 | Labels: 1981, December 30, Music, Reef the Lost Cauze
@@ -382,7 +383,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [OG Maco: Atlanta Rapper Died December 26, 2024](https://music.theotgnetwork.com/2026/12/og-maco-died-december-2024.html) | 2026-12-26 | Labels: Atlanta Hip Hop, December 26, OG Maco, Quality Control Music, U Guessed It
 - [Apache: Flavor Unit Rapper Born December 26, 1964](https://music.theotgnetwork.com/2026/12/apache-rapper-born-december-1964.html) | 2026-12-26 | Labels: Apache, December 26, Flavor Unit, Hip Hop History, Tommy Boy Records
 - [Sleepy LaBeef: Rockabilly Singer Died December 26, 2019](https://music.theotgnetwork.com/2026/12/sleepy-labeef-died-december-2019.html) | 2026-12-26 | Labels: Arkansas Music, December 26, Rockabilly, Sleepy LaBeef, Sun Records
-- [Don Bryant: Memphis Songwriter Died December 26, 2025](https://music.theotgnetwork.com/2026/12/don-bryant-died-december-2025.html) | 2026-12-26 | Labels: Ann Peebles, December 26, Don Bryant, Hi Records, Memphis Soul
 
 ## O.T.G Shoes (Lane blog)
 
