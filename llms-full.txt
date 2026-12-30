@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T03:06:44Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T06:07:37Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,10 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Laila Ali Turns 49 — Born December 30, 1977, the Undefeated Daughter of the Greatest](https://www.otgdailynews.com/2026/12/laila-ali-born-december-30-1977.html) | 2026-12-30 | Labels: Black History, boxing, Laila Ali, Muhammad Ali
+- [LeBron James Turns 42 — Born December 30, 1984, the NBA's All-Time Leading Scorer](https://www.otgdailynews.com/2026/12/lebron-james-born-december-30-1984.html) | 2026-12-30 | Labels: Basketball, LeBron James, nba, Sports
+- [Tiger Woods Turns 51 — Born December 30, 1975, the Golfer Who Changed the Game](https://www.otgdailynews.com/2026/12/tiger-woods-born-december-30-1975.html) | 2026-12-30 | Labels: Golf, PGA Tour, Sports, Tiger Woods
+- [O.T.G Daily News Reports — December 30, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-30-2026.html) | 2026-12-30 | Labels: Almanac, December 30, O.T.G Daily News, Podcast
 - [Head Office Opened December 29, 1985 — Judge Reinhold's Corporate Satire](https://www.otgdailynews.com/2026/12/head-office-opened-december-29-1985.html) | 2026-12-30 | Labels: Film, Head Office, Judge Reinhold, Ken Finkleman
 - [The French Line Premiered December 29, 1953 — Jane Russell's 3D Musical](https://www.otgdailynews.com/2026/12/the-french-line-premiered-december-29-1953.html) | 2026-12-30 | Labels: Film, Howard Hughes, Jane Russell, The French Line
 - [The Book of Boba Fett Premiered December 29, 2021 — Boba Fett Takes Tatooine](https://www.otgdailynews.com/2026/12/the-book-of-boba-fett-premiered-december-29-2021.html) | 2026-12-30 | Labels: Boba Fett, Film, Star Wars, The Book of Boba Fett
@@ -59,14 +63,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Louis Pasteur Was Born December 27, 1822 — The Father of Germ Theory](https://www.otgdailynews.com/2026/12/louis-pasteur-born-december-27-1822.html) | 2026-12-28 | Labels: History, Louis Pasteur, Science
 - [Carrie Fisher Died December 27, 2016 — Princess Leia, Writer, and Force of Nature](https://www.otgdailynews.com/2026/12/carrie-fisher-died-december-27-2016.html) | 2026-12-28 | Labels: Carrie Fisher, Princess Leia, Star Wars
 - [Traffic Opened December 27, 2000 — Soderbergh's Oscar-Winning Drug War Epic](https://www.otgdailynews.com/2026/12/traffic-opened-december-27-2000.html) | 2026-12-27 | Labels: Benicio del Toro, Film, Steven Soderbergh, Traffic
-- [Larisa Latynina Was Born December 27, 1934 — The Gymnast With 18 Olympic Medals](https://www.otgdailynews.com/2026/12/larisa-latynina-born-december-27-1934.html) | 2026-12-27 | Labels: Gymnastics, Larisa Latynina, Olympics, Soviet Union
-- [Bob Evans Was Born December 27, 1910 — The Negro League Pitcher From Richmond](https://www.otgdailynews.com/2026/12/bob-evans-born-december-27-1910.html) | 2026-12-27 | Labels: Baseball, Bob Evans, Negro Leagues, Philadelphia Stars
-- [Connie Johnson Was Born December 27, 1922 — From the Kansas City Monarchs to the Major Leagues](https://www.otgdailynews.com/2026/12/connie-johnson-born-december-27-1922.html) | 2026-12-27 | Labels: Baseball, Connie Johnson, Kansas City Monarchs, Negro Leagues
-- [George Mayo Was Born December 27, 1893 — The Negro League First Baseman of the Hilldale Club](https://www.otgdailynews.com/2026/12/george-mayo-born-december-27-1893.html) | 2026-12-27 | Labels: Baseball, George Mayo, Hilldale Club, Negro Leagues
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 30.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 28.
 
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
@@ -96,8 +96,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Run the Jewels 3 Dropped Christmas Eve, 2016 — Three Weeks Early](https://www.pariseighty.blog/2026/12/blog-post_57.html) | 2026-12-24 | Labels: El-P, Killer Mike, Run the Jewels, Run the Jewels 3
 - [Post Malone Dropped 'Wow' on Christmas Eve, 2018](https://www.pariseighty.blog/2026/12/blog-post_354.html) | 2026-12-24 | Labels: Hollywood's Bleeding, Post Malone, Republic Records, Wow
 - [Rick Ross Dropped Ashes to Ashes on Christmas Eve, 2010](https://www.pariseighty.blog/2026/12/blog-post_24.html) | 2026-12-24 | Labels: Ashes to Ashes, Maybach Music Group, Mixtapes, Rick Ross
-- [Nas Dropped Magic on Christmas Eve, 2021 — A Surprise Album With Hit-Boy](https://www.pariseighty.blog/2026/12/nas-magic-december-24-2021.html) | 2026-12-24 | Labels: Hit-Boy, Magic, Mass Appeal Records, Nas
-- [Lil Wayne's 'I'm Me' Dropped Christmas Eve, 2007](https://www.pariseighty.blog/2026/12/lil-wayne-im-me-december-24-2007.html) | 2026-12-24 | Labels: I'm Me, Lil Wayne, Tha Carter III, The Leak
 
 ## Supply The Work (House blog)
 
@@ -117,8 +115,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 45.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 47.
 
+- [Laila Ali, Born December 30, 1977](https://history.theotgnetwork.com/2026/12/laila-ali-born-december-30-1977.html) | 2026-12-30 | Labels: 1977, Black History, December 30, Laila Ali
+- [Bessie Blount Griffin: Died December 30, 2009](https://history.theotgnetwork.com/2026/12/blog-post_21.html) | 2026-12-30 | Labels: Bessie Blount Griffin, Black History, Black Inventors, December 30, Nursing
 - [Les McCann: Soul Jazz Pianist Died December 29, 2023](https://history.theotgnetwork.com/2026/12/les-mccann-died-december-2023.html) | 2026-12-29 | Labels: Compared to What, December 29, Les McCann, Lexington, Soul Jazz
 - [Fletcher Henderson: Big Band Pioneer Died December 29, 1952](https://history.theotgnetwork.com/2026/12/blog-post_20.html) | 2026-12-29 | Labels: Benny Goodman, Big Band, December 29, Fletcher Henderson, Jazz
 - [Freddie Hubbard: Jazz Trumpeter Died December 29, 2008](https://history.theotgnetwork.com/2026/12/freddie-hubbard-died-december-2008.html) | 2026-12-29 | Labels: December 29, Freddie Hubbard, History, Indianapolis, Jazz, Trumpet
@@ -167,8 +167,10 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 42.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 44.
 
+- [LeBron James: Born December 30, 1984](https://sports.theotgnetwork.com/2026/12/lebron-james-born-december-1984.html) | 2026-12-30 | Labels: Basketball, Birthday, December 30, LeBron James, NBA
+- [Tiger Woods: Born December 30, 1975](https://sports.theotgnetwork.com/2026/12/tiger-woods-born-december-1975.html) | 2026-12-30 | Labels: Birthday, December 30, Golf, PGA Tour, Tiger Woods
 - [William Sublette: Died December 29, 1955 in Chicago](https://sports.theotgnetwork.com/2026/12/william-sublette-died-december-1955.html) | 2026-12-29 | Labels: December 29, Fisk University, Leland Giants, Negro Leagues, William Sublette
 - [Thomas Favors: Born December 29, 1920 in Atlanta](https://sports.theotgnetwork.com/2026/12/thomas-favors-born-december-1920.html) | 2026-12-29 | Labels: Atlanta, December 29, Kansas City Monarchs, Negro Leagues, Thomas Favors
 - [Richard King (King Tut): Died December 29, 1966](https://sports.theotgnetwork.com/2026/12/richard-king-died-december-1966.html) | 2026-12-29 | Labels: December 29, Indianapolis Clowns, King Tut, Negro Leagues, Richard King
@@ -228,7 +230,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 38.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
 - [Head Office: Released December 29, 1985](https://movies.theotgnetwork.com/2026/12/head-office-released-december-1985.html) | 2026-12-29 | Labels: Comedy, December 29, Head Office, Judge Reinhold, Movies
 - [The French Line: World Premiere December 29, 1953](https://movies.theotgnetwork.com/2026/12/french-line-premiere-december-1953.html) | 2026-12-29 | Labels: December 29, Howard Hughes, Jane Russell, Movies, The French Line
@@ -267,7 +269,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Fat Albert: Opened in Theaters December 25, 2004](https://movies.theotgnetwork.com/2026/12/fat-albert-opens-christmas-2004.html) | 2026-12-25 | Labels: 2004 Films, Bill Cosby, Family Films, Fat Albert, Kenan Thompson
 - [Selma: Limited Release Began December 25, 2014](https://movies.theotgnetwork.com/2026/12/selma-limited-release-december-2014.html) | 2026-12-25 | Labels: Ava DuVernay, Civil Rights, December 25, Movies, Selma
 - [Dreamgirls: Film Opened Everywhere December 25, 2006](https://movies.theotgnetwork.com/2026/12/dreamgirls-film-december-25-2006.html) | 2026-12-25 | Labels: December 25, Dreamgirls, Jennifer Hudson, Movies, Musicals
-- [Jack London: Released December 24, 1943](https://movies.theotgnetwork.com/2026/12/jack-london-film-december-1943.html) | 2026-12-24 | Labels: 1940s Film, Jack London, Michael O'Shea, Susan Hayward, United Artists
 
 ## The Journeyman Guild (Lane blog)
 
@@ -283,8 +284,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
+- [Skeeter Davis, Born December 30, 1931](https://culture.theotgnetwork.com/2026/12/skeeter-davis-born-december-30-1931.html) | 2026-12-30 | Labels: 1931, Culture, December 30, Skeeter Davis
 - [Ted Danson: Born December 29, 1947](https://culture.theotgnetwork.com/2026/12/ted-danson-born-december-1947.html) | 2026-12-29 | Labels: Cheers, Culture, December 29, Ted Danson, Television
 - [Mary Tyler Moore: Born December 29, 1936](https://culture.theotgnetwork.com/2026/12/mary-tyler-moore-born-1936.html) | 2026-12-29 | Labels: Culture, December 29, Mary Tyler Moore, Television, The Mary Tyler Moore Show
 - [Jude Law: Born December 29, 1972](https://culture.theotgnetwork.com/2026/12/jude-law-born-december-1972.html) | 2026-12-29 | Labels: Actors, Culture, December 29, Jude Law, The Talented Mr. Ripley
@@ -314,8 +316,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Eartha Kitt: Died in Weston, Connecticut December 25, 2008](https://culture.theotgnetwork.com/2026/12/eartha-kitt-dies-christmas-2008.html) | 2026-12-25 | Labels: Actresses, December 25, Eartha Kitt, Santa Baby, Singers
 - [Damita Jo DeBlanc: Died in Baltimore December 25, 1998](https://culture.theotgnetwork.com/2026/12/damita-jo-dies-christmas-1998.html) | 2026-12-25 | Labels: Answer Songs, Damita Jo, December 25, Mercury Records, R&B
 - [Christmas: December 25 in Rome's Calendar by AD 336](https://culture.theotgnetwork.com/2026/12/christmas-december-25-rome-336.html) | 2026-12-25 | Labels: Christmas, Christmas Day, December 25, History, Holidays
-- [Ryan Seacrest: Born December 24, 1974 in Atlanta](https://culture.theotgnetwork.com/2026/12/ryan-seacrest-born-december-1974.html) | 2026-12-24 | Labels: American Idol, Atlanta, Ryan Seacrest, Television, Wheel of Fortune
-- [Ricky Martin: Born December 24, 1971 in San Juan](https://culture.theotgnetwork.com/2026/12/ricky-martin-born-december-1971.html) | 2026-12-24 | Labels: Latin Pop, Livin' la Vida Loca, Menudo, Puerto Rico, Ricky Martin
 
 ## O.T.G Games (Lane blog)
 
@@ -332,6 +332,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Nir Felder, Born December 30, 1982](https://music.theotgnetwork.com/2026/12/nir-felder-born-december-30-1982.html) | 2026-12-30 | Labels: 1982, December 30, Music, Nir Felder
 - [Dallas Austin: Born December 29, 1970 in Columbus](https://music.theotgnetwork.com/2026/12/dallas-austin-born-december-1970.html) | 2026-12-29 | Labels: Atlanta, Dallas Austin, December 29, Rowdy Records, Songwriters Hall of Fame
 - [Mireille Hartuch: Died December 29, 1996 in Paris](https://music.theotgnetwork.com/2026/12/blog-post_289.html) | 2026-12-29 | Labels: December 29, French Chanson, Mireille Hartuch, Music History, Petit Conservatoire
 - [Changes: Christopher Williams Album Released December 29, 1992](https://music.theotgnetwork.com/2026/12/blog-post_20.html) | 2026-12-29 | Labels: Changes, Christopher Williams, December 29, New Jack Swing, Uptown Records
@@ -381,7 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Deion Sanders, Prime Time: Released December 26, 1994](https://music.theotgnetwork.com/2026/12/deion-sanders-prime-time-1994.html) | 2026-12-26 | Labels: Album Anniversary, Bust It Records, Deion Sanders, Hip-Hop, Prime Time
 - [London Palladium: Opened December 26, 1910 in London](https://music.theotgnetwork.com/2026/12/london-palladium-opened-december-1910.html) | 2026-12-26 | Labels: December 26, London Palladium, Music History, O.T.G Music, The Beatles
 - [Fontella Bass: Died December 26, 2012 in St. Louis](https://music.theotgnetwork.com/2026/12/fontella-bass-died-december-2012.html) | 2026-12-26 | Labels: December 26, Fontella Bass, O.T.G Music, Rescue Me, Soul Music
-- [Teena Marie: Died December 26, 2010 in Pasadena, California](https://music.theotgnetwork.com/2026/12/teena-marie-died-december-2010.html) | 2026-12-26 | Labels: December 26, O.T.G Music, Rick James, Soul Music, Teena Marie
 
 ## O.T.G Shoes (Lane blog)
 
