@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T06:07:37Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T07:02:53Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Beethoven's Big Break Turns 18 — The St. Bernard's DVD Debut, Released December 30, 2008](https://www.otgdailynews.com/2026/12/beethovens-big-break-december-30.html) | 2026-12-30 | Labels: Beethoven, Beethoven's Big Break, Comedy, Film
 - [Laila Ali Turns 49 — Born December 30, 1977, the Undefeated Daughter of the Greatest](https://www.otgdailynews.com/2026/12/laila-ali-born-december-30-1977.html) | 2026-12-30 | Labels: Black History, boxing, Laila Ali, Muhammad Ali
 - [LeBron James Turns 42 — Born December 30, 1984, the NBA's All-Time Leading Scorer](https://www.otgdailynews.com/2026/12/lebron-james-born-december-30-1984.html) | 2026-12-30 | Labels: Basketball, LeBron James, nba, Sports
 - [Tiger Woods Turns 51 — Born December 30, 1975, the Golfer Who Changed the Game](https://www.otgdailynews.com/2026/12/tiger-woods-born-december-30-1975.html) | 2026-12-30 | Labels: Golf, PGA Tour, Sports, Tiger Woods
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Marlene Dietrich Was Born December 27, 1901 — The Blue Angel Star From Berlin](https://www.otgdailynews.com/2026/12/marlene-dietrich-born-december-27-1901.html) | 2026-12-28 | Labels: Classic Film, Culture, Marlene Dietrich, The Blue Angel
 - [Louis Pasteur Was Born December 27, 1822 — The Father of Germ Theory](https://www.otgdailynews.com/2026/12/louis-pasteur-born-december-27-1822.html) | 2026-12-28 | Labels: History, Louis Pasteur, Science
 - [Carrie Fisher Died December 27, 2016 — Princess Leia, Writer, and Force of Nature](https://www.otgdailynews.com/2026/12/carrie-fisher-died-december-27-2016.html) | 2026-12-28 | Labels: Carrie Fisher, Princess Leia, Star Wars
-- [Traffic Opened December 27, 2000 — Soderbergh's Oscar-Winning Drug War Epic](https://www.otgdailynews.com/2026/12/traffic-opened-december-27-2000.html) | 2026-12-27 | Labels: Benicio del Toro, Film, Steven Soderbergh, Traffic
 
 ## Paris Eighty (House blog)
 
@@ -332,6 +332,9 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [We Still in This B****, December 30, 2012](https://music.theotgnetwork.com/2026/12/we-still-in-this-b-december-30-2012.html) | 2026-12-30 | Labels: 2012, December 30, Music, We Still in This B****
+- [Tyrese, Born December 30, 1978](https://music.theotgnetwork.com/2026/12/tyrese-born-december-30-1978.html) | 2026-12-30 | Labels: 1978, December 30, Music, Tyrese
+- [Charlie Creath, Born December 30, 1890](https://music.theotgnetwork.com/2026/12/charlie-creath-born-december-30-1890.html) | 2026-12-30 | Labels: 1890, Charlie Creath, December 30, Music
 - [Nir Felder, Born December 30, 1982](https://music.theotgnetwork.com/2026/12/nir-felder-born-december-30-1982.html) | 2026-12-30 | Labels: 1982, December 30, Music, Nir Felder
 - [Dallas Austin: Born December 29, 1970 in Columbus](https://music.theotgnetwork.com/2026/12/dallas-austin-born-december-1970.html) | 2026-12-29 | Labels: Atlanta, Dallas Austin, December 29, Rowdy Records, Songwriters Hall of Fame
 - [Mireille Hartuch: Died December 29, 1996 in Paris](https://music.theotgnetwork.com/2026/12/blog-post_289.html) | 2026-12-29 | Labels: December 29, French Chanson, Mireille Hartuch, Music History, Petit Conservatoire
@@ -379,9 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Earl Carroll Theatre: Opened December 26, 1938 in Hollywood](https://music.theotgnetwork.com/2026/12/blog-post_677.html) | 2026-12-26 | Labels: December 26, Earl Carroll Theatre, Hollywood, Streamline Moderne, Sunset Boulevard
 - [Solange, Solo Star: Japan Release December 26, 2002](https://music.theotgnetwork.com/2026/12/solange-solo-star-japan-2002.html) | 2026-12-26 | Labels: Album Anniversary, December 26, r&b, Solange, Solo Star
 - [G Herbo, Pistol P Project: Released December 26, 2014](https://music.theotgnetwork.com/2026/12/blog-post_676.html) | 2026-12-26 | Labels: Chicago Rap, December 26, G Herbo, Mixtape, Pistol P Project
-- [Deion Sanders, Prime Time: Released December 26, 1994](https://music.theotgnetwork.com/2026/12/deion-sanders-prime-time-1994.html) | 2026-12-26 | Labels: Album Anniversary, Bust It Records, Deion Sanders, Hip-Hop, Prime Time
-- [London Palladium: Opened December 26, 1910 in London](https://music.theotgnetwork.com/2026/12/london-palladium-opened-december-1910.html) | 2026-12-26 | Labels: December 26, London Palladium, Music History, O.T.G Music, The Beatles
-- [Fontella Bass: Died December 26, 2012 in St. Louis](https://music.theotgnetwork.com/2026/12/fontella-bass-died-december-2012.html) | 2026-12-26 | Labels: December 26, Fontella Bass, O.T.G Music, Rescue Me, Soul Music
 
 ## O.T.G Shoes (Lane blog)
 
