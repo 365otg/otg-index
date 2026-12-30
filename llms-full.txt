@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T14:02:07Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T15:07:56Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -107,8 +107,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 46.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 45.
 
+- [Erica Garner, Died December 30, 2017](https://history.theotgnetwork.com/2026/12/erica-garner-died-december-30-2017.html) | 2026-12-30 | Labels: 2017, Black History, December 30, Erica Garner
 - [Griffith University, December 30, 1971](https://history.theotgnetwork.com/2026/12/griffith-university-december-30-1971.html) | 2026-12-30 | Labels: 1971, Black History, December 30, Griffith University
 - [Social Democrats, USA, Founded December 30, 1972](https://history.theotgnetwork.com/2026/12/social-democrats-usa-founded-december.html) | 2026-12-30 | Labels: 1972, Black History, December 30, Social Democrats, USA
 - [Laila Ali, Born December 30, 1977](https://history.theotgnetwork.com/2026/12/laila-ali-born-december-30-1977.html) | 2026-12-30 | Labels: 1977, Black History, December 30, Laila Ali
@@ -153,13 +154,12 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [George W. Lee: Born December 25, 1903 in Mississippi](https://history.theotgnetwork.com/2026/12/george-w-lee-december-1903.html) | 2026-12-25 | Labels: Civil Rights, George W. Lee, Mississippi, NAACP, Voter Registration
 - [Harry and Harriette Moore: Killed December 25, 1951 in Mims](https://history.theotgnetwork.com/2026/12/harry-harriette-moore-december-1951.html) | 2026-12-25 | Labels: Civil Rights, Harriette Moore, Harry T. Moore, Mims, NAACP
 - [Ellen and William Craft: Reached Philadelphia December 25, 1848](https://history.theotgnetwork.com/2026/12/crafts-reach-philadelphia-christmas-.html) | 2026-12-25 | Labels: Abolition, Black History, December 25, Philadelphia, Slavery
-- [James Brown: Godfather of Soul Died December 25, 2006](https://history.theotgnetwork.com/2026/12/blog-post_205.html) | 2026-12-25 | Labels: December 25, Funk, History, James Brown, Soul Music
-- [Lorenzo Nichols: 'Fat Cat' Born December 25, 1958](https://history.theotgnetwork.com/2026/12/blog-post_321.html) | 2026-12-25 | Labels: December 25, History, Lorenzo Nichols, New York, Queens
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 47.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 48.
 
+- [Robert Yendes, Died December 30, 1980](https://sports.theotgnetwork.com/2026/12/robert-yendes-died-december-30-1980.html) | 2026-12-30 | Labels: 1980, December 30, Robert Yendes, Sports
 - [Herman Howard, Died December 30, 1969](https://sports.theotgnetwork.com/2026/12/herman-howard-died-december-30-1969.html) | 2026-12-30 | Labels: 1969, December 30, Herman Howard, Sports
 - [Pee Wee Butts, Died December 30, 1972](https://sports.theotgnetwork.com/2026/12/pee-wee-butts-died-december-30-1972.html) | 2026-12-30 | Labels: 1972, December 30, Pee Wee Butts, Sports
 - [Tetelo Vargas, Died December 30, 1971](https://sports.theotgnetwork.com/2026/12/tetelo-vargas-died-december-30-1971.html) | 2026-12-30 | Labels: 1971, December 30, Sports, Tetelo Vargas

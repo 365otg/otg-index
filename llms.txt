@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-30T14:02:07Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-30T15:07:56Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Erica Garner, Died December 30, 2017](https://history.theotgnetwork.com/2026/12/erica-garner-died-december-30-2017.html): O.T.G History, 2026-12-30. Labels: 2017, Black History, December 30, Erica Garner
+- [Robert Yendes, Died December 30, 1980](https://sports.theotgnetwork.com/2026/12/robert-yendes-died-december-30-1980.html): O.T.G Sports, 2026-12-30. Labels: 1980, December 30, Robert Yendes, Sports
 - [Griffith University, December 30, 1971](https://history.theotgnetwork.com/2026/12/griffith-university-december-30-1971.html): O.T.G History, 2026-12-30. Labels: 1971, Black History, December 30, Griffith University
 - [Herman Howard, Died December 30, 1969](https://sports.theotgnetwork.com/2026/12/herman-howard-died-december-30-1969.html): O.T.G Sports, 2026-12-30. Labels: 1969, December 30, Herman Howard, Sports
 - [Artie Shaw Died December 30, 2004 — The Clarinetist Behind ‘Begin the Beguine’](https://www.otgdailynews.com/2026/12/artie-shaw-died-december-30-2004.html): O.T.G Daily News, 2026-12-30. Labels: Artie Shaw, Begin the Beguine, Jazz, Music
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Star Spangled Rhythm Premiered December 30, 1942 — Paramount's All-Star Salute to the Troops](https://www.otgdailynews.com/2026/12/star-spangled-rhythm-premiered-december-30-1942.html): O.T.G Daily News, 2026-12-30. Labels: Bing Crosby, Bob Hope, Film, Star Spangled Rhythm
 - [Beethoven's Big Break, Released December 30, 2008](https://movies.theotgnetwork.com/2026/12/beethovens-big-break-released-december.html): O.T.G Movies, 2026-12-30. Labels: 2008, Beethoven's Big Break, December 30, Film
 - [Leprechaun: Back 2 tha Hood, Released December 30, 2003](https://movies.theotgnetwork.com/2026/12/leprechaun-back-2-tha-hood-released.html): O.T.G Movies, 2026-12-30. Labels: 2003, December 30, Film, Leprechaun: Back 2 tha Hood
-- [Davy Jones (musician), Born December 30, 1945](https://music.theotgnetwork.com/2026/12/davy-jones-musician-born-december-30.html): O.T.G Music, 2026-12-30. Labels: 1945, Davy Jones (musician), December 30, Music
-- [A Gem of a Jam Turns 83 — The Three Stooges Short Released December 30, 1943](https://www.otgdailynews.com/2026/12/a-gem-of-a-jam-december-30-1943.html): O.T.G Daily News, 2026-12-30. Labels: A Gem of a Jam, Comedy, Film, Three Stooges
 
 ## Optional
 
