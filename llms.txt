@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-30T07:02:53Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-30T08:05:02Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Star Spangled Rhythm Premiered December 30, 1942 — Paramount's All-Star Salute to the Troops](https://www.otgdailynews.com/2026/12/star-spangled-rhythm-premiered-december-30-1942.html): O.T.G Daily News, 2026-12-30. Labels: Bing Crosby, Bob Hope, Film, Star Spangled Rhythm
+- [Beethoven's Big Break, Released December 30, 2008](https://movies.theotgnetwork.com/2026/12/beethovens-big-break-released-december.html): O.T.G Movies, 2026-12-30. Labels: 2008, Beethoven's Big Break, December 30, Film
+- [Leprechaun: Back 2 tha Hood, Released December 30, 2003](https://movies.theotgnetwork.com/2026/12/leprechaun-back-2-tha-hood-released.html): O.T.G Movies, 2026-12-30. Labels: 2003, December 30, Film, Leprechaun: Back 2 tha Hood
+- [Davy Jones (musician), Born December 30, 1945](https://music.theotgnetwork.com/2026/12/davy-jones-musician-born-december-30.html): O.T.G Music, 2026-12-30. Labels: 1945, Davy Jones (musician), December 30, Music
+- [A Gem of a Jam Turns 83 — The Three Stooges Short Released December 30, 1943](https://www.otgdailynews.com/2026/12/a-gem-of-a-jam-december-30-1943.html): O.T.G Daily News, 2026-12-30. Labels: A Gem of a Jam, Comedy, Film, Three Stooges
+- [Lorenzo's Oil Turns 34 — The True Story That Opened December 30, 1992](https://www.otgdailynews.com/2026/12/lorenzos-oil-december-30-1992.html): O.T.G Daily News, 2026-12-30. Labels: Film, George Miller, Lorenzo's Oil, Susan Sarandon
 - [We Still in This B****, December 30, 2012](https://music.theotgnetwork.com/2026/12/we-still-in-this-b-december-30-2012.html): O.T.G Music, 2026-12-30. Labels: 2012, December 30, Music, We Still in This B****
 - [Tyrese, Born December 30, 1978](https://music.theotgnetwork.com/2026/12/tyrese-born-december-30-1978.html): O.T.G Music, 2026-12-30. Labels: 1978, December 30, Music, Tyrese
 - [Charlie Creath, Born December 30, 1890](https://music.theotgnetwork.com/2026/12/charlie-creath-born-december-30-1890.html): O.T.G Music, 2026-12-30. Labels: 1890, Charlie Creath, December 30, Music
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Vivienne Westwood Died December 29, 2022 — The Punk Designer Who Dressed a Rebellion](https://www.otgdailynews.com/2026/12/vivienne-westwood-died-december-29-2022.html): O.T.G Daily News, 2026-12-29. Labels: Culture, Fashion, Punk, Vivienne Westwood
 - [Lamborghini Huracán's Ten-Year Run Ends — December 29, 2024](https://www.supplythework.xyz/2026/12/lamborghini-huracan-ten-year-run-ends.html): Supply The Work, 2026-12-29. Labels: cars, Lamborghini, Lamborghini Huracán
 - [Tom Stirman Was Born December 29, 1879 — Negro Leagues Outfielder and Manager](https://www.otgdailynews.com/2026/12/tom-stirman-born-december-29-1879.html): O.T.G Daily News, 2026-12-29. Labels: Baseball, Negro Leagues, Tom Stirman
-- [Les McCann Died December 29, 2023 — The Soul-Jazz Pianist Behind ‘Compared to What’](https://www.otgdailynews.com/2026/12/les-mccann-died-december-29-2023.html): O.T.G Daily News, 2026-12-29. Labels: Black History, Compared to What, Jazz, Les McCann
-- [Fletcher Henderson Died December 29, 1952 — The Arranger Who Built Swing](https://www.otgdailynews.com/2026/12/fletcher-henderson-died-december-29-1952.html): O.T.G Daily News, 2026-12-29. Labels: Black History, Fletcher Henderson, Jazz, Louis Armstrong
-- [Freddie Hubbard Died December 29, 2008 — The Trumpeter Who Played on Everything](https://www.otgdailynews.com/2026/12/freddie-hubbard-died-december-29-2008.html): O.T.G Daily News, 2026-12-29. Labels: Black History, Blue Note, Freddie Hubbard, Jazz
-- [Texas: Admitted to the Union December 29, 1845](https://travel.theotgnetwork.com/2026/12/texas-admitted-union-december-1845.html): O.T.G Travel, 2026-12-29. Labels: December 29, History, Lone Star State, Texas, Travel
-- [The Battle of Chickasaw Bayou Ended December 29, 1862 — The Opening Blow of the Vicksburg Campaign](https://www.otgdailynews.com/2026/12/battle-of-chickasaw-bayou-december-29-1862-vicksburg-campaign.html): O.T.G Daily News, 2026-12-29. Labels: Battle of Chickasaw Bayou, Black History, Vicksburg Campaign, William T. Sherman
-- [Head Office: Released December 29, 1985](https://movies.theotgnetwork.com/2026/12/head-office-released-december-1985.html): O.T.G Movies, 2026-12-29. Labels: Comedy, December 29, Head Office, Judge Reinhold, Movies
 
 ## Optional
 
