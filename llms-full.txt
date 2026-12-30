@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T18:06:03Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T18:38:31Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Austin Osman Spare Was Born December 30, 1886 — The Artist Who Invented Sigil Magic](https://www.otgdailynews.com/2026/12/austin-osman-spare-born-december-30-1886.html) | 2026-12-30 | Labels: Art, Austin Osman Spare, Culture, Occult
 - [Bobby Williams Died December 30, 1978 — The American Giants Shortstop Voted Among the Negro Leagues' Best](https://www.otgdailynews.com/2026/12/bobby-williams-died-december-30-1978.html) | 2026-12-30 | Labels: Bobby Williams, Chicago American Giants, Negro Leagues
 - [Artie Shaw Died December 30, 2004 — The Clarinetist Behind ‘Begin the Beguine’](https://www.otgdailynews.com/2026/12/artie-shaw-died-december-30-2004.html) | 2026-12-30 | Labels: Artie Shaw, Begin the Beguine, Jazz, Music
 - [Nir Felder Was Born December 30, 1982 — The Guitarist NPR Called the Next Big Thing](https://www.otgdailynews.com/2026/12/nir-felder-born-december-30-1982.html) | 2026-12-30 | Labels: Guitar, Jazz, Music, Nir Felder
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Woodrow Wilson Was Born December 28, 1856 — The 28th President From Staunton, Virginia](https://www.otgdailynews.com/2026/12/blog-post_629.html) | 2026-12-29 | Labels: Culture, Presidents, Woodrow Wilson, World War I
 - [Lemmy Kilmister Died December 28, 2015 — Motörhead’s Frontman Was 70](https://www.otgdailynews.com/2026/12/blog-post_529.html) | 2026-12-29 | Labels: Ace of Spades, Culture, Lemmy Kilmister, Motörhead
 - [Dennis Wilson Died December 28, 1983 — The Beach Boys Drummer Drowned at 39](https://www.otgdailynews.com/2026/12/dennis-wilson-died-december-28-1983.html) | 2026-12-29 | Labels: Beach Boys, Culture, Dennis Wilson, Pacific Ocean Blue
-- [Sam Levenson Was Born December 28, 1911 — The Teacher Who Became America's Folk Humorist](https://www.otgdailynews.com/2026/12/sam-levenson-born-december-28-1911.html) | 2026-12-28 | Labels: Brooklyn, Humorist, Sam Levenson, Television
 
 ## Paris Eighty (House blog)
 

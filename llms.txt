@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-30T18:06:03Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-30T18:38:31Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Austin Osman Spare Was Born December 30, 1886 — The Artist Who Invented Sigil Magic](https://www.otgdailynews.com/2026/12/austin-osman-spare-born-december-30-1886.html): O.T.G Daily News, 2026-12-30. Labels: Art, Austin Osman Spare, Culture, Occult
 - [December 1982 Lunar Eclipse — The Super Blue Blood Moon of December 30, 1982](https://www.supplythework.xyz/2026/12/december-1982-lunar-eclipse-december-30-1982.html): Supply The Work, 2026-12-30. Labels: Astronomy, Lunar Eclipse, Space
 - [Robert Boone (baseball), Died December 30, 1954](https://sports.theotgnetwork.com/2026/12/robert-boone-baseball-died-december-30.html): O.T.G Sports, 2026-12-30. Labels: 1954, December 30, Robert Boone (baseball), Sports
 - [Rubber Band Man, Released December 30, 2003](https://music.theotgnetwork.com/2026/12/rubber-band-man-released-december-30.html): O.T.G Music, 2026-12-30. Labels: 2003, December 30, Music, Rubber Band Man
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [A Gem of a Jam, Released December 30, 1943](https://movies.theotgnetwork.com/2026/12/a-gem-of-jam-released-december-30-1943.html): O.T.G Movies, 2026-12-30. Labels: 1943, A Gem of a Jam, December 30, Film
 - [Swanee River, Released December 30, 1939](https://movies.theotgnetwork.com/2026/12/swanee-river-released-december-30-1939.html): O.T.G Movies, 2026-12-30. Labels: 1939, December 30, Film, Swanee River
 - [Reef the Lost Cauze, Born December 30, 1981](https://music.theotgnetwork.com/2026/12/reef-lost-cauze-born-december-30-1981.html): O.T.G Music, 2026-12-30. Labels: 1981, December 30, Music, Reef the Lost Cauze
-- [Bo Diddley Was Born December 30, 1928 — The Beat That Built Rock and Roll](https://www.otgdailynews.com/2026/12/bo-diddley-born-december-30-1928.html): O.T.G Daily News, 2026-12-30. Labels: Black History, Blues, Bo Diddley, Rock and Roll
 
 ## Optional
 
