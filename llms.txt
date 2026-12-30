@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-30T08:05:02Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-30T09:04:03Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Erica Garner Died December 30, 2017 — The Activist Who Carried Her Father's Fight](https://www.otgdailynews.com/2026/12/erica-garner-died-december-30-2017.html): O.T.G Daily News, 2026-12-30. Labels: Black History, Eric Garner, Erica Garner, Police Reform
+- [Lorenzo's Oil, Released December 30, 1992](https://movies.theotgnetwork.com/2026/12/lorenzos-oil-released-december-30-1992.html): O.T.G Movies, 2026-12-30. Labels: 1992, December 30, Film, Lorenzo's Oil
+- [Of Mice and Men, Released December 30, 1939](https://movies.theotgnetwork.com/2026/12/of-mice-and-men-released-december-30.html): O.T.G Movies, 2026-12-30. Labels: 1939, December 30, Film, Of Mice and Men
+- [Artie Shaw, Died December 30, 2004](https://music.theotgnetwork.com/2026/12/artie-shaw-died-december-30-2004.html): O.T.G Music, 2026-12-30. Labels: 2004, Artie Shaw, December 30, Music
+- [Griffith University Was Founded December 30, 1971 — Queensland's Bushland Campus](https://www.otgdailynews.com/2026/12/griffith-university-founded-december-30-1971.html): O.T.G Daily News, 2026-12-30. Labels: Australia, Black History, Brisbane, Griffith University
+- [Social Democrats, USA Was Founded December 30, 1972 — From Party to Movement](https://www.otgdailynews.com/2026/12/social-democrats-usa-founded-december-30-1972.html): O.T.G Daily News, 2026-12-30. Labels: Bayard Rustin, Black History, Social Democrats, Socialist Party of America, USA
 - [Star Spangled Rhythm Premiered December 30, 1942 — Paramount's All-Star Salute to the Troops](https://www.otgdailynews.com/2026/12/star-spangled-rhythm-premiered-december-30-1942.html): O.T.G Daily News, 2026-12-30. Labels: Bing Crosby, Bob Hope, Film, Star Spangled Rhythm
 - [Beethoven's Big Break, Released December 30, 2008](https://movies.theotgnetwork.com/2026/12/beethovens-big-break-released-december.html): O.T.G Movies, 2026-12-30. Labels: 2008, Beethoven's Big Break, December 30, Film
 - [Leprechaun: Back 2 tha Hood, Released December 30, 2003](https://movies.theotgnetwork.com/2026/12/leprechaun-back-2-tha-hood-released.html): O.T.G Movies, 2026-12-30. Labels: 2003, December 30, Film, Leprechaun: Back 2 tha Hood
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [The French Line Premiered December 29, 1953 — Jane Russell's 3D Musical](https://www.otgdailynews.com/2026/12/the-french-line-premiered-december-29-1953.html): O.T.G Daily News, 2026-12-30. Labels: Film, Howard Hughes, Jane Russell, The French Line
 - [The Book of Boba Fett Premiered December 29, 2021 — Boba Fett Takes Tatooine](https://www.otgdailynews.com/2026/12/the-book-of-boba-fett-premiered-december-29-2021.html): O.T.G Daily News, 2026-12-30. Labels: Boba Fett, Film, Star Wars, The Book of Boba Fett
 - [Ted Danson Was Born December 29, 1947 — Cheers' Sam Malone](https://www.otgdailynews.com/2026/12/ted-danson-born-december-29-1947.html): O.T.G Daily News, 2026-12-30. Labels: Cheers, Culture, Sam Malone, Ted Danson
-- [Jude Law Was Born December 29, 1972 — From Ripley to Dumbledore](https://www.otgdailynews.com/2026/12/jude-law-born-december-29-1972.html): O.T.G Daily News, 2026-12-30. Labels: Culture, Jude Law, Sherlock Holmes, The Talented Mr. Ripley
-- [Jimmy Carter Died December 29, 2024 — The 39th President, Gone at 100](https://www.otgdailynews.com/2026/12/jimmy-carter-died-december-29-2024.html): O.T.G Daily News, 2026-12-30. Labels: 39th President, Culture, Jimmy Carter, Plains Georgia
-- [Diego Luna Was Born December 29, 1979 — From Y Tu Mamá También to Andor](https://www.otgdailynews.com/2026/12/diego-luna-born-december-29-1979.html): O.T.G Daily News, 2026-12-29. Labels: Andor, Culture, Diego Luna, Rogue One
-- [Vivienne Westwood Died December 29, 2022 — The Punk Designer Who Dressed a Rebellion](https://www.otgdailynews.com/2026/12/vivienne-westwood-died-december-29-2022.html): O.T.G Daily News, 2026-12-29. Labels: Culture, Fashion, Punk, Vivienne Westwood
-- [Lamborghini Huracán's Ten-Year Run Ends — December 29, 2024](https://www.supplythework.xyz/2026/12/lamborghini-huracan-ten-year-run-ends.html): Supply The Work, 2026-12-29. Labels: cars, Lamborghini, Lamborghini Huracán
-- [Tom Stirman Was Born December 29, 1879 — Negro Leagues Outfielder and Manager](https://www.otgdailynews.com/2026/12/tom-stirman-born-december-29-1879.html): O.T.G Daily News, 2026-12-29. Labels: Baseball, Negro Leagues, Tom Stirman
 
 ## Optional
 
