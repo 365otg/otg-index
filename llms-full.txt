@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T22:06:26Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T23:04:01Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -332,6 +332,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Only One, Released December 31, 2014](https://music.theotgnetwork.com/2026/12/only-one-released-december-31-2014.html) | 2026-12-31 | Labels: 2014, Almanac, December 31, Music, Only One
 - [Natalie Cole, Died December 31, 2015](https://music.theotgnetwork.com/2026/12/natalie-cole-died-december-31-2015.html) | 2026-12-31 | Labels: 2015, Almanac, December 31, Music, Natalie Cole
 - [Mailbox Money, Released December 31, 2014](https://music.theotgnetwork.com/2026/12/mailbox-money-released-december-31-2014.html) | 2026-12-31 | Labels: 2014, Almanac, December 31, Mailbox Money, Music
 - [Love Chronicles, Released December 31, 2003](https://music.theotgnetwork.com/2026/12/love-chronicles-released-december-31.html) | 2026-12-31 | Labels: 2003, Almanac, December 31, Love Chronicles, Music
@@ -381,7 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Platinum Pyramids: Curren$y Video Released December 27, 2015](https://music.theotgnetwork.com/2026/12/platinum-pyramids-curreny-video.html) | 2026-12-27 | Labels: Canal Street Confidential, Curren$y, December 27, HIP HOP, Jet Life, Music History, On This Day, Platinum Pyramids
 - [Roni: Bobby Brown Released December 27, 1988](https://music.theotgnetwork.com/2026/12/roni-bobby-brown-released-december-27.html) | 2026-12-27 | Labels: Babyface, Bobby Brown, December 27, Don't Be Cruel, Music History, On This Day, r&b, Roni
 - [King Kong: Jibbs and Chamillionaire Released December 27, 2006](https://music.theotgnetwork.com/2026/12/king-kong-jibbs-and-chamillionaire.html) | 2026-12-27 | Labels: Chamillionaire, David Banner, December 27, HIP HOP, Jibbs, King Kong, Music History, On This Day
-- [It's OK: CeeLo Green Released December 27, 2010](https://music.theotgnetwork.com/2026/12/its-ok-ceelo-green-released-december-27.html) | 2026-12-27 | Labels: CeeLo Green, December 27, Elektra, It's OK, Music History, On This Day, Soul, The Lady Killer
 
 ## O.T.G Shoes (Lane blog)
 
