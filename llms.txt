@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-31T15:08:39Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-31T16:08:15Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Yosef Ben-Jochannan, Born December 31, 1918](https://history.theotgnetwork.com/2026/12/yosef-ben-jochannan-born-december-31.html): O.T.G History, 2026-12-31. Labels: 1918, Almanac, Black History, December 31, History
+- [Hayden Thompson, Died December 31, 2025](https://music.theotgnetwork.com/2026/12/hayden-thompson-died-december-31-2025.html): O.T.G Music, 2026-12-31. Labels: 2025, Almanac, December 31, Hayden Thompson, Music
+- [Ricky Nelson Died December 31, 1985 — The Teen Idol Lost on New Year's Eve](https://www.pariseighty.blog/2026/12/ricky-nelson-died-december-31-1985.html): PARIS EIGHTY, 2026-12-31. Labels: Garden Party, Ozzie and Harriet, Rick Nelson, Ricky Nelson
 - [Hayden Thompson Died December 31, 2025 — The Rockabilly Voice of Love My Baby](https://www.pariseighty.blog/2026/12/hayden-thompson-died-december-31-2025.html): PARIS EIGHTY, 2026-12-31. Labels: Hayden Thompson, Love My Baby, Phillips International, Rockabilly
 - [Watch Night (Freedom's Eve), December 31, 1862](https://history.theotgnetwork.com/2026/12/watch-night-freedoms-eve-december-31.html): O.T.G History, 2026-12-31. Labels: 1862, Almanac, Black History, December 31, History
 - [Going Places, Released December 31, 1938](https://movies.theotgnetwork.com/2026/12/going-places-released-december-31-1938.html): O.T.G Movies, 2026-12-31. Labels: 1938, December 31, Film, Going Places
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Gabby Douglas, Born December 31, 1995](https://history.theotgnetwork.com/2026/12/gabby-douglas-born-december-31-1995.html): O.T.G History, 2026-12-31. Labels: 1995, Almanac, Black History, December 31, Gabby Douglas
 - [Paul Casanova, Born December 31, 1941](https://sports.theotgnetwork.com/2026/12/paul-casanova-born-december-31-1941.html): O.T.G Sports, 2026-12-31. Labels: 1941, December 31, Paul Casanova, Sports
 - [The Kaseya Center Opened December 31, 1999 — Gloria Estefan Christened the Heat's New Home](https://www.otgdailynews.com/2026/12/kaseya-center-opened-december-31-1999.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, December 31, Kaseya Center, Miami, Miami Heat
-- [Donna Summer Was Born December 31, 1948 — Boston's Queen of Disco](https://www.pariseighty.blog/2026/12/donna-summer-born-december-31-1948.html): PARIS EIGHTY, 2026-12-31. Labels: Black History, Boston, Disco, Donna Summer
-- [Eddie Bernice Johnson, Died December 31, 2023](https://history.theotgnetwork.com/2026/12/eddie-bernice-johnson-died-december-31.html): O.T.G History, 2026-12-31. Labels: 2023, Almanac, Black History, December 31, Eddie Bernice Johnson
-- [MGM Grand Garden Arena, Opened December 1993](https://sports.theotgnetwork.com/2026/12/mgm-grand-garden-arena-opened-december.html): O.T.G Sports, 2026-12-31. Labels: 1993, December 31, MGM Grand Garden Arena, Sports
 
 ## Optional
 

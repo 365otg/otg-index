@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T15:08:39Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T16:08:15Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 16.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 17.
 
+- [Ricky Nelson Died December 31, 1985 — The Teen Idol Lost on New Year's Eve](https://www.pariseighty.blog/2026/12/ricky-nelson-died-december-31-1985.html) | 2026-12-31 | Labels: Garden Party, Ozzie and Harriet, Rick Nelson, Ricky Nelson
 - [Hayden Thompson Died December 31, 2025 — The Rockabilly Voice of Love My Baby](https://www.pariseighty.blog/2026/12/hayden-thompson-died-december-31-2025.html) | 2026-12-31 | Labels: Hayden Thompson, Love My Baby, Phillips International, Rockabilly
 - [John Kirby Was Born December 31, 1908 — The Bassist Who Invented Chamber Jazz](https://www.pariseighty.blog/2026/12/john-kirby-born-december-31-1908.html) | 2026-12-31 | Labels: Buster Bailey, Chamber Jazz, Jazz, John Kirby
 - [Nipsey Hussle Released Mailbox Money on New Year's Eve 2014](https://www.pariseighty.blog/2026/12/nipsey-hussle-mailbox-money-new-years-eve-2014.html) | 2026-12-31 | Labels: Hip-Hop, Mailbox Money, Music, Nipsey Hussle
@@ -103,6 +104,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Yosef Ben-Jochannan, Born December 31, 1918](https://history.theotgnetwork.com/2026/12/yosef-ben-jochannan-born-december-31.html) | 2026-12-31 | Labels: 1918, Almanac, Black History, December 31, History, Yosef Ben-Jochannan
 - [Watch Night (Freedom's Eve), December 31, 1862](https://history.theotgnetwork.com/2026/12/watch-night-freedoms-eve-december-31.html) | 2026-12-31 | Labels: 1862, Almanac, Black History, December 31, History, Watch Night (Freedom's Eve)
 - [Theresa Harris, Born December 31, 1906](https://history.theotgnetwork.com/2026/12/theresa-harris-born-december-31-1906.html) | 2026-12-31 | Labels: 1906, Almanac, Black History, December 31, History, Movies, Theresa Harris
 - [Rosalind Cash, Born December 31, 1938](https://history.theotgnetwork.com/2026/12/rosalind-cash-born-december-31-1938.html) | 2026-12-31 | Labels: 1938, Almanac, Black History, December 31, History, Movies, Rosalind Cash
@@ -152,7 +154,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Percy Sutton: Died December 26, 2009 in New York City](https://history.theotgnetwork.com/2026/12/blog-post_690.html) | 2026-12-26 | Labels: Apollo Theater, Black History, Harlem, Inner City Broadcasting, Percy Sutton
 - [Jack Johnson: Won the Heavyweight Title December 26, 1908](https://history.theotgnetwork.com/2026/12/jack-johnson-wins-title-december-1908.html) | 2026-12-26 | Labels: Black History, Boxing, December 26, Jack Johnson, O.T.G History
 - [Ozzie Smith: Born December 26, 1954](https://history.theotgnetwork.com/2026/12/ozzie-smith-born-1954.html) | 2026-12-26 | Labels: Baseball, December 26, Hall of Fame, Ozzie Smith, St. Louis Cardinals
-- [Reggie White: Died December 26, 2004](https://history.theotgnetwork.com/2026/12/reggie-white-died-2004.html) | 2026-12-26 | Labels: December 26, Green Bay Packers, NFL, Philadelphia Eagles, Reggie White
 
 ## O.T.G Sports (Lane blog)
 
@@ -225,7 +226,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 40.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 39.
 
 - [Going Places, Released December 31, 1938](https://movies.theotgnetwork.com/2026/12/going-places-released-december-31-1938.html) | 2026-12-31 | Labels: 1938, December 31, Film, Going Places
 - [Duel in the Sun](https://movies.theotgnetwork.com/2026/12/duel-in-sun.html) | 2026-12-31 | Labels: December 31, Duel in the Sun, Film
@@ -266,7 +267,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Stepmom: Roberts and Sarandon, Released December 25, 1998](https://movies.theotgnetwork.com/2026/12/stepmom-movie-december-1998.html) | 2026-12-25 | Labels: Chris Columbus, December 25, Julia Roberts, Stepmom, Susan Sarandon
 - [Kate & Leopold: Released on December 25, 2001](https://movies.theotgnetwork.com/2026/12/kate-and-leopold-december-2001.html) | 2026-12-25 | Labels: December 25, Hugh Jackman, Kate & Leopold, Meg Ryan, Miramax
 - [Grumpy Old Men: Lemmon and Matthau on December 25, 1993](https://movies.theotgnetwork.com/2026/12/grumpy-old-men-december-1993.html) | 2026-12-25 | Labels: December 25, Grumpy Old Men, Jack Lemmon, Walter Matthau, Warner Bros.
-- [Sex and the Single Girl: Released December 25, 1964](https://movies.theotgnetwork.com/2026/12/sex-and-the-single-girl-1964.html) | 2026-12-25 | Labels: December 25, Natalie Wood, Sex and the Single Girl, Tony Curtis, Warner Bros.
 
 ## The Journeyman Guild (Lane blog)
 
@@ -332,6 +332,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Hayden Thompson, Died December 31, 2025](https://music.theotgnetwork.com/2026/12/hayden-thompson-died-december-31-2025.html) | 2026-12-31 | Labels: 2025, Almanac, December 31, Hayden Thompson, Music
 - [Facts, Released December 31, 2015](https://music.theotgnetwork.com/2026/12/facts-released-december-31-2015.html) | 2026-12-31 | Labels: 2015, Almanac, December 31, Facts, Music
 - [The Island Def Jam Music Group, Formed December 31, 1998](https://music.theotgnetwork.com/2027/01/the-island-def-jam-music-group-formed.html) | 2026-12-31 | Labels: 1998, December 31, Island Def Jam Music Group, Music
 - [I Ain't Mad No More, Released December 30, 2002](https://music.theotgnetwork.com/2026/12/i-aint-mad-no-more-released-december-30.html) | 2026-12-31 | Labels: 2002, December 30, I Ain't Mad No More, Music
@@ -381,7 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Jack McVea: Saxophonist Died December 27, 2000](https://music.theotgnetwork.com/2026/12/jack-mcvea-died-december-2000.html) | 2026-12-27 | Labels: December 27, Jack McVea, Jazz, Rhythm and Blues, Saxophone
 - [JackBoys: Travis Scott Album Released December 27, 2019](https://music.theotgnetwork.com/2026/12/travis-scott-jackboys-december-2019.html) | 2026-12-27 | Labels: Cactus Jack Records, December 27, Hip Hop Albums, JackBoys, Travis Scott
 - [Had Enough: Don Toliver, Quavo and Offset, December 27, 2019](https://music.theotgnetwork.com/2026/12/had-enough-don-toliver-jackboys.html) | 2026-12-27 | Labels: Cactus Jack, December 27, Don Toliver, Hip Hop, JackBoys, Music
-- [Play the Guitar: B.o.B, André 3000 Single, December 27, 2011](https://music.theotgnetwork.com/2026/12/play-the-guitar-bob-andre-3000.html) | 2026-12-27 | Labels: André 3000, B.o.B, December 27, Hip Hop, Music, Singles
 
 ## O.T.G Shoes (Lane blog)
 
