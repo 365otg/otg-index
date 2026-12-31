@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T06:01:44Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T06:14:24Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Gabby Douglas Was Born December 31, 1995 — The First Black Gymnast to Win Olympic All-Around Gold](https://www.otgdailynews.com/2026/12/gabby-douglas-born-december-31-1995.html) | 2026-12-31 | Labels: Fierce Five, Gabby Douglas, Gymnastics, London 2012, Olympics
 - [Alice Augusta Ball Died December 31, 1916 — The Chemist Behind the First Leprosy Treatment](https://www.otgdailynews.com/2026/12/alice-augusta-ball-died-december-31-1916.html) | 2026-12-31 | Labels: Alice Augusta Ball, Ball Method, Black History, Leprosy, University of Hawaii
 - [Watch Night, December 31, 1862 — Freedom's Eve, When Enslaved People Waited for Emancipation](https://www.otgdailynews.com/2026/12/watch-night-december-31-1862-freedoms-eve.html) | 2026-12-31 | Labels: Abraham Lincoln, Black Church, Emancipation Proclamation, Freedom's Eve, Watch Night
 - [The Ice Bowl Was Played December 31, 1967 — Packers Beat the Cowboys 21-17 in Minus 13 Degrees](https://www.otgdailynews.com/2026/12/ice-bowl-december-31-1967-packers-cowboys-.html) | 2026-12-31 | Labels: Bart Starr, Dallas Cowboys, Green Bay Packers, The Ice Bowl, Vince Lombardi
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Robert C. Weaver — Born December 29, 1907, the First African American Cabinet Secretary](https://www.otgdailynews.com/2026/12/robert-c-weaver-born-december-29-1907.html) | 2026-12-29 | Labels: Black History, HUD, Robert C. Weaver
 - [National Institute of Allergy and Infectious Diseases — Named December 29, 1955](https://www.otgdailynews.com/2026/12/national-institute-of-allergy-and-infectious-diseases-december-29-1955.html) | 2026-12-29 | Labels: National Institute of Allergy and Infectious Diseases, NIAID, NIH
 - [Association of Research Libraries Founded December 29, 1932 — 42 Libraries Met in Chicago](https://www.otgdailynews.com/2026/12/blog-post_29.html) | 2026-12-29 | Labels: Association of Research Libraries, Howard University, Research Libraries
-- [Destry Rides Again — Marlene Dietrich and James Stewart in the 1939 Western Comedy](https://www.otgdailynews.com/2026/12/destry-rides-again-1939.html) | 2026-12-29 | Labels: Destry Rides Again, James Stewart, Marlene Dietrich
 
 ## Paris Eighty (House blog)
 
