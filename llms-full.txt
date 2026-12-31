@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T10:05:45Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T11:07:30Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 16.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 15.
 
+- [Nipsey Hussle Released Mailbox Money on New Year's Eve 2014](https://www.pariseighty.blog/2026/12/nipsey-hussle-mailbox-money-new-years-eve-2014.html) | 2026-12-31 | Labels: Hip-Hop, Mailbox Money, Music, Nipsey Hussle
+- [Kendrick Lamar Released His Debut EP on December 31, 2009 — The Night K.Dot Became Kendrick](https://www.pariseighty.blog/2026/12/kendrick-lamar-ep-december-31-2009.html) | 2026-12-31 | Labels: Hip-Hop, Kendrick Lamar, Music
 - [Donna Summer Was Born December 31, 1948 — Boston's Queen of Disco](https://www.pariseighty.blog/2026/12/donna-summer-born-december-31-1948.html) | 2026-12-31 | Labels: Black History, Boston, Disco, Donna Summer
 - [Natalie Cole Died December 31, 2015 — The Voice Behind Unforgettable and This Will Be](https://www.pariseighty.blog/2026/12/natalie-cole-died-december-31-2015.html) | 2026-12-31 | Labels: Almanac, December 31, Grammy Awards, Music, Nat King Cole, Natalie Cole, r&b, Unforgettable
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
@@ -81,9 +83,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Rap vs. Grime Turns 11 — Chip's Christmas Day Mixtape, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_601.html) | 2026-12-25 | Labels: Chip, Grime, Rap vs. Grime, Stormzy
 - [Made in the Streets Turns 13 — Fredro Starr's Album, December 25, 2013](https://www.pariseighty.blog/2026/12/made-in-the-streets-fredro-starr-december-.html) | 2026-12-25 | Labels: Fredro Starr, Hip-Hop, Made in the Streets, Onyx
 - [Atmosphere's Strictly Leakage Turns 19 — The Christmas Day Free Download From 2007](https://www.pariseighty.blog/2026/12/blog-post_390.html) | 2026-12-25 | Labels: Atmosphere, Rhymesayers, Slug, Strictly Leakage
-- [Tony Yayo's Bloody Xmas Turns 18 — The G-Unit Mixtape That Dropped December 25, 2008](https://www.pariseighty.blog/2026/12/blog-post_592.html) | 2026-12-25 | Labels: Bloody Xmas, G-Unit, Mixtape, Tony Yayo
-- [The Broadway Theatre Opened 102 Years Ago — Christmas Day 1924 at 1681 Broadway](https://www.pariseighty.blog/2026/12/blog-post_82.html) | 2026-12-25 | Labels: 1681 Broadway, Broadway Theatre, New York, Theatre
-- [George Michael Gave Away December Song on Christmas Day 2008 — I Dreamed of Christmas](https://www.pariseighty.blog/2026/12/blog-post_663.html) | 2026-12-25 | Labels: Christmas, David Austin, December Song, George Michael
 
 ## Supply The Work (House blog)
 
@@ -103,6 +102,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 48.
 
+- [Juanita Moore, Remembered at the Turn of 2013–2014](https://history.theotgnetwork.com/2026/12/juanita-moore-remembered-at-turn-of.html) | 2026-12-31 | Labels: 2013, Almanac, Black History, December 31, History, Juanita Moore, Movies
 - [Gabby Douglas, Born December 31, 1995](https://history.theotgnetwork.com/2026/12/gabby-douglas-born-december-31-1995.html) | 2026-12-31 | Labels: 1995, Almanac, Black History, December 31, Gabby Douglas, History, Sports
 - [Eddie Bernice Johnson, Died December 31, 2023](https://history.theotgnetwork.com/2026/12/eddie-bernice-johnson-died-december-31.html) | 2026-12-31 | Labels: 2023, Almanac, Black History, December 31, Eddie Bernice Johnson, History
 - [Donna Summer, Born December 31, 1948](https://history.theotgnetwork.com/2026/12/donna-summer-born-december-31-1948.html) | 2026-12-31 | Labels: 1948, Almanac, Black History, December 31, Donna Summer, History, Music
@@ -150,12 +150,12 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Reggie White: Died December 26, 2004](https://history.theotgnetwork.com/2026/12/reggie-white-died-2004.html) | 2026-12-26 | Labels: December 26, Green Bay Packers, NFL, Philadelphia Eagles, Reggie White
 - [James Harden: The Record Game of December 26, 2013](https://history.theotgnetwork.com/2026/12/james-harden-record-game-2013.html) | 2026-12-26 | Labels: December 26, Houston Rockets, James Harden, Memphis Grizzlies, NBA Records
 - [Frank S. Greene Jr.: Died December 26, 2009](https://history.theotgnetwork.com/2026/12/frank-s-greene-jr-died-2009.html) | 2026-12-26 | Labels: Black History, December 26, Frank S. Greene, Silicon Valley, Technology
-- [CCH Pounder Born in Georgetown on December 25, 1952](https://history.theotgnetwork.com/2026/12/cch-pounder-born-georgetown-guyana.html) | 2026-12-25 | Labels: Black Actresses, Black History, December 25, Guyana, Television History
 
 ## O.T.G Sports (Lane blog)
 
 Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Provine Bradley, Died December 31, 1986](https://sports.theotgnetwork.com/2026/12/provine-bradley-died-december-31-1986.html) | 2026-12-31 | Labels: 1986, December 31, Provine Bradley, Sports
 - [Paul Casanova, Born December 31, 1941](https://sports.theotgnetwork.com/2026/12/paul-casanova-born-december-31-1941.html) | 2026-12-31 | Labels: 1941, December 31, Paul Casanova, Sports
 - [MGM Grand Garden Arena, Opened December 1993](https://sports.theotgnetwork.com/2026/12/mgm-grand-garden-arena-opened-december.html) | 2026-12-31 | Labels: 1993, December 31, MGM Grand Garden Arena, Sports
 - [Kaseya Center, Opened December 31, 1999](https://sports.theotgnetwork.com/2026/12/kaseya-center-opened-december-31-1999.html) | 2026-12-31 | Labels: 1999, December 31, Kaseya Center, Sports
@@ -205,7 +205,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [John Tapley: Died December 26, 1956](https://sports.theotgnetwork.com/2026/12/john-tapley-died-december-1956.html) | 2026-12-26 | Labels: Akron Black Tyrites, Baseball History, December 26, John Tapley, Negro Leagues
 - [James Lynch: Born December 25, 1888](https://sports.theotgnetwork.com/2026/12/james-lynch-born-1888.html) | 2026-12-25 | Labels: December 25, French Lick Plutos, James Lynch, Negro Leagues, San Antonio
 - [José Muñoz: Died December 25, 1945](https://sports.theotgnetwork.com/2026/12/jose-munoz-died-december-1945.html) | 2026-12-25 | Labels: Baseball Deaths, Cuban League, December 25, José Muñoz, Negro Leagues
-- [Black Bottom Buford: Born December 25, 1906](https://sports.theotgnetwork.com/2026/12/black-bottom-buford-born-1906.html) | 2026-12-25 | Labels: Baseball Birthdays, Black Bottom Buford, December 25, Nashville Elite Giants, Negro Leagues
 
 ## O.T.G Travel (Lane blog)
 
@@ -391,5 +390,6 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). No stories from this blog are in the current 300-story window.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 1.
 
+- [December 2028 Lunar Eclipse](https://space.theotgnetwork.com/2026/12/december-2028-lunar-eclipse.html) | 2026-12-31 | Labels: Astronomy, December 2028 lunar eclipse, December 31 2028
