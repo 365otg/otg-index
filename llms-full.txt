@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T05:06:54Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T06:01:44Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Alice Augusta Ball Died December 31, 1916 — The Chemist Behind the First Leprosy Treatment](https://www.otgdailynews.com/2026/12/alice-augusta-ball-died-december-31-1916.html) | 2026-12-31 | Labels: Alice Augusta Ball, Ball Method, Black History, Leprosy, University of Hawaii
+- [Watch Night, December 31, 1862 — Freedom's Eve, When Enslaved People Waited for Emancipation](https://www.otgdailynews.com/2026/12/watch-night-december-31-1862-freedoms-eve.html) | 2026-12-31 | Labels: Abraham Lincoln, Black Church, Emancipation Proclamation, Freedom's Eve, Watch Night
 - [The Ice Bowl Was Played December 31, 1967 — Packers Beat the Cowboys 21-17 in Minus 13 Degrees](https://www.otgdailynews.com/2026/12/ice-bowl-december-31-1967-packers-cowboys-.html) | 2026-12-31 | Labels: Bart Starr, Dallas Cowboys, Green Bay Packers, The Ice Bowl, Vince Lombardi
 - [O.T.G Daily News Reports — December 31, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-31-2026.html) | 2026-12-31 | Labels: Almanac, December 31, O.T.G Daily News, Podcast
 - [Paid Opened December 30, 1930 — Joan Crawford's Wronged Ex-Convict Takes Her Revenge](https://www.otgdailynews.com/2026/12/paid-opened-december-30-1930-joan-crawford.html) | 2026-12-30 | Labels: Film, Joan Crawford, Paid, Robert Armstrong
@@ -61,12 +63,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [National Institute of Allergy and Infectious Diseases — Named December 29, 1955](https://www.otgdailynews.com/2026/12/national-institute-of-allergy-and-infectious-diseases-december-29-1955.html) | 2026-12-29 | Labels: National Institute of Allergy and Infectious Diseases, NIAID, NIH
 - [Association of Research Libraries Founded December 29, 1932 — 42 Libraries Met in Chicago](https://www.otgdailynews.com/2026/12/blog-post_29.html) | 2026-12-29 | Labels: Association of Research Libraries, Howard University, Research Libraries
 - [Destry Rides Again — Marlene Dietrich and James Stewart in the 1939 Western Comedy](https://www.otgdailynews.com/2026/12/destry-rides-again-1939.html) | 2026-12-29 | Labels: Destry Rides Again, James Stewart, Marlene Dietrich
-- [Pelé Died December 29, 2022 — The King of Football, Gone at 82](https://www.otgdailynews.com/2026/12/pele-died-december-29-2022.html) | 2026-12-29 | Labels: Brazil, Football, Pelé, Sports, World Cup
-- [Fred Hampton Jr. Was Born December 29, 1969 — The Panther Cub Born 25 Days After His Father’s Death](https://www.otgdailynews.com/2026/12/fred-hampton-jr-born-december-29-1969.html) | 2026-12-29 | Labels: Black History, Black Panther Party, Chicago, Fred Hampton Jr.
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 21.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 20.
 
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
@@ -88,7 +88,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Fabolous's There Is No Competition 3 Turns 15 — Death Comes in 3's, December 25, 2011](https://www.pariseighty.blog/2026/12/fabolous-there-is-no-competition-3-december-2.html) | 2026-12-25 | Labels: Desert Storm, Fabolous, Mixtapes, There Is No Competition 3
 - [Fabolous's The Young OG Project Turns 12 — The Christmas Day Album, December 25, 2014](https://www.pariseighty.blog/2026/12/blog-post_731.html) | 2026-12-25 | Labels: albums, Def Jam, Fabolous, The Young OG Project
 - [Gucci Mane's The State vs. Radric Davis II Turns 13 — The Caged Bird Sings, December 25, 2013](https://www.pariseighty.blog/2026/12/gucci-mane-the-state-vs-radric-davis-ii-december-.html) | 2026-12-25 | Labels: 1017 Records, Gucci Mane, Mixtapes, The State vs. Radric Davis II
-- [Tyler, the Creator's Bastard Turns 17 — The Mixtape That Launched Odd Future, December 25, 2009](https://www.pariseighty.blog/2026/12/blog-post_343.html) | 2026-12-25 | Labels: Bastard, Mixtapes, Odd Future, the Creator, Tyler
 
 ## Supply The Work (House blog)
 
@@ -106,8 +105,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 44.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 45.
 
+- [Alice Augusta Ball, Died December 31, 1916](https://history.theotgnetwork.com/2026/12/alice-augusta-ball-died-december-31-1916.html) | 2026-12-31 | Labels: 1916, Alice Augusta Ball, Black History, December 31
 - [December 1982 lunar eclipse: December 30, 1982](https://history.theotgnetwork.com/2026/12/december-1982-lunar-eclipse-december-30.html) | 2026-12-30 | Labels: 1982, astronomy, December 1982 lunar eclipse, December 30
 - [December 1963 lunar eclipse: December 30, 1963](https://history.theotgnetwork.com/2026/12/december-1963-lunar-eclipse-december-30.html) | 2026-12-30 | Labels: 1963, astronomy, December 1963 lunar eclipse, December 30
 - [Bo Diddley, Born December 30, 1928](https://history.theotgnetwork.com/2026/12/bo-diddley-born-december-30-1928.html) | 2026-12-30 | Labels: 1928, Black History, Bo Diddley, December 30
@@ -157,6 +157,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Alfred Saylor, Born December 31, 1911](https://sports.theotgnetwork.com/2026/12/alfred-saylor-born-december-31-1911.html) | 2026-12-31 | Labels: 1911, Alfred Saylor, December 31, Sports
 - [Clyde Golden, Born December 30, 1928](https://sports.theotgnetwork.com/2026/12/clyde-golden-born-december-30-1928.html) | 2026-12-30 | Labels: 1928, Clyde Golden, December 30, Sports
 - [Marion Cunningham (baseball), Born December 30, 1895](https://sports.theotgnetwork.com/2026/12/marion-cunningham-baseball-born.html) | 2026-12-30 | Labels: 1895, December 30, Marion Cunningham (baseball), Sports
 - [Robert Boone (baseball), Died December 30, 1954](https://sports.theotgnetwork.com/2026/12/robert-boone-baseball-died-december-30.html) | 2026-12-30 | Labels: 1954, December 30, Robert Boone (baseball), Sports
@@ -206,7 +207,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Quincy Trouppe: Born December 25, 1912](https://sports.theotgnetwork.com/2026/12/quincy-trouppe-born-december-1912.html) | 2026-12-25 | Labels: Baseball Birthdays, Cleveland Buckeyes, December 25, Negro Leagues, Quincy Trouppe
 - [John Mitchell: Born December 25, 1937](https://sports.theotgnetwork.com/2026/12/john-mitchell-born-december-1937.html) | 2026-12-25 | Labels: Baseball Birthdays, December 25, Detroit Stars, John Mitchell, Negro Leagues
 - [Roosevelt Tate: Died December 25, 1968](https://sports.theotgnetwork.com/2026/12/roosevelt-tate-died-december-1968.html) | 2026-12-25 | Labels: Baseball Deaths, Birmingham Black Barons, December 25, Negro Leagues, Roosevelt Tate
-- [Felton Stratton: Died December 25, 1974](https://sports.theotgnetwork.com/2026/12/felton-stratton-died-december-1974.html) | 2026-12-25 | Labels: Baseball Deaths, December 25, Felton Stratton, Milwaukee Bears, Negro Leagues
 
 ## O.T.G Travel (Lane blog)
 
@@ -333,6 +333,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [The Island Def Jam Music Group, Formed December 31, 1998](https://music.theotgnetwork.com/2027/01/the-island-def-jam-music-group-formed.html) | 2026-12-31 | Labels: 1998, December 31, Island Def Jam Music Group, Music
 - [I Ain't Mad No More, Released December 30, 2002](https://music.theotgnetwork.com/2026/12/i-aint-mad-no-more-released-december-30.html) | 2026-12-31 | Labels: 2002, December 30, I Ain't Mad No More, Music
 - [R&B Junkie, Released December 30, 2004](https://music.theotgnetwork.com/2026/12/r-junkie-released-december-30-2004.html) | 2026-12-30 | Labels: 2004, December 30, Music, R&B Junkie
 - [Look at Me!, Released December 30, 2015](https://music.theotgnetwork.com/2026/12/look-at-me-released-december-30-2015.html) | 2026-12-30 | Labels: 2015, December 30, Look at Me!, Music
@@ -382,7 +383,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Had Enough: Don Toliver, Quavo and Offset, December 27, 2019](https://music.theotgnetwork.com/2026/12/had-enough-don-toliver-jackboys.html) | 2026-12-27 | Labels: Cactus Jack, December 27, Don Toliver, Hip Hop, JackBoys, Music
 - [Play the Guitar: B.o.B, André 3000 Single, December 27, 2011](https://music.theotgnetwork.com/2026/12/play-the-guitar-bob-andre-3000.html) | 2026-12-27 | Labels: André 3000, B.o.B, December 27, Hip Hop, Music, Singles
 - [The Cellar Door Sessions 1970: Miles Davis, December 27, 2005](https://music.theotgnetwork.com/2026/12/miles-davis-cellar-door-sessions-1970.html) | 2026-12-27 | Labels: Box Sets, December 27, Jazz Fusion, Live Albums, Miles Davis, Music
-- [Radio City Music Hall: Opened December 27, 1932](https://music.theotgnetwork.com/2026/12/radio-city-music-hall-opened-1932.html) | 2026-12-27 | Labels: December 27, Landmarks, Live Music, Music, New York City, Radio City Music Hall, Venues
 
 ## O.T.G Shoes (Lane blog)
 
