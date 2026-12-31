@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T09:03:52Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T10:05:45Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The Kaseya Center Opened December 31, 1999 — Gloria Estefan Christened the Heat's New Home](https://www.otgdailynews.com/2026/12/kaseya-center-opened-december-31-1999.html) | 2026-12-31 | Labels: Almanac, December 31, Kaseya Center, Miami, Miami Heat, Sports
 - [The MGM Grand Garden Arena Opened December 31, 1993 — Barbra Streisand First, Then the Fights](https://www.otgdailynews.com/2026/12/mgm-grand-garden-arena-opened-december-31-1993.html) | 2026-12-31 | Labels: Almanac, boxing, December 31, Las Vegas, MGM Grand Garden Arena, Sports
 - [Viacom Split in Two on December 31, 2005 — Cable and Film Went One Way, CBS the Other](https://www.otgdailynews.com/2026/12/viacom-split-december-31-2005.html) | 2026-12-31 | Labels: Almanac, CBS, December 31, Media, Paramount, Viacom
 - [The East India Company Was Chartered December 31, 1600 — The Traders Who Became Rulers](https://www.otgdailynews.com/2026/12/east-india-company-chartered-december-31-1600.html) | 2026-12-31 | Labels: Almanac, December 31, East India Company, History, London, Trade
@@ -62,12 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Les McCann Died December 29, 2023 — The Soul-Jazz Pianist Behind ‘Compared to What’](https://www.otgdailynews.com/2026/12/les-mccann-died-december-29-2023.html) | 2026-12-29 | Labels: Black History, Compared to What, Jazz, Les McCann
 - [Fletcher Henderson Died December 29, 1952 — The Arranger Who Built Swing](https://www.otgdailynews.com/2026/12/fletcher-henderson-died-december-29-1952.html) | 2026-12-29 | Labels: Black History, Fletcher Henderson, Jazz, Louis Armstrong
 - [Freddie Hubbard Died December 29, 2008 — The Trumpeter Who Played on Everything](https://www.otgdailynews.com/2026/12/freddie-hubbard-died-december-29-2008.html) | 2026-12-29 | Labels: Black History, Blue Note, Freddie Hubbard, Jazz
-- [The Battle of Chickasaw Bayou Ended December 29, 1862 — The Opening Blow of the Vicksburg Campaign](https://www.otgdailynews.com/2026/12/battle-of-chickasaw-bayou-december-29-1862-vicksburg-campaign.html) | 2026-12-29 | Labels: Battle of Chickasaw Bayou, Black History, Vicksburg Campaign, William T. Sherman
 
 ## Paris Eighty (House blog)
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 16.
 
+- [Donna Summer Was Born December 31, 1948 — Boston's Queen of Disco](https://www.pariseighty.blog/2026/12/donna-summer-born-december-31-1948.html) | 2026-12-31 | Labels: Black History, Boston, Disco, Donna Summer
 - [Natalie Cole Died December 31, 2015 — The Voice Behind Unforgettable and This Will Be](https://www.pariseighty.blog/2026/12/natalie-cole-died-december-31-2015.html) | 2026-12-31 | Labels: Almanac, December 31, Grammy Awards, Music, Nat King Cole, Natalie Cole, r&b, Unforgettable
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
@@ -83,7 +84,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Tony Yayo's Bloody Xmas Turns 18 — The G-Unit Mixtape That Dropped December 25, 2008](https://www.pariseighty.blog/2026/12/blog-post_592.html) | 2026-12-25 | Labels: Bloody Xmas, G-Unit, Mixtape, Tony Yayo
 - [The Broadway Theatre Opened 102 Years Ago — Christmas Day 1924 at 1681 Broadway](https://www.pariseighty.blog/2026/12/blog-post_82.html) | 2026-12-25 | Labels: 1681 Broadway, Broadway Theatre, New York, Theatre
 - [George Michael Gave Away December Song on Christmas Day 2008 — I Dreamed of Christmas](https://www.pariseighty.blog/2026/12/blog-post_663.html) | 2026-12-25 | Labels: Christmas, David Austin, December Song, George Michael
-- [Chris Brown's Royalty International Turns 11 — The Christmas Day EP, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_148.html) | 2026-12-25 | Labels: Chris Brown, RCA, Royalty, Royalty International
 
 ## Supply The Work (House blog)
 
@@ -103,6 +103,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 48.
 
+- [Gabby Douglas, Born December 31, 1995](https://history.theotgnetwork.com/2026/12/gabby-douglas-born-december-31-1995.html) | 2026-12-31 | Labels: 1995, Almanac, Black History, December 31, Gabby Douglas, History, Sports
 - [Eddie Bernice Johnson, Died December 31, 2023](https://history.theotgnetwork.com/2026/12/eddie-bernice-johnson-died-december-31.html) | 2026-12-31 | Labels: 2023, Almanac, Black History, December 31, Eddie Bernice Johnson, History
 - [Donna Summer, Born December 31, 1948](https://history.theotgnetwork.com/2026/12/donna-summer-born-december-31-1948.html) | 2026-12-31 | Labels: 1948, Almanac, Black History, December 31, Donna Summer, History, Music
 - [Battle of Stones River, Began December 31, 1862](https://history.theotgnetwork.com/2026/12/battle-of-stones-river-began-december.html) | 2026-12-31 | Labels: 1862, Almanac, Battle of Stones River, Black History, December 31, History
@@ -150,12 +151,12 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [James Harden: The Record Game of December 26, 2013](https://history.theotgnetwork.com/2026/12/james-harden-record-game-2013.html) | 2026-12-26 | Labels: December 26, Houston Rockets, James Harden, Memphis Grizzlies, NBA Records
 - [Frank S. Greene Jr.: Died December 26, 2009](https://history.theotgnetwork.com/2026/12/frank-s-greene-jr-died-2009.html) | 2026-12-26 | Labels: Black History, December 26, Frank S. Greene, Silicon Valley, Technology
 - [CCH Pounder Born in Georgetown on December 25, 1952](https://history.theotgnetwork.com/2026/12/cch-pounder-born-georgetown-guyana.html) | 2026-12-25 | Labels: Black Actresses, Black History, December 25, Guyana, Television History
-- [Joan Myers Brown Born in Philadelphia on December 25, 1931](https://history.theotgnetwork.com/2026/12/joan-myers-brown-born-philadelphia.html) | 2026-12-25 | Labels: Black Dance History, Black History, December 25, PHILADANCO, Philadelphia
 
 ## O.T.G Sports (Lane blog)
 
 Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Paul Casanova, Born December 31, 1941](https://sports.theotgnetwork.com/2026/12/paul-casanova-born-december-31-1941.html) | 2026-12-31 | Labels: 1941, December 31, Paul Casanova, Sports
 - [MGM Grand Garden Arena, Opened December 1993](https://sports.theotgnetwork.com/2026/12/mgm-grand-garden-arena-opened-december.html) | 2026-12-31 | Labels: 1993, December 31, MGM Grand Garden Arena, Sports
 - [Kaseya Center, Opened December 31, 1999](https://sports.theotgnetwork.com/2026/12/kaseya-center-opened-december-31-1999.html) | 2026-12-31 | Labels: 1999, December 31, Kaseya Center, Sports
 - [Elmer Wilson, Born December 31, 1894](https://sports.theotgnetwork.com/2026/12/elmer-wilson-born-december-31-1894.html) | 2026-12-31 | Labels: 1894, Almanac, December 31, Elmer Wilson, Sports
@@ -205,7 +206,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [James Lynch: Born December 25, 1888](https://sports.theotgnetwork.com/2026/12/james-lynch-born-1888.html) | 2026-12-25 | Labels: December 25, French Lick Plutos, James Lynch, Negro Leagues, San Antonio
 - [José Muñoz: Died December 25, 1945](https://sports.theotgnetwork.com/2026/12/jose-munoz-died-december-1945.html) | 2026-12-25 | Labels: Baseball Deaths, Cuban League, December 25, José Muñoz, Negro Leagues
 - [Black Bottom Buford: Born December 25, 1906](https://sports.theotgnetwork.com/2026/12/black-bottom-buford-born-1906.html) | 2026-12-25 | Labels: Baseball Birthdays, Black Bottom Buford, December 25, Nashville Elite Giants, Negro Leagues
-- [Chester Williams: Died December 25, 1952](https://sports.theotgnetwork.com/2026/12/chester-williams-died-december-1952.html) | 2026-12-25 | Labels: Baseball Deaths, Chester Williams, December 25, Negro Leagues, Pittsburgh Crawfords
 
 ## O.T.G Travel (Lane blog)
 

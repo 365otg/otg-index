@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-31T09:03:52Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-31T10:05:45Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Gabby Douglas, Born December 31, 1995](https://history.theotgnetwork.com/2026/12/gabby-douglas-born-december-31-1995.html): O.T.G History, 2026-12-31. Labels: 1995, Almanac, Black History, December 31, Gabby Douglas
+- [Paul Casanova, Born December 31, 1941](https://sports.theotgnetwork.com/2026/12/paul-casanova-born-december-31-1941.html): O.T.G Sports, 2026-12-31. Labels: 1941, December 31, Paul Casanova, Sports
+- [The Kaseya Center Opened December 31, 1999 — Gloria Estefan Christened the Heat's New Home](https://www.otgdailynews.com/2026/12/kaseya-center-opened-december-31-1999.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, December 31, Kaseya Center, Miami, Miami Heat
+- [Donna Summer Was Born December 31, 1948 — Boston's Queen of Disco](https://www.pariseighty.blog/2026/12/donna-summer-born-december-31-1948.html): PARIS EIGHTY, 2026-12-31. Labels: Black History, Boston, Disco, Donna Summer
 - [Eddie Bernice Johnson, Died December 31, 2023](https://history.theotgnetwork.com/2026/12/eddie-bernice-johnson-died-december-31.html): O.T.G History, 2026-12-31. Labels: 2023, Almanac, Black History, December 31, Eddie Bernice Johnson
 - [MGM Grand Garden Arena, Opened December 1993](https://sports.theotgnetwork.com/2026/12/mgm-grand-garden-arena-opened-december.html): O.T.G Sports, 2026-12-31. Labels: 1993, December 31, MGM Grand Garden Arena, Sports
 - [The MGM Grand Garden Arena Opened December 31, 1993 — Barbra Streisand First, Then the Fights](https://www.otgdailynews.com/2026/12/mgm-grand-garden-arena-opened-december-31-1993.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, boxing, December 31, Las Vegas, MGM Grand Garden Arena
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Saddam Hussein, Executed December 30, 2006](https://culture.theotgnetwork.com/2026/12/saddam-hussein-executed-december-30-2006.html): O.T.G Culture, 2026-12-31. Labels: 2006, Culture, December 30, Saddam Hussein
 - [I Ain't Mad No More, Released December 30, 2002](https://music.theotgnetwork.com/2026/12/i-aint-mad-no-more-released-december-30.html): O.T.G Music, 2026-12-31. Labels: 2002, December 30, I Ain't Mad No More, Music
 - [Twist Around the Clock, Released December 30, 1961](https://movies.theotgnetwork.com/2026/12/twist-around-clock-released-december-30.html): O.T.G Movies, 2026-12-31. Labels: 1961, December 30, Film, Twist Around the Clock
-- [Patti Smith, Born December 30, 1946](https://culture.theotgnetwork.com/2026/12/patti-smith-born-december-30-1946.html): O.T.G Culture, 2026-12-31. Labels: 1946, Culture, December 30, Patti Smith
-- [Siren of the Tropics, Released December 30, 1927](https://movies.theotgnetwork.com/2026/12/siren-of-tropics-released-december-30.html): O.T.G Movies, 2026-12-30. Labels: 1927, December 30, Film, Siren of the Tropics
-- [Austin Osman Spare, Born December 30, 1886](https://culture.theotgnetwork.com/2026/12/austin-osman-spare-born-december-30-1886.html): O.T.G Culture, 2026-12-30. Labels: 1886, Austin Osman Spare, December 30, world culture
-- [December 1982 lunar eclipse: December 30, 1982](https://history.theotgnetwork.com/2026/12/december-1982-lunar-eclipse-december-30.html): O.T.G History, 2026-12-30. Labels: 1982, astronomy, December 1982 lunar eclipse, December 30
 
 ## Optional
 
