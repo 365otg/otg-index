@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-31T19:08:59Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-31T20:00:40Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Love Chronicles, Released December 31, 2003](https://music.theotgnetwork.com/2026/12/love-chronicles-released-december-31.html): O.T.G Music, 2026-12-31. Labels: 2003, Almanac, December 31, Love Chronicles, Music
+- [PSY Was Born December 31, 1977 — The 'Gangnam Style' Star Who Made History](https://www.pariseighty.blog/2026/12/psy-born-december-31-1977.html): PARIS EIGHTY, 2026-12-31. Labels: Gangnam Style, K-Pop, PSY
 - [Kendrick Lamar EP, Released December 31, 2009](https://music.theotgnetwork.com/2026/12/kendrick-lamar-ep-released-december-31.html): O.T.G Music, 2026-12-31. Labels: 2009, Almanac, December 31, Kendrick Lamar EP, Music
 - [John Denver Was Born December 31, 1943 — The Voice of 'Country Roads'](https://www.pariseighty.blog/2026/12/john-denver-born-december-31-1943.html): PARIS EIGHTY, 2026-12-31. Labels: Country Roads, John Denver, Music
 - [The General Premiered December 31, 1926 — Buster Keaton's Train Chase That Became a Classic](https://www.otgdailynews.com/2026/12/the-general-premiered-december-31-1926.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, Buster Keaton, December 31, Movies, Silent Film
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Odetta, Born December 31, 1930](https://history.theotgnetwork.com/2026/12/odetta-born-december-31-1930.html): O.T.G History, 2026-12-31. Labels: 1930, Almanac, Black History, December 31, History
 - [Richie McCaw, Born December 31, 1980](https://sports.theotgnetwork.com/2026/12/richie-mccaw-born-december-31-1980.html): O.T.G Sports, 2026-12-31. Labels: 1980, December 31, Richie McCaw, Sports
 - [Duel in the Sun](https://movies.theotgnetwork.com/2026/12/duel-in-sun.html): O.T.G Movies, 2026-12-31. Labels: December 31, Duel in the Sun, Film
-- [The Battle of Stones River Began December 31, 1862 — Bragg Struck First at Murfreesboro](https://www.otgdailynews.com/2026/12/battle-of-stones-river-began-december-31-1862.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, Battle of Stones River, Black History, Civil War, December 31
-- [The McGuerins from Brooklyn: William Bendix's Taxi Comedy Opened December 31, 1942](https://www.otgdailynews.com/2026/12/mcguerins-from-brooklyn-december-31-1942.html): O.T.G Daily News, 2026-12-31. Labels: 1942, Almanac, December 31, Film, Movies
 
 ## Optional
 
