@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T08:06:05Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T09:03:52Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The MGM Grand Garden Arena Opened December 31, 1993 — Barbra Streisand First, Then the Fights](https://www.otgdailynews.com/2026/12/mgm-grand-garden-arena-opened-december-31-1993.html) | 2026-12-31 | Labels: Almanac, boxing, December 31, Las Vegas, MGM Grand Garden Arena, Sports
+- [Viacom Split in Two on December 31, 2005 — Cable and Film Went One Way, CBS the Other](https://www.otgdailynews.com/2026/12/viacom-split-december-31-2005.html) | 2026-12-31 | Labels: Almanac, CBS, December 31, Media, Paramount, Viacom
 - [The East India Company Was Chartered December 31, 1600 — The Traders Who Became Rulers](https://www.otgdailynews.com/2026/12/east-india-company-chartered-december-31-1600.html) | 2026-12-31 | Labels: Almanac, December 31, East India Company, History, London, Trade
 - [Going Places Was Released December 31, 1938 — The Film That Gave the World Jeepers Creepers](https://www.otgdailynews.com/2026/12/going-places-released-december-31-1938.html) | 2026-12-31 | Labels: Almanac, December 31, Dick Powell, Going Places, Jeepers Creepers, Louis Armstrong, Movies, Warner Bros.
 - [Richie McCaw Was Born December 31, 1980 — The All Blacks Captain Who Won Two World Cups](https://www.otgdailynews.com/2026/12/richie-mccaw-born-december-31-1980.html) | 2026-12-31 | Labels: All Blacks, Almanac, Crusaders, December 31, New Zealand, Richie McCaw, Rugby World Cup, Sports
@@ -61,12 +63,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Fletcher Henderson Died December 29, 1952 — The Arranger Who Built Swing](https://www.otgdailynews.com/2026/12/fletcher-henderson-died-december-29-1952.html) | 2026-12-29 | Labels: Black History, Fletcher Henderson, Jazz, Louis Armstrong
 - [Freddie Hubbard Died December 29, 2008 — The Trumpeter Who Played on Everything](https://www.otgdailynews.com/2026/12/freddie-hubbard-died-december-29-2008.html) | 2026-12-29 | Labels: Black History, Blue Note, Freddie Hubbard, Jazz
 - [The Battle of Chickasaw Bayou Ended December 29, 1862 — The Opening Blow of the Vicksburg Campaign](https://www.otgdailynews.com/2026/12/battle-of-chickasaw-bayou-december-29-1862-vicksburg-campaign.html) | 2026-12-29 | Labels: Battle of Chickasaw Bayou, Black History, Vicksburg Campaign, William T. Sherman
-- [Coach Prime — The Deion Sanders Docuseries That Premiered December 29, 2022](https://www.otgdailynews.com/2026/12/coach-prime-deion-sanders-docuseries-december-29-2022.html) | 2026-12-29 | Labels: Coach Prime, Deion Sanders, Prime Video
-- [Carmen de Lavallade — The Dancer Who Died December 29, 2025, at 94](https://www.otgdailynews.com/2026/12/carmen-de-lavallade-december-29-2025.html) | 2026-12-29 | Labels: Black History, Carmen de Lavallade, Dance
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 18.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 16.
 
 - [Natalie Cole Died December 31, 2015 — The Voice Behind Unforgettable and This Will Be](https://www.pariseighty.blog/2026/12/natalie-cole-died-december-31-2015.html) | 2026-12-31 | Labels: Almanac, December 31, Grammy Awards, Music, Nat King Cole, Natalie Cole, r&b, Unforgettable
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
@@ -84,8 +84,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [The Broadway Theatre Opened 102 Years Ago — Christmas Day 1924 at 1681 Broadway](https://www.pariseighty.blog/2026/12/blog-post_82.html) | 2026-12-25 | Labels: 1681 Broadway, Broadway Theatre, New York, Theatre
 - [George Michael Gave Away December Song on Christmas Day 2008 — I Dreamed of Christmas](https://www.pariseighty.blog/2026/12/blog-post_663.html) | 2026-12-25 | Labels: Christmas, David Austin, December Song, George Michael
 - [Chris Brown's Royalty International Turns 11 — The Christmas Day EP, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_148.html) | 2026-12-25 | Labels: Chris Brown, RCA, Royalty, Royalty International
-- [SZA's Good Days Turns 6 — The Christmas Day Single That Led to SOS](https://www.pariseighty.blog/2026/12/blog-post_426.html) | 2026-12-25 | Labels: Good Days, SOS, SZA, Top Dawg
-- [Playboi Carti's Whole Lotta Red Turns 6 — The Christmas Day Album That Split the Room](https://www.pariseighty.blog/2026/12/blog-post_25.html) | 2026-12-25 | Labels: AWGE, Interscope, Playboi Carti, Whole Lotta Red
 
 ## Supply The Work (House blog)
 
@@ -103,8 +101,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 47.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 48.
 
+- [Eddie Bernice Johnson, Died December 31, 2023](https://history.theotgnetwork.com/2026/12/eddie-bernice-johnson-died-december-31.html) | 2026-12-31 | Labels: 2023, Almanac, Black History, December 31, Eddie Bernice Johnson, History
 - [Donna Summer, Born December 31, 1948](https://history.theotgnetwork.com/2026/12/donna-summer-born-december-31-1948.html) | 2026-12-31 | Labels: 1948, Almanac, Black History, December 31, Donna Summer, History, Music
 - [Battle of Stones River, Began December 31, 1862](https://history.theotgnetwork.com/2026/12/battle-of-stones-river-began-december.html) | 2026-12-31 | Labels: 1862, Almanac, Battle of Stones River, Black History, December 31, History
 - [Alice Augusta Ball, Died December 31, 1916](https://history.theotgnetwork.com/2026/12/alice-augusta-ball-died-december-31-1916.html) | 2026-12-31 | Labels: 1916, Alice Augusta Ball, Black History, December 31
@@ -157,6 +156,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [MGM Grand Garden Arena, Opened December 1993](https://sports.theotgnetwork.com/2026/12/mgm-grand-garden-arena-opened-december.html) | 2026-12-31 | Labels: 1993, December 31, MGM Grand Garden Arena, Sports
 - [Kaseya Center, Opened December 31, 1999](https://sports.theotgnetwork.com/2026/12/kaseya-center-opened-december-31-1999.html) | 2026-12-31 | Labels: 1999, December 31, Kaseya Center, Sports
 - [Elmer Wilson, Born December 31, 1894](https://sports.theotgnetwork.com/2026/12/elmer-wilson-born-december-31-1894.html) | 2026-12-31 | Labels: 1894, Almanac, December 31, Elmer Wilson, Sports
 - [Alfred Saylor, Born December 31, 1911](https://sports.theotgnetwork.com/2026/12/alfred-saylor-born-december-31-1911.html) | 2026-12-31 | Labels: 1911, Alfred Saylor, Almanac, December 31, Sports
@@ -206,7 +206,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [José Muñoz: Died December 25, 1945](https://sports.theotgnetwork.com/2026/12/jose-munoz-died-december-1945.html) | 2026-12-25 | Labels: Baseball Deaths, Cuban League, December 25, José Muñoz, Negro Leagues
 - [Black Bottom Buford: Born December 25, 1906](https://sports.theotgnetwork.com/2026/12/black-bottom-buford-born-1906.html) | 2026-12-25 | Labels: Baseball Birthdays, Black Bottom Buford, December 25, Nashville Elite Giants, Negro Leagues
 - [Chester Williams: Died December 25, 1952](https://sports.theotgnetwork.com/2026/12/chester-williams-died-december-1952.html) | 2026-12-25 | Labels: Baseball Deaths, Chester Williams, December 25, Negro Leagues, Pittsburgh Crawfords
-- [Quincy Trouppe: Born December 25, 1912](https://sports.theotgnetwork.com/2026/12/quincy-trouppe-born-december-1912.html) | 2026-12-25 | Labels: Baseball Birthdays, Cleveland Buckeyes, December 25, Negro Leagues, Quincy Trouppe
 
 ## O.T.G Travel (Lane blog)
 
@@ -284,8 +283,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 32.
 
+- [Viacom Split, December 31, 2005](https://culture.theotgnetwork.com/2027/01/viacom-split-december-31-2005.html) | 2026-12-31 | Labels: 2005, Culture, December 31, Viacom
 - [Val Kilmer, Born December 31, 1959](https://culture.theotgnetwork.com/2027/01/val-kilmer-born-december-31-1959.html) | 2026-12-31 | Labels: 1959, Culture, December 31, Val Kilmer
 - [Saddam Hussein, Executed December 30, 2006](https://culture.theotgnetwork.com/2026/12/saddam-hussein-executed-december-30-2006.html) | 2026-12-31 | Labels: 2006, Culture, December 30, Saddam Hussein
 - [Patti Smith, Born December 30, 1946](https://culture.theotgnetwork.com/2026/12/patti-smith-born-december-30-1946.html) | 2026-12-31 | Labels: 1946, Culture, December 30, Patti Smith
