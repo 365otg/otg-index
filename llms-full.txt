@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T00:03:10Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T01:01:59Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -106,7 +106,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 45.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 44.
 
 - [December 1982 lunar eclipse: December 30, 1982](https://history.theotgnetwork.com/2026/12/december-1982-lunar-eclipse-december-30.html) | 2026-12-30 | Labels: 1982, astronomy, December 1982 lunar eclipse, December 30
 - [December 1963 lunar eclipse: December 30, 1963](https://history.theotgnetwork.com/2026/12/december-1963-lunar-eclipse-december-30.html) | 2026-12-30 | Labels: 1963, astronomy, December 1963 lunar eclipse, December 30
@@ -152,7 +152,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Frank S. Greene Jr.: Died December 26, 2009](https://history.theotgnetwork.com/2026/12/frank-s-greene-jr-died-2009.html) | 2026-12-26 | Labels: Black History, December 26, Frank S. Greene, Silicon Valley, Technology
 - [CCH Pounder Born in Georgetown on December 25, 1952](https://history.theotgnetwork.com/2026/12/cch-pounder-born-georgetown-guyana.html) | 2026-12-25 | Labels: Black Actresses, Black History, December 25, Guyana, Television History
 - [Joan Myers Brown Born in Philadelphia on December 25, 1931](https://history.theotgnetwork.com/2026/12/joan-myers-brown-born-philadelphia.html) | 2026-12-25 | Labels: Black Dance History, Black History, December 25, PHILADANCO, Philadelphia
-- [Cab Calloway: Born December 25, 1907 in Rochester, New York](https://history.theotgnetwork.com/2026/12/cab-calloway-december-1907.html) | 2026-12-25 | Labels: Big Band, Cab Calloway, Cotton Club, Harlem, Minnie the Moocher
 
 ## O.T.G Sports (Lane blog)
 
@@ -286,8 +285,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 29.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
+- [Saddam Hussein, Executed December 30, 2006](https://culture.theotgnetwork.com/2026/12/saddam-hussein-executed-december-30-2006.html) | 2026-12-31 | Labels: 2006, Culture, December 30, Saddam Hussein
 - [Patti Smith, Born December 30, 1946](https://culture.theotgnetwork.com/2026/12/patti-smith-born-december-30-1946.html) | 2026-12-31 | Labels: 1946, Culture, December 30, Patti Smith
 - [Austin Osman Spare, Born December 30, 1886](https://culture.theotgnetwork.com/2026/12/austin-osman-spare-born-december-30-1886.html) | 2026-12-30 | Labels: 1886, Austin Osman Spare, December 30, world culture
 - [Skeeter Davis, Born December 30, 1931](https://culture.theotgnetwork.com/2026/12/skeeter-davis-born-december-30-1931.html) | 2026-12-30 | Labels: 1931, Culture, December 30, Skeeter Davis
@@ -333,6 +333,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [I Ain't Mad No More, Released December 30, 2002](https://music.theotgnetwork.com/2026/12/i-aint-mad-no-more-released-december-30.html) | 2026-12-31 | Labels: 2002, December 30, I Ain't Mad No More, Music
 - [R&B Junkie, Released December 30, 2004](https://music.theotgnetwork.com/2026/12/r-junkie-released-december-30-2004.html) | 2026-12-30 | Labels: 2004, December 30, Music, R&B Junkie
 - [Look at Me!, Released December 30, 2015](https://music.theotgnetwork.com/2026/12/look-at-me-released-december-30-2015.html) | 2026-12-30 | Labels: 2015, December 30, Look at Me!, Music
 - [Get It on the Floor, Released December 30, 2003](https://music.theotgnetwork.com/2026/12/get-it-on-floor-released-december-30.html) | 2026-12-30 | Labels: 2003, December 30, Get It on the Floor, Music
@@ -382,7 +383,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Play the Guitar: B.o.B, André 3000 Single, December 27, 2011](https://music.theotgnetwork.com/2026/12/play-the-guitar-bob-andre-3000.html) | 2026-12-27 | Labels: André 3000, B.o.B, December 27, Hip Hop, Music, Singles
 - [The Cellar Door Sessions 1970: Miles Davis, December 27, 2005](https://music.theotgnetwork.com/2026/12/miles-davis-cellar-door-sessions-1970.html) | 2026-12-27 | Labels: Box Sets, December 27, Jazz Fusion, Live Albums, Miles Davis, Music
 - [Radio City Music Hall: Opened December 27, 1932](https://music.theotgnetwork.com/2026/12/radio-city-music-hall-opened-1932.html) | 2026-12-27 | Labels: December 27, Landmarks, Live Music, Music, New York City, Radio City Music Hall, Venues
-- [Phil Spector: Born December 26, 1939](https://music.theotgnetwork.com/2026/12/phil-spector-born-december-1939.html) | 2026-12-26 | Labels: Birthday, Music History, Phil Spector, Philles Records, Wall of Sound
 
 ## O.T.G Shoes (Lane blog)
 
