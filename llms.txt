@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-31T17:05:05Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-31T18:08:05Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [John Kirby, Born December 31, 1908](https://music.theotgnetwork.com/2026/12/john-kirby-born-december-31-1908.html): O.T.G Music, 2026-12-31. Labels: 1908, Almanac, December 31, John Kirby, Music
+- [A Total Lunar Eclipse Will Darken the Moon on December 31, 2028](https://www.supplythework.xyz/2026/12/total-lunar-eclipse-december-31-2028.html): Supply The Work, 2026-12-31. Labels: Astronomy, December 2028 Lunar Eclipse, Lunar Eclipse
+- [Apple's '1984' Ad First Aired December 31, 1983 — The Minute That Changed Advertising](https://www.supplythework.xyz/2026/12/apple-1984-ad-first-aired-december-31-1983.html): Supply The Work, 2026-12-31. Labels: 1984 Advertisement, Apple, Macintosh
 - [Paul Casanova Was Born December 31, 1941 — The Cuban Catcher Behind Baseball's Longest Night Game](https://www.otgdailynews.com/2026/12/paul-casanova-born-december-31-1941.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, Baseball, December 31, Paul Casanova, Sports
 - [John Denver, Born December 31, 1943](https://culture.theotgnetwork.com/2026/12/john-denver-born-december-31-1943.html): O.T.G Culture, 2026-12-31. Labels: 1943, Culture, December 31, John Denver
 - [Yosef Ben-Jochannan, Born December 31, 1918](https://history.theotgnetwork.com/2026/12/yosef-ben-jochannan-born-december-31.html): O.T.G History, 2026-12-31. Labels: 1918, Almanac, Black History, December 31, History
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Nipsey Hussle Released Mailbox Money on New Year's Eve 2014](https://www.pariseighty.blog/2026/12/nipsey-hussle-mailbox-money-new-years-eve-2014.html): PARIS EIGHTY, 2026-12-31. Labels: Hip-Hop, Mailbox Money, Music, Nipsey Hussle
 - [Juanita Moore, Remembered at the Turn of 2013–2014](https://history.theotgnetwork.com/2026/12/juanita-moore-remembered-at-turn-of.html): O.T.G History, 2026-12-31. Labels: 2013, Almanac, Black History, December 31, History
 - [Provine Bradley, Died December 31, 1986](https://sports.theotgnetwork.com/2026/12/provine-bradley-died-december-31-1986.html): O.T.G Sports, 2026-12-31. Labels: 1986, December 31, Provine Bradley, Sports
-- [December 2028 Lunar Eclipse](https://space.theotgnetwork.com/2026/12/december-2028-lunar-eclipse.html): O.T.G Space, 2026-12-31. Labels: Astronomy, December 2028 lunar eclipse, December 31 2028
-- [Kendrick Lamar Released His Debut EP on December 31, 2009 — The Night K.Dot Became Kendrick](https://www.pariseighty.blog/2026/12/kendrick-lamar-ep-december-31-2009.html): PARIS EIGHTY, 2026-12-31. Labels: Hip-Hop, Kendrick Lamar, Music
-- [Gabby Douglas, Born December 31, 1995](https://history.theotgnetwork.com/2026/12/gabby-douglas-born-december-31-1995.html): O.T.G History, 2026-12-31. Labels: 1995, Almanac, Black History, December 31, Gabby Douglas
 
 ## Optional
 

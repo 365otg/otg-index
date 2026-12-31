@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T17:05:05Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T18:08:05Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -88,8 +88,10 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 4.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 6.
 
+- [A Total Lunar Eclipse Will Darken the Moon on December 31, 2028](https://www.supplythework.xyz/2026/12/total-lunar-eclipse-december-31-2028.html) | 2026-12-31 | Labels: Astronomy, December 2028 Lunar Eclipse, Lunar Eclipse
+- [Apple's '1984' Ad First Aired December 31, 1983 — The Minute That Changed Advertising](https://www.supplythework.xyz/2026/12/apple-1984-ad-first-aired-december-31-1983.html) | 2026-12-31 | Labels: 1984 Advertisement, Apple, Macintosh
 - [December 1982 Lunar Eclipse — The Super Blue Blood Moon of December 30, 1982](https://www.supplythework.xyz/2026/12/december-1982-lunar-eclipse-december-30-1982.html) | 2026-12-30 | Labels: Astronomy, Lunar Eclipse, Space
 - [December 1963 Lunar Eclipse — The Total Eclipse of December 30, 1963](https://www.supplythework.xyz/2026/12/december-1963-lunar-eclipse-december-30-1963.html) | 2026-12-30 | Labels: Astronomy, Lunar Eclipse, Space
 - [Lamborghini Huracán's Ten-Year Run Ends — December 29, 2024](https://www.supplythework.xyz/2026/12/lamborghini-huracan-ten-year-run-ends.html) | 2026-12-29 | Labels: cars, Lamborghini, Lamborghini Huracán
@@ -226,7 +228,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 38.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 36.
 
 - [Going Places, Released December 31, 1938](https://movies.theotgnetwork.com/2026/12/going-places-released-december-31-1938.html) | 2026-12-31 | Labels: 1938, December 31, Film, Going Places
 - [Duel in the Sun](https://movies.theotgnetwork.com/2026/12/duel-in-sun.html) | 2026-12-31 | Labels: December 31, Duel in the Sun, Film
@@ -264,8 +266,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Monterey Pop: Opened December 26, 1968 at Lincoln Center](https://movies.theotgnetwork.com/2026/12/monterey-pop-opened-1968.html) | 2026-12-26 | Labels: Concert Film, D. A. Pennebaker, December 26, Documentary, Monterey Pop
 - [Dolly Parton: Here I Am: Released December 26, 2019](https://movies.theotgnetwork.com/2026/12/dolly-parton-here-i-am.html) | 2026-12-26 | Labels: Country Music, December 26, Documentary, Dolly Parton, Netflix
 - [Abby: The Blaxploitation Horror of December 25, 1974](https://movies.theotgnetwork.com/2026/12/abby-movie-december-1974.html) | 2026-12-25 | Labels: Abby, Blaxploitation, Carol Speed, December 25, William Girdler
-- [Stepmom: Roberts and Sarandon, Released December 25, 1998](https://movies.theotgnetwork.com/2026/12/stepmom-movie-december-1998.html) | 2026-12-25 | Labels: Chris Columbus, December 25, Julia Roberts, Stepmom, Susan Sarandon
-- [Kate & Leopold: Released on December 25, 2001](https://movies.theotgnetwork.com/2026/12/kate-and-leopold-december-2001.html) | 2026-12-25 | Labels: December 25, Hugh Jackman, Kate & Leopold, Meg Ryan, Miramax
 
 ## The Journeyman Guild (Lane blog)
 
@@ -332,6 +332,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [John Kirby, Born December 31, 1908](https://music.theotgnetwork.com/2026/12/john-kirby-born-december-31-1908.html) | 2026-12-31 | Labels: 1908, Almanac, December 31, John Kirby, Music
 - [Hayden Thompson, Died December 31, 2025](https://music.theotgnetwork.com/2026/12/hayden-thompson-died-december-31-2025.html) | 2026-12-31 | Labels: 2025, Almanac, December 31, Hayden Thompson, Music
 - [Facts, Released December 31, 2015](https://music.theotgnetwork.com/2026/12/facts-released-december-31-2015.html) | 2026-12-31 | Labels: 2015, Almanac, December 31, Facts, Music
 - [The Island Def Jam Music Group, Formed December 31, 1998](https://music.theotgnetwork.com/2027/01/the-island-def-jam-music-group-formed.html) | 2026-12-31 | Labels: 1998, December 31, Island Def Jam Music Group, Music
@@ -381,7 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Peter Sinfield: King Crimson Lyricist Born December 27, 1943](https://music.theotgnetwork.com/2026/12/peter-sinfield-born-december-1943.html) | 2026-12-27 | Labels: December 27, King Crimson, Lyricist, Peter Sinfield, Progressive Rock
 - [Jack McVea: Saxophonist Died December 27, 2000](https://music.theotgnetwork.com/2026/12/jack-mcvea-died-december-2000.html) | 2026-12-27 | Labels: December 27, Jack McVea, Jazz, Rhythm and Blues, Saxophone
 - [JackBoys: Travis Scott Album Released December 27, 2019](https://music.theotgnetwork.com/2026/12/travis-scott-jackboys-december-2019.html) | 2026-12-27 | Labels: Cactus Jack Records, December 27, Hip Hop Albums, JackBoys, Travis Scott
-- [Had Enough: Don Toliver, Quavo and Offset, December 27, 2019](https://music.theotgnetwork.com/2026/12/had-enough-don-toliver-jackboys.html) | 2026-12-27 | Labels: Cactus Jack, December 27, Don Toliver, Hip Hop, JackBoys, Music
 
 ## O.T.G Shoes (Lane blog)
 
