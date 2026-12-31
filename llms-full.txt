@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T20:58:44Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T21:03:40Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -332,6 +332,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Mailbox Money, Released December 31, 2014](https://music.theotgnetwork.com/2026/12/mailbox-money-released-december-31-2014.html) | 2026-12-31 | Labels: 2014, Almanac, December 31, Mailbox Money, Music
 - [Love Chronicles, Released December 31, 2003](https://music.theotgnetwork.com/2026/12/love-chronicles-released-december-31.html) | 2026-12-31 | Labels: 2003, Almanac, December 31, Love Chronicles, Music
 - [Kendrick Lamar EP, Released December 31, 2009](https://music.theotgnetwork.com/2026/12/kendrick-lamar-ep-released-december-31.html) | 2026-12-31 | Labels: 2009, Almanac, December 31, Kendrick Lamar EP, Music
 - [John Kirby, Born December 31, 1908](https://music.theotgnetwork.com/2026/12/john-kirby-born-december-31-1908.html) | 2026-12-31 | Labels: 1908, Almanac, December 31, John Kirby, Music
@@ -381,7 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [King Kong: Jibbs and Chamillionaire Released December 27, 2006](https://music.theotgnetwork.com/2026/12/king-kong-jibbs-and-chamillionaire.html) | 2026-12-27 | Labels: Chamillionaire, David Banner, December 27, HIP HOP, Jibbs, King Kong, Music History, On This Day
 - [It's OK: CeeLo Green Released December 27, 2010](https://music.theotgnetwork.com/2026/12/its-ok-ceelo-green-released-december-27.html) | 2026-12-27 | Labels: CeeLo Green, December 27, Elektra, It's OK, Music History, On This Day, Soul, The Lady Killer
 - [Here We Go Again: Governor and 50 Cent Released December 27, 2010](https://music.theotgnetwork.com/2026/12/here-we-go-again-governor-and-50-cent.html) | 2026-12-27 | Labels: 50 Cent, December 27, G-Note, G-Unit, Governor, Here We Go Again, HIP HOP, Music History, On This Day, r&b
-- [Peter Sinfield: King Crimson Lyricist Born December 27, 1943](https://music.theotgnetwork.com/2026/12/peter-sinfield-born-december-1943.html) | 2026-12-27 | Labels: December 27, King Crimson, Lyricist, Peter Sinfield, Progressive Rock
 
 ## O.T.G Shoes (Lane blog)
 
