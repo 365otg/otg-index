@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T14:38:11Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T15:08:39Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 14.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 16.
 
+- [Hayden Thompson Died December 31, 2025 — The Rockabilly Voice of Love My Baby](https://www.pariseighty.blog/2026/12/hayden-thompson-died-december-31-2025.html) | 2026-12-31 | Labels: Hayden Thompson, Love My Baby, Phillips International, Rockabilly
+- [John Kirby Was Born December 31, 1908 — The Bassist Who Invented Chamber Jazz](https://www.pariseighty.blog/2026/12/john-kirby-born-december-31-1908.html) | 2026-12-31 | Labels: Buster Bailey, Chamber Jazz, Jazz, John Kirby
 - [Nipsey Hussle Released Mailbox Money on New Year's Eve 2014](https://www.pariseighty.blog/2026/12/nipsey-hussle-mailbox-money-new-years-eve-2014.html) | 2026-12-31 | Labels: Hip-Hop, Mailbox Money, Music, Nipsey Hussle
 - [Kendrick Lamar Released His Debut EP on December 31, 2009 — The Night K.Dot Became Kendrick](https://www.pariseighty.blog/2026/12/kendrick-lamar-ep-december-31-2009.html) | 2026-12-31 | Labels: Hip-Hop, Kendrick Lamar, Music
 - [Donna Summer Was Born December 31, 1948 — Boston's Queen of Disco](https://www.pariseighty.blog/2026/12/donna-summer-born-december-31-1948.html) | 2026-12-31 | Labels: Black History, Boston, Disco, Donna Summer
@@ -101,6 +103,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Watch Night (Freedom's Eve), December 31, 1862](https://history.theotgnetwork.com/2026/12/watch-night-freedoms-eve-december-31.html) | 2026-12-31 | Labels: 1862, Almanac, Black History, December 31, History, Watch Night (Freedom's Eve)
 - [Theresa Harris, Born December 31, 1906](https://history.theotgnetwork.com/2026/12/theresa-harris-born-december-31-1906.html) | 2026-12-31 | Labels: 1906, Almanac, Black History, December 31, History, Movies, Theresa Harris
 - [Rosalind Cash, Born December 31, 1938](https://history.theotgnetwork.com/2026/12/rosalind-cash-born-december-31-1938.html) | 2026-12-31 | Labels: 1938, Almanac, Black History, December 31, History, Movies, Rosalind Cash
 - [Odetta, Born December 31, 1930](https://history.theotgnetwork.com/2026/12/odetta-born-december-31-1930.html) | 2026-12-31 | Labels: 1930, Almanac, Black History, December 31, History, Music, Odetta
@@ -150,7 +153,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Jack Johnson: Won the Heavyweight Title December 26, 1908](https://history.theotgnetwork.com/2026/12/jack-johnson-wins-title-december-1908.html) | 2026-12-26 | Labels: Black History, Boxing, December 26, Jack Johnson, O.T.G History
 - [Ozzie Smith: Born December 26, 1954](https://history.theotgnetwork.com/2026/12/ozzie-smith-born-1954.html) | 2026-12-26 | Labels: Baseball, December 26, Hall of Fame, Ozzie Smith, St. Louis Cardinals
 - [Reggie White: Died December 26, 2004](https://history.theotgnetwork.com/2026/12/reggie-white-died-2004.html) | 2026-12-26 | Labels: December 26, Green Bay Packers, NFL, Philadelphia Eagles, Reggie White
-- [James Harden: The Record Game of December 26, 2013](https://history.theotgnetwork.com/2026/12/james-harden-record-game-2013.html) | 2026-12-26 | Labels: December 26, Houston Rockets, James Harden, Memphis Grizzlies, NBA Records
 
 ## O.T.G Sports (Lane blog)
 
@@ -223,8 +225,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 42.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 40.
 
+- [Going Places, Released December 31, 1938](https://movies.theotgnetwork.com/2026/12/going-places-released-december-31-1938.html) | 2026-12-31 | Labels: 1938, December 31, Film, Going Places
 - [Duel in the Sun](https://movies.theotgnetwork.com/2026/12/duel-in-sun.html) | 2026-12-31 | Labels: December 31, Duel in the Sun, Film
 - [The McGuerins from Brooklyn, Released December 31, 1942](https://movies.theotgnetwork.com/2027/01/the-mcguerins-from-brooklyn-released.html) | 2026-12-31 | Labels: 1942, Almanac, December 31, Film, Movies, The McGuerins from Brooklyn
 - [Twist Around the Clock, Released December 30, 1961](https://movies.theotgnetwork.com/2026/12/twist-around-clock-released-december-30.html) | 2026-12-31 | Labels: 1961, December 30, Film, Twist Around the Clock
@@ -264,9 +267,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Kate & Leopold: Released on December 25, 2001](https://movies.theotgnetwork.com/2026/12/kate-and-leopold-december-2001.html) | 2026-12-25 | Labels: December 25, Hugh Jackman, Kate & Leopold, Meg Ryan, Miramax
 - [Grumpy Old Men: Lemmon and Matthau on December 25, 1993](https://movies.theotgnetwork.com/2026/12/grumpy-old-men-december-1993.html) | 2026-12-25 | Labels: December 25, Grumpy Old Men, Jack Lemmon, Walter Matthau, Warner Bros.
 - [Sex and the Single Girl: Released December 25, 1964](https://movies.theotgnetwork.com/2026/12/sex-and-the-single-girl-1964.html) | 2026-12-25 | Labels: December 25, Natalie Wood, Sex and the Single Girl, Tony Curtis, Warner Bros.
-- [Extremely Loud & Incredibly Close: Opened December 25, 2011](https://movies.theotgnetwork.com/2026/12/extremely-loud-incredibly-close-2011.html) | 2026-12-25 | Labels: December 25, Extremely Loud & Incredibly Close, Sandra Bullock, Tom Hanks, Warner Bros.
-- [The Member of the Wedding: The Christmas Opening](https://movies.theotgnetwork.com/2026/12/the-member-of-the-wedding-opening.html) | 2026-12-25 | Labels: Carson McCullers, December 25, Ethel Waters, Julie Harris, The Member of the Wedding
-- [The Faculty: Rodriguez's Christmas Day Horror](https://movies.theotgnetwork.com/2026/12/the-faculty-christmas-day-horror.html) | 2026-12-25 | Labels: Christmas Day Releases, December 25, Kevin Williamson, Robert Rodriguez, The Faculty
 
 ## The Journeyman Guild (Lane blog)
 
