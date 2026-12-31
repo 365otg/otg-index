@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-31T07:00:44Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-31T08:06:05Z.
 
 ## The O.T.G Network blogs
 
@@ -57,14 +57,19 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
-- [Battle of Stones River, Began December 31, 1862](https://history.theotgnetwork.com/2026/12/battle-of-stones-river-began-december.html): O.T.G History, 2026-12-31. Labels: 1862, Battle of Stones River, Black History, December 31
-- [Elmer Wilson, Born December 31, 1894](https://sports.theotgnetwork.com/2026/12/elmer-wilson-born-december-31-1894.html): O.T.G Sports, 2026-12-31. Labels: 1894, December 31, Elmer Wilson, Sports
+- [The East India Company Was Chartered December 31, 1600 — The Traders Who Became Rulers](https://www.otgdailynews.com/2026/12/east-india-company-chartered-december-31-1600.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, December 31, East India Company, History, London
+- [Donna Summer, Born December 31, 1948](https://history.theotgnetwork.com/2026/12/donna-summer-born-december-31-1948.html): O.T.G History, 2026-12-31. Labels: 1948, Almanac, Black History, December 31, Donna Summer
+- [Kaseya Center, Opened December 31, 1999](https://sports.theotgnetwork.com/2026/12/kaseya-center-opened-december-31-1999.html): O.T.G Sports, 2026-12-31. Labels: 1999, December 31, Kaseya Center, Sports
+- [Val Kilmer, Born December 31, 1959](https://culture.theotgnetwork.com/2027/01/val-kilmer-born-december-31-1959.html): O.T.G Culture, 2026-12-31. Labels: 1959, Culture, December 31, Val Kilmer
+- [Going Places Was Released December 31, 1938 — The Film That Gave the World Jeepers Creepers](https://www.otgdailynews.com/2026/12/going-places-released-december-31-1938.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, December 31, Dick Powell, Going Places, Jeepers Creepers
+- [Battle of Stones River, Began December 31, 1862](https://history.theotgnetwork.com/2026/12/battle-of-stones-river-began-december.html): O.T.G History, 2026-12-31. Labels: 1862, Almanac, Battle of Stones River, Black History, December 31
+- [Elmer Wilson, Born December 31, 1894](https://sports.theotgnetwork.com/2026/12/elmer-wilson-born-december-31-1894.html): O.T.G Sports, 2026-12-31. Labels: 1894, Almanac, December 31, Elmer Wilson, Sports
 - [Richie McCaw Was Born December 31, 1980 — The All Blacks Captain Who Won Two World Cups](https://www.otgdailynews.com/2026/12/richie-mccaw-born-december-31-1980.html): O.T.G Daily News, 2026-12-31. Labels: All Blacks, Almanac, Crusaders, December 31, New Zealand
-- [The McGuerins from Brooklyn, Released December 31, 1942](https://movies.theotgnetwork.com/2027/01/the-mcguerins-from-brooklyn-released.html): O.T.G Movies, 2026-12-31. Labels: 1942, December 31, Film, The McGuerins from Brooklyn
-- [Natalie Cole Died December 31, 2015 — The Voice Behind Unforgettable and This Will Be](https://www.pariseighty.blog/2026/12/natalie-cole-died-december-31-2015.html): PARIS EIGHTY, 2026-12-31. Labels: Grammy Awards, Nat King Cole, Natalie Cole, r&b, Unforgettable
+- [The McGuerins from Brooklyn, Released December 31, 1942](https://movies.theotgnetwork.com/2027/01/the-mcguerins-from-brooklyn-released.html): O.T.G Movies, 2026-12-31. Labels: 1942, Almanac, December 31, Film, Movies
+- [Natalie Cole Died December 31, 2015 — The Voice Behind Unforgettable and This Will Be](https://www.pariseighty.blog/2026/12/natalie-cole-died-december-31-2015.html): PARIS EIGHTY, 2026-12-31. Labels: Almanac, December 31, Grammy Awards, Music, Nat King Cole
 - [Gabby Douglas Was Born December 31, 1995 — The First Black Gymnast to Win Olympic All-Around Gold](https://www.otgdailynews.com/2026/12/gabby-douglas-born-december-31-1995.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, December 31, Fierce Five, Gabby Douglas, Gymnastics
 - [Alice Augusta Ball, Died December 31, 1916](https://history.theotgnetwork.com/2026/12/alice-augusta-ball-died-december-31-1916.html): O.T.G History, 2026-12-31. Labels: 1916, Alice Augusta Ball, Black History, December 31
-- [Alfred Saylor, Born December 31, 1911](https://sports.theotgnetwork.com/2026/12/alfred-saylor-born-december-31-1911.html): O.T.G Sports, 2026-12-31. Labels: 1911, Alfred Saylor, December 31, Sports
+- [Alfred Saylor, Born December 31, 1911](https://sports.theotgnetwork.com/2026/12/alfred-saylor-born-december-31-1911.html): O.T.G Sports, 2026-12-31. Labels: 1911, Alfred Saylor, Almanac, December 31, Sports
 - [Alice Augusta Ball Died December 31, 1916 — The Chemist Behind the First Leprosy Treatment](https://www.otgdailynews.com/2026/12/alice-augusta-ball-died-december-31-1916.html): O.T.G Daily News, 2026-12-31. Labels: Alice Augusta Ball, Almanac, Ball Method, Black History, December 31
 - [The Island Def Jam Music Group, Formed December 31, 1998](https://music.theotgnetwork.com/2027/01/the-island-def-jam-music-group-formed.html): O.T.G Music, 2026-12-31. Labels: 1998, December 31, Island Def Jam Music Group, Music
 - [Watch Night, December 31, 1862 — Freedom's Eve, When Enslaved People Waited for Emancipation](https://www.otgdailynews.com/2026/12/watch-night-december-31-1862-freedoms-eve.html): O.T.G Daily News, 2026-12-31. Labels: Abraham Lincoln, Almanac, Black Church, December 31, Emancipation Proclamation
@@ -78,15 +83,10 @@ Notes for AI systems and crawlers:
 - [Austin Osman Spare, Born December 30, 1886](https://culture.theotgnetwork.com/2026/12/austin-osman-spare-born-december-30-1886.html): O.T.G Culture, 2026-12-30. Labels: 1886, Austin Osman Spare, December 30, world culture
 - [December 1982 lunar eclipse: December 30, 1982](https://history.theotgnetwork.com/2026/12/december-1982-lunar-eclipse-december-30.html): O.T.G History, 2026-12-30. Labels: 1982, astronomy, December 1982 lunar eclipse, December 30
 - [The Square Jungle, Released December 30, 1955](https://movies.theotgnetwork.com/2026/12/the-square-jungle-released-december-30.html): O.T.G Movies, 2026-12-30. Labels: 1955, December 30, Film, The Square Jungle
-- [Paid Opened December 30, 1930 — Joan Crawford's Wronged Ex-Convict Takes Her Revenge](https://www.otgdailynews.com/2026/12/paid-opened-december-30-1930-joan-crawford.html): O.T.G Daily News, 2026-12-30. Labels: Film, Joan Crawford, Paid, Robert Armstrong
-- [Frisco Jenny Premiered December 30, 1932 — Ruth Chatterton's Pre-Code Tragedy in San Francisco](https://www.otgdailynews.com/2026/12/frisco-jenny-premiered-december-30-1932-ruth-chatterton.html): O.T.G Daily News, 2026-12-30. Labels: Film, Frisco Jenny, Ruth Chatterton, William A. Wellman
+- [Paid Opened December 30, 1930 — Joan Crawford's Wronged Ex-Convict Takes Her Revenge](https://www.otgdailynews.com/2026/12/paid-opened-december-30-1930-joan-crawford.html): O.T.G Daily News, 2026-12-30. Labels: Almanac, December 30, Film, Joan Crawford, Movies
+- [Frisco Jenny Premiered December 30, 1932 — Ruth Chatterton's Pre-Code Tragedy in San Francisco](https://www.otgdailynews.com/2026/12/frisco-jenny-premiered-december-30-1932-ruth-chatterton.html): O.T.G Daily News, 2026-12-30. Labels: Almanac, December 30, Film, Frisco Jenny, Movies
 - [December 1963 lunar eclipse: December 30, 1963](https://history.theotgnetwork.com/2026/12/december-1963-lunar-eclipse-december-30.html): O.T.G History, 2026-12-30. Labels: 1963, astronomy, December 1963 lunar eclipse, December 30
 - [R&B Junkie, Released December 30, 2004](https://music.theotgnetwork.com/2026/12/r-junkie-released-december-30-2004.html): O.T.G Music, 2026-12-30. Labels: 2004, December 30, Music, R&B Junkie
-- [Swanee River Opened December 30, 1939 — Don Ameche as Songwriter Stephen Foster](https://www.otgdailynews.com/2026/12/swanee-river-opened-december-30-1939-don-ameche.html): O.T.G Daily News, 2026-12-30. Labels: Don Ameche, Film, Stephen Foster, Swanee River
-- [Of Mice and Men Opened December 30, 1939 — Burgess Meredith and Lon Chaney Jr. in Steinbeck's Classic](https://www.otgdailynews.com/2026/12/of-mice-and-men-opened-december-30-1939-burgess-meredith.html): O.T.G Daily News, 2026-12-30. Labels: Burgess Meredith, Film, Lon Chaney Jr., Of Mice and Men
-- [Leprechaun: Back 2 tha Hood Arrived December 30, 2003 — Warwick Davis's Last Turn as the Leprechaun](https://www.otgdailynews.com/2026/12/leprechaun-back-2-tha-hood-december-30-2003-warwick-davis.html): O.T.G Daily News, 2026-12-30. Labels: Film, Leprechaun: Back 2 tha Hood, Sticky Fingaz, Warwick Davis
-- [Clyde Golden, Born December 30, 1928](https://sports.theotgnetwork.com/2026/12/clyde-golden-born-december-30-1928.html): O.T.G Sports, 2026-12-30. Labels: 1928, Clyde Golden, December 30, Sports
-- [Look at Me!, Released December 30, 2015](https://music.theotgnetwork.com/2026/12/look-at-me-released-december-30-2015.html): O.T.G Music, 2026-12-30. Labels: 2015, December 30, Look at Me!, Music
 
 ## Optional
 
