@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T20:00:40Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T20:58:44Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Duel in the Sun Premiered December 31, 1946 — Selznick's Epic Western](https://www.otgdailynews.com/2026/12/duel-in-the-sun-premiered-december-31-1946-selznick-western.html) | 2026-12-31 | Labels: Almanac, December 31, Duel in the Sun, Gregory Peck, Jennifer Jones, King Vidor, Movies
+- [Val Kilmer Was Born December 31, 1959 — Iceman, Batman, Doc Holliday](https://www.otgdailynews.com/2026/12/val-kilmer-born-december-31-1959-iceman-batman-doc-holliday.html) | 2026-12-31 | Labels: Almanac, Batman, December 31, Movies, Tombstone, Top Gun, Val Kilmer
 - [The General Premiered December 31, 1926 — Buster Keaton's Train Chase That Became a Classic](https://www.otgdailynews.com/2026/12/the-general-premiered-december-31-1926.html) | 2026-12-31 | Labels: Almanac, Buster Keaton, December 31, Movies, Silent Film, The General
 - [Paul Casanova Was Born December 31, 1941 — The Cuban Catcher Behind Baseball's Longest Night Game](https://www.otgdailynews.com/2026/12/paul-casanova-born-december-31-1941.html) | 2026-12-31 | Labels: Almanac, Baseball, December 31, Paul Casanova, Sports, Washington Senators
 - [Yosef Ben-Jochannan Was Born December 31, 1918 — The Historian They Called Dr. Ben](https://www.otgdailynews.com/2026/12/yosef-ben-jochannan-born-december-31-1918.html) | 2026-12-31 | Labels: African History, Almanac, Black History, December 31, Dr. Ben, History, Yosef Ben-Jochannan
@@ -61,13 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [O.T.G Daily News Reports — December 30, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-30-2026.html) | 2026-12-30 | Labels: Almanac, December 30, O.T.G Daily News, Podcast
 - [Head Office Opened December 29, 1985 — Judge Reinhold's Corporate Satire](https://www.otgdailynews.com/2026/12/head-office-opened-december-29-1985.html) | 2026-12-30 | Labels: Film, Head Office, Judge Reinhold, Ken Finkleman
 - [The French Line Premiered December 29, 1953 — Jane Russell's 3D Musical](https://www.otgdailynews.com/2026/12/the-french-line-premiered-december-29-1953.html) | 2026-12-30 | Labels: Film, Howard Hughes, Jane Russell, The French Line
-- [The Book of Boba Fett Premiered December 29, 2021 — Boba Fett Takes Tatooine](https://www.otgdailynews.com/2026/12/the-book-of-boba-fett-premiered-december-29-2021.html) | 2026-12-30 | Labels: Boba Fett, Film, Star Wars, The Book of Boba Fett
-- [Ted Danson Was Born December 29, 1947 — Cheers' Sam Malone](https://www.otgdailynews.com/2026/12/ted-danson-born-december-29-1947.html) | 2026-12-30 | Labels: Cheers, Culture, Sam Malone, Ted Danson
 
 ## Paris Eighty (House blog)
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 18.
 
+- [Usher's Rhythm City Volume One: Caught Up Aired December 31, 2004](https://www.pariseighty.blog/2026/12/usher-rhythm-city-volume-one-caught-up-december-31-2004.html) | 2026-12-31 | Labels: Caught Up, Confessions, Rhythm City, Usher
 - [PSY Was Born December 31, 1977 — The 'Gangnam Style' Star Who Made History](https://www.pariseighty.blog/2026/12/psy-born-december-31-1977.html) | 2026-12-31 | Labels: Gangnam Style, K-Pop, PSY
 - [John Denver Was Born December 31, 1943 — The Voice of 'Country Roads'](https://www.pariseighty.blog/2026/12/john-denver-born-december-31-1943.html) | 2026-12-31 | Labels: Country Roads, John Denver, Music
 - [Ricky Nelson Died December 31, 1985 — The Teen Idol Lost on New Year's Eve](https://www.pariseighty.blog/2026/12/ricky-nelson-died-december-31-1985.html) | 2026-12-31 | Labels: Garden Party, Ozzie and Harriet, Rick Nelson, Ricky Nelson
@@ -85,7 +86,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [B.o.B's "Play the Guitar" Featuring André 3000 Arrived December 27, 2011](https://www.pariseighty.blog/2026/12/b-o-b-play-the-guitar-andre-3000-december-27-2011.html) | 2026-12-27 | Labels: André 3000, B.o.B, Grand Hustle Records, Music
 - [Governor's "Here We Go Again" Featuring 50 Cent Dropped December 27, 2010](https://www.pariseighty.blog/2026/12/governor-here-we-go-again-50-cent-december-27-2010.html) | 2026-12-27 | Labels: 50 Cent, G-Unit Records, Governor, Music
 - [Radio City Music Hall Opened December 27, 1932 — The Showplace of the Nation](https://www.pariseighty.blog/2026/12/radio-city-music-hall-opened-december-27-1932.html) | 2026-12-27 | Labels: Music, Radio City Music Hall, Rockefeller Center, Rockettes
-- [Rap vs. Grime Turns 11 — Chip's Christmas Day Mixtape, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_601.html) | 2026-12-25 | Labels: Chip, Grime, Rap vs. Grime, Stormzy
 
 ## Supply The Work (House blog)
 

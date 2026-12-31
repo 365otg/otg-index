@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-31T20:00:40Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-31T20:58:44Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Duel in the Sun Premiered December 31, 1946 — Selznick's Epic Western](https://www.otgdailynews.com/2026/12/duel-in-the-sun-premiered-december-31-1946-selznick-western.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, December 31, Duel in the Sun, Gregory Peck, Jennifer Jones
+- [Usher's Rhythm City Volume One: Caught Up Aired December 31, 2004](https://www.pariseighty.blog/2026/12/usher-rhythm-city-volume-one-caught-up-december-31-2004.html): PARIS EIGHTY, 2026-12-31. Labels: Caught Up, Confessions, Rhythm City, Usher
+- [Val Kilmer Was Born December 31, 1959 — Iceman, Batman, Doc Holliday](https://www.otgdailynews.com/2026/12/val-kilmer-born-december-31-1959-iceman-batman-doc-holliday.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, Batman, December 31, Movies, Tombstone
 - [Love Chronicles, Released December 31, 2003](https://music.theotgnetwork.com/2026/12/love-chronicles-released-december-31.html): O.T.G Music, 2026-12-31. Labels: 2003, Almanac, December 31, Love Chronicles, Music
 - [PSY Was Born December 31, 1977 — The 'Gangnam Style' Star Who Made History](https://www.pariseighty.blog/2026/12/psy-born-december-31-1977.html): PARIS EIGHTY, 2026-12-31. Labels: Gangnam Style, K-Pop, PSY
 - [Kendrick Lamar EP, Released December 31, 2009](https://music.theotgnetwork.com/2026/12/kendrick-lamar-ep-released-december-31.html): O.T.G Music, 2026-12-31. Labels: 2009, Almanac, December 31, Kendrick Lamar EP, Music
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [East India Company](https://culture.theotgnetwork.com/2026/12/east-india-company.html): O.T.G Culture, 2026-12-31. Labels: Culture, December 31, East India Company
 - [Eddie Bernice Johnson Died December 31, 2023 — The Nurse Who Served 30 Years in Congress](https://www.otgdailynews.com/2026/12/eddie-bernice-johnson-died-december-31-2023.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, Black History, Congress, December 31, Eddie Bernice Johnson
 - [Rosalind Cash Was Born December 31, 1938 — The Omega Man and General Hospital](https://www.otgdailynews.com/2026/12/blog-post_31.html): O.T.G Daily News, 2026-12-31. Labels: Actress, Almanac, Black History, December 31, Movies
-- [Odetta, Born December 31, 1930](https://history.theotgnetwork.com/2026/12/odetta-born-december-31-1930.html): O.T.G History, 2026-12-31. Labels: 1930, Almanac, Black History, December 31, History
-- [Richie McCaw, Born December 31, 1980](https://sports.theotgnetwork.com/2026/12/richie-mccaw-born-december-31-1980.html): O.T.G Sports, 2026-12-31. Labels: 1980, December 31, Richie McCaw, Sports
-- [Duel in the Sun](https://movies.theotgnetwork.com/2026/12/duel-in-sun.html): O.T.G Movies, 2026-12-31. Labels: December 31, Duel in the Sun, Film
 
 ## Optional
 
