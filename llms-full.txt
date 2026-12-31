@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T12:59:51Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T14:03:12Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Theresa Harris Was Born December 31, 1906 — Hollywood's Most Seen Uncredited Actress](https://www.otgdailynews.com/2026/12/theresa-harris-born-december-31-1906.html) | 2026-12-31 | Labels: Actress, Almanac, Black History, December 31, Film, Movies, Theresa Harris
 - [Eddie Bernice Johnson Died December 31, 2023 — The Nurse Who Served 30 Years in Congress](https://www.otgdailynews.com/2026/12/eddie-bernice-johnson-died-december-31-2023.html) | 2026-12-31 | Labels: Almanac, Black History, Congress, December 31, Eddie Bernice Johnson, History, Texas
 - [Rosalind Cash Was Born December 31, 1938 — The Omega Man and General Hospital](https://www.otgdailynews.com/2026/12/blog-post_31.html) | 2026-12-31 | Labels: Actress, Almanac, Black History, December 31, Movies, Rosalind Cash, The Omega Man
 - [The Battle of Stones River Began December 31, 1862 — Bragg Struck First at Murfreesboro](https://www.otgdailynews.com/2026/12/battle-of-stones-river-began-december-31-1862.html) | 2026-12-31 | Labels: Almanac, Battle of Stones River, Black History, Civil War, December 31, Murfreesboro
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Jude Law Was Born December 29, 1972 — From Ripley to Dumbledore](https://www.otgdailynews.com/2026/12/jude-law-born-december-29-1972.html) | 2026-12-30 | Labels: Culture, Jude Law, Sherlock Holmes, The Talented Mr. Ripley
 - [Jimmy Carter Died December 29, 2024 — The 39th President, Gone at 100](https://www.otgdailynews.com/2026/12/jimmy-carter-died-december-29-2024.html) | 2026-12-30 | Labels: 39th President, Culture, Jimmy Carter, Plains Georgia
 - [Diego Luna Was Born December 29, 1979 — From Y Tu Mamá También to Andor](https://www.otgdailynews.com/2026/12/diego-luna-born-december-29-1979.html) | 2026-12-29 | Labels: Andor, Culture, Diego Luna, Rogue One
-- [Vivienne Westwood Died December 29, 2022 — The Punk Designer Who Dressed a Rebellion](https://www.otgdailynews.com/2026/12/vivienne-westwood-died-december-29-2022.html) | 2026-12-29 | Labels: Culture, Fashion, Punk, Vivienne Westwood
 
 ## Paris Eighty (House blog)
 
@@ -99,8 +99,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 49.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Theresa Harris, Born December 31, 1906](https://history.theotgnetwork.com/2026/12/theresa-harris-born-december-31-1906.html) | 2026-12-31 | Labels: 1906, Almanac, Black History, December 31, History, Movies, Theresa Harris
+- [Rosalind Cash, Born December 31, 1938](https://history.theotgnetwork.com/2026/12/rosalind-cash-born-december-31-1938.html) | 2026-12-31 | Labels: 1938, Almanac, Black History, December 31, History, Movies, Rosalind Cash
 - [Odetta, Born December 31, 1930](https://history.theotgnetwork.com/2026/12/odetta-born-december-31-1930.html) | 2026-12-31 | Labels: 1930, Almanac, Black History, December 31, History, Music, Odetta
 - [Juanita Moore, Remembered at the Turn of 2013–2014](https://history.theotgnetwork.com/2026/12/juanita-moore-remembered-at-turn-of.html) | 2026-12-31 | Labels: 2013, Almanac, Black History, December 31, History, Juanita Moore, Movies
 - [Gabby Douglas, Born December 31, 1995](https://history.theotgnetwork.com/2026/12/gabby-douglas-born-december-31-1995.html) | 2026-12-31 | Labels: 1995, Almanac, Black History, December 31, Gabby Douglas, History, Sports
@@ -149,12 +151,13 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Ozzie Smith: Born December 26, 1954](https://history.theotgnetwork.com/2026/12/ozzie-smith-born-1954.html) | 2026-12-26 | Labels: Baseball, December 26, Hall of Fame, Ozzie Smith, St. Louis Cardinals
 - [Reggie White: Died December 26, 2004](https://history.theotgnetwork.com/2026/12/reggie-white-died-2004.html) | 2026-12-26 | Labels: December 26, Green Bay Packers, NFL, Philadelphia Eagles, Reggie White
 - [James Harden: The Record Game of December 26, 2013](https://history.theotgnetwork.com/2026/12/james-harden-record-game-2013.html) | 2026-12-26 | Labels: December 26, Houston Rockets, James Harden, Memphis Grizzlies, NBA Records
-- [Frank S. Greene Jr.: Died December 26, 2009](https://history.theotgnetwork.com/2026/12/frank-s-greene-jr-died-2009.html) | 2026-12-26 | Labels: Black History, December 26, Frank S. Greene, Silicon Valley, Technology
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 49.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Willie Spearman, Born December 31, 1899](https://sports.theotgnetwork.com/2026/12/willie-spearman-born-december-31-1899.html) | 2026-12-31 | Labels: 1899, December 31, Sports, Willie Spearman
+- [The Ice Bowl (1967 NFL Championship Game), Played December 31, 1967](https://sports.theotgnetwork.com/2026/12/the-ice-bowl-1967-nfl-championship-game.html) | 2026-12-31 | Labels: 1967, December 31, Sports, The Ice Bowl (1967 NFL Championship Game)
 - [Richie McCaw, Born December 31, 1980](https://sports.theotgnetwork.com/2026/12/richie-mccaw-born-december-31-1980.html) | 2026-12-31 | Labels: 1980, December 31, Richie McCaw, Sports
 - [Provine Bradley, Died December 31, 1986](https://sports.theotgnetwork.com/2026/12/provine-bradley-died-december-31-1986.html) | 2026-12-31 | Labels: 1986, December 31, Provine Bradley, Sports
 - [Paul Casanova, Born December 31, 1941](https://sports.theotgnetwork.com/2026/12/paul-casanova-born-december-31-1941.html) | 2026-12-31 | Labels: 1941, December 31, Paul Casanova, Sports
@@ -203,7 +206,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Julio Rojo: Cuban Catcher Died December 27, 1958](https://sports.theotgnetwork.com/2026/12/julio-rojo-died-december-1958.html) | 2026-12-27 | Labels: Catcher, Cuban Baseball, December 27, Julio Rojo, Negro Leagues
 - [Shelly-Ann Fraser-Pryce: Born December 27, 1986 in Kingston](https://sports.theotgnetwork.com/2026/12/shelly-ann-fraser-pryce-born.html) | 2026-12-27 | Labels: December 27, Jamaica, Olympics, Sports, Track and Field, World Championships
 - [Milt Laurent: Born December 26, 1901](https://sports.theotgnetwork.com/2026/12/milt-laurent-born-december-1901.html) | 2026-12-26 | Labels: Baseball History, December 26, Milt Laurent, Negro Leagues, New Orleans Crescent Stars
-- [John Tapley: Died December 26, 1956](https://sports.theotgnetwork.com/2026/12/john-tapley-died-december-1956.html) | 2026-12-26 | Labels: Akron Black Tyrites, Baseball History, December 26, John Tapley, Negro Leagues
 
 ## O.T.G Travel (Lane blog)
 
@@ -221,7 +223,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 44.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 42.
 
 - [Duel in the Sun](https://movies.theotgnetwork.com/2026/12/duel-in-sun.html) | 2026-12-31 | Labels: December 31, Duel in the Sun, Film
 - [The McGuerins from Brooklyn, Released December 31, 1942](https://movies.theotgnetwork.com/2027/01/the-mcguerins-from-brooklyn-released.html) | 2026-12-31 | Labels: 1942, Almanac, December 31, Film, Movies, The McGuerins from Brooklyn
@@ -265,8 +267,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Extremely Loud & Incredibly Close: Opened December 25, 2011](https://movies.theotgnetwork.com/2026/12/extremely-loud-incredibly-close-2011.html) | 2026-12-25 | Labels: December 25, Extremely Loud & Incredibly Close, Sandra Bullock, Tom Hanks, Warner Bros.
 - [The Member of the Wedding: The Christmas Opening](https://movies.theotgnetwork.com/2026/12/the-member-of-the-wedding-opening.html) | 2026-12-25 | Labels: Carson McCullers, December 25, Ethel Waters, Julie Harris, The Member of the Wedding
 - [The Faculty: Rodriguez's Christmas Day Horror](https://movies.theotgnetwork.com/2026/12/the-faculty-christmas-day-horror.html) | 2026-12-25 | Labels: Christmas Day Releases, December 25, Kevin Williamson, Robert Rodriguez, The Faculty
-- [To Kill a Mockingbird: The Los Angeles Opening](https://movies.theotgnetwork.com/2026/12/to-kill-a-mockingbird-opening.html) | 2026-12-25 | Labels: Christmas Day Releases, December 25, Gregory Peck, Harper Lee, To Kill a Mockingbird
-- [The Sting: Newman and Redford's Christmas Day Caper](https://movies.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-25 | Labels: Christmas Day Releases, December 25, Paul Newman, Robert Redford, The Sting
 
 ## The Journeyman Guild (Lane blog)
 
@@ -284,6 +284,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 32.
 
+- [East India Company](https://culture.theotgnetwork.com/2026/12/east-india-company.html) | 2026-12-31 | Labels: Culture, December 31, East India Company
 - [Viacom Split, December 31, 2005](https://culture.theotgnetwork.com/2027/01/viacom-split-december-31-2005.html) | 2026-12-31 | Labels: 2005, Culture, December 31, Viacom
 - [Val Kilmer, Born December 31, 1959](https://culture.theotgnetwork.com/2027/01/val-kilmer-born-december-31-1959.html) | 2026-12-31 | Labels: 1959, Culture, December 31, Val Kilmer
 - [Saddam Hussein, Executed December 30, 2006](https://culture.theotgnetwork.com/2026/12/saddam-hussein-executed-december-30-2006.html) | 2026-12-31 | Labels: 2006, Culture, December 30, Saddam Hussein
@@ -315,7 +316,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Jared Leto: Born December 26, 1971](https://culture.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-26 | Labels: Academy Award Winners, Birthday, Culture, December 26, Jared Leto, Thirty Seconds to Mars
 - [Ricky Harris: Died December 26, 2016 in Los Angeles](https://culture.theotgnetwork.com/2026/12/ricky-harris-died-december-2016.html) | 2026-12-26 | Labels: Comedy, December 26, O.T.G Culture, Ricky Harris, Snoop Dogg
 - [Kwanzaa: First Celebrated December 26, 1966](https://culture.theotgnetwork.com/2026/12/kwanzaa-first-celebrated-1966.html) | 2026-12-26 | Labels: December 26, Holidays, Kwanzaa, Maulana Karenga, Nguzo Saba
-- [Jimmy Buffett: Born on Christmas Day in Pascagoula](https://culture.theotgnetwork.com/2026/12/jimmy-buffett-born-christmas-day.html) | 2026-12-25 | Labels: December 25, Gulf Coast, Jimmy Buffett, Margaritaville, Pascagoula
 
 ## O.T.G Games (Lane blog)
 
@@ -332,6 +332,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Facts, Released December 31, 2015](https://music.theotgnetwork.com/2026/12/facts-released-december-31-2015.html) | 2026-12-31 | Labels: 2015, Almanac, December 31, Facts, Music
 - [The Island Def Jam Music Group, Formed December 31, 1998](https://music.theotgnetwork.com/2027/01/the-island-def-jam-music-group-formed.html) | 2026-12-31 | Labels: 1998, December 31, Island Def Jam Music Group, Music
 - [I Ain't Mad No More, Released December 30, 2002](https://music.theotgnetwork.com/2026/12/i-aint-mad-no-more-released-december-30.html) | 2026-12-31 | Labels: 2002, December 30, I Ain't Mad No More, Music
 - [R&B Junkie, Released December 30, 2004](https://music.theotgnetwork.com/2026/12/r-junkie-released-december-30-2004.html) | 2026-12-30 | Labels: 2004, December 30, Music, R&B Junkie
@@ -381,7 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [JackBoys: Travis Scott Album Released December 27, 2019](https://music.theotgnetwork.com/2026/12/travis-scott-jackboys-december-2019.html) | 2026-12-27 | Labels: Cactus Jack Records, December 27, Hip Hop Albums, JackBoys, Travis Scott
 - [Had Enough: Don Toliver, Quavo and Offset, December 27, 2019](https://music.theotgnetwork.com/2026/12/had-enough-don-toliver-jackboys.html) | 2026-12-27 | Labels: Cactus Jack, December 27, Don Toliver, Hip Hop, JackBoys, Music
 - [Play the Guitar: B.o.B, André 3000 Single, December 27, 2011](https://music.theotgnetwork.com/2026/12/play-the-guitar-bob-andre-3000.html) | 2026-12-27 | Labels: André 3000, B.o.B, December 27, Hip Hop, Music, Singles
-- [The Cellar Door Sessions 1970: Miles Davis, December 27, 2005](https://music.theotgnetwork.com/2026/12/miles-davis-cellar-door-sessions-1970.html) | 2026-12-27 | Labels: Box Sets, December 27, Jazz Fusion, Live Albums, Miles Davis, Music
 
 ## O.T.G Shoes (Lane blog)
 
