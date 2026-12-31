@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-31T12:01:26Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-31T12:59:51Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Eddie Bernice Johnson Died December 31, 2023 — The Nurse Who Served 30 Years in Congress](https://www.otgdailynews.com/2026/12/eddie-bernice-johnson-died-december-31-2023.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, Black History, Congress, December 31, Eddie Bernice Johnson
+- [Rosalind Cash Was Born December 31, 1938 — The Omega Man and General Hospital](https://www.otgdailynews.com/2026/12/blog-post_31.html): O.T.G Daily News, 2026-12-31. Labels: Actress, Almanac, Black History, December 31, Movies
 - [Odetta, Born December 31, 1930](https://history.theotgnetwork.com/2026/12/odetta-born-december-31-1930.html): O.T.G History, 2026-12-31. Labels: 1930, Almanac, Black History, December 31, History
 - [Richie McCaw, Born December 31, 1980](https://sports.theotgnetwork.com/2026/12/richie-mccaw-born-december-31-1980.html): O.T.G Sports, 2026-12-31. Labels: 1980, December 31, Richie McCaw, Sports
 - [Duel in the Sun](https://movies.theotgnetwork.com/2026/12/duel-in-sun.html): O.T.G Movies, 2026-12-31. Labels: December 31, Duel in the Sun, Film
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Elmer Wilson, Born December 31, 1894](https://sports.theotgnetwork.com/2026/12/elmer-wilson-born-december-31-1894.html): O.T.G Sports, 2026-12-31. Labels: 1894, Almanac, December 31, Elmer Wilson, Sports
 - [Richie McCaw Was Born December 31, 1980 — The All Blacks Captain Who Won Two World Cups](https://www.otgdailynews.com/2026/12/richie-mccaw-born-december-31-1980.html): O.T.G Daily News, 2026-12-31. Labels: All Blacks, Almanac, Crusaders, December 31, New Zealand
 - [The McGuerins from Brooklyn, Released December 31, 1942](https://movies.theotgnetwork.com/2027/01/the-mcguerins-from-brooklyn-released.html): O.T.G Movies, 2026-12-31. Labels: 1942, Almanac, December 31, Film, Movies
-- [Natalie Cole Died December 31, 2015 — The Voice Behind Unforgettable and This Will Be](https://www.pariseighty.blog/2026/12/natalie-cole-died-december-31-2015.html): PARIS EIGHTY, 2026-12-31. Labels: Almanac, December 31, Grammy Awards, Music, Nat King Cole
-- [Gabby Douglas Was Born December 31, 1995 — The First Black Gymnast to Win Olympic All-Around Gold](https://www.otgdailynews.com/2026/12/gabby-douglas-born-december-31-1995.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, December 31, Fierce Five, Gabby Douglas, Gymnastics
 
 ## Optional
 

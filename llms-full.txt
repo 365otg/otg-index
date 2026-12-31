@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T12:01:26Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T12:59:51Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Eddie Bernice Johnson Died December 31, 2023 — The Nurse Who Served 30 Years in Congress](https://www.otgdailynews.com/2026/12/eddie-bernice-johnson-died-december-31-2023.html) | 2026-12-31 | Labels: Almanac, Black History, Congress, December 31, Eddie Bernice Johnson, History, Texas
+- [Rosalind Cash Was Born December 31, 1938 — The Omega Man and General Hospital](https://www.otgdailynews.com/2026/12/blog-post_31.html) | 2026-12-31 | Labels: Actress, Almanac, Black History, December 31, Movies, Rosalind Cash, The Omega Man
 - [The Battle of Stones River Began December 31, 1862 — Bragg Struck First at Murfreesboro](https://www.otgdailynews.com/2026/12/battle-of-stones-river-began-december-31-1862.html) | 2026-12-31 | Labels: Almanac, Battle of Stones River, Black History, Civil War, December 31, Murfreesboro
 - [The McGuerins from Brooklyn: William Bendix's Taxi Comedy Opened December 31, 1942](https://www.otgdailynews.com/2026/12/mcguerins-from-brooklyn-december-31-1942.html) | 2026-12-31 | Labels: 1942, Almanac, December 31, Film, Movies, The McGuerins from Brooklyn, William Bendix
 - [The Kaseya Center Opened December 31, 1999 — Gloria Estefan Christened the Heat's New Home](https://www.otgdailynews.com/2026/12/kaseya-center-opened-december-31-1999.html) | 2026-12-31 | Labels: Almanac, December 31, Kaseya Center, Miami, Miami Heat, Sports
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Jimmy Carter Died December 29, 2024 — The 39th President, Gone at 100](https://www.otgdailynews.com/2026/12/jimmy-carter-died-december-29-2024.html) | 2026-12-30 | Labels: 39th President, Culture, Jimmy Carter, Plains Georgia
 - [Diego Luna Was Born December 29, 1979 — From Y Tu Mamá También to Andor](https://www.otgdailynews.com/2026/12/diego-luna-born-december-29-1979.html) | 2026-12-29 | Labels: Andor, Culture, Diego Luna, Rogue One
 - [Vivienne Westwood Died December 29, 2022 — The Punk Designer Who Dressed a Rebellion](https://www.otgdailynews.com/2026/12/vivienne-westwood-died-december-29-2022.html) | 2026-12-29 | Labels: Culture, Fashion, Punk, Vivienne Westwood
-- [Tom Stirman Was Born December 29, 1879 — Negro Leagues Outfielder and Manager](https://www.otgdailynews.com/2026/12/tom-stirman-born-december-29-1879.html) | 2026-12-29 | Labels: Baseball, Negro Leagues, Tom Stirman
-- [Les McCann Died December 29, 2023 — The Soul-Jazz Pianist Behind ‘Compared to What’](https://www.otgdailynews.com/2026/12/les-mccann-died-december-29-2023.html) | 2026-12-29 | Labels: Black History, Compared to What, Jazz, Les McCann
 
 ## Paris Eighty (House blog)
 
