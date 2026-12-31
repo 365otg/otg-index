@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T06:14:24Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T07:00:44Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,10 +13,11 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
-- [Gabby Douglas Was Born December 31, 1995 — The First Black Gymnast to Win Olympic All-Around Gold](https://www.otgdailynews.com/2026/12/gabby-douglas-born-december-31-1995.html) | 2026-12-31 | Labels: Fierce Five, Gabby Douglas, Gymnastics, London 2012, Olympics
-- [Alice Augusta Ball Died December 31, 1916 — The Chemist Behind the First Leprosy Treatment](https://www.otgdailynews.com/2026/12/alice-augusta-ball-died-december-31-1916.html) | 2026-12-31 | Labels: Alice Augusta Ball, Ball Method, Black History, Leprosy, University of Hawaii
-- [Watch Night, December 31, 1862 — Freedom's Eve, When Enslaved People Waited for Emancipation](https://www.otgdailynews.com/2026/12/watch-night-december-31-1862-freedoms-eve.html) | 2026-12-31 | Labels: Abraham Lincoln, Black Church, Emancipation Proclamation, Freedom's Eve, Watch Night
-- [The Ice Bowl Was Played December 31, 1967 — Packers Beat the Cowboys 21-17 in Minus 13 Degrees](https://www.otgdailynews.com/2026/12/ice-bowl-december-31-1967-packers-cowboys-.html) | 2026-12-31 | Labels: Bart Starr, Dallas Cowboys, Green Bay Packers, The Ice Bowl, Vince Lombardi
+- [Richie McCaw Was Born December 31, 1980 — The All Blacks Captain Who Won Two World Cups](https://www.otgdailynews.com/2026/12/richie-mccaw-born-december-31-1980.html) | 2026-12-31 | Labels: All Blacks, Almanac, Crusaders, December 31, New Zealand, Richie McCaw, Rugby World Cup
+- [Gabby Douglas Was Born December 31, 1995 — The First Black Gymnast to Win Olympic All-Around Gold](https://www.otgdailynews.com/2026/12/gabby-douglas-born-december-31-1995.html) | 2026-12-31 | Labels: Almanac, December 31, Fierce Five, Gabby Douglas, Gymnastics, London 2012, Olympics
+- [Alice Augusta Ball Died December 31, 1916 — The Chemist Behind the First Leprosy Treatment](https://www.otgdailynews.com/2026/12/alice-augusta-ball-died-december-31-1916.html) | 2026-12-31 | Labels: Alice Augusta Ball, Almanac, Ball Method, Black History, December 31, Leprosy, University of Hawaii
+- [Watch Night, December 31, 1862 — Freedom's Eve, When Enslaved People Waited for Emancipation](https://www.otgdailynews.com/2026/12/watch-night-december-31-1862-freedoms-eve.html) | 2026-12-31 | Labels: Abraham Lincoln, Almanac, Black Church, December 31, Emancipation Proclamation, Freedom's Eve, Watch Night
+- [The Ice Bowl Was Played December 31, 1967 — Packers Beat the Cowboys 21-17 in Minus 13 Degrees](https://www.otgdailynews.com/2026/12/ice-bowl-december-31-1967-packers-cowboys-.html) | 2026-12-31 | Labels: Almanac, Bart Starr, Dallas Cowboys, December 31, Green Bay Packers, The Ice Bowl, Vince Lombardi
 - [O.T.G Daily News Reports — December 31, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-31-2026.html) | 2026-12-31 | Labels: Almanac, December 31, O.T.G Daily News, Podcast
 - [Paid Opened December 30, 1930 — Joan Crawford's Wronged Ex-Convict Takes Her Revenge](https://www.otgdailynews.com/2026/12/paid-opened-december-30-1930-joan-crawford.html) | 2026-12-30 | Labels: Film, Joan Crawford, Paid, Robert Armstrong
 - [Frisco Jenny Premiered December 30, 1932 — Ruth Chatterton's Pre-Code Tragedy in San Francisco](https://www.otgdailynews.com/2026/12/frisco-jenny-premiered-december-30-1932-ruth-chatterton.html) | 2026-12-30 | Labels: Film, Frisco Jenny, Ruth Chatterton, William A. Wellman
@@ -62,12 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Carmen de Lavallade — The Dancer Who Died December 29, 2025, at 94](https://www.otgdailynews.com/2026/12/carmen-de-lavallade-december-29-2025.html) | 2026-12-29 | Labels: Black History, Carmen de Lavallade, Dance
 - [Robert C. Weaver — Born December 29, 1907, the First African American Cabinet Secretary](https://www.otgdailynews.com/2026/12/robert-c-weaver-born-december-29-1907.html) | 2026-12-29 | Labels: Black History, HUD, Robert C. Weaver
 - [National Institute of Allergy and Infectious Diseases — Named December 29, 1955](https://www.otgdailynews.com/2026/12/national-institute-of-allergy-and-infectious-diseases-december-29-1955.html) | 2026-12-29 | Labels: National Institute of Allergy and Infectious Diseases, NIAID, NIH
-- [Association of Research Libraries Founded December 29, 1932 — 42 Libraries Met in Chicago](https://www.otgdailynews.com/2026/12/blog-post_29.html) | 2026-12-29 | Labels: Association of Research Libraries, Howard University, Research Libraries
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 20.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 19.
 
+- [Natalie Cole Died December 31, 2015 — The Voice Behind Unforgettable and This Will Be](https://www.pariseighty.blog/2026/12/natalie-cole-died-december-31-2015.html) | 2026-12-31 | Labels: Grammy Awards, Nat King Cole, Natalie Cole, r&b, Unforgettable
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
 - [Peter Sinfield Was Born December 27, 1943 — The Poet Behind King Crimson](https://www.pariseighty.blog/2026/12/peter-sinfield-born-december-27-1943.html) | 2026-12-27 | Labels: King Crimson, Peter Sinfield, Progressive Rock
@@ -86,8 +87,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [SZA's Good Days Turns 6 — The Christmas Day Single That Led to SOS](https://www.pariseighty.blog/2026/12/blog-post_426.html) | 2026-12-25 | Labels: Good Days, SOS, SZA, Top Dawg
 - [Playboi Carti's Whole Lotta Red Turns 6 — The Christmas Day Album That Split the Room](https://www.pariseighty.blog/2026/12/blog-post_25.html) | 2026-12-25 | Labels: AWGE, Interscope, Playboi Carti, Whole Lotta Red
 - [Fabolous's There Is No Competition 3 Turns 15 — Death Comes in 3's, December 25, 2011](https://www.pariseighty.blog/2026/12/fabolous-there-is-no-competition-3-december-2.html) | 2026-12-25 | Labels: Desert Storm, Fabolous, Mixtapes, There Is No Competition 3
-- [Fabolous's The Young OG Project Turns 12 — The Christmas Day Album, December 25, 2014](https://www.pariseighty.blog/2026/12/blog-post_731.html) | 2026-12-25 | Labels: albums, Def Jam, Fabolous, The Young OG Project
-- [Gucci Mane's The State vs. Radric Davis II Turns 13 — The Caged Bird Sings, December 25, 2013](https://www.pariseighty.blog/2026/12/gucci-mane-the-state-vs-radric-davis-ii-december-.html) | 2026-12-25 | Labels: 1017 Records, Gucci Mane, Mixtapes, The State vs. Radric Davis II
 
 ## Supply The Work (House blog)
 
@@ -105,8 +104,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 45.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 46.
 
+- [Battle of Stones River, Began December 31, 1862](https://history.theotgnetwork.com/2026/12/battle-of-stones-river-began-december.html) | 2026-12-31 | Labels: 1862, Battle of Stones River, Black History, December 31
 - [Alice Augusta Ball, Died December 31, 1916](https://history.theotgnetwork.com/2026/12/alice-augusta-ball-died-december-31-1916.html) | 2026-12-31 | Labels: 1916, Alice Augusta Ball, Black History, December 31
 - [December 1982 lunar eclipse: December 30, 1982](https://history.theotgnetwork.com/2026/12/december-1982-lunar-eclipse-december-30.html) | 2026-12-30 | Labels: 1982, astronomy, December 1982 lunar eclipse, December 30
 - [December 1963 lunar eclipse: December 30, 1963](https://history.theotgnetwork.com/2026/12/december-1963-lunar-eclipse-december-30.html) | 2026-12-30 | Labels: 1963, astronomy, December 1963 lunar eclipse, December 30
@@ -157,6 +157,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Elmer Wilson, Born December 31, 1894](https://sports.theotgnetwork.com/2026/12/elmer-wilson-born-december-31-1894.html) | 2026-12-31 | Labels: 1894, December 31, Elmer Wilson, Sports
 - [Alfred Saylor, Born December 31, 1911](https://sports.theotgnetwork.com/2026/12/alfred-saylor-born-december-31-1911.html) | 2026-12-31 | Labels: 1911, Alfred Saylor, December 31, Sports
 - [Clyde Golden, Born December 30, 1928](https://sports.theotgnetwork.com/2026/12/clyde-golden-born-december-30-1928.html) | 2026-12-30 | Labels: 1928, Clyde Golden, December 30, Sports
 - [Marion Cunningham (baseball), Born December 30, 1895](https://sports.theotgnetwork.com/2026/12/marion-cunningham-baseball-born.html) | 2026-12-30 | Labels: 1895, December 30, Marion Cunningham (baseball), Sports
@@ -206,7 +207,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Chester Williams: Died December 25, 1952](https://sports.theotgnetwork.com/2026/12/chester-williams-died-december-1952.html) | 2026-12-25 | Labels: Baseball Deaths, Chester Williams, December 25, Negro Leagues, Pittsburgh Crawfords
 - [Quincy Trouppe: Born December 25, 1912](https://sports.theotgnetwork.com/2026/12/quincy-trouppe-born-december-1912.html) | 2026-12-25 | Labels: Baseball Birthdays, Cleveland Buckeyes, December 25, Negro Leagues, Quincy Trouppe
 - [John Mitchell: Born December 25, 1937](https://sports.theotgnetwork.com/2026/12/john-mitchell-born-december-1937.html) | 2026-12-25 | Labels: Baseball Birthdays, December 25, Detroit Stars, John Mitchell, Negro Leagues
-- [Roosevelt Tate: Died December 25, 1968](https://sports.theotgnetwork.com/2026/12/roosevelt-tate-died-december-1968.html) | 2026-12-25 | Labels: Baseball Deaths, Birmingham Black Barons, December 25, Negro Leagues, Roosevelt Tate
 
 ## O.T.G Travel (Lane blog)
 
@@ -226,6 +226,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 44.
 
+- [The McGuerins from Brooklyn, Released December 31, 1942](https://movies.theotgnetwork.com/2027/01/the-mcguerins-from-brooklyn-released.html) | 2026-12-31 | Labels: 1942, December 31, Film, The McGuerins from Brooklyn
 - [Twist Around the Clock, Released December 30, 1961](https://movies.theotgnetwork.com/2026/12/twist-around-clock-released-december-30.html) | 2026-12-31 | Labels: 1961, December 30, Film, Twist Around the Clock
 - [Siren of the Tropics, Released December 30, 1927](https://movies.theotgnetwork.com/2026/12/siren-of-tropics-released-december-30.html) | 2026-12-30 | Labels: 1927, December 30, Film, Siren of the Tropics
 - [The Square Jungle, Released December 30, 1955](https://movies.theotgnetwork.com/2026/12/the-square-jungle-released-december-30.html) | 2026-12-30 | Labels: 1955, December 30, Film, The Square Jungle
@@ -269,7 +270,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [To Kill a Mockingbird: The Los Angeles Opening](https://movies.theotgnetwork.com/2026/12/to-kill-a-mockingbird-opening.html) | 2026-12-25 | Labels: Christmas Day Releases, December 25, Gregory Peck, Harper Lee, To Kill a Mockingbird
 - [The Sting: Newman and Redford's Christmas Day Caper](https://movies.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-25 | Labels: Christmas Day Releases, December 25, Paul Newman, Robert Redford, The Sting
 - [Trespass: Walter Hill Film Released December 25, 1992](https://movies.theotgnetwork.com/2026/12/trespass-film-december-1992.html) | 2026-12-25 | Labels: Crime Thriller, Ice Cube, Ice-T, Trespass, Walter Hill
-- [Wapakman: Manny Pacquiao Film Released December 25, 2009](https://movies.theotgnetwork.com/2026/12/wapakman-film-december-2009.html) | 2026-12-25 | Labels: 2009 Film, Manny Pacquiao, Metro Manila Film Festival, Rufa Mae Quinto, Wapakman
 
 ## The Journeyman Guild (Lane blog)
 
