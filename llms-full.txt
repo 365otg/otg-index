@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-30T23:06:10Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T00:03:08Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -106,7 +106,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 47.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 45.
 
 - [December 1982 lunar eclipse: December 30, 1982](https://history.theotgnetwork.com/2026/12/december-1982-lunar-eclipse-december-30.html) | 2026-12-30 | Labels: 1982, astronomy, December 1982 lunar eclipse, December 30
 - [December 1963 lunar eclipse: December 30, 1963](https://history.theotgnetwork.com/2026/12/december-1963-lunar-eclipse-december-30.html) | 2026-12-30 | Labels: 1963, astronomy, December 1963 lunar eclipse, December 30
@@ -153,8 +153,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [CCH Pounder Born in Georgetown on December 25, 1952](https://history.theotgnetwork.com/2026/12/cch-pounder-born-georgetown-guyana.html) | 2026-12-25 | Labels: Black Actresses, Black History, December 25, Guyana, Television History
 - [Joan Myers Brown Born in Philadelphia on December 25, 1931](https://history.theotgnetwork.com/2026/12/joan-myers-brown-born-philadelphia.html) | 2026-12-25 | Labels: Black Dance History, Black History, December 25, PHILADANCO, Philadelphia
 - [Cab Calloway: Born December 25, 1907 in Rochester, New York](https://history.theotgnetwork.com/2026/12/cab-calloway-december-1907.html) | 2026-12-25 | Labels: Big Band, Cab Calloway, Cotton Club, Harlem, Minnie the Moocher
-- [George W. Lee: Born December 25, 1903 in Mississippi](https://history.theotgnetwork.com/2026/12/george-w-lee-december-1903.html) | 2026-12-25 | Labels: Civil Rights, George W. Lee, Mississippi, NAACP, Voter Registration
-- [Harry and Harriette Moore: Killed December 25, 1951 in Mims](https://history.theotgnetwork.com/2026/12/harry-harriette-moore-december-1951.html) | 2026-12-25 | Labels: Civil Rights, Harriette Moore, Harry T. Moore, Mims, NAACP
 
 ## O.T.G Sports (Lane blog)
 
@@ -227,8 +225,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 43.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 44.
 
+- [Twist Around the Clock, Released December 30, 1961](https://movies.theotgnetwork.com/2026/12/twist-around-clock-released-december-30.html) | 2026-12-31 | Labels: 1961, December 30, Film, Twist Around the Clock
 - [Siren of the Tropics, Released December 30, 1927](https://movies.theotgnetwork.com/2026/12/siren-of-tropics-released-december-30.html) | 2026-12-30 | Labels: 1927, December 30, Film, Siren of the Tropics
 - [The Square Jungle, Released December 30, 1955](https://movies.theotgnetwork.com/2026/12/the-square-jungle-released-december-30.html) | 2026-12-30 | Labels: 1955, December 30, Film, The Square Jungle
 - [Star Spangled Rhythm, Released December 30, 1942](https://movies.theotgnetwork.com/2026/12/star-spangled-rhythm-released-december.html) | 2026-12-30 | Labels: 1942, December 30, Film, Star Spangled Rhythm
@@ -287,8 +286,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 28.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 29.
 
+- [Patti Smith, Born December 30, 1946](https://culture.theotgnetwork.com/2026/12/patti-smith-born-december-30-1946.html) | 2026-12-31 | Labels: 1946, Culture, December 30, Patti Smith
 - [Austin Osman Spare, Born December 30, 1886](https://culture.theotgnetwork.com/2026/12/austin-osman-spare-born-december-30-1886.html) | 2026-12-30 | Labels: 1886, Austin Osman Spare, December 30, world culture
 - [Skeeter Davis, Born December 30, 1931](https://culture.theotgnetwork.com/2026/12/skeeter-davis-born-december-30-1931.html) | 2026-12-30 | Labels: 1931, Culture, December 30, Skeeter Davis
 - [Ted Danson: Born December 29, 1947](https://culture.theotgnetwork.com/2026/12/ted-danson-born-december-1947.html) | 2026-12-29 | Labels: Cheers, Culture, December 29, Ted Danson, Television

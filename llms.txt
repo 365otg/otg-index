@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-30T23:06:10Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-31T00:03:08Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Twist Around the Clock, Released December 30, 1961](https://movies.theotgnetwork.com/2026/12/twist-around-clock-released-december-30.html): O.T.G Movies, 2026-12-31. Labels: 1961, December 30, Film, Twist Around the Clock
+- [Patti Smith, Born December 30, 1946](https://culture.theotgnetwork.com/2026/12/patti-smith-born-december-30-1946.html): O.T.G Culture, 2026-12-31. Labels: 1946, Culture, December 30, Patti Smith
 - [Siren of the Tropics, Released December 30, 1927](https://movies.theotgnetwork.com/2026/12/siren-of-tropics-released-december-30.html): O.T.G Movies, 2026-12-30. Labels: 1927, December 30, Film, Siren of the Tropics
 - [Austin Osman Spare, Born December 30, 1886](https://culture.theotgnetwork.com/2026/12/austin-osman-spare-born-december-30-1886.html): O.T.G Culture, 2026-12-30. Labels: 1886, Austin Osman Spare, December 30, world culture
 - [December 1982 lunar eclipse: December 30, 1982](https://history.theotgnetwork.com/2026/12/december-1982-lunar-eclipse-december-30.html): O.T.G History, 2026-12-30. Labels: 1982, astronomy, December 1982 lunar eclipse, December 30
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Bobby Williams Died December 30, 1978 — The American Giants Shortstop Voted Among the Negro Leagues' Best](https://www.otgdailynews.com/2026/12/bobby-williams-died-december-30-1978.html): O.T.G Daily News, 2026-12-30. Labels: Bobby Williams, Chicago American Giants, Negro Leagues
 - [Bo Diddley, Born December 30, 1928](https://history.theotgnetwork.com/2026/12/bo-diddley-born-december-30-1928.html): O.T.G History, 2026-12-30. Labels: 1928, Black History, Bo Diddley, December 30
 - [Connie Day (baseball), Born December 30, 1897](https://sports.theotgnetwork.com/2026/12/connie-day-baseball-born-december-30.html): O.T.G Sports, 2026-12-30. Labels: 1897, Connie Day (baseball), December 30, Sports
-- [Erica Garner, Died December 30, 2017](https://history.theotgnetwork.com/2026/12/erica-garner-died-december-30-2017.html): O.T.G History, 2026-12-30. Labels: 2017, Black History, December 30, Erica Garner
-- [Robert Yendes, Died December 30, 1980](https://sports.theotgnetwork.com/2026/12/robert-yendes-died-december-30-1980.html): O.T.G Sports, 2026-12-30. Labels: 1980, December 30, Robert Yendes, Sports
 
 ## Optional
 
