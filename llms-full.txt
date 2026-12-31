@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T11:07:30Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T12:01:26Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The Battle of Stones River Began December 31, 1862 — Bragg Struck First at Murfreesboro](https://www.otgdailynews.com/2026/12/battle-of-stones-river-began-december-31-1862.html) | 2026-12-31 | Labels: Almanac, Battle of Stones River, Black History, Civil War, December 31, Murfreesboro
+- [The McGuerins from Brooklyn: William Bendix's Taxi Comedy Opened December 31, 1942](https://www.otgdailynews.com/2026/12/mcguerins-from-brooklyn-december-31-1942.html) | 2026-12-31 | Labels: 1942, Almanac, December 31, Film, Movies, The McGuerins from Brooklyn, William Bendix
 - [The Kaseya Center Opened December 31, 1999 — Gloria Estefan Christened the Heat's New Home](https://www.otgdailynews.com/2026/12/kaseya-center-opened-december-31-1999.html) | 2026-12-31 | Labels: Almanac, December 31, Kaseya Center, Miami, Miami Heat, Sports
 - [The MGM Grand Garden Arena Opened December 31, 1993 — Barbra Streisand First, Then the Fights](https://www.otgdailynews.com/2026/12/mgm-grand-garden-arena-opened-december-31-1993.html) | 2026-12-31 | Labels: Almanac, boxing, December 31, Las Vegas, MGM Grand Garden Arena, Sports
 - [Viacom Split in Two on December 31, 2005 — Cable and Film Went One Way, CBS the Other](https://www.otgdailynews.com/2026/12/viacom-split-december-31-2005.html) | 2026-12-31 | Labels: Almanac, CBS, December 31, Media, Paramount, Viacom
@@ -61,12 +63,10 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Vivienne Westwood Died December 29, 2022 — The Punk Designer Who Dressed a Rebellion](https://www.otgdailynews.com/2026/12/vivienne-westwood-died-december-29-2022.html) | 2026-12-29 | Labels: Culture, Fashion, Punk, Vivienne Westwood
 - [Tom Stirman Was Born December 29, 1879 — Negro Leagues Outfielder and Manager](https://www.otgdailynews.com/2026/12/tom-stirman-born-december-29-1879.html) | 2026-12-29 | Labels: Baseball, Negro Leagues, Tom Stirman
 - [Les McCann Died December 29, 2023 — The Soul-Jazz Pianist Behind ‘Compared to What’](https://www.otgdailynews.com/2026/12/les-mccann-died-december-29-2023.html) | 2026-12-29 | Labels: Black History, Compared to What, Jazz, Les McCann
-- [Fletcher Henderson Died December 29, 1952 — The Arranger Who Built Swing](https://www.otgdailynews.com/2026/12/fletcher-henderson-died-december-29-1952.html) | 2026-12-29 | Labels: Black History, Fletcher Henderson, Jazz, Louis Armstrong
-- [Freddie Hubbard Died December 29, 2008 — The Trumpeter Who Played on Everything](https://www.otgdailynews.com/2026/12/freddie-hubbard-died-december-29-2008.html) | 2026-12-29 | Labels: Black History, Blue Note, Freddie Hubbard, Jazz
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 15.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 14.
 
 - [Nipsey Hussle Released Mailbox Money on New Year's Eve 2014](https://www.pariseighty.blog/2026/12/nipsey-hussle-mailbox-money-new-years-eve-2014.html) | 2026-12-31 | Labels: Hip-Hop, Mailbox Money, Music, Nipsey Hussle
 - [Kendrick Lamar Released His Debut EP on December 31, 2009 — The Night K.Dot Became Kendrick](https://www.pariseighty.blog/2026/12/kendrick-lamar-ep-december-31-2009.html) | 2026-12-31 | Labels: Hip-Hop, Kendrick Lamar, Music
@@ -82,7 +82,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Radio City Music Hall Opened December 27, 1932 — The Showplace of the Nation](https://www.pariseighty.blog/2026/12/radio-city-music-hall-opened-december-27-1932.html) | 2026-12-27 | Labels: Music, Radio City Music Hall, Rockefeller Center, Rockettes
 - [Rap vs. Grime Turns 11 — Chip's Christmas Day Mixtape, December 25, 2015](https://www.pariseighty.blog/2026/12/blog-post_601.html) | 2026-12-25 | Labels: Chip, Grime, Rap vs. Grime, Stormzy
 - [Made in the Streets Turns 13 — Fredro Starr's Album, December 25, 2013](https://www.pariseighty.blog/2026/12/made-in-the-streets-fredro-starr-december-.html) | 2026-12-25 | Labels: Fredro Starr, Hip-Hop, Made in the Streets, Onyx
-- [Atmosphere's Strictly Leakage Turns 19 — The Christmas Day Free Download From 2007](https://www.pariseighty.blog/2026/12/blog-post_390.html) | 2026-12-25 | Labels: Atmosphere, Rhymesayers, Slug, Strictly Leakage
 
 ## Supply The Work (House blog)
 
@@ -100,8 +99,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 48.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 49.
 
+- [Odetta, Born December 31, 1930](https://history.theotgnetwork.com/2026/12/odetta-born-december-31-1930.html) | 2026-12-31 | Labels: 1930, Almanac, Black History, December 31, History, Music, Odetta
 - [Juanita Moore, Remembered at the Turn of 2013–2014](https://history.theotgnetwork.com/2026/12/juanita-moore-remembered-at-turn-of.html) | 2026-12-31 | Labels: 2013, Almanac, Black History, December 31, History, Juanita Moore, Movies
 - [Gabby Douglas, Born December 31, 1995](https://history.theotgnetwork.com/2026/12/gabby-douglas-born-december-31-1995.html) | 2026-12-31 | Labels: 1995, Almanac, Black History, December 31, Gabby Douglas, History, Sports
 - [Eddie Bernice Johnson, Died December 31, 2023](https://history.theotgnetwork.com/2026/12/eddie-bernice-johnson-died-december-31.html) | 2026-12-31 | Labels: 2023, Almanac, Black History, December 31, Eddie Bernice Johnson, History
@@ -153,8 +153,9 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 50.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 49.
 
+- [Richie McCaw, Born December 31, 1980](https://sports.theotgnetwork.com/2026/12/richie-mccaw-born-december-31-1980.html) | 2026-12-31 | Labels: 1980, December 31, Richie McCaw, Sports
 - [Provine Bradley, Died December 31, 1986](https://sports.theotgnetwork.com/2026/12/provine-bradley-died-december-31-1986.html) | 2026-12-31 | Labels: 1986, December 31, Provine Bradley, Sports
 - [Paul Casanova, Born December 31, 1941](https://sports.theotgnetwork.com/2026/12/paul-casanova-born-december-31-1941.html) | 2026-12-31 | Labels: 1941, December 31, Paul Casanova, Sports
 - [MGM Grand Garden Arena, Opened December 1993](https://sports.theotgnetwork.com/2026/12/mgm-grand-garden-arena-opened-december.html) | 2026-12-31 | Labels: 1993, December 31, MGM Grand Garden Arena, Sports
@@ -203,8 +204,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Shelly-Ann Fraser-Pryce: Born December 27, 1986 in Kingston](https://sports.theotgnetwork.com/2026/12/shelly-ann-fraser-pryce-born.html) | 2026-12-27 | Labels: December 27, Jamaica, Olympics, Sports, Track and Field, World Championships
 - [Milt Laurent: Born December 26, 1901](https://sports.theotgnetwork.com/2026/12/milt-laurent-born-december-1901.html) | 2026-12-26 | Labels: Baseball History, December 26, Milt Laurent, Negro Leagues, New Orleans Crescent Stars
 - [John Tapley: Died December 26, 1956](https://sports.theotgnetwork.com/2026/12/john-tapley-died-december-1956.html) | 2026-12-26 | Labels: Akron Black Tyrites, Baseball History, December 26, John Tapley, Negro Leagues
-- [James Lynch: Born December 25, 1888](https://sports.theotgnetwork.com/2026/12/james-lynch-born-1888.html) | 2026-12-25 | Labels: December 25, French Lick Plutos, James Lynch, Negro Leagues, San Antonio
-- [José Muñoz: Died December 25, 1945](https://sports.theotgnetwork.com/2026/12/jose-munoz-died-december-1945.html) | 2026-12-25 | Labels: Baseball Deaths, Cuban League, December 25, José Muñoz, Negro Leagues
 
 ## O.T.G Travel (Lane blog)
 
@@ -222,8 +221,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 43.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 44.
 
+- [Duel in the Sun](https://movies.theotgnetwork.com/2026/12/duel-in-sun.html) | 2026-12-31 | Labels: December 31, Duel in the Sun, Film
 - [The McGuerins from Brooklyn, Released December 31, 1942](https://movies.theotgnetwork.com/2027/01/the-mcguerins-from-brooklyn-released.html) | 2026-12-31 | Labels: 1942, Almanac, December 31, Film, Movies, The McGuerins from Brooklyn
 - [Twist Around the Clock, Released December 30, 1961](https://movies.theotgnetwork.com/2026/12/twist-around-clock-released-december-30.html) | 2026-12-31 | Labels: 1961, December 30, Film, Twist Around the Clock
 - [Siren of the Tropics, Released December 30, 1927](https://movies.theotgnetwork.com/2026/12/siren-of-tropics-released-december-30.html) | 2026-12-30 | Labels: 1927, December 30, Film, Siren of the Tropics
