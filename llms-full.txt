@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T14:03:12Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T14:38:11Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Yosef Ben-Jochannan Was Born December 31, 1918 — The Historian They Called Dr. Ben](https://www.otgdailynews.com/2026/12/yosef-ben-jochannan-born-december-31-1918.html) | 2026-12-31 | Labels: African History, Almanac, Black History, December 31, Dr. Ben, History, Yosef Ben-Jochannan
 - [Theresa Harris Was Born December 31, 1906 — Hollywood's Most Seen Uncredited Actress](https://www.otgdailynews.com/2026/12/theresa-harris-born-december-31-1906.html) | 2026-12-31 | Labels: Actress, Almanac, Black History, December 31, Film, Movies, Theresa Harris
 - [Eddie Bernice Johnson Died December 31, 2023 — The Nurse Who Served 30 Years in Congress](https://www.otgdailynews.com/2026/12/eddie-bernice-johnson-died-december-31-2023.html) | 2026-12-31 | Labels: Almanac, Black History, Congress, December 31, Eddie Bernice Johnson, History, Texas
 - [Rosalind Cash Was Born December 31, 1938 — The Omega Man and General Hospital](https://www.otgdailynews.com/2026/12/blog-post_31.html) | 2026-12-31 | Labels: Actress, Almanac, Black History, December 31, Movies, Rosalind Cash, The Omega Man
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Ted Danson Was Born December 29, 1947 — Cheers' Sam Malone](https://www.otgdailynews.com/2026/12/ted-danson-born-december-29-1947.html) | 2026-12-30 | Labels: Cheers, Culture, Sam Malone, Ted Danson
 - [Jude Law Was Born December 29, 1972 — From Ripley to Dumbledore](https://www.otgdailynews.com/2026/12/jude-law-born-december-29-1972.html) | 2026-12-30 | Labels: Culture, Jude Law, Sherlock Holmes, The Talented Mr. Ripley
 - [Jimmy Carter Died December 29, 2024 — The 39th President, Gone at 100](https://www.otgdailynews.com/2026/12/jimmy-carter-died-december-29-2024.html) | 2026-12-30 | Labels: 39th President, Culture, Jimmy Carter, Plains Georgia
-- [Diego Luna Was Born December 29, 1979 — From Y Tu Mamá También to Andor](https://www.otgdailynews.com/2026/12/diego-luna-born-december-29-1979.html) | 2026-12-29 | Labels: Andor, Culture, Diego Luna, Rogue One
 
 ## Paris Eighty (House blog)
 
