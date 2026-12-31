@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T18:08:05Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T19:08:59Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The General Premiered December 31, 1926 — Buster Keaton's Train Chase That Became a Classic](https://www.otgdailynews.com/2026/12/the-general-premiered-december-31-1926.html) | 2026-12-31 | Labels: Almanac, Buster Keaton, December 31, Movies, Silent Film, The General
 - [Paul Casanova Was Born December 31, 1941 — The Cuban Catcher Behind Baseball's Longest Night Game](https://www.otgdailynews.com/2026/12/paul-casanova-born-december-31-1941.html) | 2026-12-31 | Labels: Almanac, Baseball, December 31, Paul Casanova, Sports, Washington Senators
 - [Yosef Ben-Jochannan Was Born December 31, 1918 — The Historian They Called Dr. Ben](https://www.otgdailynews.com/2026/12/yosef-ben-jochannan-born-december-31-1918.html) | 2026-12-31 | Labels: African History, Almanac, Black History, December 31, Dr. Ben, History, Yosef Ben-Jochannan
 - [Theresa Harris Was Born December 31, 1906 — Hollywood's Most Seen Uncredited Actress](https://www.otgdailynews.com/2026/12/theresa-harris-born-december-31-1906.html) | 2026-12-31 | Labels: Actress, Almanac, Black History, December 31, Film, Movies, Theresa Harris
@@ -62,12 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The French Line Premiered December 29, 1953 — Jane Russell's 3D Musical](https://www.otgdailynews.com/2026/12/the-french-line-premiered-december-29-1953.html) | 2026-12-30 | Labels: Film, Howard Hughes, Jane Russell, The French Line
 - [The Book of Boba Fett Premiered December 29, 2021 — Boba Fett Takes Tatooine](https://www.otgdailynews.com/2026/12/the-book-of-boba-fett-premiered-december-29-2021.html) | 2026-12-30 | Labels: Boba Fett, Film, Star Wars, The Book of Boba Fett
 - [Ted Danson Was Born December 29, 1947 — Cheers' Sam Malone](https://www.otgdailynews.com/2026/12/ted-danson-born-december-29-1947.html) | 2026-12-30 | Labels: Cheers, Culture, Sam Malone, Ted Danson
-- [Jude Law Was Born December 29, 1972 — From Ripley to Dumbledore](https://www.otgdailynews.com/2026/12/jude-law-born-december-29-1972.html) | 2026-12-30 | Labels: Culture, Jude Law, Sherlock Holmes, The Talented Mr. Ripley
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 17.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 18.
 
+- [John Denver Was Born December 31, 1943 — The Voice of 'Country Roads'](https://www.pariseighty.blog/2026/12/john-denver-born-december-31-1943.html) | 2026-12-31 | Labels: Country Roads, John Denver, Music
 - [Ricky Nelson Died December 31, 1985 — The Teen Idol Lost on New Year's Eve](https://www.pariseighty.blog/2026/12/ricky-nelson-died-december-31-1985.html) | 2026-12-31 | Labels: Garden Party, Ozzie and Harriet, Rick Nelson, Ricky Nelson
 - [Hayden Thompson Died December 31, 2025 — The Rockabilly Voice of Love My Baby](https://www.pariseighty.blog/2026/12/hayden-thompson-died-december-31-2025.html) | 2026-12-31 | Labels: Hayden Thompson, Love My Baby, Phillips International, Rockabilly
 - [John Kirby Was Born December 31, 1908 — The Bassist Who Invented Chamber Jazz](https://www.pariseighty.blog/2026/12/john-kirby-born-december-31-1908.html) | 2026-12-31 | Labels: Buster Bailey, Chamber Jazz, Jazz, John Kirby
@@ -228,7 +229,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 36.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 35.
 
 - [Going Places, Released December 31, 1938](https://movies.theotgnetwork.com/2026/12/going-places-released-december-31-1938.html) | 2026-12-31 | Labels: 1938, December 31, Film, Going Places
 - [Duel in the Sun](https://movies.theotgnetwork.com/2026/12/duel-in-sun.html) | 2026-12-31 | Labels: December 31, Duel in the Sun, Film
@@ -265,7 +266,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Exorcist: Released December 26, 1973](https://movies.theotgnetwork.com/2026/12/blog-post_769.html) | 2026-12-26 | Labels: 1970s Film, December 26, Horror Films, The Exorcist, William Friedkin
 - [Monterey Pop: Opened December 26, 1968 at Lincoln Center](https://movies.theotgnetwork.com/2026/12/monterey-pop-opened-1968.html) | 2026-12-26 | Labels: Concert Film, D. A. Pennebaker, December 26, Documentary, Monterey Pop
 - [Dolly Parton: Here I Am: Released December 26, 2019](https://movies.theotgnetwork.com/2026/12/dolly-parton-here-i-am.html) | 2026-12-26 | Labels: Country Music, December 26, Documentary, Dolly Parton, Netflix
-- [Abby: The Blaxploitation Horror of December 25, 1974](https://movies.theotgnetwork.com/2026/12/abby-movie-december-1974.html) | 2026-12-25 | Labels: Abby, Blaxploitation, Carol Speed, December 25, William Girdler
 
 ## The Journeyman Guild (Lane blog)
 
@@ -332,6 +332,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Kendrick Lamar EP, Released December 31, 2009](https://music.theotgnetwork.com/2026/12/kendrick-lamar-ep-released-december-31.html) | 2026-12-31 | Labels: 2009, Almanac, December 31, Kendrick Lamar EP, Music
 - [John Kirby, Born December 31, 1908](https://music.theotgnetwork.com/2026/12/john-kirby-born-december-31-1908.html) | 2026-12-31 | Labels: 1908, Almanac, December 31, John Kirby, Music
 - [Hayden Thompson, Died December 31, 2025](https://music.theotgnetwork.com/2026/12/hayden-thompson-died-december-31-2025.html) | 2026-12-31 | Labels: 2025, Almanac, December 31, Hayden Thompson, Music
 - [Facts, Released December 31, 2015](https://music.theotgnetwork.com/2026/12/facts-released-december-31-2015.html) | 2026-12-31 | Labels: 2015, Almanac, December 31, Facts, Music
@@ -381,7 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Here We Go Again: Governor and 50 Cent Released December 27, 2010](https://music.theotgnetwork.com/2026/12/here-we-go-again-governor-and-50-cent.html) | 2026-12-27 | Labels: 50 Cent, December 27, G-Note, G-Unit, Governor, Here We Go Again, HIP HOP, Music History, On This Day, r&b
 - [Peter Sinfield: King Crimson Lyricist Born December 27, 1943](https://music.theotgnetwork.com/2026/12/peter-sinfield-born-december-1943.html) | 2026-12-27 | Labels: December 27, King Crimson, Lyricist, Peter Sinfield, Progressive Rock
 - [Jack McVea: Saxophonist Died December 27, 2000](https://music.theotgnetwork.com/2026/12/jack-mcvea-died-december-2000.html) | 2026-12-27 | Labels: December 27, Jack McVea, Jazz, Rhythm and Blues, Saxophone
-- [JackBoys: Travis Scott Album Released December 27, 2019](https://music.theotgnetwork.com/2026/12/travis-scott-jackboys-december-2019.html) | 2026-12-27 | Labels: Cactus Jack Records, December 27, Hip Hop Albums, JackBoys, Travis Scott
 
 ## O.T.G Shoes (Lane blog)
 

@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2026-12-31T18:08:05Z.
+- Generated from the live feeds. Latest data timestamp: 2026-12-31T19:08:59Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Kendrick Lamar EP, Released December 31, 2009](https://music.theotgnetwork.com/2026/12/kendrick-lamar-ep-released-december-31.html): O.T.G Music, 2026-12-31. Labels: 2009, Almanac, December 31, Kendrick Lamar EP, Music
+- [John Denver Was Born December 31, 1943 — The Voice of 'Country Roads'](https://www.pariseighty.blog/2026/12/john-denver-born-december-31-1943.html): PARIS EIGHTY, 2026-12-31. Labels: Country Roads, John Denver, Music
+- [The General Premiered December 31, 1926 — Buster Keaton's Train Chase That Became a Classic](https://www.otgdailynews.com/2026/12/the-general-premiered-december-31-1926.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, Buster Keaton, December 31, Movies, Silent Film
 - [John Kirby, Born December 31, 1908](https://music.theotgnetwork.com/2026/12/john-kirby-born-december-31-1908.html): O.T.G Music, 2026-12-31. Labels: 1908, Almanac, December 31, John Kirby, Music
 - [A Total Lunar Eclipse Will Darken the Moon on December 31, 2028](https://www.supplythework.xyz/2026/12/total-lunar-eclipse-december-31-2028.html): Supply The Work, 2026-12-31. Labels: Astronomy, December 2028 Lunar Eclipse, Lunar Eclipse
 - [Apple's '1984' Ad First Aired December 31, 1983 — The Minute That Changed Advertising](https://www.supplythework.xyz/2026/12/apple-1984-ad-first-aired-december-31-1983.html): Supply The Work, 2026-12-31. Labels: 1984 Advertisement, Apple, Macintosh
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Duel in the Sun](https://movies.theotgnetwork.com/2026/12/duel-in-sun.html): O.T.G Movies, 2026-12-31. Labels: December 31, Duel in the Sun, Film
 - [The Battle of Stones River Began December 31, 1862 — Bragg Struck First at Murfreesboro](https://www.otgdailynews.com/2026/12/battle-of-stones-river-began-december-31-1862.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, Battle of Stones River, Black History, Civil War, December 31
 - [The McGuerins from Brooklyn: William Bendix's Taxi Comedy Opened December 31, 1942](https://www.otgdailynews.com/2026/12/mcguerins-from-brooklyn-december-31-1942.html): O.T.G Daily News, 2026-12-31. Labels: 1942, Almanac, December 31, Film, Movies
-- [Nipsey Hussle Released Mailbox Money on New Year's Eve 2014](https://www.pariseighty.blog/2026/12/nipsey-hussle-mailbox-money-new-years-eve-2014.html): PARIS EIGHTY, 2026-12-31. Labels: Hip-Hop, Mailbox Money, Music, Nipsey Hussle
-- [Juanita Moore, Remembered at the Turn of 2013–2014](https://history.theotgnetwork.com/2026/12/juanita-moore-remembered-at-turn-of.html): O.T.G History, 2026-12-31. Labels: 2013, Almanac, Black History, December 31, History
-- [Provine Bradley, Died December 31, 1986](https://sports.theotgnetwork.com/2026/12/provine-bradley-died-december-31-1986.html): O.T.G Sports, 2026-12-31. Labels: 1986, December 31, Provine Bradley, Sports
 
 ## Optional
 
