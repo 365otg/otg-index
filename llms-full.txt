@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T16:08:15Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T17:05:05Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Paul Casanova Was Born December 31, 1941 — The Cuban Catcher Behind Baseball's Longest Night Game](https://www.otgdailynews.com/2026/12/paul-casanova-born-december-31-1941.html) | 2026-12-31 | Labels: Almanac, Baseball, December 31, Paul Casanova, Sports, Washington Senators
 - [Yosef Ben-Jochannan Was Born December 31, 1918 — The Historian They Called Dr. Ben](https://www.otgdailynews.com/2026/12/yosef-ben-jochannan-born-december-31-1918.html) | 2026-12-31 | Labels: African History, Almanac, Black History, December 31, Dr. Ben, History, Yosef Ben-Jochannan
 - [Theresa Harris Was Born December 31, 1906 — Hollywood's Most Seen Uncredited Actress](https://www.otgdailynews.com/2026/12/theresa-harris-born-december-31-1906.html) | 2026-12-31 | Labels: Actress, Almanac, Black History, December 31, Film, Movies, Theresa Harris
 - [Eddie Bernice Johnson Died December 31, 2023 — The Nurse Who Served 30 Years in Congress](https://www.otgdailynews.com/2026/12/eddie-bernice-johnson-died-december-31-2023.html) | 2026-12-31 | Labels: Almanac, Black History, Congress, December 31, Eddie Bernice Johnson, History, Texas
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Book of Boba Fett Premiered December 29, 2021 — Boba Fett Takes Tatooine](https://www.otgdailynews.com/2026/12/the-book-of-boba-fett-premiered-december-29-2021.html) | 2026-12-30 | Labels: Boba Fett, Film, Star Wars, The Book of Boba Fett
 - [Ted Danson Was Born December 29, 1947 — Cheers' Sam Malone](https://www.otgdailynews.com/2026/12/ted-danson-born-december-29-1947.html) | 2026-12-30 | Labels: Cheers, Culture, Sam Malone, Ted Danson
 - [Jude Law Was Born December 29, 1972 — From Ripley to Dumbledore](https://www.otgdailynews.com/2026/12/jude-law-born-december-29-1972.html) | 2026-12-30 | Labels: Culture, Jude Law, Sherlock Holmes, The Talented Mr. Ripley
-- [Jimmy Carter Died December 29, 2024 — The 39th President, Gone at 100](https://www.otgdailynews.com/2026/12/jimmy-carter-died-december-29-2024.html) | 2026-12-30 | Labels: 39th President, Culture, Jimmy Carter, Plains Georgia
 
 ## Paris Eighty (House blog)
 
@@ -226,7 +226,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 39.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 38.
 
 - [Going Places, Released December 31, 1938](https://movies.theotgnetwork.com/2026/12/going-places-released-december-31-1938.html) | 2026-12-31 | Labels: 1938, December 31, Film, Going Places
 - [Duel in the Sun](https://movies.theotgnetwork.com/2026/12/duel-in-sun.html) | 2026-12-31 | Labels: December 31, Duel in the Sun, Film
@@ -266,7 +266,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Abby: The Blaxploitation Horror of December 25, 1974](https://movies.theotgnetwork.com/2026/12/abby-movie-december-1974.html) | 2026-12-25 | Labels: Abby, Blaxploitation, Carol Speed, December 25, William Girdler
 - [Stepmom: Roberts and Sarandon, Released December 25, 1998](https://movies.theotgnetwork.com/2026/12/stepmom-movie-december-1998.html) | 2026-12-25 | Labels: Chris Columbus, December 25, Julia Roberts, Stepmom, Susan Sarandon
 - [Kate & Leopold: Released on December 25, 2001](https://movies.theotgnetwork.com/2026/12/kate-and-leopold-december-2001.html) | 2026-12-25 | Labels: December 25, Hugh Jackman, Kate & Leopold, Meg Ryan, Miramax
-- [Grumpy Old Men: Lemmon and Matthau on December 25, 1993](https://movies.theotgnetwork.com/2026/12/grumpy-old-men-december-1993.html) | 2026-12-25 | Labels: December 25, Grumpy Old Men, Jack Lemmon, Walter Matthau, Warner Bros.
 
 ## The Journeyman Guild (Lane blog)
 
@@ -282,8 +281,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 32.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 33.
 
+- [John Denver, Born December 31, 1943](https://culture.theotgnetwork.com/2026/12/john-denver-born-december-31-1943.html) | 2026-12-31 | Labels: 1943, Culture, December 31, John Denver
 - [East India Company](https://culture.theotgnetwork.com/2026/12/east-india-company.html) | 2026-12-31 | Labels: Culture, December 31, East India Company
 - [Viacom Split, December 31, 2005](https://culture.theotgnetwork.com/2027/01/viacom-split-december-31-2005.html) | 2026-12-31 | Labels: 2005, Culture, December 31, Viacom
 - [Val Kilmer, Born December 31, 1959](https://culture.theotgnetwork.com/2027/01/val-kilmer-born-december-31-1959.html) | 2026-12-31 | Labels: 1959, Culture, December 31, Val Kilmer
