@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T04:07:02Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T05:06:54Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The Ice Bowl Was Played December 31, 1967 — Packers Beat the Cowboys 21-17 in Minus 13 Degrees](https://www.otgdailynews.com/2026/12/ice-bowl-december-31-1967-packers-cowboys-.html) | 2026-12-31 | Labels: Bart Starr, Dallas Cowboys, Green Bay Packers, The Ice Bowl, Vince Lombardi
+- [O.T.G Daily News Reports — December 31, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-31-2026.html) | 2026-12-31 | Labels: Almanac, December 31, O.T.G Daily News, Podcast
 - [Paid Opened December 30, 1930 — Joan Crawford's Wronged Ex-Convict Takes Her Revenge](https://www.otgdailynews.com/2026/12/paid-opened-december-30-1930-joan-crawford.html) | 2026-12-30 | Labels: Film, Joan Crawford, Paid, Robert Armstrong
 - [Frisco Jenny Premiered December 30, 1932 — Ruth Chatterton's Pre-Code Tragedy in San Francisco](https://www.otgdailynews.com/2026/12/frisco-jenny-premiered-december-30-1932-ruth-chatterton.html) | 2026-12-30 | Labels: Film, Frisco Jenny, Ruth Chatterton, William A. Wellman
 - [Swanee River Opened December 30, 1939 — Don Ameche as Songwriter Stephen Foster](https://www.otgdailynews.com/2026/12/swanee-river-opened-december-30-1939-don-ameche.html) | 2026-12-30 | Labels: Don Ameche, Film, Stephen Foster, Swanee River
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Destry Rides Again — Marlene Dietrich and James Stewart in the 1939 Western Comedy](https://www.otgdailynews.com/2026/12/destry-rides-again-1939.html) | 2026-12-29 | Labels: Destry Rides Again, James Stewart, Marlene Dietrich
 - [Pelé Died December 29, 2022 — The King of Football, Gone at 82](https://www.otgdailynews.com/2026/12/pele-died-december-29-2022.html) | 2026-12-29 | Labels: Brazil, Football, Pelé, Sports, World Cup
 - [Fred Hampton Jr. Was Born December 29, 1969 — The Panther Cub Born 25 Days After His Father’s Death](https://www.otgdailynews.com/2026/12/fred-hampton-jr-born-december-29-1969.html) | 2026-12-29 | Labels: Black History, Black Panther Party, Chicago, Fred Hampton Jr.
-- [Tom Bradley Was Born December 29, 1917 — The Sharecropper’s Son Who Led Los Angeles for 20 Years](https://www.otgdailynews.com/2026/12/tom-bradley-born-december-29-1917.html) | 2026-12-29 | Labels: Black History, Los Angeles, Mayor, Tom Bradley
-- [Stanley ‘Tookie’ Williams Was Born December 29, 1953 — The Crips Co-Founder Who Turned Against Gang Life](https://www.otgdailynews.com/2026/12/stanley-tookie-williams-born-december-29-1953.html) | 2026-12-29 | Labels: Black History, Crips, Los Angeles, Stanley Tookie Williams
 
 ## Paris Eighty (House blog)
 
