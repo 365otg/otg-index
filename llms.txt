@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-01T16:08:08Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-01T17:01:41Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Ice Spice, Born January 1, 2000](https://culture.theotgnetwork.com/2027/01/ice-spice-born-january-1-2000.html): O.T.G Culture, 2027-01-01. Labels: Black History, Hip-Hop, Ice Spice, January 1, On This Day
+- [Monica's Dance Vault Remixes EP Was Released January 1, 2004 — Get It Off and Knock Knock Remixed](https://www.pariseighty.blog/2027/01/monica-dance-vault-remixes-get-it-off-knock-knock-january-1-2004.html): PARIS EIGHTY, 2027-01-01. Labels: After the Storm, Dance Vault Remixes, Get It Off, Knock Knock, Monica
+- [Terri Sewell Was Born January 1, 1965 — Alabama's First Black Woman in Congress](https://www.otgdailynews.com/2027/01/terri-sewell-born-january-1-1965.html): O.T.G Daily News, 2027-01-01. Labels: Alabama, Selma, Terri Sewell, U.S. House of Representatives, Voting Rights
 - [John Henrik Clarke Was Born January 1, 1915 — the Historian Who Built Africana Studies](https://www.otgdailynews.com/2027/01/john-henrik-clarke-born-january-1-1915.html): O.T.G Daily News, 2027-01-01. Labels: Africana Studies, Cornell University, Harlem, Hunter College, John Henrik Clarke
 - [Oney Judge, Born c. January 1, 1773](https://history.theotgnetwork.com/2027/01/oney-judge-born-c-january-1-1773.html): O.T.G History, 2027-01-01. Labels: Black History, January 1, On This Day, Oney Judge, Slavery
 - [Students for a Democratic Society Was Formed January 1, 1960 — the Students Who Wrote the Port Huron Statement](https://www.otgdailynews.com/2027/01/students-for-a-democratic-society-formed-january-1-1960.html): O.T.G Daily News, 2027-01-01. Labels: Ann Arbor, Port Huron Statement, SDS, Students for a Democratic Society, Tom Hayden
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Euronews Launched January 1, 1993 — Europe's Own 24-Hour News Channel Begins in Lyon](https://www.otgdailynews.com/2027/01/blog-post_50.html): O.T.G Daily News, 2027-01-01. Labels: Culture, Euronews, Lyon, News
 - [Pioneer Corporation Founded January 1, 1938 — The Tokyo Repair Shop That Became a Sound Giant](https://www.supplythework.xyz/2027/01/blog-post.html): Supply The Work, 2027-01-01. Labels: Culture, Electronics, Pioneer Corporation, Tokyo
 - [Gangsta Boo, Died January 1, 2023](https://music.theotgnetwork.com/2027/01/gangsta-boo-died-january-1-2023.html): O.T.G Music, 2027-01-01. Labels: Black History, Gangsta Boo, Hip-Hop, January 1, Music
-- [Lillehammer Became a Municipality January 1, 1838 — The Little Town on Lake Mjøsa](https://www.otgdailynews.com/2027/01/blog-post_252.html): O.T.G Daily News, 2027-01-01. Labels: Lillehammer, Norway, Winter Olympics
-- [KTTV Went on the Air January 1, 1949 — Channel 11 Opens in Los Angeles](https://www.otgdailynews.com/2027/01/blog-post_895.html): O.T.G Daily News, 2027-01-01. Labels: KTTV, Los Angeles, Television
-- [The Times Was First Published January 1, 1785 — The Thunderer Begins](https://www.otgdailynews.com/2027/01/the-times-first-published-.html): O.T.G Daily News, 2027-01-01. Labels: London, Newspapers, The Times
 
 ## Optional
 
