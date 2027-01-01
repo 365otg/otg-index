@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T19:58:22Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T20:59:46Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -332,6 +332,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Papa Celestin, Born January 1, 1884](https://music.theotgnetwork.com/2027/01/papa-celestin-born-january-1-1884.html) | 2027-01-01 | Labels: Black History, January 1, Jazz, Music, On This Day, Papa Celestin
 - [Ted Hawkins, Died January 1, 1995](https://music.theotgnetwork.com/2027/01/ted-hawkins-died-january-1-1995.html) | 2027-01-01 | Labels: Black History, Blues, January 1, Music, On This Day, Ted Hawkins
 - [Tank, Born January 1, 1976](https://music.theotgnetwork.com/2027/01/tank-born-january-1-1976.html) | 2027-01-01 | Labels: Black History, January 1, Music, On This Day, r&b, Tank
 - [Gangsta Boo, Died January 1, 2023](https://music.theotgnetwork.com/2027/01/gangsta-boo-died-january-1-2023.html) | 2027-01-01 | Labels: Black History, Gangsta Boo, Hip-Hop, January 1, Music, On This Day
@@ -381,7 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Sarah Vaughan, Love Songs: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/sarah-vaughan-love-songs-2004.html) | 2026-12-28 | Labels: Albums, December 28, Jazz, Legacy Recordings, Music, Sarah Vaughan
 - [George Michael, Father Figure: Released December 28, 1987](https://music.theotgnetwork.com/2026/12/george-michael-father-figure-1987.html) | 2026-12-28 | Labels: December 28, Faith, Father Figure, George Michael, Music, Pop Music
 - [DMX, What's My Name?: Released December 28, 1999](https://music.theotgnetwork.com/2026/12/dmx-whats-my-name-1999.html) | 2026-12-28 | Labels: ...And Then There Was X, Def Jam, DMX, Ruff Ryders, What's My Name?
-- [Lil Wayne, Drop the World: Released December 28, 2009](https://music.theotgnetwork.com/2026/12/lil-wayne-drop-the-world-2009.html) | 2026-12-28 | Labels: Cash Money Records, Drop the World, Eminem, Lil Wayne, Young Money
 
 ## O.T.G Shoes (Lane blog)
 
