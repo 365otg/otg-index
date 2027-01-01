@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-01T17:01:41Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-01T18:06:24Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Kesha's Animal Arrived January 1, 2010 — The Debut Album Behind Tik Tok](https://www.pariseighty.blog/2027/01/blog-post_689.html): PARIS EIGHTY, 2027-01-01. Labels: Animal, Kesha, Pop, Tik Tok
+- [Tank, Born January 1, 1976](https://music.theotgnetwork.com/2027/01/tank-born-january-1-1976.html): O.T.G Music, 2027-01-01. Labels: Black History, January 1, Music, On This Day, r&b
+- [Greatest Messages Arrived January 1, 1984 — Grandmaster Flash and the Furious Five's Sugar Hill Collection](https://www.pariseighty.blog/2027/01/greatest-messages-january-1-1984-grandmaster-flash-furious-.html): PARIS EIGHTY, 2027-01-01. Labels: Grandmaster Flash, Grandmaster Melle Mel, Greatest Messages, Hip-Hop
 - [Ice Spice, Born January 1, 2000](https://culture.theotgnetwork.com/2027/01/ice-spice-born-january-1-2000.html): O.T.G Culture, 2027-01-01. Labels: Black History, Hip-Hop, Ice Spice, January 1, On This Day
 - [Monica's Dance Vault Remixes EP Was Released January 1, 2004 — Get It Off and Knock Knock Remixed](https://www.pariseighty.blog/2027/01/monica-dance-vault-remixes-get-it-off-knock-knock-january-1-2004.html): PARIS EIGHTY, 2027-01-01. Labels: After the Storm, Dance Vault Remixes, Get It Off, Knock Knock, Monica
 - [Terri Sewell Was Born January 1, 1965 — Alabama's First Black Woman in Congress](https://www.otgdailynews.com/2027/01/terri-sewell-born-january-1-1965.html): O.T.G Daily News, 2027-01-01. Labels: Alabama, Selma, Terri Sewell, U.S. House of Representatives, Voting Rights
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Carl Lewis, January 1, 1990](https://sports.theotgnetwork.com/2027/01/carl-lewis-january-1-1990.html): O.T.G Sports, 2027-01-01. Labels: Black History, Carl Lewis, January 1, On This Day, Track and Field
 - [Milt Jackson Born January 1, 1923 — Bags, the Vibraphone Voice of the Modern Jazz Quartet](https://www.pariseighty.blog/2027/01/milt-jackson-born-january-1-1923.html): PARIS EIGHTY, 2027-01-01. Labels: Birthday, Black History, Jazz, Milt Jackson
 - [Roland Hayes Died January 1, 1977 — The Tenor Who Opened Classical Music's Doors](https://www.otgdailynews.com/2027/01/roland-.html): O.T.G Daily News, 2027-01-01. Labels: Black History, Classical Music, Roland Hayes
-- [Euronews Launched January 1, 1993 — Europe's Own 24-Hour News Channel Begins in Lyon](https://www.otgdailynews.com/2027/01/blog-post_50.html): O.T.G Daily News, 2027-01-01. Labels: Culture, Euronews, Lyon, News
-- [Pioneer Corporation Founded January 1, 1938 — The Tokyo Repair Shop That Became a Sound Giant](https://www.supplythework.xyz/2027/01/blog-post.html): Supply The Work, 2027-01-01. Labels: Culture, Electronics, Pioneer Corporation, Tokyo
-- [Gangsta Boo, Died January 1, 2023](https://music.theotgnetwork.com/2027/01/gangsta-boo-died-january-1-2023.html): O.T.G Music, 2027-01-01. Labels: Black History, Gangsta Boo, Hip-Hop, January 1, Music
 
 ## Optional
 
