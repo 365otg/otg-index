@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T08:03:50Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T09:04:41Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The Times Was First Published January 1, 1785 — The Thunderer Begins](https://www.otgdailynews.com/2027/01/the-times-first-published-.html) | 2027-01-01 | Labels: London, Newspapers, The Times
+- [The World Trade Organization Was Born January 1, 1995 — Trade Gets a New Referee](https://www.otgdailynews.com/2027/01/blog-post_817.html) | 2027-01-01 | Labels: Geneva, Trade, World Trade Organization
+- [Dana Point Became a City on January 1, 1989 — Harboring the Good Life](https://www.otgdailynews.com/2027/01/blog-post_01.html) | 2027-01-01 | Labels: California, Dana Point, Orange County
 - [Shirley Chisholm Took Her Seat in Albany on January 1, 1965 — First Black Woman in the State Legislature](https://www.otgdailynews.com/2027/01/blog-post.html) | 2027-01-01 | Labels: Brooklyn, New York State Assembly, Shirley Chisholm
 - [Shirley Chisholm Died January 1, 2005 — Unbought and Unbossed to the End](https://www.otgdailynews.com/2027/01/shirley-chisholm-died-january-1-2005.html) | 2027-01-01 | Labels: 1972 Presidential Campaign, Black History, Brooklyn, Congress, Shirley Chisholm
 - [Carl Lewis Became the 100-Meter World Record Holder January 1, 1990 — The Record Ben Johnson Lost](https://www.otgdailynews.com/2027/01/carl-lewis-100-meter-world-record-january-1-1990.html) | 2027-01-01 | Labels: 100 Meters, Carl Lewis, Olympics, Track and Field, World Record
@@ -60,14 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Social Democrats, USA Was Founded December 30, 1972 — From Party to Movement](https://www.otgdailynews.com/2026/12/social-democrats-usa-founded-december-30-1972.html) | 2026-12-30 | Labels: Almanac, Bayard Rustin, Black History, December 30, History, Social Democrats, Socialist Party of America, USA
 - [Star Spangled Rhythm Premiered December 30, 1942 — Paramount's All-Star Salute to the Troops](https://www.otgdailynews.com/2026/12/star-spangled-rhythm-premiered-december-30-1942.html) | 2026-12-30 | Labels: Almanac, Bing Crosby, Bob Hope, December 30, Film, Movies, Star Spangled Rhythm
 - [A Gem of a Jam Turns 83 — The Three Stooges Short Released December 30, 1943](https://www.otgdailynews.com/2026/12/a-gem-of-a-jam-december-30-1943.html) | 2026-12-30 | Labels: A Gem of a Jam, Almanac, Comedy, December 30, Film, Movies, Three Stooges
-- [Lorenzo's Oil Turns 34 — The True Story That Opened December 30, 1992](https://www.otgdailynews.com/2026/12/lorenzos-oil-december-30-1992.html) | 2026-12-30 | Labels: Almanac, December 30, Film, George Miller, Lorenzo's Oil, Movies, Susan Sarandon
-- [Beethoven's Big Break Turns 18 — The St. Bernard's DVD Debut, Released December 30, 2008](https://www.otgdailynews.com/2026/12/beethovens-big-break-december-30.html) | 2026-12-30 | Labels: Almanac, Beethoven, Beethoven's Big Break, Comedy, December 30, Film, Movies
-- [Laila Ali Turns 49 — Born December 30, 1977, the Undefeated Daughter of the Greatest](https://www.otgdailynews.com/2026/12/laila-ali-born-december-30-1977.html) | 2026-12-30 | Labels: Almanac, Black History, boxing, December 30, Laila Ali, Muhammad Ali, Sports
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 19.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 20.
 
+- [Interscope Geffen A&M Records Was Born January 1, 1999 — Three Labels, One Powerhouse](https://www.pariseighty.blog/2027/01/blog-post.html) | 2027-01-01 | Labels: Interscope Geffen A&M, Jimmy Iovine, Universal Music Group
 - [Gangsta Boo Died January 1, 2023 — The Queen of Memphis, Gone at 43](https://www.pariseighty.blog/2027/01/gangsta-boo-died-january-1-2023.html) | 2027-01-01 | Labels: Gangsta Boo, Hip-Hop, Lola Mitchell, Memphis, Three 6 Mafia
 - [Usher's Rhythm City Volume One: Caught Up Aired December 31, 2004](https://www.pariseighty.blog/2026/12/usher-rhythm-city-volume-one-caught-up-december-31-2004.html) | 2026-12-31 | Labels: Caught Up, Confessions, Rhythm City, Usher
 - [PSY Was Born December 31, 1977 — The 'Gangnam Style' Star Who Made History](https://www.pariseighty.blog/2026/12/psy-born-december-31-1977.html) | 2026-12-31 | Labels: Gangnam Style, K-Pop, PSY
@@ -90,8 +91,9 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 7.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 8.
 
+- [The IEEE Was Founded January 1, 1963 — Two Engineering Societies Became One](https://www.supplythework.xyz/2027/01/ieee-founded-january-1-1963.html) | 2027-01-01 | Labels: Electrical Engineering, Engineering, IEEE
 - [The Dodge Charger Debuted January 1, 1966 — The Leader of the Dodge Rebellion Arrived at the Rose Bowl](https://www.supplythework.xyz/2027/01/dodge-charger-debuted-january-1-1966-rose-bowl.html) | 2027-01-01 | Labels: 1966, Dodge, Dodge Charger, Muscle Cars, Rose Bowl
 - [A Total Lunar Eclipse Will Darken the Moon on December 31, 2028](https://www.supplythework.xyz/2026/12/total-lunar-eclipse-december-31-2028.html) | 2026-12-31 | Labels: Astronomy, December 2028 Lunar Eclipse, Lunar Eclipse
 - [Apple's '1984' Ad First Aired December 31, 1983 — The Minute That Changed Advertising](https://www.supplythework.xyz/2026/12/apple-1984-ad-first-aired-december-31-1983.html) | 2026-12-31 | Labels: 1984 Advertisement, Apple, Macintosh
@@ -109,6 +111,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Roland Hayes, Died January 1, 1977](https://history.theotgnetwork.com/2027/01/roland-hayes-died-january-1-1977.html) | 2027-01-01 | Labels: Black History, Classical Music, January 1, On This Day, Roland Hayes
 - [George Washington Carver, Born c. January 1, 1864](https://history.theotgnetwork.com/2027/01/george-washington-carver-born-c-january.html) | 2027-01-01 | Labels: Agriculture, Black History, George Washington Carver, January 1, On This Day
 - [Shirley Chisholm, Died January 1, 2005](https://history.theotgnetwork.com/2027/01/shirley-chisholm-died-january-1-2005.html) | 2027-01-01 | Labels: Black History, January 1, On This Day, Shirley Chisholm, U.S. Congress
 - [Yosef Ben-Jochannan, Born December 31, 1918](https://history.theotgnetwork.com/2026/12/yosef-ben-jochannan-born-december-31.html) | 2026-12-31 | Labels: 1918, Almanac, Black History, December 31, History, Yosef Ben-Jochannan
@@ -158,7 +161,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Lonne Elder III: Born December 26 in Americus, Georgia](https://history.theotgnetwork.com/2026/12/lonne-elder-iii-born-december-26.html) | 2026-12-26 | Labels: Black History, December 26, Lonne Elder III, Playwrights, Sounder
 - [Barbara Jacket: Born December 26, 1934 in Port Arthur](https://history.theotgnetwork.com/2026/12/barbara-jacket-born-december-1934.html) | 2026-12-26 | Labels: Barbara Jacket, Black History, December 26, Prairie View A&M, Track and Field
 - [LaGrange College: Chartered December 26, 1831 in Georgia](https://history.theotgnetwork.com/2026/12/lagrange-college-chartered-1831.html) | 2026-12-26 | Labels: 1831, College History, December 26, Georgia, LaGrange College
-- [Percy Sutton: Died December 26, 2009 in New York City](https://history.theotgnetwork.com/2026/12/blog-post_690.html) | 2026-12-26 | Labels: Apollo Theater, Black History, Harlem, Inner City Broadcasting, Percy Sutton
 
 ## O.T.G Sports (Lane blog)
 
@@ -229,7 +231,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 36.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 34.
 
 - [The General, Premiered December 31, 1926 in Tokyo](https://movies.theotgnetwork.com/2026/12/the-general-premiered-december-31-1926.html) | 2027-01-01 | Labels: 1926, December 31, Film, The General
 - [Going Places, Released December 31, 1938](https://movies.theotgnetwork.com/2026/12/going-places-released-december-31-1938.html) | 2026-12-31 | Labels: 1938, December 31, Film, Going Places
@@ -265,8 +267,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Death to 2020: Netflix Special Released December 27, 2020](https://movies.theotgnetwork.com/2026/12/death-to-2020-netflix-december-2020.html) | 2026-12-27 | Labels: Charlie Brooker, Comedy, Death to 2020, December 27, Mockumentary, Movies, Netflix, Samuel L. Jackson
 - [Wild Strawberries: Released December 26, 1957](https://movies.theotgnetwork.com/2026/12/wild-strawberries-released-december-1957.html) | 2026-12-26 | Labels: December 26, Ingmar Bergman, Swedish Film, Victor Sjöström, Wild Strawberries
 - [The Exorcist: Released December 26, 1973](https://movies.theotgnetwork.com/2026/12/blog-post_769.html) | 2026-12-26 | Labels: 1970s Film, December 26, Horror Films, The Exorcist, William Friedkin
-- [Monterey Pop: Opened December 26, 1968 at Lincoln Center](https://movies.theotgnetwork.com/2026/12/monterey-pop-opened-1968.html) | 2026-12-26 | Labels: Concert Film, D. A. Pennebaker, December 26, Documentary, Monterey Pop
-- [Dolly Parton: Here I Am: Released December 26, 2019](https://movies.theotgnetwork.com/2026/12/dolly-parton-here-i-am.html) | 2026-12-26 | Labels: Country Music, December 26, Documentary, Dolly Parton, Netflix
 
 ## The Journeyman Guild (Lane blog)
 
