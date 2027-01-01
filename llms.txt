@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-01T13:06:52Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-01T14:12:16Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- ['When Ali Came to Ireland' Turns 14 — The Night Muhammad Ali Fought in Dublin](https://www.otgdailynews.com/2027/01/when-ali-came-to-ireland-january-1-2013.html): O.T.G Daily News, 2027-01-01. Labels: boxing, Film, Muhammad Ali, When Ali Came to Ireland
+- [John Henrik Clarke, Born January 1, 1915](https://history.theotgnetwork.com/2027/01/john-henrik-clarke-born-january-1-1915.html): O.T.G History, 2027-01-01. Labels: Black History, Black Studies, January 1, John Henrik Clarke, On This Day
+- [Run-D.M.C.'s 'High Profile: The Original Rhymes' Turns 25 — Twenty Classics on One Disc](https://www.pariseighty.blog/2027/01/blog-post_715.html): PARIS EIGHTY, 2027-01-01. Labels: High Profile: The Original Rhymes, Hip-Hop, Music, Run-D.M.C.
+- [Ledisi's 'Soulsinger' Turns 27 — The Debut Album She Released Herself on January 1, 2000](https://www.pariseighty.blog/2027/01/blog-post_200.html): PARIS EIGHTY, 2027-01-01. Labels: Ledisi, Music, r&b, Soulsinger
 - [Janet Jackson's 'Ask for More' Turns 28 — The Pepsi Song She Gave Away Free in 1999](https://www.pariseighty.blog/2027/01/blog-post_154.html): PARIS EIGHTY, 2027-01-01. Labels: Ask for More, Janet Jackson, Music, Pop
 - [Patrick Kelly, Died January 1, 1990](https://culture.theotgnetwork.com/2027/01/patrick-kelly-died-january-1-1990.html): O.T.G Culture, 2027-01-01. Labels: Black History, Fashion, January 1, On This Day, Patrick Kelly
 - [Chief Keef's 'Two Zero One Seven' Turns 10 — The New Year's Day Mixtape That Opened 2017](https://www.pariseighty.blog/2027/01/blog-post_895.html): PARIS EIGHTY, 2027-01-01. Labels: Chief Keef, Hip-Hop, Music, Two Zero One Seven
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [Dana Point Became a City on January 1, 1989 — Harboring the Good Life](https://www.otgdailynews.com/2027/01/blog-post_01.html): O.T.G Daily News, 2027-01-01. Labels: California, Dana Point, Orange County
 - [Milt Jackson, Born January 1, 1923](https://music.theotgnetwork.com/2027/01/milt-jackson-born-january-1-1923.html): O.T.G Music, 2027-01-01. Labels: Black History, January 1, Jazz, Milt Jackson, Music
 - [Shirley Chisholm Took Her Seat in Albany on January 1, 1965 — First Black Woman in the State Legislature](https://www.otgdailynews.com/2027/01/blog-post.html): O.T.G Daily News, 2027-01-01. Labels: Brooklyn, New York State Assembly, Shirley Chisholm
-- [Gangsta Boo Died January 1, 2023 — The Queen of Memphis, Gone at 43](https://www.pariseighty.blog/2027/01/gangsta-boo-died-january-1-2023.html): PARIS EIGHTY, 2027-01-01. Labels: Gangsta Boo, Hip-Hop, Lola Mitchell, Memphis, Three 6 Mafia
-- [Grandmaster Flash, Born January 1, 1958](https://music.theotgnetwork.com/2027/01/grandmaster-flash-born-january-1-1958.html): O.T.G Music, 2027-01-01. Labels: Black History, Grandmaster Flash, Hip-Hop, January 1, Music
-- [Shirley Chisholm Died January 1, 2005 — Unbought and Unbossed to the End](https://www.otgdailynews.com/2027/01/shirley-chisholm-died-january-1-2005.html): O.T.G Daily News, 2027-01-01. Labels: 1972 Presidential Campaign, Black History, Brooklyn, Congress, Shirley Chisholm
-- [George Washington Carver, Born c. January 1, 1864](https://history.theotgnetwork.com/2027/01/george-washington-carver-born-c-january.html): O.T.G History, 2027-01-01. Labels: Agriculture, Black History, George Washington Carver, January 1, On This Day
 
 ## Optional
 

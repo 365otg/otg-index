@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T13:06:52Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T14:12:16Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- ['When Ali Came to Ireland' Turns 14 — The Night Muhammad Ali Fought in Dublin](https://www.otgdailynews.com/2027/01/when-ali-came-to-ireland-january-1-2013.html) | 2027-01-01 | Labels: boxing, Film, Muhammad Ali, When Ali Came to Ireland
 - [Roland Hayes Died January 1, 1977 — The Tenor Who Opened Classical Music's Doors](https://www.otgdailynews.com/2027/01/roland-.html) | 2027-01-01 | Labels: Black History, Classical Music, Roland Hayes
 - [Euronews Launched January 1, 1993 — Europe's Own 24-Hour News Channel Begins in Lyon](https://www.otgdailynews.com/2027/01/blog-post_50.html) | 2027-01-01 | Labels: Culture, Euronews, Lyon, News
 - [Lillehammer Became a Municipality January 1, 1838 — The Little Town on Lake Mjøsa](https://www.otgdailynews.com/2027/01/blog-post_252.html) | 2027-01-01 | Labels: Lillehammer, Norway, Winter Olympics
@@ -62,12 +63,13 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Siren of the Tropics Opened December 30, 1927 — Josephine Baker’s First Starring Role](https://www.otgdailynews.com/2026/12/siren-of-the-tropics-opened-december-30-1927.html) | 2026-12-30 | Labels: Almanac, December 30, Film, Josephine Baker, Movies, Siren of the Tropics
 - [The Square Jungle Opened December 30, 1955 — Tony Curtis Fights His Way Out](https://www.otgdailynews.com/2026/12/the-square-jungle-opened-december-30-1955.html) | 2026-12-30 | Labels: Almanac, December 30, Ernest Borgnine, Film, Movies, The Square Jungle, Tony Curtis
 - [Bo Diddley Was Born December 30, 1928 — The Beat That Built Rock and Roll](https://www.otgdailynews.com/2026/12/bo-diddley-born-december-30-1928.html) | 2026-12-30 | Labels: Almanac, Black History, Blues, Bo Diddley, December 30, Music, Rock and Roll
-- [Erica Garner Died December 30, 2017 — The Activist Who Carried Her Father's Fight](https://www.otgdailynews.com/2026/12/erica-garner-died-december-30-2017.html) | 2026-12-30 | Labels: Almanac, Black History, December 30, Eric Garner, Erica Garner, History, Police Reform
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 29.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 31.
 
+- [Run-D.M.C.'s 'High Profile: The Original Rhymes' Turns 25 — Twenty Classics on One Disc](https://www.pariseighty.blog/2027/01/blog-post_715.html) | 2027-01-01 | Labels: High Profile: The Original Rhymes, Hip-Hop, Music, Run-D.M.C.
+- [Ledisi's 'Soulsinger' Turns 27 — The Debut Album She Released Herself on January 1, 2000](https://www.pariseighty.blog/2027/01/blog-post_200.html) | 2027-01-01 | Labels: Ledisi, Music, r&b, Soulsinger
 - [Janet Jackson's 'Ask for More' Turns 28 — The Pepsi Song She Gave Away Free in 1999](https://www.pariseighty.blog/2027/01/blog-post_154.html) | 2027-01-01 | Labels: Ask for More, Janet Jackson, Music, Pop
 - [Chief Keef's 'Two Zero One Seven' Turns 10 — The New Year's Day Mixtape That Opened 2017](https://www.pariseighty.blog/2027/01/blog-post_895.html) | 2027-01-01 | Labels: Chief Keef, Hip-Hop, Music, Two Zero One Seven
 - [Del the Funky Homosapien's 'Iller Than Most' Turns 13 — The Surprise New Year's Day Album](https://www.pariseighty.blog/2027/01/del-funky-homosapien-iller-than-most-january-.html) | 2027-01-01 | Labels: Del the Funky Homosapien, Hip-Hop, Iller Than Most, Music
@@ -121,6 +123,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 46.
 
+- [John Henrik Clarke, Born January 1, 1915](https://history.theotgnetwork.com/2027/01/john-henrik-clarke-born-january-1-1915.html) | 2027-01-01 | Labels: Black History, Black Studies, January 1, John Henrik Clarke, On This Day
 - [Prathia Hall, Born January 1, 1940](https://history.theotgnetwork.com/2027/01/prathia-hall-born-january-1-1940.html) | 2027-01-01 | Labels: Black History, Civil Rights, January 1, On This Day, Prathia Hall
 - [Roland Hayes, Died January 1, 1977](https://history.theotgnetwork.com/2027/01/roland-hayes-died-january-1-1977.html) | 2027-01-01 | Labels: Black History, Classical Music, January 1, On This Day, Roland Hayes
 - [George Washington Carver, Born c. January 1, 1864](https://history.theotgnetwork.com/2027/01/george-washington-carver-born-c-january.html) | 2027-01-01 | Labels: Agriculture, Black History, George Washington Carver, January 1, On This Day
@@ -166,7 +169,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Denzel Washington: Born December 28, 1954](https://history.theotgnetwork.com/2026/12/denzel-washington-born-december-1954.html) | 2026-12-28 | Labels: Actors, Birthday, Black History, December 28, Denzel Washington, History
 - [Ben Kinchlow: Born December 27, 1936 in Uvalde, Texas](https://history.theotgnetwork.com/2026/12/ben-kinchlow-born-december-1936.html) | 2026-12-27 | Labels: Ben Kinchlow, Black History, December 27, Evangelist, The 700 Club
 - [Greg Gumbel: CBS Sportscaster Died December 27, 2024](https://history.theotgnetwork.com/2026/12/greg-gumbel-died-december-2024.html) | 2026-12-27 | Labels: Black History, CBS Sports, December 27, Greg Gumbel, History, Sports Broadcasting
-- [AASLH: History Association Founded December 27, 1940](https://history.theotgnetwork.com/2026/12/aaslh-founded-december-1940.html) | 2026-12-27 | Labels: AASLH, American History, December 27, Historic Preservation, History, Museums, Nashville
 
 ## O.T.G Sports (Lane blog)
 
@@ -236,7 +238,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 29.
 
 - [The General, Premiered December 31, 1926 in Tokyo](https://movies.theotgnetwork.com/2026/12/the-general-premiered-december-31-1926.html) | 2027-01-01 | Labels: 1926, December 31, Film, The General
 - [Going Places, Released December 31, 1938](https://movies.theotgnetwork.com/2026/12/going-places-released-december-31-1938.html) | 2026-12-31 | Labels: 1938, December 31, Film, Going Places
@@ -267,8 +269,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [O. J. Simpson: Juice on the Loose Aired December 28, 1974](https://movies.theotgnetwork.com/2026/12/juice-on-the-loose-1974.html) | 2026-12-28 | Labels: December 28, Documentary, George A. Romero, Juice on the Loose, Movies, O. J. Simpson
 - [Wake Up, Ron Burgundy: Released December 28, 2004](https://movies.theotgnetwork.com/2026/12/wake-up-ron-burgundy-2004.html) | 2026-12-28 | Labels: Anchorman, Comedy Films, December 28, Movies, Wake Up Ron Burgundy, Will Ferrell
 - [Traffic: Limited Release on December 27, 2000](https://movies.theotgnetwork.com/2026/12/traffic-limited-release-2000.html) | 2026-12-27 | Labels: Academy Awards, Benicio del Toro, December 27, Movies, Steven Soderbergh, Traffic
-- [Fried Green Tomatoes: Limited Release December 27, 1991](https://movies.theotgnetwork.com/2026/12/fried-green-tomatoes-december-1991.html) | 2026-12-27 | Labels: 1991 Films, Cicely Tyson, December 27, Drama Films, Fannie Flagg, Fried Green Tomatoes, Jon Avnet, Movies
-- [Mysterious Crossing: Universal Film Released December 27, 1936](https://movies.theotgnetwork.com/2026/12/blog-post_619.html) | 2026-12-27 | Labels: 1930s, Arthur Lubin, Clarence Muse, Classic Film, December 27, Movies, Mystery, Universal Pictures
 
 ## The Journeyman Guild (Lane blog)
 
