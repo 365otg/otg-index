@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-01T20:59:46Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-01T21:58:49Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Giuseppe Piazzi Discovered Ceres on January 1, 1801](https://www.supplythework.xyz/2027/01/discovery-of-ceres-january-.html): Supply The Work, 2027-01-01. Labels: Astronomy, Ceres, Discovery of Ceres
+- [Two Steps from the Blues, January 1, 1961](https://music.theotgnetwork.com/2027/01/two-steps-from-blues-january-1-1961.html): O.T.G Music, 2027-01-01. Labels: Blues, Bobby Bland, January 1, Music, On This Day
 - [Papa Celestin, Born January 1, 1884](https://music.theotgnetwork.com/2027/01/papa-celestin-born-january-1-1884.html): O.T.G Music, 2027-01-01. Labels: Black History, January 1, Jazz, Music, On This Day
 - [Ted Hawkins Died January 1, 1995 — The Venice Beach Busker on the Brink of Fame](https://www.pariseighty.blog/2027/01/blog-post_586.html): PARIS EIGHTY, 2027-01-01. Labels: Soul Blues, Ted Hawkins, The Next Hundred Years, Venice Beach
 - [Ted Hawkins, Died January 1, 1995](https://music.theotgnetwork.com/2027/01/ted-hawkins-died-january-1-1995.html): O.T.G Music, 2027-01-01. Labels: Black History, Blues, January 1, Music, On This Day
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Chief Keef's 'Two Zero One Seven' Turns 10 — The New Year's Day Mixtape That Opened 2017](https://www.pariseighty.blog/2027/01/blog-post_895.html): PARIS EIGHTY, 2027-01-01. Labels: Chief Keef, Hip-Hop, Music, Two Zero One Seven
 - [Del the Funky Homosapien's 'Iller Than Most' Turns 13 — The Surprise New Year's Day Album](https://www.pariseighty.blog/2027/01/del-funky-homosapien-iller-than-most-january-.html): PARIS EIGHTY, 2027-01-01. Labels: Del the Funky Homosapien, Hip-Hop, Iller Than Most, Music
 - [Special Herbs, Vol. 2 Released January 1, 2002 — MF Doom's Instrumental Garden as Metal Fingers](https://www.pariseighty.blog/2027/01/blog-post_01.html): PARIS EIGHTY, 2027-01-01. Labels: Hip-Hop, MF DOOM, Music, Special Herbs, Vol. 2
-- [Prathia Hall, Born January 1, 1940](https://history.theotgnetwork.com/2027/01/prathia-hall-born-january-1-1940.html): O.T.G History, 2027-01-01. Labels: Black History, Civil Rights, January 1, On This Day, Prathia Hall
-- [Vol. 2: Vintage Released January 1, 2003 — Jay Dee's Unreleased Beats From 1995 to 1998](https://www.pariseighty.blog/2027/01/vol-2-vintage-jay-dee-2003.html): PARIS EIGHTY, 2027-01-01. Labels: Hip-Hop, J Dilla, Music, Vol. 2: Vintage
 
 ## Optional
 
