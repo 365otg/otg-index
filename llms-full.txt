@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T04:01:34Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T06:02:19Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,9 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Carl Lewis Became the 100-Meter World Record Holder January 1, 1990 — The Record Ben Johnson Lost](https://www.otgdailynews.com/2027/01/carl-lewis-100-meter-world-record-january-1-1990.html) | 2027-01-01 | Labels: 100 Meters, Carl Lewis, Olympics, Track and Field, World Record
+- [Ellis Island Opened January 1, 1892 — Annie Moore, 17, Was the First Immigrant Through the Door](https://www.otgdailynews.com/2027/01/ellis-island-opened-january-1-1892-annie-moore-first-immigrant.html) | 2027-01-01 | Labels: Annie Moore, Ellis Island, Immigration, National Park Service, New York Harbor
+- [O.T.G Daily News Reports — January 1, 2027](https://www.otgdailynews.com/2027/01/otg-daily-news-reports-january-1-2027.html) | 2027-01-01 | Labels: Almanac, January 1, O.T.G Daily News, Podcast
 - [Duel in the Sun Premiered December 31, 1946 — Selznick's Epic Western](https://www.otgdailynews.com/2026/12/duel-in-the-sun-premiered-december-31-1946-selznick-western.html) | 2026-12-31 | Labels: Almanac, December 31, Duel in the Sun, Gregory Peck, Jennifer Jones, King Vidor, Movies
 - [Val Kilmer Was Born December 31, 1959 — Iceman, Batman, Doc Holliday](https://www.otgdailynews.com/2026/12/val-kilmer-born-december-31-1959-iceman-batman-doc-holliday.html) | 2026-12-31 | Labels: Almanac, Batman, December 31, Movies, Tombstone, Top Gun, Val Kilmer
 - [The General Premiered December 31, 1926 — Buster Keaton's Train Chase That Became a Classic](https://www.otgdailynews.com/2026/12/the-general-premiered-december-31-1926.html) | 2026-12-31 | Labels: Almanac, Buster Keaton, December 31, Movies, Silent Film, The General
@@ -60,9 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Laila Ali Turns 49 — Born December 30, 1977, the Undefeated Daughter of the Greatest](https://www.otgdailynews.com/2026/12/laila-ali-born-december-30-1977.html) | 2026-12-30 | Labels: Almanac, Black History, boxing, December 30, Laila Ali, Muhammad Ali, Sports
 - [LeBron James Turns 42 — Born December 30, 1984, the NBA's All-Time Leading Scorer](https://www.otgdailynews.com/2026/12/lebron-james-born-december-30-1984.html) | 2026-12-30 | Labels: Almanac, Basketball, December 30, LeBron James, nba, Sports
 - [Tiger Woods Turns 51 — Born December 30, 1975, the Golfer Who Changed the Game](https://www.otgdailynews.com/2026/12/tiger-woods-born-december-30-1975.html) | 2026-12-30 | Labels: Almanac, December 30, Golf, PGA Tour, Sports, Tiger Woods
-- [O.T.G Daily News Reports — December 30, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-30-2026.html) | 2026-12-30 | Labels: Almanac, December 30, O.T.G Daily News, Podcast
-- [Head Office Opened December 29, 1985 — Judge Reinhold's Corporate Satire](https://www.otgdailynews.com/2026/12/head-office-opened-december-29-1985.html) | 2026-12-30 | Labels: Film, Head Office, Judge Reinhold, Ken Finkleman
-- [The French Line Premiered December 29, 1953 — Jane Russell's 3D Musical](https://www.otgdailynews.com/2026/12/the-french-line-premiered-december-29-1953.html) | 2026-12-30 | Labels: Film, Howard Hughes, Jane Russell, The French Line
 
 ## Paris Eighty (House blog)
 
@@ -89,8 +89,9 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 6.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 7.
 
+- [The Dodge Charger Debuted January 1, 1966 — The Leader of the Dodge Rebellion Arrived at the Rose Bowl](https://www.supplythework.xyz/2027/01/dodge-charger-debuted-january-1-1966-rose-bowl.html) | 2027-01-01 | Labels: 1966, Dodge, Dodge Charger, Muscle Cars, Rose Bowl
 - [A Total Lunar Eclipse Will Darken the Moon on December 31, 2028](https://www.supplythework.xyz/2026/12/total-lunar-eclipse-december-31-2028.html) | 2026-12-31 | Labels: Astronomy, December 2028 Lunar Eclipse, Lunar Eclipse
 - [Apple's '1984' Ad First Aired December 31, 1983 — The Minute That Changed Advertising](https://www.supplythework.xyz/2026/12/apple-1984-ad-first-aired-december-31-1983.html) | 2026-12-31 | Labels: 1984 Advertisement, Apple, Macintosh
 - [December 1982 Lunar Eclipse — The Super Blue Blood Moon of December 30, 1982](https://www.supplythework.xyz/2026/12/december-1982-lunar-eclipse-december-30-1982.html) | 2026-12-30 | Labels: Astronomy, Lunar Eclipse, Space
@@ -107,6 +108,8 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [George Washington Carver, Born c. January 1, 1864](https://history.theotgnetwork.com/2027/01/george-washington-carver-born-c-january.html) | 2027-01-01 | Labels: Agriculture, Black History, George Washington Carver, January 1, On This Day
+- [Shirley Chisholm, Died January 1, 2005](https://history.theotgnetwork.com/2027/01/shirley-chisholm-died-january-1-2005.html) | 2027-01-01 | Labels: Black History, January 1, On This Day, Shirley Chisholm, U.S. Congress
 - [Yosef Ben-Jochannan, Born December 31, 1918](https://history.theotgnetwork.com/2026/12/yosef-ben-jochannan-born-december-31.html) | 2026-12-31 | Labels: 1918, Almanac, Black History, December 31, History, Yosef Ben-Jochannan
 - [Watch Night (Freedom's Eve), December 31, 1862](https://history.theotgnetwork.com/2026/12/watch-night-freedoms-eve-december-31.html) | 2026-12-31 | Labels: 1862, Almanac, Black History, December 31, History, Watch Night (Freedom's Eve)
 - [Theresa Harris, Born December 31, 1906](https://history.theotgnetwork.com/2026/12/theresa-harris-born-december-31-1906.html) | 2026-12-31 | Labels: 1906, Almanac, Black History, December 31, History, Movies, Theresa Harris
@@ -155,8 +158,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Barbara Jacket: Born December 26, 1934 in Port Arthur](https://history.theotgnetwork.com/2026/12/barbara-jacket-born-december-1934.html) | 2026-12-26 | Labels: Barbara Jacket, Black History, December 26, Prairie View A&M, Track and Field
 - [LaGrange College: Chartered December 26, 1831 in Georgia](https://history.theotgnetwork.com/2026/12/lagrange-college-chartered-1831.html) | 2026-12-26 | Labels: 1831, College History, December 26, Georgia, LaGrange College
 - [Percy Sutton: Died December 26, 2009 in New York City](https://history.theotgnetwork.com/2026/12/blog-post_690.html) | 2026-12-26 | Labels: Apollo Theater, Black History, Harlem, Inner City Broadcasting, Percy Sutton
-- [Jack Johnson: Won the Heavyweight Title December 26, 1908](https://history.theotgnetwork.com/2026/12/jack-johnson-wins-title-december-1908.html) | 2026-12-26 | Labels: Black History, Boxing, December 26, Jack Johnson, O.T.G History
-- [Ozzie Smith: Born December 26, 1954](https://history.theotgnetwork.com/2026/12/ozzie-smith-born-1954.html) | 2026-12-26 | Labels: Baseball, December 26, Hall of Fame, Ozzie Smith, St. Louis Cardinals
 
 ## O.T.G Sports (Lane blog)
 
@@ -280,7 +281,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 34.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 33.
 
 - [PSY, Born December 31, 1977](https://culture.theotgnetwork.com/2026/12/psy-born-december-31-1977.html) | 2027-01-01 | Labels: 1977, Culture, December 31, PSY
 - [John Denver, Born December 31, 1943](https://culture.theotgnetwork.com/2026/12/john-denver-born-december-31-1943.html) | 2026-12-31 | Labels: 1943, Culture, December 31, John Denver
@@ -315,7 +316,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Martin Cooper: Born December 26, 1928](https://culture.theotgnetwork.com/2026/12/blog-post_677.html) | 2026-12-26 | Labels: Birthday, Cell Phone History, Inventors, Martin Cooper, Motorola
 - [Jared Leto: Born December 26, 1971](https://culture.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-26 | Labels: Academy Award Winners, Birthday, Culture, December 26, Jared Leto, Thirty Seconds to Mars
 - [Ricky Harris: Died December 26, 2016 in Los Angeles](https://culture.theotgnetwork.com/2026/12/ricky-harris-died-december-2016.html) | 2026-12-26 | Labels: Comedy, December 26, O.T.G Culture, Ricky Harris, Snoop Dogg
-- [Kwanzaa: First Celebrated December 26, 1966](https://culture.theotgnetwork.com/2026/12/kwanzaa-first-celebrated-1966.html) | 2026-12-26 | Labels: December 26, Holidays, Kwanzaa, Maulana Karenga, Nguzo Saba
 
 ## O.T.G Games (Lane blog)
 

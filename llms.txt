@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-01T04:01:34Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-01T06:02:19Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [George Washington Carver, Born c. January 1, 1864](https://history.theotgnetwork.com/2027/01/george-washington-carver-born-c-january.html): O.T.G History, 2027-01-01. Labels: Agriculture, Black History, George Washington Carver, January 1, On This Day
+- [Carl Lewis Became the 100-Meter World Record Holder January 1, 1990 — The Record Ben Johnson Lost](https://www.otgdailynews.com/2027/01/carl-lewis-100-meter-world-record-january-1-1990.html): O.T.G Daily News, 2027-01-01. Labels: 100 Meters, Carl Lewis, Olympics, Track and Field, World Record
+- [The Dodge Charger Debuted January 1, 1966 — The Leader of the Dodge Rebellion Arrived at the Rose Bowl](https://www.supplythework.xyz/2027/01/dodge-charger-debuted-january-1-1966-rose-bowl.html): Supply The Work, 2027-01-01. Labels: 1966, Dodge, Dodge Charger, Muscle Cars, Rose Bowl
+- [Ellis Island Opened January 1, 1892 — Annie Moore, 17, Was the First Immigrant Through the Door](https://www.otgdailynews.com/2027/01/ellis-island-opened-january-1-1892-annie-moore-first-immigrant.html): O.T.G Daily News, 2027-01-01. Labels: Annie Moore, Ellis Island, Immigration, National Park Service, New York Harbor
+- [O.T.G Daily News Reports — January 1, 2027](https://www.otgdailynews.com/2027/01/otg-daily-news-reports-january-1-2027.html): O.T.G Daily News, 2027-01-01. Labels: Almanac, January 1, O.T.G Daily News, Podcast
+- [Shirley Chisholm, Died January 1, 2005](https://history.theotgnetwork.com/2027/01/shirley-chisholm-died-january-1-2005.html): O.T.G History, 2027-01-01. Labels: Black History, January 1, On This Day, Shirley Chisholm, U.S. Congress
 - [The General, Premiered December 31, 1926 in Tokyo](https://movies.theotgnetwork.com/2026/12/the-general-premiered-december-31-1926.html): O.T.G Movies, 2027-01-01. Labels: 1926, December 31, Film, The General
 - [Roy Lee Johnson, Born December 31, 1938](https://music.theotgnetwork.com/2026/12/roy-lee-johnson-born-december-31-1938.html): O.T.G Music, 2027-01-01. Labels: 1938, Almanac, December 31, Music, Roy Lee Johnson
 - [Ricky Nelson, Died December 31, 1985](https://music.theotgnetwork.com/2026/12/ricky-nelson-died-december-31-1985.html): O.T.G Music, 2027-01-01. Labels: 1985, Almanac, December 31, Music, Ricky Nelson
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Yosef Ben-Jochannan, Born December 31, 1918](https://history.theotgnetwork.com/2026/12/yosef-ben-jochannan-born-december-31.html): O.T.G History, 2026-12-31. Labels: 1918, Almanac, Black History, December 31, History
 - [Hayden Thompson, Died December 31, 2025](https://music.theotgnetwork.com/2026/12/hayden-thompson-died-december-31-2025.html): O.T.G Music, 2026-12-31. Labels: 2025, Almanac, December 31, Hayden Thompson, Music
 - [Ricky Nelson Died December 31, 1985 — The Teen Idol Lost on New Year's Eve](https://www.pariseighty.blog/2026/12/ricky-nelson-died-december-31-1985.html): PARIS EIGHTY, 2026-12-31. Labels: Garden Party, Ozzie and Harriet, Rick Nelson, Ricky Nelson
-- [Hayden Thompson Died December 31, 2025 — The Rockabilly Voice of Love My Baby](https://www.pariseighty.blog/2026/12/hayden-thompson-died-december-31-2025.html): PARIS EIGHTY, 2026-12-31. Labels: Hayden Thompson, Love My Baby, Phillips International, Rockabilly
-- [Watch Night (Freedom's Eve), December 31, 1862](https://history.theotgnetwork.com/2026/12/watch-night-freedoms-eve-december-31.html): O.T.G History, 2026-12-31. Labels: 1862, Almanac, Black History, December 31, History
-- [Going Places, Released December 31, 1938](https://movies.theotgnetwork.com/2026/12/going-places-released-december-31-1938.html): O.T.G Movies, 2026-12-31. Labels: 1938, December 31, Film, Going Places
-- [John Kirby Was Born December 31, 1908 — The Bassist Who Invented Chamber Jazz](https://www.pariseighty.blog/2026/12/john-kirby-born-december-31-1908.html): PARIS EIGHTY, 2026-12-31. Labels: Buster Bailey, Chamber Jazz, Jazz, John Kirby
-- [Yosef Ben-Jochannan Was Born December 31, 1918 — The Historian They Called Dr. Ben](https://www.otgdailynews.com/2026/12/yosef-ben-jochannan-born-december-31-1918.html): O.T.G Daily News, 2026-12-31. Labels: African History, Almanac, Black History, December 31, Dr. Ben
-- [Theresa Harris, Born December 31, 1906](https://history.theotgnetwork.com/2026/12/theresa-harris-born-december-31-1906.html): O.T.G History, 2026-12-31. Labels: 1906, Almanac, Black History, December 31, History
 
 ## Optional
 
