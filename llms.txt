@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-01T09:04:41Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-01T10:02:56Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Gangsta Boo, Died January 1, 2023](https://music.theotgnetwork.com/2027/01/gangsta-boo-died-january-1-2023.html): O.T.G Music, 2027-01-01. Labels: Black History, Gangsta Boo, Hip-Hop, January 1, Music
+- [Lillehammer Became a Municipality January 1, 1838 — The Little Town on Lake Mjøsa](https://www.otgdailynews.com/2027/01/blog-post_252.html): O.T.G Daily News, 2027-01-01. Labels: Lillehammer, Norway, Winter Olympics
+- [KTTV Went on the Air January 1, 1949 — Channel 11 Opens in Los Angeles](https://www.otgdailynews.com/2027/01/blog-post_895.html): O.T.G Daily News, 2027-01-01. Labels: KTTV, Los Angeles, Television
 - [The Times Was First Published January 1, 1785 — The Thunderer Begins](https://www.otgdailynews.com/2027/01/the-times-first-published-.html): O.T.G Daily News, 2027-01-01. Labels: London, Newspapers, The Times
 - [Roland Hayes, Died January 1, 1977](https://history.theotgnetwork.com/2027/01/roland-hayes-died-january-1-1977.html): O.T.G History, 2027-01-01. Labels: Black History, Classical Music, January 1, On This Day, Roland Hayes
 - [Interscope Geffen A&M Records Was Born January 1, 1999 — Three Labels, One Powerhouse](https://www.pariseighty.blog/2027/01/blog-post.html): PARIS EIGHTY, 2027-01-01. Labels: Interscope Geffen A&M, Jimmy Iovine, Universal Music Group
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Mailbox Money, Released December 31, 2014](https://music.theotgnetwork.com/2026/12/mailbox-money-released-december-31-2014.html): O.T.G Music, 2026-12-31. Labels: 2014, Almanac, December 31, Mailbox Money, Music
 - [Duel in the Sun Premiered December 31, 1946 — Selznick's Epic Western](https://www.otgdailynews.com/2026/12/duel-in-the-sun-premiered-december-31-1946-selznick-western.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, December 31, Duel in the Sun, Gregory Peck, Jennifer Jones
 - [Usher's Rhythm City Volume One: Caught Up Aired December 31, 2004](https://www.pariseighty.blog/2026/12/usher-rhythm-city-volume-one-caught-up-december-31-2004.html): PARIS EIGHTY, 2026-12-31. Labels: Caught Up, Confessions, Rhythm City, Usher
-- [Val Kilmer Was Born December 31, 1959 — Iceman, Batman, Doc Holliday](https://www.otgdailynews.com/2026/12/val-kilmer-born-december-31-1959-iceman-batman-doc-holliday.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, Batman, December 31, Movies, Tombstone
-- [Love Chronicles, Released December 31, 2003](https://music.theotgnetwork.com/2026/12/love-chronicles-released-december-31.html): O.T.G Music, 2026-12-31. Labels: 2003, Almanac, December 31, Love Chronicles, Music
-- [PSY Was Born December 31, 1977 — The 'Gangnam Style' Star Who Made History](https://www.pariseighty.blog/2026/12/psy-born-december-31-1977.html): PARIS EIGHTY, 2026-12-31. Labels: Gangnam Style, K-Pop, PSY
 
 ## Optional
 

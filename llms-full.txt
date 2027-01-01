@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T09:04:41Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T10:02:56Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Lillehammer Became a Municipality January 1, 1838 — The Little Town on Lake Mjøsa](https://www.otgdailynews.com/2027/01/blog-post_252.html) | 2027-01-01 | Labels: Lillehammer, Norway, Winter Olympics
+- [KTTV Went on the Air January 1, 1949 — Channel 11 Opens in Los Angeles](https://www.otgdailynews.com/2027/01/blog-post_895.html) | 2027-01-01 | Labels: KTTV, Los Angeles, Television
 - [The Times Was First Published January 1, 1785 — The Thunderer Begins](https://www.otgdailynews.com/2027/01/the-times-first-published-.html) | 2027-01-01 | Labels: London, Newspapers, The Times
 - [The World Trade Organization Was Born January 1, 1995 — Trade Gets a New Referee](https://www.otgdailynews.com/2027/01/blog-post_817.html) | 2027-01-01 | Labels: Geneva, Trade, World Trade Organization
 - [Dana Point Became a City on January 1, 1989 — Harboring the Good Life](https://www.otgdailynews.com/2027/01/blog-post_01.html) | 2027-01-01 | Labels: California, Dana Point, Orange County
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Erica Garner Died December 30, 2017 — The Activist Who Carried Her Father's Fight](https://www.otgdailynews.com/2026/12/erica-garner-died-december-30-2017.html) | 2026-12-30 | Labels: Almanac, Black History, December 30, Eric Garner, Erica Garner, History, Police Reform
 - [Griffith University Was Founded December 30, 1971 — Queensland's Bushland Campus](https://www.otgdailynews.com/2026/12/griffith-university-founded-december-30-1971.html) | 2026-12-30 | Labels: Almanac, Australia, Black History, Brisbane, December 30, Griffith University, History
 - [Social Democrats, USA Was Founded December 30, 1972 — From Party to Movement](https://www.otgdailynews.com/2026/12/social-democrats-usa-founded-december-30-1972.html) | 2026-12-30 | Labels: Almanac, Bayard Rustin, Black History, December 30, History, Social Democrats, Socialist Party of America, USA
-- [Star Spangled Rhythm Premiered December 30, 1942 — Paramount's All-Star Salute to the Troops](https://www.otgdailynews.com/2026/12/star-spangled-rhythm-premiered-december-30-1942.html) | 2026-12-30 | Labels: Almanac, Bing Crosby, Bob Hope, December 30, Film, Movies, Star Spangled Rhythm
-- [A Gem of a Jam Turns 83 — The Three Stooges Short Released December 30, 1943](https://www.otgdailynews.com/2026/12/a-gem-of-a-jam-december-30-1943.html) | 2026-12-30 | Labels: A Gem of a Jam, Almanac, Comedy, December 30, Film, Movies, Three Stooges
 
 ## Paris Eighty (House blog)
 
@@ -332,6 +332,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Gangsta Boo, Died January 1, 2023](https://music.theotgnetwork.com/2027/01/gangsta-boo-died-january-1-2023.html) | 2027-01-01 | Labels: Black History, Gangsta Boo, Hip-Hop, January 1, Music, On This Day
 - [Milt Jackson, Born January 1, 1923](https://music.theotgnetwork.com/2027/01/milt-jackson-born-january-1-1923.html) | 2027-01-01 | Labels: Black History, January 1, Jazz, Milt Jackson, Music, On This Day
 - [Grandmaster Flash, Born January 1, 1958](https://music.theotgnetwork.com/2027/01/grandmaster-flash-born-january-1-1958.html) | 2027-01-01 | Labels: Black History, Grandmaster Flash, Hip-Hop, January 1, Music, On This Day
 - [Roy Lee Johnson, Born December 31, 1938](https://music.theotgnetwork.com/2026/12/roy-lee-johnson-born-december-31-1938.html) | 2027-01-01 | Labels: 1938, Almanac, December 31, Music, Roy Lee Johnson
@@ -381,7 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Lil Wayne, Drop the World: Released December 28, 2009](https://music.theotgnetwork.com/2026/12/lil-wayne-drop-the-world-2009.html) | 2026-12-28 | Labels: Cash Money Records, Drop the World, Eminem, Lil Wayne, Young Money
 - [Vol. 3... Life and Times of S. Carter: December 28, 1999](https://music.theotgnetwork.com/2026/12/vol-3-life-times-carter-1999.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Hip-Hop, Jay-Z, Music, Vol. 3
 - [With a Song in My Heart: Stevie Wonder, December 28, 1963](https://music.theotgnetwork.com/2026/12/with-a-song-in-my-heart-1963.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Motown, Music, Stevie Wonder, With a Song in My Heart
-- [John Legend, Get Lifted: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/get-lifted-john-legend-2004.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Get Lifted, John Legend, Music, r&b
 
 ## O.T.G Shoes (Lane blog)
 
