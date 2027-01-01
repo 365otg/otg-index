@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2026-12-31T23:04:01Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T00:04:01Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -215,12 +215,11 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 4.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
 - [Texas: Admitted to the Union December 29, 1845](https://travel.theotgnetwork.com/2026/12/texas-admitted-union-december-1845.html) | 2026-12-29 | Labels: December 29, History, Lone Star State, Texas, Travel
 - [Iowa: 29th State Admitted December 28, 1846](https://travel.theotgnetwork.com/2026/12/iowa-29th-state-december-1846.html) | 2026-12-28 | Labels: December 28, Iowa, Midwest Travel, O.T.G Travel, Travel, U.S. States
 - [Flamingo Las Vegas: The Casino Opened December 26, 1946](https://travel.theotgnetwork.com/2026/12/flamingo-las-vegas-opened-1946.html) | 2026-12-26 | Labels: Bugsy Siegel, Casinos, December 26, Flamingo Las Vegas, Las Vegas Strip
-- [Shenandoah National Park: Established December 26, 1935](https://travel.theotgnetwork.com/2026/12/shenandoah-national-park-established-1935.html) | 2026-12-26 | Labels: December 26, National Parks, Shenandoah National Park, Skyline Drive, Virginia
 
 ## O.T.G Cars (Lane blog)
 
@@ -281,8 +280,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 33.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 34.
 
+- [PSY, Born December 31, 1977](https://culture.theotgnetwork.com/2026/12/psy-born-december-31-1977.html) | 2027-01-01 | Labels: 1977, Culture, December 31, PSY
 - [John Denver, Born December 31, 1943](https://culture.theotgnetwork.com/2026/12/john-denver-born-december-31-1943.html) | 2026-12-31 | Labels: 1943, Culture, December 31, John Denver
 - [East India Company](https://culture.theotgnetwork.com/2026/12/east-india-company.html) | 2026-12-31 | Labels: Culture, December 31, East India Company
 - [Viacom Split, December 31, 2005](https://culture.theotgnetwork.com/2027/01/viacom-split-december-31-2005.html) | 2026-12-31 | Labels: 2005, Culture, December 31, Viacom
