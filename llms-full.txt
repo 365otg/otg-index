@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T19:04:53Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T19:58:22Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 37.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 38.
 
+- [Ted Hawkins Died January 1, 1995 — The Venice Beach Busker on the Brink of Fame](https://www.pariseighty.blog/2027/01/blog-post_586.html) | 2027-01-01 | Labels: Soul Blues, Ted Hawkins, The Next Hundred Years, Venice Beach
 - [Papa Celestin Was Born January 1, 1884 — The New Orleans Trumpeter Behind the Tuxedo Jazz Band](https://www.pariseighty.blog/2027/01/blog-post_101.html) | 2027-01-01 | Labels: Birthday, New Orleans Jazz, Papa Celestin, Tuxedo Jazz Band
 - [Ray Walston Died January 1, 2001 — My Favorite Martian's Uncle Martin Was 86](https://www.pariseighty.blog/2027/01/blog-post_40.html) | 2027-01-01 | Labels: Damn Yankees, My Favorite Martian, Ray Walston, Television
 - [Leon Thomas Released V1bes January 1, 2014 — The Mixtape That Followed Victorious](https://www.pariseighty.blog/2027/01/blog-post_983.html) | 2027-01-01 | Labels: Leon Thomas, r&b, Rostrum Records, V1bes
@@ -178,7 +179,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 42.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 41.
 
 - [Carl Lewis, January 1, 1990](https://sports.theotgnetwork.com/2027/01/carl-lewis-january-1-1990.html) | 2027-01-01 | Labels: Black History, Carl Lewis, January 1, On This Day, Track and Field
 - [Willie Spearman, Born December 31, 1899](https://sports.theotgnetwork.com/2026/12/willie-spearman-born-december-31-1899.html) | 2026-12-31 | Labels: 1899, December 31, Sports, Willie Spearman
@@ -221,7 +222,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Bob Evans: Born December 27, 1910](https://sports.theotgnetwork.com/2026/12/bob-evans-born-december-1910.html) | 2026-12-27 | Labels: Baseball History, Bob Evans, December 27, Negro Leagues, Newark Eagles, Sports
 - [Connie Johnson: Born December 27, 1922](https://sports.theotgnetwork.com/2026/12/connie-johnson-born-december-1922.html) | 2026-12-27 | Labels: Baseball History, Chicago White Sox, Connie Johnson, Kansas City Monarchs, Negro Leagues
 - [George Mayo: Born December 27, 1893](https://sports.theotgnetwork.com/2026/12/george-mayo-born-december-1893.html) | 2026-12-27 | Labels: Baseball History, December 27, George Mayo, Hilldale Club, Negro Leagues, Sports
-- [Tom Young: Died December 27, 1964](https://sports.theotgnetwork.com/2026/12/tom-young-died-december-1964.html) | 2026-12-27 | Labels: Baseball History, December 27, Kansas City Monarchs, Negro Leagues, Sports, Tom Young
 
 ## O.T.G Travel (Lane blog)
 
