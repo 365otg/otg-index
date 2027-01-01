@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T12:02:48Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T13:06:52Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 25.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 29.
 
+- [Janet Jackson's 'Ask for More' Turns 28 — The Pepsi Song She Gave Away Free in 1999](https://www.pariseighty.blog/2027/01/blog-post_154.html) | 2027-01-01 | Labels: Ask for More, Janet Jackson, Music, Pop
+- [Chief Keef's 'Two Zero One Seven' Turns 10 — The New Year's Day Mixtape That Opened 2017](https://www.pariseighty.blog/2027/01/blog-post_895.html) | 2027-01-01 | Labels: Chief Keef, Hip-Hop, Music, Two Zero One Seven
+- [Del the Funky Homosapien's 'Iller Than Most' Turns 13 — The Surprise New Year's Day Album](https://www.pariseighty.blog/2027/01/del-funky-homosapien-iller-than-most-january-.html) | 2027-01-01 | Labels: Del the Funky Homosapien, Hip-Hop, Iller Than Most, Music
+- [Special Herbs, Vol. 2 Released January 1, 2002 — MF Doom's Instrumental Garden as Metal Fingers](https://www.pariseighty.blog/2027/01/blog-post_01.html) | 2027-01-01 | Labels: Hip-Hop, MF DOOM, Music, Special Herbs, Vol. 2
 - [Vol. 2: Vintage Released January 1, 2003 — Jay Dee's Unreleased Beats From 1995 to 1998](https://www.pariseighty.blog/2027/01/vol-2-vintage-jay-dee-2003.html) | 2027-01-01 | Labels: Hip-Hop, J Dilla, Music, Vol. 2: Vintage
 - [Xpectation Released January 1, 2003 — Prince's First Instrumental Album, a New Year's Day Surprise](https://www.pariseighty.blog/2027/01/xpectation-prince-2003-instrumental-album.html) | 2027-01-01 | Labels: Music, Prince, Xpectation
 - [Precious Lord Released January 1, 1973 — Thomas A. Dorsey's Gospel Songs, Sung Anew](https://www.pariseighty.blog/2027/01/precious-lord-thomas-a-dorsey-1973.html) | 2027-01-01 | Labels: Gospel, Music, Precious Lord, Thomas A. Dorsey
@@ -115,7 +119,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 48.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 46.
 
 - [Prathia Hall, Born January 1, 1940](https://history.theotgnetwork.com/2027/01/prathia-hall-born-january-1-1940.html) | 2027-01-01 | Labels: Black History, Civil Rights, January 1, On This Day, Prathia Hall
 - [Roland Hayes, Died January 1, 1977](https://history.theotgnetwork.com/2027/01/roland-hayes-died-january-1-1977.html) | 2027-01-01 | Labels: Black History, Classical Music, January 1, On This Day, Roland Hayes
@@ -163,12 +167,10 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Ben Kinchlow: Born December 27, 1936 in Uvalde, Texas](https://history.theotgnetwork.com/2026/12/ben-kinchlow-born-december-1936.html) | 2026-12-27 | Labels: Ben Kinchlow, Black History, December 27, Evangelist, The 700 Club
 - [Greg Gumbel: CBS Sportscaster Died December 27, 2024](https://history.theotgnetwork.com/2026/12/greg-gumbel-died-december-2024.html) | 2026-12-27 | Labels: Black History, CBS Sports, December 27, Greg Gumbel, History, Sports Broadcasting
 - [AASLH: History Association Founded December 27, 1940](https://history.theotgnetwork.com/2026/12/aaslh-founded-december-1940.html) | 2026-12-27 | Labels: AASLH, American History, December 27, Historic Preservation, History, Museums, Nashville
-- [Ben Ammi Ben-Israel: Hebrew Leader Died December 27, 2014](https://history.theotgnetwork.com/2026/12/blog-post_32.html) | 2026-12-27 | Labels: African Hebrew Israelites, Black History, Chicago, December 27, History, Israel
-- [Marjorie Joyner: Beauty Pioneer Died December 27, 1994](https://history.theotgnetwork.com/2026/12/blog-post_416.html) | 2026-12-27 | Labels: Beauty Culture, Black History, Chicago, December 27, History, Inventors
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 50.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 49.
 
 - [Carl Lewis, January 1, 1990](https://sports.theotgnetwork.com/2027/01/carl-lewis-january-1-1990.html) | 2027-01-01 | Labels: Black History, Carl Lewis, January 1, On This Day, Track and Field
 - [Willie Spearman, Born December 31, 1899](https://sports.theotgnetwork.com/2026/12/willie-spearman-born-december-31-1899.html) | 2026-12-31 | Labels: 1899, December 31, Sports, Willie Spearman
@@ -219,7 +221,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Shirley Petway: Negro League Catcher Died December 27, 1984](https://sports.theotgnetwork.com/2026/12/shirley-petway-died-december-1984.html) | 2026-12-27 | Labels: Baseball, Catcher, December 27, Negro Leagues, Shirley Petway, Sports
 - [Lefty Holmes: Negro League Pitcher Died December 27, 1987](https://sports.theotgnetwork.com/2026/12/lefty-holmes-died-december-1987.html) | 2026-12-27 | Labels: Baseball, December 27, Lefty Holmes, Negro Leagues, Pitcher, Sports
 - [Julio Rojo: Cuban Catcher Died December 27, 1958](https://sports.theotgnetwork.com/2026/12/julio-rojo-died-december-1958.html) | 2026-12-27 | Labels: Catcher, Cuban Baseball, December 27, Julio Rojo, Negro Leagues
-- [Shelly-Ann Fraser-Pryce: Born December 27, 1986 in Kingston](https://sports.theotgnetwork.com/2026/12/shelly-ann-fraser-pryce-born.html) | 2026-12-27 | Labels: December 27, Jamaica, Olympics, Sports, Track and Field, World Championships
 
 ## O.T.G Travel (Lane blog)
 
@@ -235,7 +236,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 32.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
 - [The General, Premiered December 31, 1926 in Tokyo](https://movies.theotgnetwork.com/2026/12/the-general-premiered-december-31-1926.html) | 2027-01-01 | Labels: 1926, December 31, Film, The General
 - [Going Places, Released December 31, 1938](https://movies.theotgnetwork.com/2026/12/going-places-released-december-31-1938.html) | 2026-12-31 | Labels: 1938, December 31, Film, Going Places
@@ -268,7 +269,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [Traffic: Limited Release on December 27, 2000](https://movies.theotgnetwork.com/2026/12/traffic-limited-release-2000.html) | 2026-12-27 | Labels: Academy Awards, Benicio del Toro, December 27, Movies, Steven Soderbergh, Traffic
 - [Fried Green Tomatoes: Limited Release December 27, 1991](https://movies.theotgnetwork.com/2026/12/fried-green-tomatoes-december-1991.html) | 2026-12-27 | Labels: 1991 Films, Cicely Tyson, December 27, Drama Films, Fannie Flagg, Fried Green Tomatoes, Jon Avnet, Movies
 - [Mysterious Crossing: Universal Film Released December 27, 1936](https://movies.theotgnetwork.com/2026/12/blog-post_619.html) | 2026-12-27 | Labels: 1930s, Arthur Lubin, Clarence Muse, Classic Film, December 27, Movies, Mystery, Universal Pictures
-- [Death to 2020: Netflix Special Released December 27, 2020](https://movies.theotgnetwork.com/2026/12/death-to-2020-netflix-december-2020.html) | 2026-12-27 | Labels: Charlie Brooker, Comedy, Death to 2020, December 27, Mockumentary, Movies, Netflix, Samuel L. Jackson
 
 ## The Journeyman Guild (Lane blog)
 
@@ -286,6 +286,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 30.
 
+- [Patrick Kelly, Died January 1, 1990](https://culture.theotgnetwork.com/2027/01/patrick-kelly-died-january-1-1990.html) | 2027-01-01 | Labels: Black History, Fashion, January 1, On This Day, Patrick Kelly
 - [PSY, Born December 31, 1977](https://culture.theotgnetwork.com/2026/12/psy-born-december-31-1977.html) | 2027-01-01 | Labels: 1977, Culture, December 31, PSY
 - [John Denver, Born December 31, 1943](https://culture.theotgnetwork.com/2026/12/john-denver-born-december-31-1943.html) | 2026-12-31 | Labels: 1943, Culture, December 31, John Denver
 - [East India Company](https://culture.theotgnetwork.com/2026/12/east-india-company.html) | 2026-12-31 | Labels: Culture, December 31, East India Company
@@ -315,7 +316,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Louis Pasteur: Born December 27, 1822](https://culture.theotgnetwork.com/2026/12/louis-pasteur-born-1822.html) | 2026-12-27 | Labels: Culture, December 27, France, Louis Pasteur, Microbiology, Science
 - [Hayley Williams: Born December 27, 1988](https://culture.theotgnetwork.com/2026/12/hayley-williams-born-1988.html) | 2026-12-27 | Labels: Culture, December 27, Hayley Williams, Mississippi, Paramore, Rock Music
 - [Carrie Fisher: Died December 27, 2016](https://culture.theotgnetwork.com/2026/12/carrie-fisher-died-2016.html) | 2026-12-27 | Labels: Carrie Fisher, Culture, December 27, Hollywood, Princess Leia, Star Wars
-- [John Amos: Good Times Star Born December 27, 1939](https://culture.theotgnetwork.com/2026/12/blog-post_163.html) | 2026-12-27 | Labels: Actors, Culture, December 27, Good Times, Roots, Television
 
 ## O.T.G Games (Lane blog)
 
