@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-01T21:58:49Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-01T22:51:00Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Discovery of Ceres — January 1, 1801](https://space.theotgnetwork.com/2027/01/discovery-of-ceres-january-1-1801.html): O.T.G Space, 2027-01-01. Labels: Astronomy, Ceres, Discovery of Ceres
+- [Precious Lord, January 1, 1932](https://music.theotgnetwork.com/2027/01/precious-lord-january-1-1932.html): O.T.G Music, 2027-01-01. Labels: Gospel, January 1, Music, On This Day, Precious Lord
 - [Giuseppe Piazzi Discovered Ceres on January 1, 1801](https://www.supplythework.xyz/2027/01/discovery-of-ceres-january-.html): Supply The Work, 2027-01-01. Labels: Astronomy, Ceres, Discovery of Ceres
 - [Two Steps from the Blues, January 1, 1961](https://music.theotgnetwork.com/2027/01/two-steps-from-blues-january-1-1961.html): O.T.G Music, 2027-01-01. Labels: Blues, Bobby Bland, January 1, Music, On This Day
 - [Papa Celestin, Born January 1, 1884](https://music.theotgnetwork.com/2027/01/papa-celestin-born-january-1-1884.html): O.T.G Music, 2027-01-01. Labels: Black History, January 1, Jazz, Music, On This Day
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Janet Jackson's 'Ask for More' Turns 28 — The Pepsi Song She Gave Away Free in 1999](https://www.pariseighty.blog/2027/01/blog-post_154.html): PARIS EIGHTY, 2027-01-01. Labels: Ask for More, Janet Jackson, Music, Pop
 - [Patrick Kelly, Died January 1, 1990](https://culture.theotgnetwork.com/2027/01/patrick-kelly-died-january-1-1990.html): O.T.G Culture, 2027-01-01. Labels: Black History, Fashion, January 1, On This Day, Patrick Kelly
 - [Chief Keef's 'Two Zero One Seven' Turns 10 — The New Year's Day Mixtape That Opened 2017](https://www.pariseighty.blog/2027/01/blog-post_895.html): PARIS EIGHTY, 2027-01-01. Labels: Chief Keef, Hip-Hop, Music, Two Zero One Seven
-- [Del the Funky Homosapien's 'Iller Than Most' Turns 13 — The Surprise New Year's Day Album](https://www.pariseighty.blog/2027/01/del-funky-homosapien-iller-than-most-january-.html): PARIS EIGHTY, 2027-01-01. Labels: Del the Funky Homosapien, Hip-Hop, Iller Than Most, Music
-- [Special Herbs, Vol. 2 Released January 1, 2002 — MF Doom's Instrumental Garden as Metal Fingers](https://www.pariseighty.blog/2027/01/blog-post_01.html): PARIS EIGHTY, 2027-01-01. Labels: Hip-Hop, MF DOOM, Music, Special Herbs, Vol. 2
 
 ## Optional
 

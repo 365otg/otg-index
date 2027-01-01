@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T21:58:49Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T22:51:00Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -180,7 +180,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 40.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 39.
 
 - [Carl Lewis, January 1, 1990](https://sports.theotgnetwork.com/2027/01/carl-lewis-january-1-1990.html) | 2027-01-01 | Labels: Black History, Carl Lewis, January 1, On This Day, Track and Field
 - [Willie Spearman, Born December 31, 1899](https://sports.theotgnetwork.com/2026/12/willie-spearman-born-december-31-1899.html) | 2026-12-31 | Labels: 1899, December 31, Sports, Willie Spearman
@@ -221,7 +221,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Bo Jackson](https://sports.theotgnetwork.com/2026/12/bo-jackson.html) | 2026-12-27 | Labels: Bo Jackson
 - [Larisa Latynina: Born December 27, 1934](https://sports.theotgnetwork.com/2026/12/larisa-latynina-born-1934.html) | 2026-12-27 | Labels: December 27, Gymnastics, Larisa Latynina, Olympic Games, Soviet Union, Sports
 - [Bob Evans: Born December 27, 1910](https://sports.theotgnetwork.com/2026/12/bob-evans-born-december-1910.html) | 2026-12-27 | Labels: Baseball History, Bob Evans, December 27, Negro Leagues, Newark Eagles, Sports
-- [Connie Johnson: Born December 27, 1922](https://sports.theotgnetwork.com/2026/12/connie-johnson-born-december-1922.html) | 2026-12-27 | Labels: Baseball History, Chicago White Sox, Connie Johnson, Kansas City Monarchs, Negro Leagues
 
 ## O.T.G Travel (Lane blog)
 
@@ -332,6 +331,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Precious Lord, January 1, 1932](https://music.theotgnetwork.com/2027/01/precious-lord-january-1-1932.html) | 2027-01-01 | Labels: Gospel, January 1, Music, On This Day, Precious Lord, Thomas A. Dorsey
 - [Two Steps from the Blues, January 1, 1961](https://music.theotgnetwork.com/2027/01/two-steps-from-blues-january-1-1961.html) | 2027-01-01 | Labels: Blues, Bobby Bland, January 1, Music, On This Day, Two Steps from the Blues
 - [Papa Celestin, Born January 1, 1884](https://music.theotgnetwork.com/2027/01/papa-celestin-born-january-1-1884.html) | 2027-01-01 | Labels: Black History, January 1, Jazz, Music, On This Day, Papa Celestin
 - [Ted Hawkins, Died January 1, 1995](https://music.theotgnetwork.com/2027/01/ted-hawkins-died-january-1-1995.html) | 2027-01-01 | Labels: Black History, Blues, January 1, Music, On This Day, Ted Hawkins
@@ -381,7 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Sam Levenson: Born December 28, 1911](https://music.theotgnetwork.com/2026/12/sam-levenson-born-december-1911.html) | 2026-12-28 | Labels: Apollo Records, Comedy, December 28, Music, Sam Levenson, Television
 - [Freddie Spruell: Born December 28, 1893](https://music.theotgnetwork.com/2026/12/freddie-spruell-born-december-1893.html) | 2026-12-28 | Labels: Blues, December 28, Delta Blues, Freddie Spruell, Music, Okeh Records
 - [Sarah Vaughan, Love Songs: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/sarah-vaughan-love-songs-2004.html) | 2026-12-28 | Labels: Albums, December 28, Jazz, Legacy Recordings, Music, Sarah Vaughan
-- [George Michael, Father Figure: Released December 28, 1987](https://music.theotgnetwork.com/2026/12/george-michael-father-figure-1987.html) | 2026-12-28 | Labels: December 28, Faith, Father Figure, George Michael, Music, Pop Music
 
 ## O.T.G Shoes (Lane blog)
 
@@ -390,6 +389,7 @@ Shoes. Home: [https://shoes.theotgnetwork.com/](https://shoes.theotgnetwork.com/
 
 ## O.T.G Space (Lane blog)
 
-Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 1.
+Space. Home: [https://space.theotgnetwork.com/](https://space.theotgnetwork.com/). [sitemap.xml](https://space.theotgnetwork.com/sitemap.xml) | [atom.xml](https://space.theotgnetwork.com/atom.xml). Stories listed here: 2.
 
+- [Discovery of Ceres — January 1, 1801](https://space.theotgnetwork.com/2027/01/discovery-of-ceres-january-1-1801.html) | 2027-01-01 | Labels: Astronomy, Ceres, Discovery of Ceres
 - [December 2028 Lunar Eclipse](https://space.theotgnetwork.com/2026/12/december-2028-lunar-eclipse.html) | 2026-12-31 | Labels: Astronomy, December 2028 lunar eclipse, December 31 2028
