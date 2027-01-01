@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-01T15:09:14Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-01T16:08:08Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [John Henrik Clarke Was Born January 1, 1915 — the Historian Who Built Africana Studies](https://www.otgdailynews.com/2027/01/john-henrik-clarke-born-january-1-1915.html): O.T.G Daily News, 2027-01-01. Labels: Africana Studies, Cornell University, Harlem, Hunter College, John Henrik Clarke
+- [Oney Judge, Born c. January 1, 1773](https://history.theotgnetwork.com/2027/01/oney-judge-born-c-january-1-1773.html): O.T.G History, 2027-01-01. Labels: Black History, January 1, On This Day, Oney Judge, Slavery
+- [Students for a Democratic Society Was Formed January 1, 1960 — the Students Who Wrote the Port Huron Statement](https://www.otgdailynews.com/2027/01/students-for-a-democratic-society-formed-january-1-1960.html): O.T.G Daily News, 2027-01-01. Labels: Ann Arbor, Port Huron Statement, SDS, Students for a Democratic Society, Tom Hayden
 - [All Elite Wrestling Was Founded January 1, 2019 — Tony Khan's Promotion Changed Wrestling](https://www.otgdailynews.com/2027/01/all-elite-wrestling-founded-january-1-2019.html): O.T.G Daily News, 2027-01-01. Labels: All Elite Wrestling, Cody Rhodes, Kenny Omega, The Young Bucks, Tony Khan
 - [Terri Sewell, Born January 1, 1965](https://history.theotgnetwork.com/2027/01/terri-sewell-born-january-1-1965.html): O.T.G History, 2027-01-01. Labels: Black History, January 1, On This Day, Terri Sewell, U.S. Congress
 - ['Love & Hip Hop: Miami' Turns 9 — The Franchise Arrived in the 305 on January 1, 2018](https://www.otgdailynews.com/2027/01/love-and-hip-hop-miami-january-1-2018.html): O.T.G Daily News, 2027-01-01. Labels: Film, Love & Hip Hop: Miami, Television, Trick Daddy, Trina
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Lillehammer Became a Municipality January 1, 1838 — The Little Town on Lake Mjøsa](https://www.otgdailynews.com/2027/01/blog-post_252.html): O.T.G Daily News, 2027-01-01. Labels: Lillehammer, Norway, Winter Olympics
 - [KTTV Went on the Air January 1, 1949 — Channel 11 Opens in Los Angeles](https://www.otgdailynews.com/2027/01/blog-post_895.html): O.T.G Daily News, 2027-01-01. Labels: KTTV, Los Angeles, Television
 - [The Times Was First Published January 1, 1785 — The Thunderer Begins](https://www.otgdailynews.com/2027/01/the-times-first-published-.html): O.T.G Daily News, 2027-01-01. Labels: London, Newspapers, The Times
-- [Roland Hayes, Died January 1, 1977](https://history.theotgnetwork.com/2027/01/roland-hayes-died-january-1-1977.html): O.T.G History, 2027-01-01. Labels: Black History, Classical Music, January 1, On This Day, Roland Hayes
-- [Interscope Geffen A&M Records Was Born January 1, 1999 — Three Labels, One Powerhouse](https://www.pariseighty.blog/2027/01/blog-post.html): PARIS EIGHTY, 2027-01-01. Labels: Interscope Geffen A&M, Jimmy Iovine, Universal Music Group
-- [The World Trade Organization Was Born January 1, 1995 — Trade Gets a New Referee](https://www.otgdailynews.com/2027/01/blog-post_817.html): O.T.G Daily News, 2027-01-01. Labels: Geneva, Trade, World Trade Organization
 
 ## Optional
 

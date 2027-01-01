@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T15:09:14Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T16:08:08Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [John Henrik Clarke Was Born January 1, 1915 — the Historian Who Built Africana Studies](https://www.otgdailynews.com/2027/01/john-henrik-clarke-born-january-1-1915.html) | 2027-01-01 | Labels: Africana Studies, Cornell University, Harlem, Hunter College, John Henrik Clarke
+- [Students for a Democratic Society Was Formed January 1, 1960 — the Students Who Wrote the Port Huron Statement](https://www.otgdailynews.com/2027/01/students-for-a-democratic-society-formed-january-1-1960.html) | 2027-01-01 | Labels: Ann Arbor, Port Huron Statement, SDS, Students for a Democratic Society, Tom Hayden
 - [All Elite Wrestling Was Founded January 1, 2019 — Tony Khan's Promotion Changed Wrestling](https://www.otgdailynews.com/2027/01/all-elite-wrestling-founded-january-1-2019.html) | 2027-01-01 | Labels: All Elite Wrestling, Cody Rhodes, Kenny Omega, The Young Bucks, Tony Khan
 - ['Love & Hip Hop: Miami' Turns 9 — The Franchise Arrived in the 305 on January 1, 2018](https://www.otgdailynews.com/2027/01/love-and-hip-hop-miami-january-1-2018.html) | 2027-01-01 | Labels: Film, Love & Hip Hop: Miami, Television, Trick Daddy, Trina
 - ['Season 25: Oprah Behind the Scenes' Turns 16 — The Cameras That Followed Oprah's Final Season](https://www.otgdailynews.com/2027/01/season-25-oprah-behind-the-scenes-january-1-2011.html) | 2027-01-01 | Labels: Film, Oprah Winfrey, Season 25: Oprah Behind the Scenes, Television
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Austin Osman Spare Was Born December 30, 1886 — The Artist Who Invented Sigil Magic](https://www.otgdailynews.com/2026/12/austin-osman-spare-born-december-30-1886.html) | 2026-12-30 | Labels: Almanac, Art, Austin Osman Spare, Culture, December 30, History, Occult
 - [Bobby Williams Died December 30, 1978 — The American Giants Shortstop Voted Among the Negro Leagues' Best](https://www.otgdailynews.com/2026/12/bobby-williams-died-december-30-1978.html) | 2026-12-30 | Labels: Almanac, Bobby Williams, Chicago American Giants, December 30, Negro Leagues, Sports
 - [Artie Shaw Died December 30, 2004 — The Clarinetist Behind ‘Begin the Beguine’](https://www.otgdailynews.com/2026/12/artie-shaw-died-december-30-2004.html) | 2026-12-30 | Labels: Almanac, Artie Shaw, Begin the Beguine, December 30, Jazz, Music
-- [Nir Felder Was Born December 30, 1982 — The Guitarist NPR Called the Next Big Thing](https://www.otgdailynews.com/2026/12/nir-felder-born-december-30-1982.html) | 2026-12-30 | Labels: Almanac, December 30, Guitar, Jazz, Music, Nir Felder
-- [Twist Around the Clock Opened December 30, 1961 — Chubby Checker Rides the Twist](https://www.otgdailynews.com/2026/12/twist-around-the-clock-opened-december-30-1961.html) | 2026-12-30 | Labels: Almanac, Chubby Checker, December 30, Dion, Film, Movies, Twist Around the Clock
 
 ## Paris Eighty (House blog)
 
@@ -123,6 +123,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 46.
 
+- [Oney Judge, Born c. January 1, 1773](https://history.theotgnetwork.com/2027/01/oney-judge-born-c-january-1-1773.html) | 2027-01-01 | Labels: Black History, January 1, On This Day, Oney Judge, Slavery
 - [Terri Sewell, Born January 1, 1965](https://history.theotgnetwork.com/2027/01/terri-sewell-born-january-1-1965.html) | 2027-01-01 | Labels: Black History, January 1, On This Day, Terri Sewell, U.S. Congress
 - [John Henrik Clarke, Born January 1, 1915](https://history.theotgnetwork.com/2027/01/john-henrik-clarke-born-january-1-1915.html) | 2027-01-01 | Labels: Black History, Black Studies, January 1, John Henrik Clarke, On This Day
 - [Prathia Hall, Born January 1, 1940](https://history.theotgnetwork.com/2027/01/prathia-hall-born-january-1-1940.html) | 2027-01-01 | Labels: Black History, Civil Rights, January 1, On This Day, Prathia Hall
@@ -168,7 +169,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Gayle King: Born December 28, 1954 in Chevy Chase](https://history.theotgnetwork.com/2026/12/gayle-king-born-december-1954.html) | 2026-12-28 | Labels: Birthday, CBS Mornings, December 28, Gayle King, History, Television
 - [Elizabeth Freeman: Died December 28, 1829 in Stockbridge](https://history.theotgnetwork.com/2026/12/elizabeth-freeman-died-december-1829.html) | 2026-12-28 | Labels: Abolition, December 28, Elizabeth Freeman, Freedom Suit, History, Massachusetts
 - [Denzel Washington: Born December 28, 1954](https://history.theotgnetwork.com/2026/12/denzel-washington-born-december-1954.html) | 2026-12-28 | Labels: Actors, Birthday, Black History, December 28, Denzel Washington, History
-- [Ben Kinchlow: Born December 27, 1936 in Uvalde, Texas](https://history.theotgnetwork.com/2026/12/ben-kinchlow-born-december-1936.html) | 2026-12-27 | Labels: Ben Kinchlow, Black History, December 27, Evangelist, The 700 Club
 
 ## O.T.G Sports (Lane blog)
 
