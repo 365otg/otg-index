@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-01T10:58:33Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-01T12:02:48Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,12 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Prathia Hall, Born January 1, 1940](https://history.theotgnetwork.com/2027/01/prathia-hall-born-january-1-1940.html): O.T.G History, 2027-01-01. Labels: Black History, Civil Rights, January 1, On This Day, Prathia Hall
+- [Vol. 2: Vintage Released January 1, 2003 — Jay Dee's Unreleased Beats From 1995 to 1998](https://www.pariseighty.blog/2027/01/vol-2-vintage-jay-dee-2003.html): PARIS EIGHTY, 2027-01-01. Labels: Hip-Hop, J Dilla, Music, Vol. 2: Vintage
+- [Xpectation Released January 1, 2003 — Prince's First Instrumental Album, a New Year's Day Surprise](https://www.pariseighty.blog/2027/01/xpectation-prince-2003-instrumental-album.html): PARIS EIGHTY, 2027-01-01. Labels: Music, Prince, Xpectation
+- [Precious Lord Released January 1, 1973 — Thomas A. Dorsey's Gospel Songs, Sung Anew](https://www.pariseighty.blog/2027/01/precious-lord-thomas-a-dorsey-1973.html): PARIS EIGHTY, 2027-01-01. Labels: Gospel, Music, Precious Lord, Thomas A. Dorsey
+- [Grandmaster Flash Born January 1, 1958 — The Bronx DJ Who Turned Turntables Into Instruments](https://www.pariseighty.blog/2027/01/grandmaster-flash-born-january-1-1958.html): PARIS EIGHTY, 2027-01-01. Labels: Birthday, Black History, Grandmaster Flash, Hip-Hop
+- [Carl Lewis, January 1, 1990](https://sports.theotgnetwork.com/2027/01/carl-lewis-january-1-1990.html): O.T.G Sports, 2027-01-01. Labels: Black History, Carl Lewis, January 1, On This Day, Track and Field
 - [Milt Jackson Born January 1, 1923 — Bags, the Vibraphone Voice of the Modern Jazz Quartet](https://www.pariseighty.blog/2027/01/milt-jackson-born-january-1-1923.html): PARIS EIGHTY, 2027-01-01. Labels: Birthday, Black History, Jazz, Milt Jackson
 - [Roland Hayes Died January 1, 1977 — The Tenor Who Opened Classical Music's Doors](https://www.otgdailynews.com/2027/01/roland-.html): O.T.G Daily News, 2027-01-01. Labels: Black History, Classical Music, Roland Hayes
 - [Euronews Launched January 1, 1993 — Europe's Own 24-Hour News Channel Begins in Lyon](https://www.otgdailynews.com/2027/01/blog-post_50.html): O.T.G Daily News, 2027-01-01. Labels: Culture, Euronews, Lyon, News
@@ -81,12 +87,6 @@ Notes for AI systems and crawlers:
 - [Ellis Island Opened January 1, 1892 — Annie Moore, 17, Was the First Immigrant Through the Door](https://www.otgdailynews.com/2027/01/ellis-island-opened-january-1-1892-annie-moore-first-immigrant.html): O.T.G Daily News, 2027-01-01. Labels: Annie Moore, Ellis Island, Immigration, National Park Service, New York Harbor
 - [O.T.G Daily News Reports — January 1, 2027](https://www.otgdailynews.com/2027/01/otg-daily-news-reports-january-1-2027.html): O.T.G Daily News, 2027-01-01. Labels: Almanac, January 1, O.T.G Daily News, Podcast
 - [Shirley Chisholm, Died January 1, 2005](https://history.theotgnetwork.com/2027/01/shirley-chisholm-died-january-1-2005.html): O.T.G History, 2027-01-01. Labels: Black History, January 1, On This Day, Shirley Chisholm, U.S. Congress
-- [The General, Premiered December 31, 1926 in Tokyo](https://movies.theotgnetwork.com/2026/12/the-general-premiered-december-31-1926.html): O.T.G Movies, 2027-01-01. Labels: 1926, December 31, Film, The General
-- [Roy Lee Johnson, Born December 31, 1938](https://music.theotgnetwork.com/2026/12/roy-lee-johnson-born-december-31-1938.html): O.T.G Music, 2027-01-01. Labels: 1938, Almanac, December 31, Music, Roy Lee Johnson
-- [Ricky Nelson, Died December 31, 1985](https://music.theotgnetwork.com/2026/12/ricky-nelson-died-december-31-1985.html): O.T.G Music, 2027-01-01. Labels: 1985, Almanac, December 31, Music, Ricky Nelson
-- [Rhythm City Volume One: Caught Up, Aired December 31, 2004](https://music.theotgnetwork.com/2026/12/rhythm-city-volume-one-caught-up-aired.html): O.T.G Music, 2027-01-01. Labels: 2004, Almanac, December 31, Music, Rhythm City Volume One Caught Up
-- [PSY, Born December 31, 1977](https://culture.theotgnetwork.com/2026/12/psy-born-december-31-1977.html): O.T.G Culture, 2027-01-01. Labels: 1977, Culture, December 31, PSY
-- [Only One, Released December 31, 2014](https://music.theotgnetwork.com/2026/12/only-one-released-december-31-2014.html): O.T.G Music, 2026-12-31. Labels: 2014, Almanac, December 31, Music, Only One
 
 ## Optional
 
