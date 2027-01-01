@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T02:03:25Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T03:03:38Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -332,6 +332,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Roy Lee Johnson, Born December 31, 1938](https://music.theotgnetwork.com/2026/12/roy-lee-johnson-born-december-31-1938.html) | 2027-01-01 | Labels: 1938, Almanac, December 31, Music, Roy Lee Johnson
 - [Ricky Nelson, Died December 31, 1985](https://music.theotgnetwork.com/2026/12/ricky-nelson-died-december-31-1985.html) | 2027-01-01 | Labels: 1985, Almanac, December 31, Music, Ricky Nelson
 - [Rhythm City Volume One: Caught Up, Aired December 31, 2004](https://music.theotgnetwork.com/2026/12/rhythm-city-volume-one-caught-up-aired.html) | 2027-01-01 | Labels: 2004, Almanac, December 31, Music, Rhythm City Volume One Caught Up
 - [Only One, Released December 31, 2014](https://music.theotgnetwork.com/2026/12/only-one-released-december-31-2014.html) | 2026-12-31 | Labels: 2014, Almanac, December 31, Music, Only One
@@ -381,7 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [John Legend, Get Lifted: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/get-lifted-john-legend-2004.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Get Lifted, John Legend, Music, r&b
 - [John Legend: Born December 28, 1978 in Springfield, Ohio](https://music.theotgnetwork.com/2026/12/john-legend-born-december-1978.html) | 2026-12-28 | Labels: Birthday, December 28, John Legend, Music, r&b, Soul Music
 - [Mary J. Blige](https://music.theotgnetwork.com/2026/12/mary-j-blige.html) | 2026-12-27 | Labels: Mary J. Blige
-- [Platinum Pyramids: Curren$y Video Released December 27, 2015](https://music.theotgnetwork.com/2026/12/platinum-pyramids-curreny-video.html) | 2026-12-27 | Labels: Canal Street Confidential, Curren$y, December 27, HIP HOP, Jet Life, Music History, On This Day, Platinum Pyramids
 
 ## O.T.G Shoes (Lane blog)
 
