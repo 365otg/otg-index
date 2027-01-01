@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T06:02:19Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T06:59:53Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Shirley Chisholm Died January 1, 2005 — Unbought and Unbossed to the End](https://www.otgdailynews.com/2027/01/shirley-chisholm-died-january-1-2005.html) | 2027-01-01 | Labels: 1972 Presidential Campaign, Black History, Brooklyn, Congress, Shirley Chisholm
 - [Carl Lewis Became the 100-Meter World Record Holder January 1, 1990 — The Record Ben Johnson Lost](https://www.otgdailynews.com/2027/01/carl-lewis-100-meter-world-record-january-1-1990.html) | 2027-01-01 | Labels: 100 Meters, Carl Lewis, Olympics, Track and Field, World Record
 - [Ellis Island Opened January 1, 1892 — Annie Moore, 17, Was the First Immigrant Through the Door](https://www.otgdailynews.com/2027/01/ellis-island-opened-january-1-1892-annie-moore-first-immigrant.html) | 2027-01-01 | Labels: Annie Moore, Ellis Island, Immigration, National Park Service, New York Harbor
 - [O.T.G Daily News Reports — January 1, 2027](https://www.otgdailynews.com/2027/01/otg-daily-news-reports-january-1-2027.html) | 2027-01-01 | Labels: Almanac, January 1, O.T.G Daily News, Podcast
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Beethoven's Big Break Turns 18 — The St. Bernard's DVD Debut, Released December 30, 2008](https://www.otgdailynews.com/2026/12/beethovens-big-break-december-30.html) | 2026-12-30 | Labels: Almanac, Beethoven, Beethoven's Big Break, Comedy, December 30, Film, Movies
 - [Laila Ali Turns 49 — Born December 30, 1977, the Undefeated Daughter of the Greatest](https://www.otgdailynews.com/2026/12/laila-ali-born-december-30-1977.html) | 2026-12-30 | Labels: Almanac, Black History, boxing, December 30, Laila Ali, Muhammad Ali, Sports
 - [LeBron James Turns 42 — Born December 30, 1984, the NBA's All-Time Leading Scorer](https://www.otgdailynews.com/2026/12/lebron-james-born-december-30-1984.html) | 2026-12-30 | Labels: Almanac, Basketball, December 30, LeBron James, nba, Sports
-- [Tiger Woods Turns 51 — Born December 30, 1975, the Golfer Who Changed the Game](https://www.otgdailynews.com/2026/12/tiger-woods-born-december-30-1975.html) | 2026-12-30 | Labels: Almanac, December 30, Golf, PGA Tour, Sports, Tiger Woods
 
 ## Paris Eighty (House blog)
 
