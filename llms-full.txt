@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T06:59:53Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-01T08:03:50Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Shirley Chisholm Took Her Seat in Albany on January 1, 1965 — First Black Woman in the State Legislature](https://www.otgdailynews.com/2027/01/blog-post.html) | 2027-01-01 | Labels: Brooklyn, New York State Assembly, Shirley Chisholm
 - [Shirley Chisholm Died January 1, 2005 — Unbought and Unbossed to the End](https://www.otgdailynews.com/2027/01/shirley-chisholm-died-january-1-2005.html) | 2027-01-01 | Labels: 1972 Presidential Campaign, Black History, Brooklyn, Congress, Shirley Chisholm
 - [Carl Lewis Became the 100-Meter World Record Holder January 1, 1990 — The Record Ben Johnson Lost](https://www.otgdailynews.com/2027/01/carl-lewis-100-meter-world-record-january-1-1990.html) | 2027-01-01 | Labels: 100 Meters, Carl Lewis, Olympics, Track and Field, World Record
 - [Ellis Island Opened January 1, 1892 — Annie Moore, 17, Was the First Immigrant Through the Door](https://www.otgdailynews.com/2027/01/ellis-island-opened-january-1-1892-annie-moore-first-immigrant.html) | 2027-01-01 | Labels: Annie Moore, Ellis Island, Immigration, National Park Service, New York Harbor
@@ -62,12 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Lorenzo's Oil Turns 34 — The True Story That Opened December 30, 1992](https://www.otgdailynews.com/2026/12/lorenzos-oil-december-30-1992.html) | 2026-12-30 | Labels: Almanac, December 30, Film, George Miller, Lorenzo's Oil, Movies, Susan Sarandon
 - [Beethoven's Big Break Turns 18 — The St. Bernard's DVD Debut, Released December 30, 2008](https://www.otgdailynews.com/2026/12/beethovens-big-break-december-30.html) | 2026-12-30 | Labels: Almanac, Beethoven, Beethoven's Big Break, Comedy, December 30, Film, Movies
 - [Laila Ali Turns 49 — Born December 30, 1977, the Undefeated Daughter of the Greatest](https://www.otgdailynews.com/2026/12/laila-ali-born-december-30-1977.html) | 2026-12-30 | Labels: Almanac, Black History, boxing, December 30, Laila Ali, Muhammad Ali, Sports
-- [LeBron James Turns 42 — Born December 30, 1984, the NBA's All-Time Leading Scorer](https://www.otgdailynews.com/2026/12/lebron-james-born-december-30-1984.html) | 2026-12-30 | Labels: Almanac, Basketball, December 30, LeBron James, nba, Sports
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 18.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 19.
 
+- [Gangsta Boo Died January 1, 2023 — The Queen of Memphis, Gone at 43](https://www.pariseighty.blog/2027/01/gangsta-boo-died-january-1-2023.html) | 2027-01-01 | Labels: Gangsta Boo, Hip-Hop, Lola Mitchell, Memphis, Three 6 Mafia
 - [Usher's Rhythm City Volume One: Caught Up Aired December 31, 2004](https://www.pariseighty.blog/2026/12/usher-rhythm-city-volume-one-caught-up-december-31-2004.html) | 2026-12-31 | Labels: Caught Up, Confessions, Rhythm City, Usher
 - [PSY Was Born December 31, 1977 — The 'Gangnam Style' Star Who Made History](https://www.pariseighty.blog/2026/12/psy-born-december-31-1977.html) | 2026-12-31 | Labels: Gangnam Style, K-Pop, PSY
 - [John Denver Was Born December 31, 1943 — The Voice of 'Country Roads'](https://www.pariseighty.blog/2026/12/john-denver-born-december-31-1943.html) | 2026-12-31 | Labels: Country Roads, John Denver, Music
@@ -281,7 +282,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 33.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 32.
 
 - [PSY, Born December 31, 1977](https://culture.theotgnetwork.com/2026/12/psy-born-december-31-1977.html) | 2027-01-01 | Labels: 1977, Culture, December 31, PSY
 - [John Denver, Born December 31, 1943](https://culture.theotgnetwork.com/2026/12/john-denver-born-december-31-1943.html) | 2026-12-31 | Labels: 1943, Culture, December 31, John Denver
@@ -315,7 +316,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [John Amos: Good Times Star Born December 27, 1939](https://culture.theotgnetwork.com/2026/12/blog-post_163.html) | 2026-12-27 | Labels: Actors, Culture, December 27, Good Times, Roots, Television
 - [Martin Cooper: Born December 26, 1928](https://culture.theotgnetwork.com/2026/12/blog-post_677.html) | 2026-12-26 | Labels: Birthday, Cell Phone History, Inventors, Martin Cooper, Motorola
 - [Jared Leto: Born December 26, 1971](https://culture.theotgnetwork.com/2026/12/blog-post_19.html) | 2026-12-26 | Labels: Academy Award Winners, Birthday, Culture, December 26, Jared Leto, Thirty Seconds to Mars
-- [Ricky Harris: Died December 26, 2016 in Los Angeles](https://culture.theotgnetwork.com/2026/12/ricky-harris-died-december-2016.html) | 2026-12-26 | Labels: Comedy, December 26, O.T.G Culture, Ricky Harris, Snoop Dogg
 
 ## O.T.G Games (Lane blog)
 
@@ -332,6 +332,8 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Milt Jackson, Born January 1, 1923](https://music.theotgnetwork.com/2027/01/milt-jackson-born-january-1-1923.html) | 2027-01-01 | Labels: Black History, January 1, Jazz, Milt Jackson, Music, On This Day
+- [Grandmaster Flash, Born January 1, 1958](https://music.theotgnetwork.com/2027/01/grandmaster-flash-born-january-1-1958.html) | 2027-01-01 | Labels: Black History, Grandmaster Flash, Hip-Hop, January 1, Music, On This Day
 - [Roy Lee Johnson, Born December 31, 1938](https://music.theotgnetwork.com/2026/12/roy-lee-johnson-born-december-31-1938.html) | 2027-01-01 | Labels: 1938, Almanac, December 31, Music, Roy Lee Johnson
 - [Ricky Nelson, Died December 31, 1985](https://music.theotgnetwork.com/2026/12/ricky-nelson-died-december-31-1985.html) | 2027-01-01 | Labels: 1985, Almanac, December 31, Music, Ricky Nelson
 - [Rhythm City Volume One: Caught Up, Aired December 31, 2004](https://music.theotgnetwork.com/2026/12/rhythm-city-volume-one-caught-up-aired.html) | 2027-01-01 | Labels: 2004, Almanac, December 31, Music, Rhythm City Volume One Caught Up
@@ -380,8 +382,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Vol. 3... Life and Times of S. Carter: December 28, 1999](https://music.theotgnetwork.com/2026/12/vol-3-life-times-carter-1999.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Hip-Hop, Jay-Z, Music, Vol. 3
 - [With a Song in My Heart: Stevie Wonder, December 28, 1963](https://music.theotgnetwork.com/2026/12/with-a-song-in-my-heart-1963.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Motown, Music, Stevie Wonder, With a Song in My Heart
 - [John Legend, Get Lifted: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/get-lifted-john-legend-2004.html) | 2026-12-28 | Labels: Album Anniversary, December 28, Get Lifted, John Legend, Music, r&b
-- [John Legend: Born December 28, 1978 in Springfield, Ohio](https://music.theotgnetwork.com/2026/12/john-legend-born-december-1978.html) | 2026-12-28 | Labels: Birthday, December 28, John Legend, Music, r&b, Soul Music
-- [Mary J. Blige](https://music.theotgnetwork.com/2026/12/mary-j-blige.html) | 2026-12-27 | Labels: Mary J. Blige
 
 ## O.T.G Shoes (Lane blog)
 

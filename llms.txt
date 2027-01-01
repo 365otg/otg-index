@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-01T06:59:53Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-01T08:03:50Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,10 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Milt Jackson, Born January 1, 1923](https://music.theotgnetwork.com/2027/01/milt-jackson-born-january-1-1923.html): O.T.G Music, 2027-01-01. Labels: Black History, January 1, Jazz, Milt Jackson, Music
+- [Shirley Chisholm Took Her Seat in Albany on January 1, 1965 — First Black Woman in the State Legislature](https://www.otgdailynews.com/2027/01/blog-post.html): O.T.G Daily News, 2027-01-01. Labels: Brooklyn, New York State Assembly, Shirley Chisholm
+- [Gangsta Boo Died January 1, 2023 — The Queen of Memphis, Gone at 43](https://www.pariseighty.blog/2027/01/gangsta-boo-died-january-1-2023.html): PARIS EIGHTY, 2027-01-01. Labels: Gangsta Boo, Hip-Hop, Lola Mitchell, Memphis, Three 6 Mafia
+- [Grandmaster Flash, Born January 1, 1958](https://music.theotgnetwork.com/2027/01/grandmaster-flash-born-january-1-1958.html): O.T.G Music, 2027-01-01. Labels: Black History, Grandmaster Flash, Hip-Hop, January 1, Music
 - [Shirley Chisholm Died January 1, 2005 — Unbought and Unbossed to the End](https://www.otgdailynews.com/2027/01/shirley-chisholm-died-january-1-2005.html): O.T.G Daily News, 2027-01-01. Labels: 1972 Presidential Campaign, Black History, Brooklyn, Congress, Shirley Chisholm
 - [George Washington Carver, Born c. January 1, 1864](https://history.theotgnetwork.com/2027/01/george-washington-carver-born-c-january.html): O.T.G History, 2027-01-01. Labels: Agriculture, Black History, George Washington Carver, January 1, On This Day
 - [Carl Lewis Became the 100-Meter World Record Holder January 1, 1990 — The Record Ben Johnson Lost](https://www.otgdailynews.com/2027/01/carl-lewis-100-meter-world-record-january-1-1990.html): O.T.G Daily News, 2027-01-01. Labels: 100 Meters, Carl Lewis, Olympics, Track and Field, World Record
@@ -83,10 +87,6 @@ Notes for AI systems and crawlers:
 - [John Kirby, Born December 31, 1908](https://music.theotgnetwork.com/2026/12/john-kirby-born-december-31-1908.html): O.T.G Music, 2026-12-31. Labels: 1908, Almanac, December 31, John Kirby, Music
 - [A Total Lunar Eclipse Will Darken the Moon on December 31, 2028](https://www.supplythework.xyz/2026/12/total-lunar-eclipse-december-31-2028.html): Supply The Work, 2026-12-31. Labels: Astronomy, December 2028 Lunar Eclipse, Lunar Eclipse
 - [Apple's '1984' Ad First Aired December 31, 1983 — The Minute That Changed Advertising](https://www.supplythework.xyz/2026/12/apple-1984-ad-first-aired-december-31-1983.html): Supply The Work, 2026-12-31. Labels: 1984 Advertisement, Apple, Macintosh
-- [Paul Casanova Was Born December 31, 1941 — The Cuban Catcher Behind Baseball's Longest Night Game](https://www.otgdailynews.com/2026/12/paul-casanova-born-december-31-1941.html): O.T.G Daily News, 2026-12-31. Labels: Almanac, Baseball, December 31, Paul Casanova, Sports
-- [John Denver, Born December 31, 1943](https://culture.theotgnetwork.com/2026/12/john-denver-born-december-31-1943.html): O.T.G Culture, 2026-12-31. Labels: 1943, Culture, December 31, John Denver
-- [Yosef Ben-Jochannan, Born December 31, 1918](https://history.theotgnetwork.com/2026/12/yosef-ben-jochannan-born-december-31.html): O.T.G History, 2026-12-31. Labels: 1918, Almanac, Black History, December 31, History
-- [Hayden Thompson, Died December 31, 2025](https://music.theotgnetwork.com/2026/12/hayden-thompson-died-december-31-2025.html): O.T.G Music, 2026-12-31. Labels: 2025, Almanac, December 31, Hayden Thompson, Music
 
 ## Optional
 
