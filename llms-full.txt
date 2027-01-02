@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T19:00:26Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T20:05:46Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Bad Meets Evil — January 2](https://www.otgdailynews.com/2027/01/bad-meets-evil-january-2.html) | 2027-01-02 | Labels: Bad Meets Evil, Daily News, Eminem, January 2, On This Day, Royce da 5'9"
 - [Cranbrook — January 2](https://www.otgdailynews.com/2027/01/cranbrook-january-2.html) | 2027-01-02 | Labels: Cranbrook, Daily News, January 2, Michigan, On This Day
 - [Kimball International — January 2](https://www.otgdailynews.com/2027/01/kimball-international-january-2.html) | 2027-01-02 | Labels: Daily News, Indiana, January 2, Kimball International, On This Day
 - [The Mar-Keys — January 2](https://www.otgdailynews.com/2027/01/the-mar-keys-january-2.html) | 2027-01-02 | Labels: Daily News, January 2, On This Day, Soul, Stax Records, The Mar-Keys
@@ -62,12 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Twist Around the Clock Opened December 30, 1961 — Chubby Checker Rides the Twist](https://www.otgdailynews.com/2026/12/twist-around-the-clock-opened-december-30-1961.html) | 2026-12-30 | Labels: Almanac, Chubby Checker, December 30, Dion, Film, Movies, Twist Around the Clock
 - [Siren of the Tropics Opened December 30, 1927 — Josephine Baker’s First Starring Role](https://www.otgdailynews.com/2026/12/siren-of-the-tropics-opened-december-30-1927.html) | 2026-12-30 | Labels: Almanac, December 30, Film, Josephine Baker, Movies, Siren of the Tropics
 - [The Square Jungle Opened December 30, 1955 — Tony Curtis Fights His Way Out](https://www.otgdailynews.com/2026/12/the-square-jungle-opened-december-30-1955.html) | 2026-12-30 | Labels: Almanac, December 30, Ernest Borgnine, Film, Movies, The Square Jungle, Tony Curtis
-- [Bo Diddley Was Born December 30, 1928 — The Beat That Built Rock and Roll](https://www.otgdailynews.com/2026/12/bo-diddley-born-december-30-1928.html) | 2026-12-30 | Labels: Almanac, Black History, Blues, Bo Diddley, December 30, Music, Rock and Roll
 
 ## Paris Eighty (House blog)
 
 The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 30.
 
+- [Dick Powell Died January 2, 1963 — From Crooner to Philip Marlowe](https://www.pariseighty.blog/2027/01/dick-powell-died-january-2-1963-crooner-philip-marlowe.html) | 2027-01-02 | Labels: 42nd Street, Dick Powell, Hollywood
 - [Red Smiley Died January 2, 1972 — The Bluegrass Guitarist of Reno and Smiley](https://www.pariseighty.blog/2027/01/red-smiley-died-january-2-1972-reno-and-smiley.html) | 2027-01-02 | Labels: Bluegrass, Red Smiley, Reno and Smiley
 - [Let the Music Play, January 2, 1976 — Barry White's Disco-Era Album and Its Title Hit](https://www.pariseighty.blog/2027/01/barry-white-let-the-music-play-january-2-1976.html) | 2027-01-02 | Labels: 20th Century Records, Barry White, Disco, Let the Music Play, r&b
 - [You Sure Love to Ball, January 2, 1974 — Marvin Gaye's Final Single From Let's Get It On](https://www.pariseighty.blog/2027/01/marvin-gaye-you-sure-love-to-ball-january-2-1974.html) | 2027-01-02 | Labels: Let's Get It On, Marvin Gaye, Motown, Soul, You Sure Love to Ball
@@ -97,7 +98,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Don Toliver Released 'Had Enough' With Quavo and Offset December 27, 2019 — JackBoys Lead Single](https://www.pariseighty.blog/2026/12/don-toliver-had-enough-quavo-offset-december-27-2019.html) | 2026-12-27 | Labels: Don Toliver, JackBoys, Offset, Quavo, Travis Scott
 - [B.o.B's "Play the Guitar" Featuring André 3000 Arrived December 27, 2011](https://www.pariseighty.blog/2026/12/b-o-b-play-the-guitar-andre-3000-december-27-2011.html) | 2026-12-27 | Labels: André 3000, B.o.B, Grand Hustle Records, Music
 - [Governor's "Here We Go Again" Featuring 50 Cent Dropped December 27, 2010](https://www.pariseighty.blog/2026/12/governor-here-we-go-again-50-cent-december-27-2010.html) | 2026-12-27 | Labels: 50 Cent, G-Unit Records, Governor, Music
-- [Radio City Music Hall Opened December 27, 1932 — The Showplace of the Nation](https://www.pariseighty.blog/2026/12/radio-city-music-hall-opened-december-27-1932.html) | 2026-12-27 | Labels: Music, Radio City Music Hall, Rockefeller Center, Rockettes
 
 ## Supply The Work (House blog)
 
