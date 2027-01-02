@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-02T14:02:27Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-02T15:58:34Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Sex, Explained Premiered January 2, 2020 — Netflix's Five-Part Series, Narrated by Janelle Monáe](https://www.otgdailynews.com/2027/01/sex-explained-netflix-premiered-january-2-2020.html): O.T.G Daily News, 2027-01-02. Labels: Documentary, Explained, Janelle Monáe, Netflix, Sex
+- [Rick Hall — Died January 2, 2018](https://www.otgdailynews.com/2027/01/rick-hall-died-january-2-2018.html): O.T.G Daily News, 2027-01-02. Labels: Daily News, FAME Studios, January 2, Muscle Shoals, On This Day
+- [Erroll Garner, Died January 2, 1977](https://music.theotgnetwork.com/2027/01/erroll-garner-died-january-2-1977.html): O.T.G Music, 2027-01-02. Labels: Black Music, Erroll Garner, January 2, Music, On This Day
 - [Bryson Tiller, Born January 2, 1993](https://culture.theotgnetwork.com/2027/01/bryson-tiller-born-january-2-1993.html): O.T.G Culture, 2027-01-02. Labels: Black Culture, Bryson Tiller, January 2, On This Day
 - [The Soul of a Bell — Released January 2, 1967](https://music.theotgnetwork.com/2027/01/soul-of-a-bell-released-january-2-1967.html): O.T.G Music, 2027-01-02. Labels: January 2, Music, On This Day, Soul, Stax Records
 - [Let the Music Play, January 2, 1976 — Barry White's Disco-Era Album and Its Title Hit](https://www.pariseighty.blog/2027/01/barry-white-let-the-music-play-january-2-1976.html): PARIS EIGHTY, 2027-01-02. Labels: 20th Century Records, Barry White, Disco, Let the Music Play, r&b
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Odetta's One Grain of Sand Was Released January 1, 1963 — Her Last Album for Vanguard](https://www.pariseighty.blog/2027/01/odetta-one-grain-of-sand-released-january-1-1963.html): PARIS EIGHTY, 2027-01-02. Labels: Folk Music, Odetta, One Grain of Sand, Vanguard Records
 - [A People's History of American Empire Was Published January 1, 2008 — Howard Zinn's Graphic History](https://www.otgdailynews.com/2027/01/a-peoples-history-of-american-empire-january-1-2008.html): O.T.G Daily News, 2027-01-02. Labels: A People's History of American Empire, American Empire Project, Howard Zinn, Mike Konopacki
 - [Paul Revere Was Born January 1, 1735 — The Silversmith Whose Midnight Ride Warned a Revolution](https://www.otgdailynews.com/2027/01/paul-revere-born-january-1-1735.html): O.T.G Daily News, 2027-01-02. Labels: American Revolution, Boston, Midnight Ride, Paul Revere
-- [Hank Williams Died January 1, 1953 — Country Music Lost Its Greatest Voice at 29](https://www.pariseighty.blog/2027/01/blog-post_85.html): PARIS EIGHTY, 2027-01-02. Labels: Country Music, Grand Ole Opry, Hank Williams, Your Cheatin' Heart
-- [Grace Hopper Died January 1, 1992 — The Navy Admiral Who Taught Computers to Speak English](https://www.otgdailynews.com/2027/01/blog-post_178.html): O.T.G Daily News, 2027-01-02. Labels: COBOL, Computer Science, Grace Hopper, United States Navy
-- [The Bronze Buckaroo, January 1, 1939](https://movies.theotgnetwork.com/2027/01/the-bronze-buckaroo-january-1-1939.html): O.T.G Movies, 2027-01-02. Labels: Black Cinema, Herb Jeffries, January 1, On This Day, The Bronze Buckaroo
 
 ## Optional
 
