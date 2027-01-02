@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T01:58:14Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T03:00:38Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [A People's History of American Empire Was Published January 1, 2008 — Howard Zinn's Graphic History](https://www.otgdailynews.com/2027/01/a-peoples-history-of-american-empire-january-1-2008.html) | 2027-01-02 | Labels: A People's History of American Empire, American Empire Project, Howard Zinn, Mike Konopacki
 - [Paul Revere Was Born January 1, 1735 — The Silversmith Whose Midnight Ride Warned a Revolution](https://www.otgdailynews.com/2027/01/paul-revere-born-january-1-1735.html) | 2027-01-02 | Labels: American Revolution, Boston, Midnight Ride, Paul Revere
 - [Grace Hopper Died January 1, 1992 — The Navy Admiral Who Taught Computers to Speak English](https://www.otgdailynews.com/2027/01/blog-post_178.html) | 2027-01-02 | Labels: COBOL, Computer Science, Grace Hopper, United States Navy
 - [Vernon Riddick Was Born January 1, 1917 — The Newark Eagles Infielder They Called Big Six](https://www.otgdailynews.com/2027/01/vernon-.html) | 2027-01-02 | Labels: Baseball, Newark Eagles, Vernon Riddick
@@ -62,12 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Of Mice and Men Opened December 30, 1939 — Burgess Meredith and Lon Chaney Jr. in Steinbeck's Classic](https://www.otgdailynews.com/2026/12/of-mice-and-men-opened-december-30-1939-burgess-meredith.html) | 2026-12-30 | Labels: Almanac, Burgess Meredith, December 30, Film, Lon Chaney Jr., Movies, Of Mice and Men
 - [Leprechaun: Back 2 tha Hood Arrived December 30, 2003 — Warwick Davis's Last Turn as the Leprechaun](https://www.otgdailynews.com/2026/12/leprechaun-back-2-tha-hood-december-30-2003-warwick-davis.html) | 2026-12-30 | Labels: Almanac, December 30, Film, Leprechaun: Back 2 tha Hood, Movies, Sticky Fingaz, Warwick Davis
 - [Skeeter Davis Was Born December 30, 1931 — The Voice of 'The End of the World'](https://www.otgdailynews.com/2026/12/skeeter-davis-born-december-30-1931.html) | 2026-12-30 | Labels: Almanac, Country, Culture, December 30, Music, Skeeter Davis, The End of the World
-- [Saddam Hussein Was Executed December 30, 2006 — The Fall of Iraq's Fifth President](https://www.otgdailynews.com/2026/12/saddam-hussein-executed-december-30-2006.html) | 2026-12-30 | Labels: Almanac, Baghdad, Culture, December 30, History, Iraq, Saddam Hussein
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 40.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 41.
 
+- [Odetta's One Grain of Sand Was Released January 1, 1963 — Her Last Album for Vanguard](https://www.pariseighty.blog/2027/01/odetta-one-grain-of-sand-released-january-1-1963.html) | 2027-01-02 | Labels: Folk Music, Odetta, One Grain of Sand, Vanguard Records
 - [Ice Spice Was Born January 1, 2000 — The Bronx Rapper Who Turned Munch Into a Movement](https://www.pariseighty.blog/2027/01/ice-spice-born-january-1-2000.html) | 2027-01-02 | Labels: Bronx Drill, Ice Spice, Like..?, Munch (Feelin' U)
 - [Hank Williams Died January 1, 1953 — Country Music Lost Its Greatest Voice at 29](https://www.pariseighty.blog/2027/01/blog-post_85.html) | 2027-01-02 | Labels: Country Music, Grand Ole Opry, Hank Williams, Your Cheatin' Heart
 - [Ted Hawkins Died January 1, 1995 — The Venice Beach Busker on the Brink of Fame](https://www.pariseighty.blog/2027/01/blog-post_586.html) | 2027-01-01 | Labels: Soul Blues, Ted Hawkins, The Next Hundred Years, Venice Beach
@@ -111,9 +112,8 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 12.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 11.
 
-- [Grandmaster Flash Was Born January 1, 1958 — The Quick Mix Theory That Turned Turntables Into Instruments](https://www.supplythework.xyz/2027/01/grandmaster-flash-quick-mix-theory-born-january-1-1958.html) | 2027-01-02 | Labels: Grandmaster Flash, Hip-Hop, Quick Mix Theory
 - [A Total Lunar Eclipse Will Darken the Moon on January 1, 2048](https://www.supplythework.xyz/2027/01/blog-post_01.html) | 2027-01-02 | Labels: Astronomy, January 2048 Lunar Eclipse, Lunar Eclipse
 - [Giuseppe Piazzi Discovered Ceres on January 1, 1801](https://www.supplythework.xyz/2027/01/discovery-of-ceres-january-.html) | 2027-01-01 | Labels: Astronomy, Ceres, Discovery of Ceres
 - [Pioneer Corporation Founded January 1, 1938 — The Tokyo Repair Shop That Became a Sound Giant](https://www.supplythework.xyz/2027/01/blog-post.html) | 2027-01-01 | Labels: Culture, Electronics, Pioneer Corporation, Tokyo
@@ -338,7 +338,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Tank, Born January 1, 1976](https://music.theotgnetwork.com/2027/01/tank-born-january-1-1976.html) | 2027-01-01 | Labels: Black History, January 1, Music, On This Day, r&b, Tank
 - [Gangsta Boo, Died January 1, 2023](https://music.theotgnetwork.com/2027/01/gangsta-boo-died-january-1-2023.html) | 2027-01-01 | Labels: Black History, Gangsta Boo, Hip-Hop, January 1, Music, On This Day
 - [Milt Jackson, Born January 1, 1923](https://music.theotgnetwork.com/2027/01/milt-jackson-born-january-1-1923.html) | 2027-01-01 | Labels: Black History, January 1, Jazz, Milt Jackson, Music, On This Day
-- [Grandmaster Flash, Born January 1, 1958](https://music.theotgnetwork.com/2027/01/grandmaster-flash-born-january-1-1958.html) | 2027-01-01 | Labels: Black History, Grandmaster Flash, Hip-Hop, January 1, Music, On This Day
 - [Roy Lee Johnson, Born December 31, 1938](https://music.theotgnetwork.com/2026/12/roy-lee-johnson-born-december-31-1938.html) | 2027-01-01 | Labels: 1938, Almanac, December 31, Music, Roy Lee Johnson
 - [Ricky Nelson, Died December 31, 1985](https://music.theotgnetwork.com/2026/12/ricky-nelson-died-december-31-1985.html) | 2027-01-01 | Labels: 1985, Almanac, December 31, Music, Ricky Nelson
 - [Rhythm City Volume One: Caught Up, Aired December 31, 2004](https://music.theotgnetwork.com/2026/12/rhythm-city-volume-one-caught-up-aired.html) | 2027-01-01 | Labels: 2004, Almanac, December 31, Music, Rhythm City Volume One Caught Up
@@ -381,6 +380,7 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Sam Levenson: Born December 28, 1911](https://music.theotgnetwork.com/2026/12/sam-levenson-born-december-1911.html) | 2026-12-28 | Labels: Apollo Records, Comedy, December 28, Music, Sam Levenson, Television
 - [Freddie Spruell: Born December 28, 1893](https://music.theotgnetwork.com/2026/12/freddie-spruell-born-december-1893.html) | 2026-12-28 | Labels: Blues, December 28, Delta Blues, Freddie Spruell, Music, Okeh Records
 - [Sarah Vaughan, Love Songs: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/sarah-vaughan-love-songs-2004.html) | 2026-12-28 | Labels: Albums, December 28, Jazz, Legacy Recordings, Music, Sarah Vaughan
+- [George Michael, Father Figure: Released December 28, 1987](https://music.theotgnetwork.com/2026/12/george-michael-father-figure-1987.html) | 2026-12-28 | Labels: December 28, Faith, Father Figure, George Michael, Music, Pop Music
 
 ## O.T.G Shoes (Lane blog)
 
