@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-02T07:02:59Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-02T07:58:34Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Rick Hall Died January 2, 2018 — The Muscle Shoals Founder Who Built the FAME Sound](https://www.pariseighty.blog/2027/01/rick-hall-died-january-2-2018.html): PARIS EIGHTY, 2027-01-02. Labels: Aretha Franklin, FAME Studios, Muscle Shoals, Rick Hall, Wilson Pickett
 - [John Hope Franklin, Born January 2, 1915](https://history.theotgnetwork.com/2027/01/john-hope-franklin-born-january-2-1915.html): O.T.G History, 2027-01-02. Labels: Black History, January 2, John Hope Franklin, On This Day
 - [Cathay Williams, January 2](https://history.theotgnetwork.com/2027/01/cathay-williams-january-2.html): O.T.G History, 2027-01-02. Labels: Black History, Buffalo Soldiers, Cathay Williams, January 2, On This Day
 - [Tim Scott Was Sworn In as a U.S. Senator January 2, 2013 — South Carolina's First Black Senator Since Reconstruction](https://www.otgdailynews.com/2027/01/tim-scott-sworn-in-senator-january-2-2013.html): O.T.G Daily News, 2027-01-02. Labels: Jim DeMint, Nikki Haley, South Carolina, Tim Scott, U.S. Senate
@@ -77,16 +78,15 @@ Notes for AI systems and crawlers:
 - [Discovery of Ceres — January 1, 1801](https://space.theotgnetwork.com/2027/01/discovery-of-ceres-january-1-1801.html): O.T.G Space, 2027-01-01. Labels: Astronomy, Ceres, Discovery of Ceres
 - [Precious Lord, January 1, 1932](https://music.theotgnetwork.com/2027/01/precious-lord-january-1-1932.html): O.T.G Music, 2027-01-01. Labels: Gospel, January 1, Music, On This Day, Precious Lord
 - [Two Steps from the Blues, January 1, 1961](https://music.theotgnetwork.com/2027/01/two-steps-from-blues-january-1-1961.html): O.T.G Music, 2027-01-01. Labels: Blues, Bobby Bland, January 1, Music, On This Day
+- [Bora Bora — Annexed January 1, 1888](https://travel.theotgnetwork.com/2027/01/bora-bora.html): O.T.G Travel, 2027-01-01. Labels: Bora Bora, French Polynesia, January 1, On This Day, Travel
 - [Papa Celestin, Born January 1, 1884](https://music.theotgnetwork.com/2027/01/papa-celestin-born-january-1-1884.html): O.T.G Music, 2027-01-01. Labels: Black History, January 1, Jazz, Music, On This Day
+- [Courtauld Gallery — Opened January 1, 1990](https://www.otgdailynews.com/2027/01/courtauld-gallery.html): O.T.G Daily News, 2027-01-01. Labels: Art, Courtauld Gallery, Daily News, January 1, London
 - [Ted Hawkins, Died January 1, 1995](https://music.theotgnetwork.com/2027/01/ted-hawkins-died-january-1-1995.html): O.T.G Music, 2027-01-01. Labels: Black History, Blues, January 1, Music, On This Day
 - [Ray Walston Died January 1, 2001 — My Favorite Martian's Uncle Martin Was 86](https://www.pariseighty.blog/2027/01/blog-post_40.html): PARIS EIGHTY, 2027-01-01. Labels: Damn Yankees, My Favorite Martian, Ray Walston, Television
 - [Leon Thomas Released V1bes January 1, 2014 — The Mixtape That Followed Victorious](https://www.pariseighty.blog/2027/01/blog-post_983.html): PARIS EIGHTY, 2027-01-01. Labels: Leon Thomas, r&b, Rostrum Records, V1bes
 - [Kesha's Animal Arrived January 1, 2010 — The Debut Album Behind Tik Tok](https://www.pariseighty.blog/2027/01/blog-post_689.html): PARIS EIGHTY, 2027-01-01. Labels: Animal, Kesha, Pop, Tik Tok
+- [Pioneer Corporation — Founded January 1, 1938](https://culture.theotgnetwork.com/2027/01/pioneer-corporation-founded-january-1-1938.html): O.T.G Culture, 2027-01-01. Labels: Culture, Electronics, January 1, On This Day, Pioneer Corporation
 - [Tank, Born January 1, 1976](https://music.theotgnetwork.com/2027/01/tank-born-january-1-1976.html): O.T.G Music, 2027-01-01. Labels: Black History, January 1, Music, On This Day, r&b
-- [Greatest Messages Arrived January 1, 1984 — Grandmaster Flash and the Furious Five's Sugar Hill Collection](https://www.pariseighty.blog/2027/01/greatest-messages-january-1-1984-grandmaster-flash-furious-.html): PARIS EIGHTY, 2027-01-01. Labels: Grandmaster Flash, Grandmaster Melle Mel, Greatest Messages, Hip-Hop
-- [Ice Spice, Born January 1, 2000](https://culture.theotgnetwork.com/2027/01/ice-spice-born-january-1-2000.html): O.T.G Culture, 2027-01-01. Labels: Black History, Hip-Hop, Ice Spice, January 1, On This Day
-- [Monica's Dance Vault Remixes EP Was Released January 1, 2004 — Get It Off and Knock Knock Remixed](https://www.pariseighty.blog/2027/01/monica-dance-vault-remixes-get-it-off-knock-knock-january-1-2004.html): PARIS EIGHTY, 2027-01-01. Labels: After the Storm, Dance Vault Remixes, Get It Off, Knock Knock, Monica
-- [Oney Judge, Born c. January 1, 1773](https://history.theotgnetwork.com/2027/01/oney-judge-born-c-january-1-1773.html): O.T.G History, 2027-01-01. Labels: Black History, January 1, On This Day, Oney Judge, Slavery
 
 ## Optional
 

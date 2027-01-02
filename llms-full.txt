@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T07:02:59Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T07:58:34Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -20,9 +20,14 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Paul Revere Was Born January 1, 1735 — The Silversmith Whose Midnight Ride Warned a Revolution](https://www.otgdailynews.com/2027/01/paul-revere-born-january-1-1735.html) | 2027-01-02 | Labels: American Revolution, Boston, Midnight Ride, Paul Revere
 - [Grace Hopper Died January 1, 1992 — The Navy Admiral Who Taught Computers to Speak English](https://www.otgdailynews.com/2027/01/blog-post_178.html) | 2027-01-02 | Labels: COBOL, Computer Science, Grace Hopper, United States Navy
 - [Vernon Riddick Was Born January 1, 1917 — The Newark Eagles Infielder They Called Big Six](https://www.otgdailynews.com/2027/01/vernon-.html) | 2027-01-02 | Labels: Baseball, Newark Eagles, Vernon Riddick
+- [Courtauld Gallery — Opened January 1, 1990](https://www.otgdailynews.com/2027/01/courtauld-gallery.html) | 2027-01-01 | Labels: Art, Courtauld Gallery, Daily News, January 1, London, On This Day
+- [National Inventors Hall of Fame — Founded January 1, 1973](https://www.otgdailynews.com/2027/01/national-inventors-hall-of-fame.html) | 2027-01-01 | Labels: Daily News, Invention, January 1, National Inventors Hall of Fame, On This Day
 - [Students for a Democratic Society Was Formed January 1, 1960 — the Students Who Wrote the Port Huron Statement](https://www.otgdailynews.com/2027/01/students-for-a-democratic-society-formed-january-1-1960.html) | 2027-01-01 | Labels: Ann Arbor, Port Huron Statement, SDS, Students for a Democratic Society, Tom Hayden
 - [All Elite Wrestling Was Founded January 1, 2019 — Tony Khan's Promotion Changed Wrestling](https://www.otgdailynews.com/2027/01/all-elite-wrestling-founded-january-1-2019.html) | 2027-01-01 | Labels: All Elite Wrestling, Cody Rhodes, Kenny Omega, The Young Bucks, Tony Khan
+- [Back Bay Station — Opened January 1, 1899](https://www.otgdailynews.com/2027/01/back-bay-station.html) | 2027-01-01 | Labels: Back Bay Station, Boston, Daily News, January 1, On This Day
 - ['Love & Hip Hop: Miami' Turns 9 — The Franchise Arrived in the 305 on January 1, 2018](https://www.otgdailynews.com/2027/01/love-and-hip-hop-miami-january-1-2018.html) | 2027-01-01 | Labels: Film, Love & Hip Hop: Miami, Television, Trick Daddy, Trina
+- [Governors State University — Founded January 1, 1969](https://www.otgdailynews.com/2027/01/governors-state-university.html) | 2027-01-01 | Labels: Daily News, Governors State University, Illinois, January 1, On This Day
+- [Kaboni Savage — Born January 1, 1975](https://www.otgdailynews.com/2027/01/kaboni-savage-born-january-1-1975.html) | 2027-01-01 | Labels: Daily News, January 1, Kaboni Savage, On This Day, Philadelphia
 - [Euronews Launched January 1, 1993 — Europe's Own 24-Hour News Channel Begins in Lyon](https://www.otgdailynews.com/2027/01/blog-post_50.html) | 2027-01-01 | Labels: Culture, Euronews, Lyon, News
 - [Lillehammer Became a Municipality January 1, 1838 — The Little Town on Lake Mjøsa](https://www.otgdailynews.com/2027/01/blog-post_252.html) | 2027-01-01 | Labels: Lillehammer, Norway, Winter Olympics
 - [KTTV Went on the Air January 1, 1949 — Channel 11 Opens in Los Angeles](https://www.otgdailynews.com/2027/01/blog-post_895.html) | 2027-01-01 | Labels: KTTV, Los Angeles, Television
@@ -58,16 +63,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Beethoven's Big Break Turns 18 — The St. Bernard's DVD Debut, Released December 30, 2008](https://www.otgdailynews.com/2026/12/beethovens-big-break-december-30.html) | 2026-12-30 | Labels: Almanac, Beethoven, Beethoven's Big Break, Comedy, December 30, Film, Movies
 - [Laila Ali Turns 49 — Born December 30, 1977, the Undefeated Daughter of the Greatest](https://www.otgdailynews.com/2026/12/laila-ali-born-december-30-1977.html) | 2026-12-30 | Labels: Almanac, Black History, boxing, December 30, Laila Ali, Muhammad Ali, Sports
 - [LeBron James Turns 42 — Born December 30, 1984, the NBA's All-Time Leading Scorer](https://www.otgdailynews.com/2026/12/lebron-james-born-december-30-1984.html) | 2026-12-30 | Labels: Almanac, Basketball, December 30, LeBron James, nba, Sports
-- [Tiger Woods Turns 51 — Born December 30, 1975, the Golfer Who Changed the Game](https://www.otgdailynews.com/2026/12/tiger-woods-born-december-30-1975.html) | 2026-12-30 | Labels: Almanac, December 30, Golf, PGA Tour, Sports, Tiger Woods
-- [O.T.G Daily News Reports — December 30, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-30-2026.html) | 2026-12-30 | Labels: Almanac, December 30, O.T.G Daily News, Podcast
-- [Head Office Opened December 29, 1985 — Judge Reinhold's Corporate Satire](https://www.otgdailynews.com/2026/12/head-office-opened-december-29-1985.html) | 2026-12-30 | Labels: Film, Head Office, Judge Reinhold, Ken Finkleman
-- [The French Line Premiered December 29, 1953 — Jane Russell's 3D Musical](https://www.otgdailynews.com/2026/12/the-french-line-premiered-december-29-1953.html) | 2026-12-30 | Labels: Film, Howard Hughes, Jane Russell, The French Line
-- [The Book of Boba Fett Premiered December 29, 2021 — Boba Fett Takes Tatooine](https://www.otgdailynews.com/2026/12/the-book-of-boba-fett-premiered-december-29-2021.html) | 2026-12-30 | Labels: Boba Fett, Film, Star Wars, The Book of Boba Fett
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 26.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 27.
 
+- [Rick Hall Died January 2, 2018 — The Muscle Shoals Founder Who Built the FAME Sound](https://www.pariseighty.blog/2027/01/rick-hall-died-january-2-2018.html) | 2027-01-02 | Labels: Aretha Franklin, FAME Studios, Muscle Shoals, Rick Hall, Wilson Pickett
 - [Wrong Direction, January 1, 2020 — Hailee Steinfeld Opened the New Year With a Breakup Ballad](https://www.pariseighty.blog/2027/01/wrong-direction-hailee-steinfeld-january-1-2020.html) | 2027-01-02 | Labels: Hailee Steinfeld, Half Written Story, Republic Records, Wrong Direction
 - [Brandy's What About Us? Was Released January 1, 2002 — The Lead Single From Full Moon](https://www.pariseighty.blog/2027/01/brandy-what-about-us-released-january-1-2002.html) | 2027-01-02 | Labels: Brandy, Full Moon, Rodney Jerkins, What About Us?
 - [Odetta's One Grain of Sand Was Released January 1, 1963 — Her Last Album for Vanguard](https://www.pariseighty.blog/2027/01/odetta-one-grain-of-sand-released-january-1-1963.html) | 2027-01-02 | Labels: Folk Music, Odetta, One Grain of Sand, Vanguard Records
@@ -170,7 +171,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 45.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 41.
 
 - [Carl Lewis, January 1, 1990](https://sports.theotgnetwork.com/2027/01/carl-lewis-january-1-1990.html) | 2027-01-01 | Labels: Black History, Carl Lewis, January 1, On This Day, Track and Field
 - [Willie Spearman, Born December 31, 1899](https://sports.theotgnetwork.com/2026/12/willie-spearman-born-december-31-1899.html) | 2026-12-31 | Labels: 1899, December 31, Sports, Willie Spearman
@@ -213,15 +214,12 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Bob Evans: Born December 27, 1910](https://sports.theotgnetwork.com/2026/12/bob-evans-born-december-1910.html) | 2026-12-27 | Labels: Baseball History, Bob Evans, December 27, Negro Leagues, Newark Eagles, Sports
 - [Connie Johnson: Born December 27, 1922](https://sports.theotgnetwork.com/2026/12/connie-johnson-born-december-1922.html) | 2026-12-27 | Labels: Baseball History, Chicago White Sox, Connie Johnson, Kansas City Monarchs, Negro Leagues
 - [George Mayo: Born December 27, 1893](https://sports.theotgnetwork.com/2026/12/george-mayo-born-december-1893.html) | 2026-12-27 | Labels: Baseball History, December 27, George Mayo, Hilldale Club, Negro Leagues, Sports
-- [Tom Young: Died December 27, 1964](https://sports.theotgnetwork.com/2026/12/tom-young-died-december-1964.html) | 2026-12-27 | Labels: Baseball History, December 27, Kansas City Monarchs, Negro Leagues, Sports, Tom Young
-- [Spot Poles: Born December 27, 1887 in Winchester, Virginia](https://sports.theotgnetwork.com/2026/12/spot-poles-born-december-27-1887-in.html) | 2026-12-27 | Labels: Baseball History, Black Baseball, December 27, Lincoln Giants, Negro Leagues, On This Day, Spot Poles
-- [Hank Presswood: Died December 27, 2014](https://sports.theotgnetwork.com/2026/12/hank-presswood-died-december-2014.html) | 2026-12-27 | Labels: Baseball History, Cleveland Buckeyes, Hank Presswood, Kansas City Monarchs, Negro Leagues
-- [Orville Singer: Born December 27, 1898](https://sports.theotgnetwork.com/2026/12/orville-singer-born-december-1898.html) | 2026-12-27 | Labels: Baseball History, December 27, Lincoln Giants, Negro Leagues, Orville Singer, Sports
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 2.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 3.
 
+- [Bora Bora — Annexed January 1, 1888](https://travel.theotgnetwork.com/2027/01/bora-bora.html) | 2027-01-01 | Labels: Bora Bora, French Polynesia, January 1, On This Day, Travel
 - [Texas: Admitted to the Union December 29, 1845](https://travel.theotgnetwork.com/2026/12/texas-admitted-union-december-1845.html) | 2026-12-29 | Labels: December 29, History, Lone Star State, Texas, Travel
 - [Iowa: 29th State Admitted December 28, 1846](https://travel.theotgnetwork.com/2026/12/iowa-29th-state-december-1846.html) | 2026-12-28 | Labels: December 28, Iowa, Midwest Travel, O.T.G Travel, Travel, U.S. States
 
@@ -282,9 +280,11 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 33.
 
+- [Pioneer Corporation — Founded January 1, 1938](https://culture.theotgnetwork.com/2027/01/pioneer-corporation-founded-january-1-1938.html) | 2027-01-01 | Labels: Culture, Electronics, January 1, On This Day, Pioneer Corporation
 - [Ice Spice, Born January 1, 2000](https://culture.theotgnetwork.com/2027/01/ice-spice-born-january-1-2000.html) | 2027-01-01 | Labels: Black History, Hip-Hop, Ice Spice, January 1, On This Day
+- [Teen Vogue — Founded January 1, 2003](https://culture.theotgnetwork.com/2027/01/teen-vogue.html) | 2027-01-01 | Labels: Culture, Fashion, January 1, On This Day, Teen Vogue, Vogue
 - [Patrick Kelly, Died January 1, 1990](https://culture.theotgnetwork.com/2027/01/patrick-kelly-died-january-1-1990.html) | 2027-01-01 | Labels: Black History, Fashion, January 1, On This Day, Patrick Kelly
 - [PSY, Born December 31, 1977](https://culture.theotgnetwork.com/2026/12/psy-born-december-31-1977.html) | 2027-01-01 | Labels: 1977, Culture, December 31, PSY
 - [John Denver, Born December 31, 1943](https://culture.theotgnetwork.com/2026/12/john-denver-born-december-31-1943.html) | 2026-12-31 | Labels: 1943, Culture, December 31, John Denver
@@ -336,6 +336,7 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Papa Celestin, Born January 1, 1884](https://music.theotgnetwork.com/2027/01/papa-celestin-born-january-1-1884.html) | 2027-01-01 | Labels: Black History, January 1, Jazz, Music, On This Day, Papa Celestin
 - [Ted Hawkins, Died January 1, 1995](https://music.theotgnetwork.com/2027/01/ted-hawkins-died-january-1-1995.html) | 2027-01-01 | Labels: Black History, Blues, January 1, Music, On This Day, Ted Hawkins
 - [Tank, Born January 1, 1976](https://music.theotgnetwork.com/2027/01/tank-born-january-1-1976.html) | 2027-01-01 | Labels: Black History, January 1, Music, On This Day, r&b, Tank
+- [Interscope Geffen A&M Records — Founded January 1, 1999](https://music.theotgnetwork.com/2027/01/interscope-geffen-a-m-records-founded-january-1-1999.html) | 2027-01-01 | Labels: A&M Records, Geffen, Interscope, January 1, Music, On This Day
 - [Gangsta Boo, Died January 1, 2023](https://music.theotgnetwork.com/2027/01/gangsta-boo-died-january-1-2023.html) | 2027-01-01 | Labels: Black History, Gangsta Boo, Hip-Hop, January 1, Music, On This Day
 - [Milt Jackson, Born January 1, 1923](https://music.theotgnetwork.com/2027/01/milt-jackson-born-january-1-1923.html) | 2027-01-01 | Labels: Black History, January 1, Jazz, Milt Jackson, Music, On This Day
 - [Grandmaster Flash, Born January 1, 1958](https://music.theotgnetwork.com/2027/01/grandmaster-flash-born-january-1-1958.html) | 2027-01-01 | Labels: Black History, Grandmaster Flash, Hip-Hop, January 1, Music, On This Day
@@ -380,7 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Freddie King: Died December 28, 1976](https://music.theotgnetwork.com/2026/12/freddie-king-died-december-1976.html) | 2026-12-28 | Labels: Blues, December 28, Freddie King, Guitarists, Music, Texas Blues
 - [Sam Levenson: Born December 28, 1911](https://music.theotgnetwork.com/2026/12/sam-levenson-born-december-1911.html) | 2026-12-28 | Labels: Apollo Records, Comedy, December 28, Music, Sam Levenson, Television
 - [Freddie Spruell: Born December 28, 1893](https://music.theotgnetwork.com/2026/12/freddie-spruell-born-december-1893.html) | 2026-12-28 | Labels: Blues, December 28, Delta Blues, Freddie Spruell, Music, Okeh Records
-- [Sarah Vaughan, Love Songs: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/sarah-vaughan-love-songs-2004.html) | 2026-12-28 | Labels: Albums, December 28, Jazz, Legacy Recordings, Music, Sarah Vaughan
 
 ## O.T.G Shoes (Lane blog)
 
