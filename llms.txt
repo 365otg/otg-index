@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-02T10:17:21Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-02T11:05:49Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Lloyd Hall — Died January 2, 1971](https://www.otgdailynews.com/2027/01/lloyd-hall-died-january-2-1971.html): O.T.G Daily News, 2027-01-02. Labels: Daily News, January 2, Lloyd Hall, On This Day, Science
+- [Frances Cress Welsing, Died January 2, 2016](https://history.theotgnetwork.com/2027/01/frances-cress-welsing-died-january-2.html): O.T.G History, 2027-01-02. Labels: Black History, Frances Cress Welsing, January 2, On This Day
 - [Etta Moten Barnett, Died January 2, 2004](https://history.theotgnetwork.com/2027/01/etta-moten-barnett-died-january-2-2004.html): O.T.G History, 2027-01-02. Labels: Black History, Etta Moten Barnett, January 2, On This Day
 - [Simon & Schuster Was Founded January 2, 1924 — It Started With a Book of Crossword Puzzles](https://www.otgdailynews.com/2027/01/simon-schuster-founded-january-2-1924.html): O.T.G Daily News, 2027-01-02. Labels: Lincoln Schuster, Publishing, Richard Simon, Simon & Schuster, The Cross Word Puzzle Book
 - [Juanita Jackson Mitchell, Born January 2, 1913](https://history.theotgnetwork.com/2027/01/juanita-jackson-mitchell-born-january-2.html): O.T.G History, 2027-01-02. Labels: Black History, Civil Rights, January 2, Juanita Jackson Mitchell, On This Day
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Two Steps from the Blues, January 1, 1961](https://music.theotgnetwork.com/2027/01/two-steps-from-blues-january-1-1961.html): O.T.G Music, 2027-01-01. Labels: Blues, Bobby Bland, January 1, Music, On This Day
 - [Bora Bora — Annexed January 1, 1888](https://travel.theotgnetwork.com/2027/01/bora-bora.html): O.T.G Travel, 2027-01-01. Labels: Bora Bora, French Polynesia, January 1, On This Day, Travel
 - [Papa Celestin, Born January 1, 1884](https://music.theotgnetwork.com/2027/01/papa-celestin-born-january-1-1884.html): O.T.G Music, 2027-01-01. Labels: Black History, January 1, Jazz, Music, On This Day
-- [Courtauld Gallery — Opened January 1, 1990](https://www.otgdailynews.com/2027/01/courtauld-gallery.html): O.T.G Daily News, 2027-01-01. Labels: Art, Courtauld Gallery, Daily News, January 1, London
-- [Ted Hawkins, Died January 1, 1995](https://music.theotgnetwork.com/2027/01/ted-hawkins-died-january-1-1995.html): O.T.G Music, 2027-01-01. Labels: Black History, Blues, January 1, Music, On This Day
 
 ## Optional
 

@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T10:17:21Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T11:05:49Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Lloyd Hall — Died January 2, 1971](https://www.otgdailynews.com/2027/01/lloyd-hall-died-january-2-1971.html) | 2027-01-02 | Labels: Daily News, January 2, Lloyd Hall, On This Day, Science
 - [Simon & Schuster Was Founded January 2, 1924 — It Started With a Book of Crossword Puzzles](https://www.otgdailynews.com/2027/01/simon-schuster-founded-january-2-1924.html) | 2027-01-02 | Labels: Lincoln Schuster, Publishing, Richard Simon, Simon & Schuster, The Cross Word Puzzle Book
 - [Louisiana State University Opened January 2, 1860 — Sherman's Seminary Began With 19 Cadets](https://www.otgdailynews.com/2027/01/louisiana-state-university-opened-january-2-1860.html) | 2027-01-02 | Labels: Baton Rouge, Louisiana State University, LSU, Pineville, William Tecumseh Sherman
 - [Tim Scott Was Sworn In as a U.S. Senator January 2, 2013 — South Carolina's First Black Senator Since Reconstruction](https://www.otgdailynews.com/2027/01/tim-scott-sworn-in-senator-january-2-2013.html) | 2027-01-02 | Labels: Jim DeMint, Nikki Haley, South Carolina, Tim Scott, U.S. Senate
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Star Spangled Rhythm Premiered December 30, 1942 — Paramount's All-Star Salute to the Troops](https://www.otgdailynews.com/2026/12/star-spangled-rhythm-premiered-december-30-1942.html) | 2026-12-30 | Labels: Almanac, Bing Crosby, Bob Hope, December 30, Film, Movies, Star Spangled Rhythm
 - [A Gem of a Jam Turns 83 — The Three Stooges Short Released December 30, 1943](https://www.otgdailynews.com/2026/12/a-gem-of-a-jam-december-30-1943.html) | 2026-12-30 | Labels: A Gem of a Jam, Almanac, Comedy, December 30, Film, Movies, Three Stooges
 - [Lorenzo's Oil Turns 34 — The True Story That Opened December 30, 1992](https://www.otgdailynews.com/2026/12/lorenzos-oil-december-30-1992.html) | 2026-12-30 | Labels: Almanac, December 30, Film, George Miller, Lorenzo's Oil, Movies, Susan Sarandon
-- [Beethoven's Big Break Turns 18 — The St. Bernard's DVD Debut, Released December 30, 2008](https://www.otgdailynews.com/2026/12/beethovens-big-break-december-30.html) | 2026-12-30 | Labels: Almanac, Beethoven, Beethoven's Big Break, Comedy, December 30, Film, Movies
 
 ## Paris Eighty (House blog)
 
@@ -119,6 +119,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Frances Cress Welsing, Died January 2, 2016](https://history.theotgnetwork.com/2027/01/frances-cress-welsing-died-january-2.html) | 2027-01-02 | Labels: Black History, Frances Cress Welsing, January 2, On This Day
 - [Etta Moten Barnett, Died January 2, 2004](https://history.theotgnetwork.com/2027/01/etta-moten-barnett-died-january-2-2004.html) | 2027-01-02 | Labels: Black History, Etta Moten Barnett, January 2, On This Day
 - [Juanita Jackson Mitchell, Born January 2, 1913](https://history.theotgnetwork.com/2027/01/juanita-jackson-mitchell-born-january-2.html) | 2027-01-02 | Labels: Black History, Civil Rights, January 2, Juanita Jackson Mitchell, On This Day
 - [Charles Sherrod, Born January 2, 1937](https://history.theotgnetwork.com/2027/01/charles-sherrod-born-january-2-1937.html) | 2027-01-02 | Labels: Black History, Charles Sherrod, Civil Rights, January 2, On This Day
@@ -168,7 +169,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Earl Hines: Born December 28, 1903 in Duquesne](https://history.theotgnetwork.com/2026/12/earl-hines-born-december-1903.html) | 2026-12-28 | Labels: Big Band, December 28, Earl Hines, History, Jazz, Jazz Pianist
 - [Jayne Cortez: Poet Died December 28, 2012 in New York](https://history.theotgnetwork.com/2026/12/jayne-cortez-poet-died-2012.html) | 2026-12-28 | Labels: Black Arts Movement, Bola Press, December 28, History, Jayne Cortez, Poetry
 - [Billy Taylor: Jazz Pianist Died December 28, 2010](https://history.theotgnetwork.com/2026/12/billy-taylor-jazz-pianist-2010.html) | 2026-12-28 | Labels: Billy Taylor, December 28, History, Jazz, Jazz Pianist, Kennedy Center
-- [Gayle King: Born December 28, 1954 in Chevy Chase](https://history.theotgnetwork.com/2026/12/gayle-king-born-december-1954.html) | 2026-12-28 | Labels: Birthday, CBS Mornings, December 28, Gayle King, History, Television
 
 ## O.T.G Sports (Lane blog)
 
