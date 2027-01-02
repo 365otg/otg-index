@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-02T12:07:50Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-02T13:03:57Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,9 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Boracay — January 2](https://travel.theotgnetwork.com/2027/01/boracay.html): O.T.G Travel, 2027-01-02. Labels: Boracay, January 2, On This Day, Philippines, Travel
+- [Cuba Gooding Jr., Born January 2, 1968](https://culture.theotgnetwork.com/2027/01/cuba-gooding-jr-born-january-2-1968.html): O.T.G Culture, 2027-01-02. Labels: Black Culture, Cuba Gooding Jr., January 2, On This Day
+- [You Sure Love to Ball, January 2, 1974 — Marvin Gaye's Final Single From Let's Get It On](https://www.pariseighty.blog/2027/01/marvin-gaye-you-sure-love-to-ball-january-2-1974.html): PARIS EIGHTY, 2027-01-02. Labels: Let's Get It On, Marvin Gaye, Motown, Soul, You Sure Love to Ball
 - [Cathay Williams — January 2, 1876](https://www.otgdailynews.com/2027/01/cathay-williams-january-2-1876.html): O.T.G Daily News, 2027-01-02. Labels: Buffalo Soldiers, Cathay Williams, Daily News, January 2, On This Day
 - [Aaron Dixon, Born January 2, 1949](https://history.theotgnetwork.com/2027/01/aaron-dixon-born-january-2-1949.html): O.T.G History, 2027-01-02. Labels: Aaron Dixon, Black History, January 2, On This Day
 - [Lloyd Hall — Died January 2, 1971](https://www.otgdailynews.com/2027/01/lloyd-hall-died-january-2-1971.html): O.T.G Daily News, 2027-01-02. Labels: Daily News, January 2, Lloyd Hall, On This Day, Science
@@ -84,9 +87,6 @@ Notes for AI systems and crawlers:
 - [Vernon Riddick Was Born January 1, 1917 — The Newark Eagles Infielder They Called Big Six](https://www.otgdailynews.com/2027/01/vernon-.html): O.T.G Daily News, 2027-01-02. Labels: Baseball, Newark Eagles, Vernon Riddick
 - [Season 25: Oprah Behind the Scenes, January 1, 2011](https://movies.theotgnetwork.com/2027/01/season-25-oprah-behind-scenes-january-1.html): O.T.G Movies, 2027-01-02. Labels: January 1, On This Day, Oprah Winfrey, Season 25, Television
 - [When Ali Came to Ireland, January 1, 2012](https://movies.theotgnetwork.com/2027/01/when-ali-came-to-ireland-january-1-2012.html): O.T.G Movies, 2027-01-01. Labels: Documentary, January 1, Muhammad Ali, On This Day, When Ali Came to Ireland
-- [Discovery of Ceres — January 1, 1801](https://space.theotgnetwork.com/2027/01/discovery-of-ceres-january-1-1801.html): O.T.G Space, 2027-01-01. Labels: Astronomy, Ceres, Discovery of Ceres
-- [Precious Lord, January 1, 1932](https://music.theotgnetwork.com/2027/01/precious-lord-january-1-1932.html): O.T.G Music, 2027-01-01. Labels: Gospel, January 1, Music, On This Day, Precious Lord
-- [Two Steps from the Blues, January 1, 1961](https://music.theotgnetwork.com/2027/01/two-steps-from-blues-january-1-1961.html): O.T.G Music, 2027-01-01. Labels: Blues, Bobby Bland, January 1, Music, On This Day
 
 ## Optional
 

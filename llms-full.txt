@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T12:07:50Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T13:03:57Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 27.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 28.
 
+- [You Sure Love to Ball, January 2, 1974 — Marvin Gaye's Final Single From Let's Get It On](https://www.pariseighty.blog/2027/01/marvin-gaye-you-sure-love-to-ball-january-2-1974.html) | 2027-01-02 | Labels: Let's Get It On, Marvin Gaye, Motown, Soul, You Sure Love to Ball
 - [Rick Hall Died January 2, 2018 — The Muscle Shoals Founder Who Built the FAME Sound](https://www.pariseighty.blog/2027/01/rick-hall-died-january-2-2018.html) | 2027-01-02 | Labels: Aretha Franklin, FAME Studios, Muscle Shoals, Rick Hall, Wilson Pickett
 - [Wrong Direction, January 1, 2020 — Hailee Steinfeld Opened the New Year With a Breakup Ballad](https://www.pariseighty.blog/2027/01/wrong-direction-hailee-steinfeld-january-1-2020.html) | 2027-01-02 | Labels: Hailee Steinfeld, Half Written Story, Republic Records, Wrong Direction
 - [Brandy's What About Us? Was Released January 1, 2002 — The Lead Single From Full Moon](https://www.pariseighty.blog/2027/01/brandy-what-about-us-released-january-1-2002.html) | 2027-01-02 | Labels: Brandy, Full Moon, Rodney Jerkins, What About Us?
@@ -172,7 +173,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 40.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 37.
 
 - [Carl Lewis, January 1, 1990](https://sports.theotgnetwork.com/2027/01/carl-lewis-january-1-1990.html) | 2027-01-01 | Labels: Black History, Carl Lewis, January 1, On This Day, Track and Field
 - [Willie Spearman, Born December 31, 1899](https://sports.theotgnetwork.com/2026/12/willie-spearman-born-december-31-1899.html) | 2026-12-31 | Labels: 1899, December 31, Sports, Willie Spearman
@@ -211,14 +212,12 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Arthur Gilliard: Pitcher Died December 28, 1950](https://sports.theotgnetwork.com/2026/12/arthur-gilliard-died-december-1950.html) | 2026-12-28 | Labels: Alabama, Arthur Gilliard, Birmingham Giants, December 28, Negro Leagues, Sports
 - [Hipolito Arenas: Died December 28, 1995 in Tampa](https://sports.theotgnetwork.com/2026/12/hipolito-arenas-died-december-1995.html) | 2026-12-28 | Labels: Atlanta Black Crackers, December 28, Hipolito Arenas, Negro Leagues, Sports, Tampa
 - [Bo Jackson](https://sports.theotgnetwork.com/2026/12/bo-jackson.html) | 2026-12-27 | Labels: Bo Jackson
-- [Larisa Latynina: Born December 27, 1934](https://sports.theotgnetwork.com/2026/12/larisa-latynina-born-1934.html) | 2026-12-27 | Labels: December 27, Gymnastics, Larisa Latynina, Olympic Games, Soviet Union, Sports
-- [Bob Evans: Born December 27, 1910](https://sports.theotgnetwork.com/2026/12/bob-evans-born-december-1910.html) | 2026-12-27 | Labels: Baseball History, Bob Evans, December 27, Negro Leagues, Newark Eagles, Sports
-- [Connie Johnson: Born December 27, 1922](https://sports.theotgnetwork.com/2026/12/connie-johnson-born-december-1922.html) | 2026-12-27 | Labels: Baseball History, Chicago White Sox, Connie Johnson, Kansas City Monarchs, Negro Leagues
 
 ## O.T.G Travel (Lane blog)
 
-Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 3.
+Places, cities and the America line. Home: [https://travel.theotgnetwork.com/](https://travel.theotgnetwork.com/). [sitemap.xml](https://travel.theotgnetwork.com/sitemap.xml) | [atom.xml](https://travel.theotgnetwork.com/atom.xml). Stories listed here: 4.
 
+- [Boracay — January 2](https://travel.theotgnetwork.com/2027/01/boracay.html) | 2027-01-02 | Labels: Boracay, January 2, On This Day, Philippines, Travel
 - [Bora Bora — Annexed January 1, 1888](https://travel.theotgnetwork.com/2027/01/bora-bora.html) | 2027-01-01 | Labels: Bora Bora, French Polynesia, January 1, On This Day, Travel
 - [Texas: Admitted to the Union December 29, 1845](https://travel.theotgnetwork.com/2026/12/texas-admitted-union-december-1845.html) | 2026-12-29 | Labels: December 29, History, Lone Star State, Texas, Travel
 - [Iowa: 29th State Admitted December 28, 1846](https://travel.theotgnetwork.com/2026/12/iowa-29th-state-december-1846.html) | 2026-12-28 | Labels: December 28, Iowa, Midwest Travel, O.T.G Travel, Travel, U.S. States
@@ -280,8 +279,9 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 33.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 34.
 
+- [Cuba Gooding Jr., Born January 2, 1968](https://culture.theotgnetwork.com/2027/01/cuba-gooding-jr-born-january-2-1968.html) | 2027-01-02 | Labels: Black Culture, Cuba Gooding Jr., January 2, On This Day
 - [Pioneer Corporation — Founded January 1, 1938](https://culture.theotgnetwork.com/2027/01/pioneer-corporation-founded-january-1-1938.html) | 2027-01-01 | Labels: Culture, Electronics, January 1, On This Day, Pioneer Corporation
 - [Ice Spice, Born January 1, 2000](https://culture.theotgnetwork.com/2027/01/ice-spice-born-january-1-2000.html) | 2027-01-01 | Labels: Black History, Hip-Hop, Ice Spice, January 1, On This Day
 - [Teen Vogue — Founded January 1, 2003](https://culture.theotgnetwork.com/2027/01/teen-vogue.html) | 2027-01-01 | Labels: Culture, Fashion, January 1, On This Day, Teen Vogue, Vogue
