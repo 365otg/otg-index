@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-02T06:00:04Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-02T07:02:59Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [John Hope Franklin, Born January 2, 1915](https://history.theotgnetwork.com/2027/01/john-hope-franklin-born-january-2-1915.html): O.T.G History, 2027-01-02. Labels: Black History, January 2, John Hope Franklin, On This Day
 - [Cathay Williams, January 2](https://history.theotgnetwork.com/2027/01/cathay-williams-january-2.html): O.T.G History, 2027-01-02. Labels: Black History, Buffalo Soldiers, Cathay Williams, January 2, On This Day
 - [Tim Scott Was Sworn In as a U.S. Senator January 2, 2013 — South Carolina's First Black Senator Since Reconstruction](https://www.otgdailynews.com/2027/01/tim-scott-sworn-in-senator-january-2-2013.html): O.T.G Daily News, 2027-01-02. Labels: Jim DeMint, Nikki Haley, South Carolina, Tim Scott, U.S. Senate
 - [O.T.G Daily News Reports — January 2, 2027](https://www.otgdailynews.com/2027/01/otg-daily-news-reports-january-2-2027.html): O.T.G Daily News, 2027-01-02. Labels: Almanac, January 2, O.T.G Daily News, Podcast
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Ice Spice, Born January 1, 2000](https://culture.theotgnetwork.com/2027/01/ice-spice-born-january-1-2000.html): O.T.G Culture, 2027-01-01. Labels: Black History, Hip-Hop, Ice Spice, January 1, On This Day
 - [Monica's Dance Vault Remixes EP Was Released January 1, 2004 — Get It Off and Knock Knock Remixed](https://www.pariseighty.blog/2027/01/monica-dance-vault-remixes-get-it-off-knock-knock-january-1-2004.html): PARIS EIGHTY, 2027-01-01. Labels: After the Storm, Dance Vault Remixes, Get It Off, Knock Knock, Monica
 - [Oney Judge, Born c. January 1, 1773](https://history.theotgnetwork.com/2027/01/oney-judge-born-c-january-1-1773.html): O.T.G History, 2027-01-01. Labels: Black History, January 1, On This Day, Oney Judge, Slavery
-- [Students for a Democratic Society Was Formed January 1, 1960 — the Students Who Wrote the Port Huron Statement](https://www.otgdailynews.com/2027/01/students-for-a-democratic-society-formed-january-1-1960.html): O.T.G Daily News, 2027-01-01. Labels: Ann Arbor, Port Huron Statement, SDS, Students for a Democratic Society, Tom Hayden
 
 ## Optional
 
