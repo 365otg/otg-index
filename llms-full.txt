@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T15:58:34Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T16:59:43Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -281,6 +281,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 34.
 
+- [Daniel Curtis Lee — January 2](https://culture.theotgnetwork.com/2027/01/daniel-curtis-lee-january-2.html) | 2027-01-02 | Labels: Culture, Daniel Curtis Lee, January 2, On This Day, Television
 - [Bryson Tiller, Born January 2, 1993](https://culture.theotgnetwork.com/2027/01/bryson-tiller-born-january-2-1993.html) | 2027-01-02 | Labels: Black Culture, Bryson Tiller, January 2, On This Day
 - [Cuba Gooding Jr., Born January 2, 1968](https://culture.theotgnetwork.com/2027/01/cuba-gooding-jr-born-january-2-1968.html) | 2027-01-02 | Labels: Black Culture, Cuba Gooding Jr., January 2, On This Day
 - [Pioneer Corporation — Founded January 1, 1938](https://culture.theotgnetwork.com/2027/01/pioneer-corporation-founded-january-1-1938.html) | 2027-01-01 | Labels: Culture, Electronics, January 1, On This Day, Pioneer Corporation
@@ -314,7 +315,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Timothée Chalamet: Born December 27, 1995](https://culture.theotgnetwork.com/2026/12/timothee-chalamet-born-1995.html) | 2026-12-27 | Labels: Call Me by Your Name, Culture, December 27, Dune, New York City, Timothée Chalamet
 - [Marlene Dietrich: Born December 27, 1901](https://culture.theotgnetwork.com/2026/12/marlene-dietrich-born-1901.html) | 2026-12-27 | Labels: Berlin, Culture, December 27, Hollywood, Marlene Dietrich, The Blue Angel
 - [Louis Pasteur: Born December 27, 1822](https://culture.theotgnetwork.com/2026/12/louis-pasteur-born-1822.html) | 2026-12-27 | Labels: Culture, December 27, France, Louis Pasteur, Microbiology, Science
-- [Hayley Williams: Born December 27, 1988](https://culture.theotgnetwork.com/2026/12/hayley-williams-born-1988.html) | 2026-12-27 | Labels: Culture, December 27, Hayley Williams, Mississippi, Paramore, Rock Music
 
 ## O.T.G Games (Lane blog)
 
@@ -331,6 +331,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Doe Boy Fresh, January 2](https://music.theotgnetwork.com/2027/01/doe-boy-fresh-january-2.html) | 2027-01-02 | Labels: Black Music, Doe Boy Fresh, January 2, Music, On This Day
 - [Erroll Garner, Died January 2, 1977](https://music.theotgnetwork.com/2027/01/erroll-garner-died-january-2-1977.html) | 2027-01-02 | Labels: Black Music, Erroll Garner, January 2, Music, On This Day
 - [The Soul of a Bell — Released January 2, 1967](https://music.theotgnetwork.com/2027/01/soul-of-a-bell-released-january-2-1967.html) | 2027-01-02 | Labels: January 2, Music, On This Day, Soul, Stax Records, William Bell
 - [Precious Lord, January 1, 1932](https://music.theotgnetwork.com/2027/01/precious-lord-january-1-1932.html) | 2027-01-01 | Labels: Gospel, January 1, Music, On This Day, Precious Lord, Thomas A. Dorsey
@@ -380,7 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Mr. Lif: Born December 28, 1977](https://music.theotgnetwork.com/2026/12/mr-lif-born-december-1977.html) | 2026-12-28 | Labels: Boston, December 28, Definitive Jux, Hip Hop, Mr. Lif, Music
 - [Sa-Roc: Born December 28, 1981](https://music.theotgnetwork.com/2026/12/sa-roc-born-december-1981.html) | 2026-12-28 | Labels: December 28, Hip Hop, Music, Rhymesayers, Sa-Roc, Women in Hip Hop
 - [Terrace Martin: Born December 28, 1978](https://music.theotgnetwork.com/2026/12/terrace-martin-born-december-1978.html) | 2026-12-28 | Labels: December 28, Jazz, Music, Producers, Terrace Martin, West Coast
-- [Freddie King: Died December 28, 1976](https://music.theotgnetwork.com/2026/12/freddie-king-died-december-1976.html) | 2026-12-28 | Labels: Blues, December 28, Freddie King, Guitarists, Music, Texas Blues
 
 ## O.T.G Shoes (Lane blog)
 
