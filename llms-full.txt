@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T00:59:54Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T01:58:14Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Paul Revere Was Born January 1, 1735 — The Silversmith Whose Midnight Ride Warned a Revolution](https://www.otgdailynews.com/2027/01/paul-revere-born-january-1-1735.html) | 2027-01-02 | Labels: American Revolution, Boston, Midnight Ride, Paul Revere
+- [Grace Hopper Died January 1, 1992 — The Navy Admiral Who Taught Computers to Speak English](https://www.otgdailynews.com/2027/01/blog-post_178.html) | 2027-01-02 | Labels: COBOL, Computer Science, Grace Hopper, United States Navy
 - [Vernon Riddick Was Born January 1, 1917 — The Newark Eagles Infielder They Called Big Six](https://www.otgdailynews.com/2027/01/vernon-.html) | 2027-01-02 | Labels: Baseball, Newark Eagles, Vernon Riddick
 - [Terri Sewell Was Born January 1, 1965 — Alabama's First Black Woman in Congress](https://www.otgdailynews.com/2027/01/terri-sewell-born-january-1-1965.html) | 2027-01-01 | Labels: Alabama, Selma, Terri Sewell, U.S. House of Representatives, Voting Rights
 - [John Henrik Clarke Was Born January 1, 1915 — the Historian Who Built Africana Studies](https://www.otgdailynews.com/2027/01/john-henrik-clarke-born-january-1-1915.html) | 2027-01-01 | Labels: Africana Studies, Cornell University, Harlem, Hunter College, John Henrik Clarke
@@ -61,13 +63,13 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Leprechaun: Back 2 tha Hood Arrived December 30, 2003 — Warwick Davis's Last Turn as the Leprechaun](https://www.otgdailynews.com/2026/12/leprechaun-back-2-tha-hood-december-30-2003-warwick-davis.html) | 2026-12-30 | Labels: Almanac, December 30, Film, Leprechaun: Back 2 tha Hood, Movies, Sticky Fingaz, Warwick Davis
 - [Skeeter Davis Was Born December 30, 1931 — The Voice of 'The End of the World'](https://www.otgdailynews.com/2026/12/skeeter-davis-born-december-30-1931.html) | 2026-12-30 | Labels: Almanac, Country, Culture, December 30, Music, Skeeter Davis, The End of the World
 - [Saddam Hussein Was Executed December 30, 2006 — The Fall of Iraq's Fifth President](https://www.otgdailynews.com/2026/12/saddam-hussein-executed-december-30-2006.html) | 2026-12-30 | Labels: Almanac, Baghdad, Culture, December 30, History, Iraq, Saddam Hussein
-- [Patti Smith Was Born December 30, 1946 — The Godmother of Punk Turns 80](https://www.otgdailynews.com/2026/12/patti-smith-born-december-30-1946.html) | 2026-12-30 | Labels: Almanac, Culture, December 30, Horses, Music, Patti Smith, Punk
-- [Austin Osman Spare Was Born December 30, 1886 — The Artist Who Invented Sigil Magic](https://www.otgdailynews.com/2026/12/austin-osman-spare-born-december-30-1886.html) | 2026-12-30 | Labels: Almanac, Art, Austin Osman Spare, Culture, December 30, History, Occult
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 38.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 40.
 
+- [Ice Spice Was Born January 1, 2000 — The Bronx Rapper Who Turned Munch Into a Movement](https://www.pariseighty.blog/2027/01/ice-spice-born-january-1-2000.html) | 2027-01-02 | Labels: Bronx Drill, Ice Spice, Like..?, Munch (Feelin' U)
+- [Hank Williams Died January 1, 1953 — Country Music Lost Its Greatest Voice at 29](https://www.pariseighty.blog/2027/01/blog-post_85.html) | 2027-01-02 | Labels: Country Music, Grand Ole Opry, Hank Williams, Your Cheatin' Heart
 - [Ted Hawkins Died January 1, 1995 — The Venice Beach Busker on the Brink of Fame](https://www.pariseighty.blog/2027/01/blog-post_586.html) | 2027-01-01 | Labels: Soul Blues, Ted Hawkins, The Next Hundred Years, Venice Beach
 - [Papa Celestin Was Born January 1, 1884 — The New Orleans Trumpeter Behind the Tuxedo Jazz Band](https://www.pariseighty.blog/2027/01/blog-post_101.html) | 2027-01-01 | Labels: Birthday, New Orleans Jazz, Papa Celestin, Tuxedo Jazz Band
 - [Ray Walston Died January 1, 2001 — My Favorite Martian's Uncle Martin Was 86](https://www.pariseighty.blog/2027/01/blog-post_40.html) | 2027-01-01 | Labels: Damn Yankees, My Favorite Martian, Ray Walston, Television
@@ -236,8 +238,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 30.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
+- [The Bronze Buckaroo, January 1, 1939](https://movies.theotgnetwork.com/2027/01/the-bronze-buckaroo-january-1-1939.html) | 2027-01-02 | Labels: Black Cinema, Herb Jeffries, January 1, On This Day, The Bronze Buckaroo
 - [Season 25: Oprah Behind the Scenes, January 1, 2011](https://movies.theotgnetwork.com/2027/01/season-25-oprah-behind-scenes-january-1.html) | 2027-01-02 | Labels: January 1, On This Day, Oprah Winfrey, Season 25, Television
 - [When Ali Came to Ireland, January 1, 2012](https://movies.theotgnetwork.com/2027/01/when-ali-came-to-ireland-january-1-2012.html) | 2027-01-01 | Labels: Documentary, January 1, Muhammad Ali, On This Day, When Ali Came to Ireland
 - [The General, Premiered December 31, 1926 in Tokyo](https://movies.theotgnetwork.com/2026/12/the-general-premiered-december-31-1926.html) | 2027-01-01 | Labels: 1926, December 31, Film, The General
@@ -283,7 +286,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 30.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 27.
 
 - [Ice Spice, Born January 1, 2000](https://culture.theotgnetwork.com/2027/01/ice-spice-born-january-1-2000.html) | 2027-01-01 | Labels: Black History, Hip-Hop, Ice Spice, January 1, On This Day
 - [Patrick Kelly, Died January 1, 1990](https://culture.theotgnetwork.com/2027/01/patrick-kelly-died-january-1-1990.html) | 2027-01-01 | Labels: Black History, Fashion, January 1, On This Day, Patrick Kelly
@@ -312,9 +315,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Brigitte Bardot: French Screen Icon Died December 28, 2025](https://culture.theotgnetwork.com/2026/12/brigitte-bardot-died-december-2025.html) | 2026-12-28 | Labels: Animal Rights, Culture, December 28, Film History, French Cinema, O.T.G Culture
 - [Kim Coles](https://culture.theotgnetwork.com/2026/12/kim-coles.html) | 2026-12-27 | Labels: Kim Coles
 - [Timothée Chalamet: Born December 27, 1995](https://culture.theotgnetwork.com/2026/12/timothee-chalamet-born-1995.html) | 2026-12-27 | Labels: Call Me by Your Name, Culture, December 27, Dune, New York City, Timothée Chalamet
-- [Marlene Dietrich: Born December 27, 1901](https://culture.theotgnetwork.com/2026/12/marlene-dietrich-born-1901.html) | 2026-12-27 | Labels: Berlin, Culture, December 27, Hollywood, Marlene Dietrich, The Blue Angel
-- [Louis Pasteur: Born December 27, 1822](https://culture.theotgnetwork.com/2026/12/louis-pasteur-born-1822.html) | 2026-12-27 | Labels: Culture, December 27, France, Louis Pasteur, Microbiology, Science
-- [Hayley Williams: Born December 27, 1988](https://culture.theotgnetwork.com/2026/12/hayley-williams-born-1988.html) | 2026-12-27 | Labels: Culture, December 27, Hayley Williams, Mississippi, Paramore, Rock Music
 
 ## O.T.G Games (Lane blog)
 
