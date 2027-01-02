@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T04:00:38Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T05:07:19Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,42 +13,24 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [O.T.G Daily News Reports — January 2, 2027](https://www.otgdailynews.com/2027/01/otg-daily-news-reports-january-2-2027.html) | 2027-01-02 | Labels: Almanac, January 2, O.T.G Daily News, Podcast
+- [Virginia Beach Was Chartered January 1, 1963 — Princess Anne County and the Resort City Became One](https://www.otgdailynews.com/2027/01/virginia-beach-chartered-january-1-1963.html) | 2027-01-02 | Labels: Cape Henry, Hampton Roads, Princess Anne County, Virginia Beach
 - [A People's History of American Empire Was Published January 1, 2008 — Howard Zinn's Graphic History](https://www.otgdailynews.com/2027/01/a-peoples-history-of-american-empire-january-1-2008.html) | 2027-01-02 | Labels: A People's History of American Empire, American Empire Project, Howard Zinn, Mike Konopacki
 - [Paul Revere Was Born January 1, 1735 — The Silversmith Whose Midnight Ride Warned a Revolution](https://www.otgdailynews.com/2027/01/paul-revere-born-january-1-1735.html) | 2027-01-02 | Labels: American Revolution, Boston, Midnight Ride, Paul Revere
 - [Grace Hopper Died January 1, 1992 — The Navy Admiral Who Taught Computers to Speak English](https://www.otgdailynews.com/2027/01/blog-post_178.html) | 2027-01-02 | Labels: COBOL, Computer Science, Grace Hopper, United States Navy
 - [Vernon Riddick Was Born January 1, 1917 — The Newark Eagles Infielder They Called Big Six](https://www.otgdailynews.com/2027/01/vernon-.html) | 2027-01-02 | Labels: Baseball, Newark Eagles, Vernon Riddick
-- [Terri Sewell Was Born January 1, 1965 — Alabama's First Black Woman in Congress](https://www.otgdailynews.com/2027/01/terri-sewell-born-january-1-1965.html) | 2027-01-01 | Labels: Alabama, Selma, Terri Sewell, U.S. House of Representatives, Voting Rights
-- [John Henrik Clarke Was Born January 1, 1915 — the Historian Who Built Africana Studies](https://www.otgdailynews.com/2027/01/john-henrik-clarke-born-january-1-1915.html) | 2027-01-01 | Labels: Africana Studies, Cornell University, Harlem, Hunter College, John Henrik Clarke
 - [Students for a Democratic Society Was Formed January 1, 1960 — the Students Who Wrote the Port Huron Statement](https://www.otgdailynews.com/2027/01/students-for-a-democratic-society-formed-january-1-1960.html) | 2027-01-01 | Labels: Ann Arbor, Port Huron Statement, SDS, Students for a Democratic Society, Tom Hayden
 - [All Elite Wrestling Was Founded January 1, 2019 — Tony Khan's Promotion Changed Wrestling](https://www.otgdailynews.com/2027/01/all-elite-wrestling-founded-january-1-2019.html) | 2027-01-01 | Labels: All Elite Wrestling, Cody Rhodes, Kenny Omega, The Young Bucks, Tony Khan
 - ['Love & Hip Hop: Miami' Turns 9 — The Franchise Arrived in the 305 on January 1, 2018](https://www.otgdailynews.com/2027/01/love-and-hip-hop-miami-january-1-2018.html) | 2027-01-01 | Labels: Film, Love & Hip Hop: Miami, Television, Trick Daddy, Trina
-- ['Season 25: Oprah Behind the Scenes' Turns 16 — The Cameras That Followed Oprah's Final Season](https://www.otgdailynews.com/2027/01/season-25-oprah-behind-the-scenes-january-1-2011.html) | 2027-01-01 | Labels: Film, Oprah Winfrey, Season 25: Oprah Behind the Scenes, Television
-- ['When Ali Came to Ireland' Turns 14 — The Night Muhammad Ali Fought in Dublin](https://www.otgdailynews.com/2027/01/when-ali-came-to-ireland-january-1-2013.html) | 2027-01-01 | Labels: boxing, Film, Muhammad Ali, When Ali Came to Ireland
-- [Roland Hayes Died January 1, 1977 — The Tenor Who Opened Classical Music's Doors](https://www.otgdailynews.com/2027/01/roland-.html) | 2027-01-01 | Labels: Black History, Classical Music, Roland Hayes
 - [Euronews Launched January 1, 1993 — Europe's Own 24-Hour News Channel Begins in Lyon](https://www.otgdailynews.com/2027/01/blog-post_50.html) | 2027-01-01 | Labels: Culture, Euronews, Lyon, News
 - [Lillehammer Became a Municipality January 1, 1838 — The Little Town on Lake Mjøsa](https://www.otgdailynews.com/2027/01/blog-post_252.html) | 2027-01-01 | Labels: Lillehammer, Norway, Winter Olympics
 - [KTTV Went on the Air January 1, 1949 — Channel 11 Opens in Los Angeles](https://www.otgdailynews.com/2027/01/blog-post_895.html) | 2027-01-01 | Labels: KTTV, Los Angeles, Television
 - [The Times Was First Published January 1, 1785 — The Thunderer Begins](https://www.otgdailynews.com/2027/01/the-times-first-published-.html) | 2027-01-01 | Labels: London, Newspapers, The Times
 - [The World Trade Organization Was Born January 1, 1995 — Trade Gets a New Referee](https://www.otgdailynews.com/2027/01/blog-post_817.html) | 2027-01-01 | Labels: Geneva, Trade, World Trade Organization
 - [Dana Point Became a City on January 1, 1989 — Harboring the Good Life](https://www.otgdailynews.com/2027/01/blog-post_01.html) | 2027-01-01 | Labels: California, Dana Point, Orange County
-- [Shirley Chisholm Took Her Seat in Albany on January 1, 1965 — First Black Woman in the State Legislature](https://www.otgdailynews.com/2027/01/blog-post.html) | 2027-01-01 | Labels: Brooklyn, New York State Assembly, Shirley Chisholm
 - [Shirley Chisholm Died January 1, 2005 — Unbought and Unbossed to the End](https://www.otgdailynews.com/2027/01/shirley-chisholm-died-january-1-2005.html) | 2027-01-01 | Labels: 1972 Presidential Campaign, Black History, Brooklyn, Congress, Shirley Chisholm
-- [Carl Lewis Became the 100-Meter World Record Holder January 1, 1990 — The Record Ben Johnson Lost](https://www.otgdailynews.com/2027/01/carl-lewis-100-meter-world-record-january-1-1990.html) | 2027-01-01 | Labels: 100 Meters, Carl Lewis, Olympics, Track and Field, World Record
 - [Ellis Island Opened January 1, 1892 — Annie Moore, 17, Was the First Immigrant Through the Door](https://www.otgdailynews.com/2027/01/ellis-island-opened-january-1-1892-annie-moore-first-immigrant.html) | 2027-01-01 | Labels: Annie Moore, Ellis Island, Immigration, National Park Service, New York Harbor
 - [O.T.G Daily News Reports — January 1, 2027](https://www.otgdailynews.com/2027/01/otg-daily-news-reports-january-1-2027.html) | 2027-01-01 | Labels: Almanac, January 1, O.T.G Daily News, Podcast
-- [Duel in the Sun Premiered December 31, 1946 — Selznick's Epic Western](https://www.otgdailynews.com/2026/12/duel-in-the-sun-premiered-december-31-1946-selznick-western.html) | 2026-12-31 | Labels: Almanac, December 31, Duel in the Sun, Gregory Peck, Jennifer Jones, King Vidor, Movies
-- [Val Kilmer Was Born December 31, 1959 — Iceman, Batman, Doc Holliday](https://www.otgdailynews.com/2026/12/val-kilmer-born-december-31-1959-iceman-batman-doc-holliday.html) | 2026-12-31 | Labels: Almanac, Batman, December 31, Movies, Tombstone, Top Gun, Val Kilmer
-- [The General Premiered December 31, 1926 — Buster Keaton's Train Chase That Became a Classic](https://www.otgdailynews.com/2026/12/the-general-premiered-december-31-1926.html) | 2026-12-31 | Labels: Almanac, Buster Keaton, December 31, Movies, Silent Film, The General
-- [Paul Casanova Was Born December 31, 1941 — The Cuban Catcher Behind Baseball's Longest Night Game](https://www.otgdailynews.com/2026/12/paul-casanova-born-december-31-1941.html) | 2026-12-31 | Labels: Almanac, Baseball, December 31, Paul Casanova, Sports, Washington Senators
-- [Yosef Ben-Jochannan Was Born December 31, 1918 — The Historian They Called Dr. Ben](https://www.otgdailynews.com/2026/12/yosef-ben-jochannan-born-december-31-1918.html) | 2026-12-31 | Labels: African History, Almanac, Black History, December 31, Dr. Ben, History, Yosef Ben-Jochannan
-- [The Battle of Stones River Began December 31, 1862 — Bragg Struck First at Murfreesboro](https://www.otgdailynews.com/2026/12/battle-of-stones-river-began-december-31-1862.html) | 2026-12-31 | Labels: Almanac, Battle of Stones River, Black History, Civil War, December 31, Murfreesboro
-- [The McGuerins from Brooklyn: William Bendix's Taxi Comedy Opened December 31, 1942](https://www.otgdailynews.com/2026/12/mcguerins-from-brooklyn-december-31-1942.html) | 2026-12-31 | Labels: 1942, Almanac, December 31, Film, Movies, The McGuerins from Brooklyn, William Bendix
-- [The Kaseya Center Opened December 31, 1999 — Gloria Estefan Christened the Heat's New Home](https://www.otgdailynews.com/2026/12/kaseya-center-opened-december-31-1999.html) | 2026-12-31 | Labels: Almanac, December 31, Kaseya Center, Miami, Miami Heat, Sports
-- [The MGM Grand Garden Arena Opened December 31, 1993 — Barbra Streisand First, Then the Fights](https://www.otgdailynews.com/2026/12/mgm-grand-garden-arena-opened-december-31-1993.html) | 2026-12-31 | Labels: Almanac, boxing, December 31, Las Vegas, MGM Grand Garden Arena, Sports
-- [Viacom Split in Two on December 31, 2005 — Cable and Film Went One Way, CBS the Other](https://www.otgdailynews.com/2026/12/viacom-split-december-31-2005.html) | 2026-12-31 | Labels: Almanac, CBS, December 31, Media, Paramount, Viacom
-- [The East India Company Was Chartered December 31, 1600 — The Traders Who Became Rulers](https://www.otgdailynews.com/2026/12/east-india-company-chartered-december-31-1600.html) | 2026-12-31 | Labels: Almanac, December 31, East India Company, History, London, Trade
-- [Watch Night, December 31, 1862 — Freedom's Eve, When Enslaved People Waited for Emancipation](https://www.otgdailynews.com/2026/12/watch-night-december-31-1862-freedoms-eve.html) | 2026-12-31 | Labels: Abraham Lincoln, Almanac, Black Church, December 31, Emancipation Proclamation, Freedom's Eve, Watch Night
-- [The Ice Bowl Was Played December 31, 1967 — Packers Beat the Cowboys 21-17 in Minus 13 Degrees](https://www.otgdailynews.com/2026/12/ice-bowl-december-31-1967-packers-cowboys-.html) | 2026-12-31 | Labels: Almanac, Bart Starr, Dallas Cowboys, December 31, Green Bay Packers, The Ice Bowl, Vince Lombardi
 - [O.T.G Daily News Reports — December 31, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-31-2026.html) | 2026-12-31 | Labels: Almanac, December 31, O.T.G Daily News, Podcast
 - [Paid Opened December 30, 1930 — Joan Crawford's Wronged Ex-Convict Takes Her Revenge](https://www.otgdailynews.com/2026/12/paid-opened-december-30-1930-joan-crawford.html) | 2026-12-30 | Labels: Almanac, December 30, Film, Joan Crawford, Movies, Paid, Robert Armstrong
 - [Frisco Jenny Premiered December 30, 1932 — Ruth Chatterton's Pre-Code Tragedy in San Francisco](https://www.otgdailynews.com/2026/12/frisco-jenny-premiered-december-30-1932-ruth-chatterton.html) | 2026-12-30 | Labels: Almanac, December 30, Film, Frisco Jenny, Movies, Ruth Chatterton, William A. Wellman
@@ -63,10 +45,28 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Artie Shaw Died December 30, 2004 — The Clarinetist Behind ‘Begin the Beguine’](https://www.otgdailynews.com/2026/12/artie-shaw-died-december-30-2004.html) | 2026-12-30 | Labels: Almanac, Artie Shaw, Begin the Beguine, December 30, Jazz, Music
 - [Nir Felder Was Born December 30, 1982 — The Guitarist NPR Called the Next Big Thing](https://www.otgdailynews.com/2026/12/nir-felder-born-december-30-1982.html) | 2026-12-30 | Labels: Almanac, December 30, Guitar, Jazz, Music, Nir Felder
 - [Twist Around the Clock Opened December 30, 1961 — Chubby Checker Rides the Twist](https://www.otgdailynews.com/2026/12/twist-around-the-clock-opened-december-30-1961.html) | 2026-12-30 | Labels: Almanac, Chubby Checker, December 30, Dion, Film, Movies, Twist Around the Clock
+- [Siren of the Tropics Opened December 30, 1927 — Josephine Baker’s First Starring Role](https://www.otgdailynews.com/2026/12/siren-of-the-tropics-opened-december-30-1927.html) | 2026-12-30 | Labels: Almanac, December 30, Film, Josephine Baker, Movies, Siren of the Tropics
+- [The Square Jungle Opened December 30, 1955 — Tony Curtis Fights His Way Out](https://www.otgdailynews.com/2026/12/the-square-jungle-opened-december-30-1955.html) | 2026-12-30 | Labels: Almanac, December 30, Ernest Borgnine, Film, Movies, The Square Jungle, Tony Curtis
+- [Bo Diddley Was Born December 30, 1928 — The Beat That Built Rock and Roll](https://www.otgdailynews.com/2026/12/bo-diddley-born-december-30-1928.html) | 2026-12-30 | Labels: Almanac, Black History, Blues, Bo Diddley, December 30, Music, Rock and Roll
+- [Erica Garner Died December 30, 2017 — The Activist Who Carried Her Father's Fight](https://www.otgdailynews.com/2026/12/erica-garner-died-december-30-2017.html) | 2026-12-30 | Labels: Almanac, Black History, December 30, Eric Garner, Erica Garner, History, Police Reform
+- [Griffith University Was Founded December 30, 1971 — Queensland's Bushland Campus](https://www.otgdailynews.com/2026/12/griffith-university-founded-december-30-1971.html) | 2026-12-30 | Labels: Almanac, Australia, Black History, Brisbane, December 30, Griffith University, History
+- [Social Democrats, USA Was Founded December 30, 1972 — From Party to Movement](https://www.otgdailynews.com/2026/12/social-democrats-usa-founded-december-30-1972.html) | 2026-12-30 | Labels: Almanac, Bayard Rustin, Black History, December 30, History, Social Democrats, Socialist Party of America, USA
+- [Star Spangled Rhythm Premiered December 30, 1942 — Paramount's All-Star Salute to the Troops](https://www.otgdailynews.com/2026/12/star-spangled-rhythm-premiered-december-30-1942.html) | 2026-12-30 | Labels: Almanac, Bing Crosby, Bob Hope, December 30, Film, Movies, Star Spangled Rhythm
+- [A Gem of a Jam Turns 83 — The Three Stooges Short Released December 30, 1943](https://www.otgdailynews.com/2026/12/a-gem-of-a-jam-december-30-1943.html) | 2026-12-30 | Labels: A Gem of a Jam, Almanac, Comedy, December 30, Film, Movies, Three Stooges
+- [Lorenzo's Oil Turns 34 — The True Story That Opened December 30, 1992](https://www.otgdailynews.com/2026/12/lorenzos-oil-december-30-1992.html) | 2026-12-30 | Labels: Almanac, December 30, Film, George Miller, Lorenzo's Oil, Movies, Susan Sarandon
+- [Beethoven's Big Break Turns 18 — The St. Bernard's DVD Debut, Released December 30, 2008](https://www.otgdailynews.com/2026/12/beethovens-big-break-december-30.html) | 2026-12-30 | Labels: Almanac, Beethoven, Beethoven's Big Break, Comedy, December 30, Film, Movies
+- [Laila Ali Turns 49 — Born December 30, 1977, the Undefeated Daughter of the Greatest](https://www.otgdailynews.com/2026/12/laila-ali-born-december-30-1977.html) | 2026-12-30 | Labels: Almanac, Black History, boxing, December 30, Laila Ali, Muhammad Ali, Sports
+- [LeBron James Turns 42 — Born December 30, 1984, the NBA's All-Time Leading Scorer](https://www.otgdailynews.com/2026/12/lebron-james-born-december-30-1984.html) | 2026-12-30 | Labels: Almanac, Basketball, December 30, LeBron James, nba, Sports
+- [Tiger Woods Turns 51 — Born December 30, 1975, the Golfer Who Changed the Game](https://www.otgdailynews.com/2026/12/tiger-woods-born-december-30-1975.html) | 2026-12-30 | Labels: Almanac, December 30, Golf, PGA Tour, Sports, Tiger Woods
+- [O.T.G Daily News Reports — December 30, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-30-2026.html) | 2026-12-30 | Labels: Almanac, December 30, O.T.G Daily News, Podcast
+- [Head Office Opened December 29, 1985 — Judge Reinhold's Corporate Satire](https://www.otgdailynews.com/2026/12/head-office-opened-december-29-1985.html) | 2026-12-30 | Labels: Film, Head Office, Judge Reinhold, Ken Finkleman
+- [The French Line Premiered December 29, 1953 — Jane Russell's 3D Musical](https://www.otgdailynews.com/2026/12/the-french-line-premiered-december-29-1953.html) | 2026-12-30 | Labels: Film, Howard Hughes, Jane Russell, The French Line
+- [The Book of Boba Fett Premiered December 29, 2021 — Boba Fett Takes Tatooine](https://www.otgdailynews.com/2026/12/the-book-of-boba-fett-premiered-december-29-2021.html) | 2026-12-30 | Labels: Boba Fett, Film, Star Wars, The Book of Boba Fett
+- [Ted Danson Was Born December 29, 1947 — Cheers' Sam Malone](https://www.otgdailynews.com/2026/12/ted-danson-born-december-29-1947.html) | 2026-12-30 | Labels: Cheers, Culture, Sam Malone, Ted Danson
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 30.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 26.
 
 - [Wrong Direction, January 1, 2020 — Hailee Steinfeld Opened the New Year With a Breakup Ballad](https://www.pariseighty.blog/2027/01/wrong-direction-hailee-steinfeld-january-1-2020.html) | 2027-01-02 | Labels: Hailee Steinfeld, Half Written Story, Republic Records, Wrong Direction
 - [Brandy's What About Us? Was Released January 1, 2002 — The Lead Single From Full Moon](https://www.pariseighty.blog/2027/01/brandy-what-about-us-released-january-1-2002.html) | 2027-01-02 | Labels: Brandy, Full Moon, Rodney Jerkins, What About Us?
@@ -86,10 +86,6 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Vol. 2: Vintage Released January 1, 2003 — Jay Dee's Unreleased Beats From 1995 to 1998](https://www.pariseighty.blog/2027/01/vol-2-vintage-jay-dee-2003.html) | 2027-01-01 | Labels: Hip-Hop, J Dilla, Music, Vol. 2: Vintage
 - [Xpectation Released January 1, 2003 — Prince's First Instrumental Album, a New Year's Day Surprise](https://www.pariseighty.blog/2027/01/xpectation-prince-2003-instrumental-album.html) | 2027-01-01 | Labels: Music, Prince, Xpectation
 - [Interscope Geffen A&M Records Was Born January 1, 1999 — Three Labels, One Powerhouse](https://www.pariseighty.blog/2027/01/blog-post.html) | 2027-01-01 | Labels: Interscope Geffen A&M, Jimmy Iovine, Universal Music Group
-- [Usher's Rhythm City Volume One: Caught Up Aired December 31, 2004](https://www.pariseighty.blog/2026/12/usher-rhythm-city-volume-one-caught-up-december-31-2004.html) | 2026-12-31 | Labels: Caught Up, Confessions, Rhythm City, Usher
-- [Nipsey Hussle Released Mailbox Money on New Year's Eve 2014](https://www.pariseighty.blog/2026/12/nipsey-hussle-mailbox-money-new-years-eve-2014.html) | 2026-12-31 | Labels: Hip-Hop, Mailbox Money, Music, Nipsey Hussle
-- [Kendrick Lamar Released His Debut EP on December 31, 2009 — The Night K.Dot Became Kendrick](https://www.pariseighty.blog/2026/12/kendrick-lamar-ep-december-31-2009.html) | 2026-12-31 | Labels: Hip-Hop, Kendrick Lamar, Music
-- [Natalie Cole Died December 31, 2015 — The Voice Behind Unforgettable and This Will Be](https://www.pariseighty.blog/2026/12/natalie-cole-died-december-31-2015.html) | 2026-12-31 | Labels: Almanac, December 31, Grammy Awards, Music, Nat King Cole, Natalie Cole, r&b, Unforgettable
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
 - [Peter Sinfield Was Born December 27, 1943 — The Poet Behind King Crimson](https://www.pariseighty.blog/2026/12/peter-sinfield-born-december-27-1943.html) | 2026-12-27 | Labels: King Crimson, Peter Sinfield, Progressive Rock
@@ -101,10 +97,8 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 
 ## Supply The Work (House blog)
 
-The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 11.
+The tech lane: gear, software and tools for working creators. Home: [https://www.supplythework.xyz/](https://www.supplythework.xyz/). [sitemap.xml](https://www.supplythework.xyz/sitemap.xml) | [atom.xml](https://www.supplythework.xyz/atom.xml). Stories listed here: 9.
 
-- [A Total Lunar Eclipse Will Darken the Moon on January 1, 2048](https://www.supplythework.xyz/2027/01/blog-post_01.html) | 2027-01-02 | Labels: Astronomy, January 2048 Lunar Eclipse, Lunar Eclipse
-- [Giuseppe Piazzi Discovered Ceres on January 1, 1801](https://www.supplythework.xyz/2027/01/discovery-of-ceres-january-.html) | 2027-01-01 | Labels: Astronomy, Ceres, Discovery of Ceres
 - [Pioneer Corporation Founded January 1, 1938 — The Tokyo Repair Shop That Became a Sound Giant](https://www.supplythework.xyz/2027/01/blog-post.html) | 2027-01-01 | Labels: Culture, Electronics, Pioneer Corporation, Tokyo
 - [The IEEE Was Founded January 1, 1963 — Two Engineering Societies Became One](https://www.supplythework.xyz/2027/01/ieee-founded-january-1-1963.html) | 2027-01-01 | Labels: Electrical Engineering, Engineering, IEEE
 - [The Dodge Charger Debuted January 1, 1966 — The Leader of the Dodge Rebellion Arrived at the Rose Bowl](https://www.supplythework.xyz/2027/01/dodge-charger-debuted-january-1-1966-rose-bowl.html) | 2027-01-01 | Labels: 1966, Dodge, Dodge Charger, Muscle Cars, Rose Bowl
@@ -122,8 +116,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 46.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 47.
 
+- [Lloyd Augustus Hall, Died January 2, 1971](https://history.theotgnetwork.com/2027/01/lloyd-augustus-hall-died-january-2-1971.html) | 2027-01-02 | Labels: Black History, January 2, Lloyd Augustus Hall, On This Day, Science
 - [Oney Judge, Born c. January 1, 1773](https://history.theotgnetwork.com/2027/01/oney-judge-born-c-january-1-1773.html) | 2027-01-01 | Labels: Black History, January 1, On This Day, Oney Judge, Slavery
 - [Terri Sewell, Born January 1, 1965](https://history.theotgnetwork.com/2027/01/terri-sewell-born-january-1-1965.html) | 2027-01-01 | Labels: Black History, January 1, On This Day, Terri Sewell, U.S. Congress
 - [John Henrik Clarke, Born January 1, 1915](https://history.theotgnetwork.com/2027/01/john-henrik-clarke-born-january-1-1915.html) | 2027-01-01 | Labels: Black History, Black Studies, January 1, John Henrik Clarke, On This Day
@@ -173,7 +168,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 43.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 48.
 
 - [Carl Lewis, January 1, 1990](https://sports.theotgnetwork.com/2027/01/carl-lewis-january-1-1990.html) | 2027-01-01 | Labels: Black History, Carl Lewis, January 1, On This Day, Track and Field
 - [Willie Spearman, Born December 31, 1899](https://sports.theotgnetwork.com/2026/12/willie-spearman-born-december-31-1899.html) | 2026-12-31 | Labels: 1899, December 31, Sports, Willie Spearman
@@ -218,6 +213,11 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [George Mayo: Born December 27, 1893](https://sports.theotgnetwork.com/2026/12/george-mayo-born-december-1893.html) | 2026-12-27 | Labels: Baseball History, December 27, George Mayo, Hilldale Club, Negro Leagues, Sports
 - [Tom Young: Died December 27, 1964](https://sports.theotgnetwork.com/2026/12/tom-young-died-december-1964.html) | 2026-12-27 | Labels: Baseball History, December 27, Kansas City Monarchs, Negro Leagues, Sports, Tom Young
 - [Spot Poles: Born December 27, 1887 in Winchester, Virginia](https://sports.theotgnetwork.com/2026/12/spot-poles-born-december-27-1887-in.html) | 2026-12-27 | Labels: Baseball History, Black Baseball, December 27, Lincoln Giants, Negro Leagues, On This Day, Spot Poles
+- [Hank Presswood: Died December 27, 2014](https://sports.theotgnetwork.com/2026/12/hank-presswood-died-december-2014.html) | 2026-12-27 | Labels: Baseball History, Cleveland Buckeyes, Hank Presswood, Kansas City Monarchs, Negro Leagues
+- [Orville Singer: Born December 27, 1898](https://sports.theotgnetwork.com/2026/12/orville-singer-born-december-1898.html) | 2026-12-27 | Labels: Baseball History, December 27, Lincoln Giants, Negro Leagues, Orville Singer, Sports
+- [Marlin Carter: Born December 27, 1912](https://sports.theotgnetwork.com/2026/12/marlin-carter-born-december-1912.html) | 2026-12-27 | Labels: Baseball History, December 27, Marlin Carter, Memphis Red Sox, Negro Leagues, Sports
+- [Shirley Petway: Negro League Catcher Died December 27, 1984](https://sports.theotgnetwork.com/2026/12/shirley-petway-died-december-1984.html) | 2026-12-27 | Labels: Baseball, Catcher, December 27, Negro Leagues, Shirley Petway, Sports
+- [Lefty Holmes: Negro League Pitcher Died December 27, 1987](https://sports.theotgnetwork.com/2026/12/lefty-holmes-died-december-1987.html) | 2026-12-27 | Labels: Baseball, December 27, Lefty Holmes, Negro Leagues, Pitcher, Sports
 
 ## O.T.G Travel (Lane blog)
 
