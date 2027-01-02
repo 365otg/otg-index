@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T07:58:34Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T09:04:57Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,8 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Simon & Schuster Was Founded January 2, 1924 — It Started With a Book of Crossword Puzzles](https://www.otgdailynews.com/2027/01/simon-schuster-founded-january-2-1924.html) | 2027-01-02 | Labels: Lincoln Schuster, Publishing, Richard Simon, Simon & Schuster, The Cross Word Puzzle Book
+- [Louisiana State University Opened January 2, 1860 — Sherman's Seminary Began With 19 Cadets](https://www.otgdailynews.com/2027/01/louisiana-state-university-opened-january-2-1860.html) | 2027-01-02 | Labels: Baton Rouge, Louisiana State University, LSU, Pineville, William Tecumseh Sherman
 - [Tim Scott Was Sworn In as a U.S. Senator January 2, 2013 — South Carolina's First Black Senator Since Reconstruction](https://www.otgdailynews.com/2027/01/tim-scott-sworn-in-senator-january-2-2013.html) | 2027-01-02 | Labels: Jim DeMint, Nikki Haley, South Carolina, Tim Scott, U.S. Senate
 - [O.T.G Daily News Reports — January 2, 2027](https://www.otgdailynews.com/2027/01/otg-daily-news-reports-january-2-2027.html) | 2027-01-02 | Labels: Almanac, January 2, O.T.G Daily News, Podcast
 - [Virginia Beach Was Chartered January 1, 1963 — Princess Anne County and the Resort City Became One](https://www.otgdailynews.com/2027/01/virginia-beach-chartered-january-1-1963.html) | 2027-01-02 | Labels: Cape Henry, Hampton Roads, Princess Anne County, Virginia Beach
@@ -61,8 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [A Gem of a Jam Turns 83 — The Three Stooges Short Released December 30, 1943](https://www.otgdailynews.com/2026/12/a-gem-of-a-jam-december-30-1943.html) | 2026-12-30 | Labels: A Gem of a Jam, Almanac, Comedy, December 30, Film, Movies, Three Stooges
 - [Lorenzo's Oil Turns 34 — The True Story That Opened December 30, 1992](https://www.otgdailynews.com/2026/12/lorenzos-oil-december-30-1992.html) | 2026-12-30 | Labels: Almanac, December 30, Film, George Miller, Lorenzo's Oil, Movies, Susan Sarandon
 - [Beethoven's Big Break Turns 18 — The St. Bernard's DVD Debut, Released December 30, 2008](https://www.otgdailynews.com/2026/12/beethovens-big-break-december-30.html) | 2026-12-30 | Labels: Almanac, Beethoven, Beethoven's Big Break, Comedy, December 30, Film, Movies
-- [Laila Ali Turns 49 — Born December 30, 1977, the Undefeated Daughter of the Greatest](https://www.otgdailynews.com/2026/12/laila-ali-born-december-30-1977.html) | 2026-12-30 | Labels: Almanac, Black History, boxing, December 30, Laila Ali, Muhammad Ali, Sports
-- [LeBron James Turns 42 — Born December 30, 1984, the NBA's All-Time Leading Scorer](https://www.otgdailynews.com/2026/12/lebron-james-born-december-30-1984.html) | 2026-12-30 | Labels: Almanac, Basketball, December 30, LeBron James, nba, Sports
 
 ## Paris Eighty (House blog)
 
@@ -117,8 +117,10 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 49.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Juanita Jackson Mitchell, Born January 2, 1913](https://history.theotgnetwork.com/2027/01/juanita-jackson-mitchell-born-january-2.html) | 2027-01-02 | Labels: Black History, Civil Rights, January 2, Juanita Jackson Mitchell, On This Day
+- [Charles Sherrod, Born January 2, 1937](https://history.theotgnetwork.com/2027/01/charles-sherrod-born-january-2-1937.html) | 2027-01-02 | Labels: Black History, Charles Sherrod, Civil Rights, January 2, On This Day
 - [John Hope Franklin, Born January 2, 1915](https://history.theotgnetwork.com/2027/01/john-hope-franklin-born-january-2-1915.html) | 2027-01-02 | Labels: Black History, January 2, John Hope Franklin, On This Day
 - [Cathay Williams, January 2](https://history.theotgnetwork.com/2027/01/cathay-williams-january-2.html) | 2027-01-02 | Labels: Black History, Buffalo Soldiers, Cathay Williams, January 2, On This Day
 - [Lloyd Augustus Hall, Died January 2, 1971](https://history.theotgnetwork.com/2027/01/lloyd-augustus-hall-died-january-2-1971.html) | 2027-01-02 | Labels: Black History, January 2, Lloyd Augustus Hall, On This Day, Science
@@ -167,11 +169,10 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Billy Taylor: Jazz Pianist Died December 28, 2010](https://history.theotgnetwork.com/2026/12/billy-taylor-jazz-pianist-2010.html) | 2026-12-28 | Labels: Billy Taylor, December 28, History, Jazz, Jazz Pianist, Kennedy Center
 - [Gayle King: Born December 28, 1954 in Chevy Chase](https://history.theotgnetwork.com/2026/12/gayle-king-born-december-1954.html) | 2026-12-28 | Labels: Birthday, CBS Mornings, December 28, Gayle King, History, Television
 - [Elizabeth Freeman: Died December 28, 1829 in Stockbridge](https://history.theotgnetwork.com/2026/12/elizabeth-freeman-died-december-1829.html) | 2026-12-28 | Labels: Abolition, December 28, Elizabeth Freeman, Freedom Suit, History, Massachusetts
-- [Denzel Washington: Born December 28, 1954](https://history.theotgnetwork.com/2026/12/denzel-washington-born-december-1954.html) | 2026-12-28 | Labels: Actors, Birthday, Black History, December 28, Denzel Washington, History
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 41.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 40.
 
 - [Carl Lewis, January 1, 1990](https://sports.theotgnetwork.com/2027/01/carl-lewis-january-1-1990.html) | 2027-01-01 | Labels: Black History, Carl Lewis, January 1, On This Day, Track and Field
 - [Willie Spearman, Born December 31, 1899](https://sports.theotgnetwork.com/2026/12/willie-spearman-born-december-31-1899.html) | 2026-12-31 | Labels: 1899, December 31, Sports, Willie Spearman
@@ -213,7 +214,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Larisa Latynina: Born December 27, 1934](https://sports.theotgnetwork.com/2026/12/larisa-latynina-born-1934.html) | 2026-12-27 | Labels: December 27, Gymnastics, Larisa Latynina, Olympic Games, Soviet Union, Sports
 - [Bob Evans: Born December 27, 1910](https://sports.theotgnetwork.com/2026/12/bob-evans-born-december-1910.html) | 2026-12-27 | Labels: Baseball History, Bob Evans, December 27, Negro Leagues, Newark Eagles, Sports
 - [Connie Johnson: Born December 27, 1922](https://sports.theotgnetwork.com/2026/12/connie-johnson-born-december-1922.html) | 2026-12-27 | Labels: Baseball History, Chicago White Sox, Connie Johnson, Kansas City Monarchs, Negro Leagues
-- [George Mayo: Born December 27, 1893](https://sports.theotgnetwork.com/2026/12/george-mayo-born-december-1893.html) | 2026-12-27 | Labels: Baseball History, December 27, George Mayo, Hilldale Club, Negro Leagues, Sports
 
 ## O.T.G Travel (Lane blog)
 
