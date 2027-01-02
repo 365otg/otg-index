@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T17:08:04Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T18:06:59Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Kimball International — January 2](https://www.otgdailynews.com/2027/01/kimball-international-january-2.html) | 2027-01-02 | Labels: Daily News, Indiana, January 2, Kimball International, On This Day
 - [The Mar-Keys — January 2](https://www.otgdailynews.com/2027/01/the-mar-keys-january-2.html) | 2027-01-02 | Labels: Daily News, January 2, On This Day, Soul, Stax Records, The Mar-Keys
 - [Sex, Explained Premiered January 2, 2020 — Netflix's Five-Part Series, Narrated by Janelle Monáe](https://www.otgdailynews.com/2027/01/sex-explained-netflix-premiered-january-2-2020.html) | 2027-01-02 | Labels: Documentary, Explained, Janelle Monáe, Netflix, Sex
 - [Rick Hall — Died January 2, 2018](https://www.otgdailynews.com/2027/01/rick-hall-died-january-2-2018.html) | 2027-01-02 | Labels: Daily News, FAME Studios, January 2, Muscle Shoals, On This Day, Rick Hall
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The Square Jungle Opened December 30, 1955 — Tony Curtis Fights His Way Out](https://www.otgdailynews.com/2026/12/the-square-jungle-opened-december-30-1955.html) | 2026-12-30 | Labels: Almanac, December 30, Ernest Borgnine, Film, Movies, The Square Jungle, Tony Curtis
 - [Bo Diddley Was Born December 30, 1928 — The Beat That Built Rock and Roll](https://www.otgdailynews.com/2026/12/bo-diddley-born-december-30-1928.html) | 2026-12-30 | Labels: Almanac, Black History, Blues, Bo Diddley, December 30, Music, Rock and Roll
 - [Erica Garner Died December 30, 2017 — The Activist Who Carried Her Father's Fight](https://www.otgdailynews.com/2026/12/erica-garner-died-december-30-2017.html) | 2026-12-30 | Labels: Almanac, Black History, December 30, Eric Garner, Erica Garner, History, Police Reform
-- [Griffith University Was Founded December 30, 1971 — Queensland's Bushland Campus](https://www.otgdailynews.com/2026/12/griffith-university-founded-december-30-1971.html) | 2026-12-30 | Labels: Almanac, Australia, Black History, Brisbane, December 30, Griffith University, History
 
 ## Paris Eighty (House blog)
 
@@ -231,8 +231,9 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 32.
 
+- [The Proud Valley, January 2](https://movies.theotgnetwork.com/2027/01/the-proud-valley-january-2.html) | 2027-01-02 | Labels: Black Movies, January 2, On This Day, Paul Robeson, The Proud Valley
 - [The Bronze Buckaroo, January 1, 1939](https://movies.theotgnetwork.com/2027/01/the-bronze-buckaroo-january-1-1939.html) | 2027-01-02 | Labels: Black Cinema, Herb Jeffries, January 1, On This Day, The Bronze Buckaroo
 - [Season 25: Oprah Behind the Scenes, January 1, 2011](https://movies.theotgnetwork.com/2027/01/season-25-oprah-behind-scenes-january-1.html) | 2027-01-02 | Labels: January 1, On This Day, Oprah Winfrey, Season 25, Television
 - [When Ali Came to Ireland, January 1, 2012](https://movies.theotgnetwork.com/2027/01/when-ali-came-to-ireland-january-1-2012.html) | 2027-01-01 | Labels: Documentary, January 1, Muhammad Ali, On This Day, When Ali Came to Ireland
@@ -279,7 +280,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 34.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 33.
 
 - [Daniel Curtis Lee — January 2](https://culture.theotgnetwork.com/2027/01/daniel-curtis-lee-january-2.html) | 2027-01-02 | Labels: Culture, Daniel Curtis Lee, January 2, On This Day, Television
 - [Bryson Tiller, Born January 2, 1993](https://culture.theotgnetwork.com/2027/01/bryson-tiller-born-january-2-1993.html) | 2027-01-02 | Labels: Black Culture, Bryson Tiller, January 2, On This Day
@@ -314,7 +315,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Kim Coles](https://culture.theotgnetwork.com/2026/12/kim-coles.html) | 2026-12-27 | Labels: Kim Coles
 - [Timothée Chalamet: Born December 27, 1995](https://culture.theotgnetwork.com/2026/12/timothee-chalamet-born-1995.html) | 2026-12-27 | Labels: Call Me by Your Name, Culture, December 27, Dune, New York City, Timothée Chalamet
 - [Marlene Dietrich: Born December 27, 1901](https://culture.theotgnetwork.com/2026/12/marlene-dietrich-born-1901.html) | 2026-12-27 | Labels: Berlin, Culture, December 27, Hollywood, Marlene Dietrich, The Blue Angel
-- [Louis Pasteur: Born December 27, 1822](https://culture.theotgnetwork.com/2026/12/louis-pasteur-born-1822.html) | 2026-12-27 | Labels: Culture, December 27, France, Louis Pasteur, Microbiology, Science
 
 ## O.T.G Games (Lane blog)
 

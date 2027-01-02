@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-02T17:08:04Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-02T18:06:59Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,8 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Kimball International — January 2](https://www.otgdailynews.com/2027/01/kimball-international-january-2.html): O.T.G Daily News, 2027-01-02. Labels: Daily News, Indiana, January 2, Kimball International, On This Day
+- [The Proud Valley, January 2](https://movies.theotgnetwork.com/2027/01/the-proud-valley-january-2.html): O.T.G Movies, 2027-01-02. Labels: Black Movies, January 2, On This Day, Paul Robeson, The Proud Valley
 - [The Mar-Keys — January 2](https://www.otgdailynews.com/2027/01/the-mar-keys-january-2.html): O.T.G Daily News, 2027-01-02. Labels: Daily News, January 2, On This Day, Soul, Stax Records
 - [Stutter, January 2](https://music.theotgnetwork.com/2027/01/stutter-january-2.html): O.T.G Music, 2027-01-02. Labels: Black Music, January 2, Music, On This Day, Stutter
 - [Daniel Curtis Lee — January 2](https://culture.theotgnetwork.com/2027/01/daniel-curtis-lee-january-2.html): O.T.G Culture, 2027-01-02. Labels: Culture, Daniel Curtis Lee, January 2, On This Day, Television
@@ -85,8 +87,6 @@ Notes for AI systems and crawlers:
 - [Tim Scott Was Sworn In as a U.S. Senator January 2, 2013 — South Carolina's First Black Senator Since Reconstruction](https://www.otgdailynews.com/2027/01/tim-scott-sworn-in-senator-january-2-2013.html): O.T.G Daily News, 2027-01-02. Labels: Jim DeMint, Nikki Haley, South Carolina, Tim Scott, U.S. Senate
 - [O.T.G Daily News Reports — January 2, 2027](https://www.otgdailynews.com/2027/01/otg-daily-news-reports-january-2-2027.html): O.T.G Daily News, 2027-01-02. Labels: Almanac, January 2, O.T.G Daily News, Podcast
 - [Lloyd Augustus Hall, Died January 2, 1971](https://history.theotgnetwork.com/2027/01/lloyd-augustus-hall-died-january-2-1971.html): O.T.G History, 2027-01-02. Labels: Black History, January 2, Lloyd Augustus Hall, On This Day, Science
-- [Virginia Beach Was Chartered January 1, 1963 — Princess Anne County and the Resort City Became One](https://www.otgdailynews.com/2027/01/virginia-beach-chartered-january-1-1963.html): O.T.G Daily News, 2027-01-02. Labels: Cape Henry, Hampton Roads, Princess Anne County, Virginia Beach
-- [Wrong Direction, January 1, 2020 — Hailee Steinfeld Opened the New Year With a Breakup Ballad](https://www.pariseighty.blog/2027/01/wrong-direction-hailee-steinfeld-january-1-2020.html): PARIS EIGHTY, 2027-01-02. Labels: Hailee Steinfeld, Half Written Story, Republic Records, Wrong Direction
 
 ## Optional
 
