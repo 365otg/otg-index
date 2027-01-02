@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T09:04:57Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T10:17:21Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -119,6 +119,7 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Etta Moten Barnett, Died January 2, 2004](https://history.theotgnetwork.com/2027/01/etta-moten-barnett-died-january-2-2004.html) | 2027-01-02 | Labels: Black History, Etta Moten Barnett, January 2, On This Day
 - [Juanita Jackson Mitchell, Born January 2, 1913](https://history.theotgnetwork.com/2027/01/juanita-jackson-mitchell-born-january-2.html) | 2027-01-02 | Labels: Black History, Civil Rights, January 2, Juanita Jackson Mitchell, On This Day
 - [Charles Sherrod, Born January 2, 1937](https://history.theotgnetwork.com/2027/01/charles-sherrod-born-january-2-1937.html) | 2027-01-02 | Labels: Black History, Charles Sherrod, Civil Rights, January 2, On This Day
 - [John Hope Franklin, Born January 2, 1915](https://history.theotgnetwork.com/2027/01/john-hope-franklin-born-january-2-1915.html) | 2027-01-02 | Labels: Black History, January 2, John Hope Franklin, On This Day
@@ -168,7 +169,6 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 - [Jayne Cortez: Poet Died December 28, 2012 in New York](https://history.theotgnetwork.com/2026/12/jayne-cortez-poet-died-2012.html) | 2026-12-28 | Labels: Black Arts Movement, Bola Press, December 28, History, Jayne Cortez, Poetry
 - [Billy Taylor: Jazz Pianist Died December 28, 2010](https://history.theotgnetwork.com/2026/12/billy-taylor-jazz-pianist-2010.html) | 2026-12-28 | Labels: Billy Taylor, December 28, History, Jazz, Jazz Pianist, Kennedy Center
 - [Gayle King: Born December 28, 1954 in Chevy Chase](https://history.theotgnetwork.com/2026/12/gayle-king-born-december-1954.html) | 2026-12-28 | Labels: Birthday, CBS Mornings, December 28, Gayle King, History, Television
-- [Elizabeth Freeman: Died December 28, 1829 in Stockbridge](https://history.theotgnetwork.com/2026/12/elizabeth-freeman-died-december-1829.html) | 2026-12-28 | Labels: Abolition, December 28, Elizabeth Freeman, Freedom Suit, History, Massachusetts
 
 ## O.T.G Sports (Lane blog)
 
