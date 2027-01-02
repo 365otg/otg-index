@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T16:59:43Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T17:08:04Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [The Mar-Keys — January 2](https://www.otgdailynews.com/2027/01/the-mar-keys-january-2.html) | 2027-01-02 | Labels: Daily News, January 2, On This Day, Soul, Stax Records, The Mar-Keys
 - [Sex, Explained Premiered January 2, 2020 — Netflix's Five-Part Series, Narrated by Janelle Monáe](https://www.otgdailynews.com/2027/01/sex-explained-netflix-premiered-january-2-2020.html) | 2027-01-02 | Labels: Documentary, Explained, Janelle Monáe, Netflix, Sex
 - [Rick Hall — Died January 2, 2018](https://www.otgdailynews.com/2027/01/rick-hall-died-january-2-2018.html) | 2027-01-02 | Labels: Daily News, FAME Studios, January 2, Muscle Shoals, On This Day, Rick Hall
 - [Cathay Williams — January 2, 1876](https://www.otgdailynews.com/2027/01/cathay-williams-january-2-1876.html) | 2027-01-02 | Labels: Buffalo Soldiers, Cathay Williams, Daily News, January 2, On This Day
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Bo Diddley Was Born December 30, 1928 — The Beat That Built Rock and Roll](https://www.otgdailynews.com/2026/12/bo-diddley-born-december-30-1928.html) | 2026-12-30 | Labels: Almanac, Black History, Blues, Bo Diddley, December 30, Music, Rock and Roll
 - [Erica Garner Died December 30, 2017 — The Activist Who Carried Her Father's Fight](https://www.otgdailynews.com/2026/12/erica-garner-died-december-30-2017.html) | 2026-12-30 | Labels: Almanac, Black History, December 30, Eric Garner, Erica Garner, History, Police Reform
 - [Griffith University Was Founded December 30, 1971 — Queensland's Bushland Campus](https://www.otgdailynews.com/2026/12/griffith-university-founded-december-30-1971.html) | 2026-12-30 | Labels: Almanac, Australia, Black History, Brisbane, December 30, Griffith University, History
-- [Social Democrats, USA Was Founded December 30, 1972 — From Party to Movement](https://www.otgdailynews.com/2026/12/social-democrats-usa-founded-december-30-1972.html) | 2026-12-30 | Labels: Almanac, Bayard Rustin, Black History, December 30, History, Social Democrats, Socialist Party of America, USA
 
 ## Paris Eighty (House blog)
 
@@ -331,6 +331,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Stutter, January 2](https://music.theotgnetwork.com/2027/01/stutter-january-2.html) | 2027-01-02 | Labels: Black Music, January 2, Music, On This Day, Stutter
 - [Doe Boy Fresh, January 2](https://music.theotgnetwork.com/2027/01/doe-boy-fresh-january-2.html) | 2027-01-02 | Labels: Black Music, Doe Boy Fresh, January 2, Music, On This Day
 - [Erroll Garner, Died January 2, 1977](https://music.theotgnetwork.com/2027/01/erroll-garner-died-january-2-1977.html) | 2027-01-02 | Labels: Black Music, Erroll Garner, January 2, Music, On This Day
 - [The Soul of a Bell — Released January 2, 1967](https://music.theotgnetwork.com/2027/01/soul-of-a-bell-released-january-2-1967.html) | 2027-01-02 | Labels: January 2, Music, On This Day, Soul, Stax Records, William Bell
@@ -380,7 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Johnny Otis: Born December 28, 1921](https://music.theotgnetwork.com/2026/12/johnny-otis-born-december-1921.html) | 2026-12-28 | Labels: Bandleaders, December 28, Johnny Otis, Music, Rhythm and Blues, Rock and Roll Hall of Fame
 - [Mr. Lif: Born December 28, 1977](https://music.theotgnetwork.com/2026/12/mr-lif-born-december-1977.html) | 2026-12-28 | Labels: Boston, December 28, Definitive Jux, Hip Hop, Mr. Lif, Music
 - [Sa-Roc: Born December 28, 1981](https://music.theotgnetwork.com/2026/12/sa-roc-born-december-1981.html) | 2026-12-28 | Labels: December 28, Hip Hop, Music, Rhymesayers, Sa-Roc, Women in Hip Hop
-- [Terrace Martin: Born December 28, 1978](https://music.theotgnetwork.com/2026/12/terrace-martin-born-december-1978.html) | 2026-12-28 | Labels: December 28, Jazz, Music, Producers, Terrace Martin, West Coast
 
 ## O.T.G Shoes (Lane blog)
 
