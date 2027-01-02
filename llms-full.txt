@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T13:03:57Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T14:02:27Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -66,8 +66,9 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 28.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 29.
 
+- [Let the Music Play, January 2, 1976 — Barry White's Disco-Era Album and Its Title Hit](https://www.pariseighty.blog/2027/01/barry-white-let-the-music-play-january-2-1976.html) | 2027-01-02 | Labels: 20th Century Records, Barry White, Disco, Let the Music Play, r&b
 - [You Sure Love to Ball, January 2, 1974 — Marvin Gaye's Final Single From Let's Get It On](https://www.pariseighty.blog/2027/01/marvin-gaye-you-sure-love-to-ball-january-2-1974.html) | 2027-01-02 | Labels: Let's Get It On, Marvin Gaye, Motown, Soul, You Sure Love to Ball
 - [Rick Hall Died January 2, 2018 — The Muscle Shoals Founder Who Built the FAME Sound](https://www.pariseighty.blog/2027/01/rick-hall-died-january-2-2018.html) | 2027-01-02 | Labels: Aretha Franklin, FAME Studios, Muscle Shoals, Rick Hall, Wilson Pickett
 - [Wrong Direction, January 1, 2020 — Hailee Steinfeld Opened the New Year With a Breakup Ballad](https://www.pariseighty.blog/2027/01/wrong-direction-hailee-steinfeld-january-1-2020.html) | 2027-01-02 | Labels: Hailee Steinfeld, Half Written Story, Republic Records, Wrong Direction
@@ -230,7 +231,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 32.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
 - [The Bronze Buckaroo, January 1, 1939](https://movies.theotgnetwork.com/2027/01/the-bronze-buckaroo-january-1-1939.html) | 2027-01-02 | Labels: Black Cinema, Herb Jeffries, January 1, On This Day, The Bronze Buckaroo
 - [Season 25: Oprah Behind the Scenes, January 1, 2011](https://movies.theotgnetwork.com/2027/01/season-25-oprah-behind-scenes-january-1.html) | 2027-01-02 | Labels: January 1, On This Day, Oprah Winfrey, Season 25, Television
@@ -263,7 +264,6 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Burns-Johnson Fight: First Shown December 28, 1908](https://movies.theotgnetwork.com/2026/12/burns-johnson-fight-film-1908.html) | 2026-12-28 | Labels: Boxing, December 28, Documentary Film, Jack Johnson, Movies, The Burns-Johnson Fight
 - [O. J. Simpson: Juice on the Loose Aired December 28, 1974](https://movies.theotgnetwork.com/2026/12/juice-on-the-loose-1974.html) | 2026-12-28 | Labels: December 28, Documentary, George A. Romero, Juice on the Loose, Movies, O. J. Simpson
 - [Wake Up, Ron Burgundy: Released December 28, 2004](https://movies.theotgnetwork.com/2026/12/wake-up-ron-burgundy-2004.html) | 2026-12-28 | Labels: Anchorman, Comedy Films, December 28, Movies, Wake Up Ron Burgundy, Will Ferrell
-- [Traffic: Limited Release on December 27, 2000](https://movies.theotgnetwork.com/2026/12/traffic-limited-release-2000.html) | 2026-12-27 | Labels: Academy Awards, Benicio del Toro, December 27, Movies, Steven Soderbergh, Traffic
 
 ## The Journeyman Guild (Lane blog)
 
@@ -281,6 +281,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 34.
 
+- [Bryson Tiller, Born January 2, 1993](https://culture.theotgnetwork.com/2027/01/bryson-tiller-born-january-2-1993.html) | 2027-01-02 | Labels: Black Culture, Bryson Tiller, January 2, On This Day
 - [Cuba Gooding Jr., Born January 2, 1968](https://culture.theotgnetwork.com/2027/01/cuba-gooding-jr-born-january-2-1968.html) | 2027-01-02 | Labels: Black Culture, Cuba Gooding Jr., January 2, On This Day
 - [Pioneer Corporation — Founded January 1, 1938](https://culture.theotgnetwork.com/2027/01/pioneer-corporation-founded-january-1-1938.html) | 2027-01-01 | Labels: Culture, Electronics, January 1, On This Day, Pioneer Corporation
 - [Ice Spice, Born January 1, 2000](https://culture.theotgnetwork.com/2027/01/ice-spice-born-january-1-2000.html) | 2027-01-01 | Labels: Black History, Hip-Hop, Ice Spice, January 1, On This Day
@@ -314,7 +315,6 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Marlene Dietrich: Born December 27, 1901](https://culture.theotgnetwork.com/2026/12/marlene-dietrich-born-1901.html) | 2026-12-27 | Labels: Berlin, Culture, December 27, Hollywood, Marlene Dietrich, The Blue Angel
 - [Louis Pasteur: Born December 27, 1822](https://culture.theotgnetwork.com/2026/12/louis-pasteur-born-1822.html) | 2026-12-27 | Labels: Culture, December 27, France, Louis Pasteur, Microbiology, Science
 - [Hayley Williams: Born December 27, 1988](https://culture.theotgnetwork.com/2026/12/hayley-williams-born-1988.html) | 2026-12-27 | Labels: Culture, December 27, Hayley Williams, Mississippi, Paramore, Rock Music
-- [Carrie Fisher: Died December 27, 2016](https://culture.theotgnetwork.com/2026/12/carrie-fisher-died-2016.html) | 2026-12-27 | Labels: Carrie Fisher, Culture, December 27, Hollywood, Princess Leia, Star Wars
 
 ## O.T.G Games (Lane blog)
 
@@ -331,6 +331,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [The Soul of a Bell — Released January 2, 1967](https://music.theotgnetwork.com/2027/01/soul-of-a-bell-released-january-2-1967.html) | 2027-01-02 | Labels: January 2, Music, On This Day, Soul, Stax Records, William Bell
 - [Precious Lord, January 1, 1932](https://music.theotgnetwork.com/2027/01/precious-lord-january-1-1932.html) | 2027-01-01 | Labels: Gospel, January 1, Music, On This Day, Precious Lord, Thomas A. Dorsey
 - [Two Steps from the Blues, January 1, 1961](https://music.theotgnetwork.com/2027/01/two-steps-from-blues-january-1-1961.html) | 2027-01-01 | Labels: Blues, Bobby Bland, January 1, Music, On This Day, Two Steps from the Blues
 - [Papa Celestin, Born January 1, 1884](https://music.theotgnetwork.com/2027/01/papa-celestin-born-january-1-1884.html) | 2027-01-01 | Labels: Black History, January 1, Jazz, Music, On This Day, Papa Celestin
@@ -380,7 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Terrace Martin: Born December 28, 1978](https://music.theotgnetwork.com/2026/12/terrace-martin-born-december-1978.html) | 2026-12-28 | Labels: December 28, Jazz, Music, Producers, Terrace Martin, West Coast
 - [Freddie King: Died December 28, 1976](https://music.theotgnetwork.com/2026/12/freddie-king-died-december-1976.html) | 2026-12-28 | Labels: Blues, December 28, Freddie King, Guitarists, Music, Texas Blues
 - [Sam Levenson: Born December 28, 1911](https://music.theotgnetwork.com/2026/12/sam-levenson-born-december-1911.html) | 2026-12-28 | Labels: Apollo Records, Comedy, December 28, Music, Sam Levenson, Television
-- [Freddie Spruell: Born December 28, 1893](https://music.theotgnetwork.com/2026/12/freddie-spruell-born-december-1893.html) | 2026-12-28 | Labels: Blues, December 28, Delta Blues, Freddie Spruell, Music, Okeh Records
 
 ## O.T.G Shoes (Lane blog)
 
