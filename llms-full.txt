@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T05:07:19Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T06:00:04Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -13,6 +13,7 @@ The network home: the front page, search and the latest stories from every O.T.G
 
 News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://www.otgdailynews.com/). [sitemap.xml](https://www.otgdailynews.com/sitemap.xml) | [atom.xml](https://www.otgdailynews.com/atom.xml). Stories listed here: 50.
 
+- [Tim Scott Was Sworn In as a U.S. Senator January 2, 2013 — South Carolina's First Black Senator Since Reconstruction](https://www.otgdailynews.com/2027/01/tim-scott-sworn-in-senator-january-2-2013.html) | 2027-01-02 | Labels: Jim DeMint, Nikki Haley, South Carolina, Tim Scott, U.S. Senate
 - [O.T.G Daily News Reports — January 2, 2027](https://www.otgdailynews.com/2027/01/otg-daily-news-reports-january-2-2027.html) | 2027-01-02 | Labels: Almanac, January 2, O.T.G Daily News, Podcast
 - [Virginia Beach Was Chartered January 1, 1963 — Princess Anne County and the Resort City Became One](https://www.otgdailynews.com/2027/01/virginia-beach-chartered-january-1-1963.html) | 2027-01-02 | Labels: Cape Henry, Hampton Roads, Princess Anne County, Virginia Beach
 - [A People's History of American Empire Was Published January 1, 2008 — Howard Zinn's Graphic History](https://www.otgdailynews.com/2027/01/a-peoples-history-of-american-empire-january-1-2008.html) | 2027-01-02 | Labels: A People's History of American Empire, American Empire Project, Howard Zinn, Mike Konopacki
@@ -62,7 +63,6 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Head Office Opened December 29, 1985 — Judge Reinhold's Corporate Satire](https://www.otgdailynews.com/2026/12/head-office-opened-december-29-1985.html) | 2026-12-30 | Labels: Film, Head Office, Judge Reinhold, Ken Finkleman
 - [The French Line Premiered December 29, 1953 — Jane Russell's 3D Musical](https://www.otgdailynews.com/2026/12/the-french-line-premiered-december-29-1953.html) | 2026-12-30 | Labels: Film, Howard Hughes, Jane Russell, The French Line
 - [The Book of Boba Fett Premiered December 29, 2021 — Boba Fett Takes Tatooine](https://www.otgdailynews.com/2026/12/the-book-of-boba-fett-premiered-december-29-2021.html) | 2026-12-30 | Labels: Boba Fett, Film, Star Wars, The Book of Boba Fett
-- [Ted Danson Was Born December 29, 1947 — Cheers' Sam Malone](https://www.otgdailynews.com/2026/12/ted-danson-born-december-29-1947.html) | 2026-12-30 | Labels: Cheers, Culture, Sam Malone, Ted Danson
 
 ## Paris Eighty (House blog)
 
@@ -116,8 +116,9 @@ Products, Gumroad releases and sales. Home: [https://deals.theotgnetwork.com/](h
 
 ## O.T.G History (Lane blog)
 
-History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 47.
+History by the date. Home: [https://history.theotgnetwork.com/](https://history.theotgnetwork.com/). [sitemap.xml](https://history.theotgnetwork.com/sitemap.xml) | [atom.xml](https://history.theotgnetwork.com/atom.xml). Stories listed here: 48.
 
+- [Cathay Williams, January 2](https://history.theotgnetwork.com/2027/01/cathay-williams-january-2.html) | 2027-01-02 | Labels: Black History, Buffalo Soldiers, Cathay Williams, January 2, On This Day
 - [Lloyd Augustus Hall, Died January 2, 1971](https://history.theotgnetwork.com/2027/01/lloyd-augustus-hall-died-january-2-1971.html) | 2027-01-02 | Labels: Black History, January 2, Lloyd Augustus Hall, On This Day, Science
 - [Oney Judge, Born c. January 1, 1773](https://history.theotgnetwork.com/2027/01/oney-judge-born-c-january-1-1773.html) | 2027-01-01 | Labels: Black History, January 1, On This Day, Oney Judge, Slavery
 - [Terri Sewell, Born January 1, 1965](https://history.theotgnetwork.com/2027/01/terri-sewell-born-january-1-1965.html) | 2027-01-01 | Labels: Black History, January 1, On This Day, Terri Sewell, U.S. Congress
@@ -168,7 +169,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 48.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 47.
 
 - [Carl Lewis, January 1, 1990](https://sports.theotgnetwork.com/2027/01/carl-lewis-january-1-1990.html) | 2027-01-01 | Labels: Black History, Carl Lewis, January 1, On This Day, Track and Field
 - [Willie Spearman, Born December 31, 1899](https://sports.theotgnetwork.com/2026/12/willie-spearman-born-december-31-1899.html) | 2026-12-31 | Labels: 1899, December 31, Sports, Willie Spearman
@@ -217,7 +218,6 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Orville Singer: Born December 27, 1898](https://sports.theotgnetwork.com/2026/12/orville-singer-born-december-1898.html) | 2026-12-27 | Labels: Baseball History, December 27, Lincoln Giants, Negro Leagues, Orville Singer, Sports
 - [Marlin Carter: Born December 27, 1912](https://sports.theotgnetwork.com/2026/12/marlin-carter-born-december-1912.html) | 2026-12-27 | Labels: Baseball History, December 27, Marlin Carter, Memphis Red Sox, Negro Leagues, Sports
 - [Shirley Petway: Negro League Catcher Died December 27, 1984](https://sports.theotgnetwork.com/2026/12/shirley-petway-died-december-1984.html) | 2026-12-27 | Labels: Baseball, Catcher, December 27, Negro Leagues, Shirley Petway, Sports
-- [Lefty Holmes: Negro League Pitcher Died December 27, 1987](https://sports.theotgnetwork.com/2026/12/lefty-holmes-died-december-1987.html) | 2026-12-27 | Labels: Baseball, December 27, Lefty Holmes, Negro Leagues, Pitcher, Sports
 
 ## O.T.G Travel (Lane blog)
 
