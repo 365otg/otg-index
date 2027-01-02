@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T20:05:46Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T21:03:20Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -331,6 +331,7 @@ Machines, instruments and the tools behind the sound. Home: [https://gear.theotg
 
 Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https://music.theotgnetwork.com/). [sitemap.xml](https://music.theotgnetwork.com/sitemap.xml) | [atom.xml](https://music.theotgnetwork.com/atom.xml). Stories listed here: 50.
 
+- [Gee Street Records — January 2](https://music.theotgnetwork.com/2027/01/gee-street-records-january-2.html) | 2027-01-02 | Labels: Gee Street Records, January 2, London, Music, On This Day
 - [Stutter, January 2](https://music.theotgnetwork.com/2027/01/stutter-january-2.html) | 2027-01-02 | Labels: Black Music, January 2, Music, On This Day, Stutter
 - [Doe Boy Fresh, January 2](https://music.theotgnetwork.com/2027/01/doe-boy-fresh-january-2.html) | 2027-01-02 | Labels: Black Music, Doe Boy Fresh, January 2, Music, On This Day
 - [Erroll Garner, Died January 2, 1977](https://music.theotgnetwork.com/2027/01/erroll-garner-died-january-2-1977.html) | 2027-01-02 | Labels: Black Music, Erroll Garner, January 2, Music, On This Day
@@ -380,7 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Amir Esmailian: XO Co-Founder Born December 28, 1983](https://music.theotgnetwork.com/2026/12/amir-esmailian-born-december-1983.html) | 2026-12-28 | Labels: Amir Esmailian, December 28, Music, Music Executive, The Weeknd, XO Records
 - [Johnny Otis: Born December 28, 1921](https://music.theotgnetwork.com/2026/12/johnny-otis-born-december-1921.html) | 2026-12-28 | Labels: Bandleaders, December 28, Johnny Otis, Music, Rhythm and Blues, Rock and Roll Hall of Fame
 - [Mr. Lif: Born December 28, 1977](https://music.theotgnetwork.com/2026/12/mr-lif-born-december-1977.html) | 2026-12-28 | Labels: Boston, December 28, Definitive Jux, Hip Hop, Mr. Lif, Music
-- [Sa-Roc: Born December 28, 1981](https://music.theotgnetwork.com/2026/12/sa-roc-born-december-1981.html) | 2026-12-28 | Labels: December 28, Hip Hop, Music, Rhymesayers, Sa-Roc, Women in Hip Hop
 
 ## O.T.G Shoes (Lane blog)
 

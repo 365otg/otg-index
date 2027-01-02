@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-02T20:05:46Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-02T21:03:20Z.
 
 ## The O.T.G Network blogs
 
@@ -57,6 +57,7 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Gee Street Records — January 2](https://music.theotgnetwork.com/2027/01/gee-street-records-january-2.html): O.T.G Music, 2027-01-02. Labels: Gee Street Records, January 2, London, Music, On This Day
 - [Bad Meets Evil — January 2](https://www.otgdailynews.com/2027/01/bad-meets-evil-january-2.html): O.T.G Daily News, 2027-01-02. Labels: Bad Meets Evil, Daily News, Eminem, January 2, On This Day
 - [Dick Powell Died January 2, 1963 — From Crooner to Philip Marlowe](https://www.pariseighty.blog/2027/01/dick-powell-died-january-2-1963-crooner-philip-marlowe.html): PARIS EIGHTY, 2027-01-02. Labels: 42nd Street, Dick Powell, Hollywood
 - [Cranbrook — January 2](https://www.otgdailynews.com/2027/01/cranbrook-january-2.html): O.T.G Daily News, 2027-01-02. Labels: Cranbrook, Daily News, January 2, Michigan, On This Day
@@ -86,7 +87,6 @@ Notes for AI systems and crawlers:
 - [Juanita Jackson Mitchell, Born January 2, 1913](https://history.theotgnetwork.com/2027/01/juanita-jackson-mitchell-born-january-2.html): O.T.G History, 2027-01-02. Labels: Black History, Civil Rights, January 2, Juanita Jackson Mitchell, On This Day
 - [Louisiana State University Opened January 2, 1860 — Sherman's Seminary Began With 19 Cadets](https://www.otgdailynews.com/2027/01/louisiana-state-university-opened-january-2-1860.html): O.T.G Daily News, 2027-01-02. Labels: Baton Rouge, Louisiana State University, LSU, Pineville, William Tecumseh Sherman
 - [Charles Sherrod, Born January 2, 1937](https://history.theotgnetwork.com/2027/01/charles-sherrod-born-january-2-1937.html): O.T.G History, 2027-01-02. Labels: Black History, Charles Sherrod, Civil Rights, January 2, On This Day
-- [Rick Hall Died January 2, 2018 — The Muscle Shoals Founder Who Built the FAME Sound](https://www.pariseighty.blog/2027/01/rick-hall-died-january-2-2018.html): PARIS EIGHTY, 2027-01-02. Labels: Aretha Franklin, FAME Studios, Muscle Shoals, Rick Hall, Wilson Pickett
 
 ## Optional
 
