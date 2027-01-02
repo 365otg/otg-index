@@ -6,7 +6,7 @@ Notes for AI systems and crawlers:
 - Every story is a public web page. Each blog publishes sitemap.xml and atom.xml. Story pages carry NewsArticle structured data, and big stories and wiki pages carry an FAQ block.
 - The abbreviation is always written O.T.G (with periods). Over Time Grind is three words.
 - The newest story list and the full index are also available as JSON (see Machine-readable feeds).
-- Generated from the live feeds. Latest data timestamp: 2027-01-02T03:00:38Z.
+- Generated from the live feeds. Latest data timestamp: 2027-01-02T04:00:38Z.
 
 ## The O.T.G Network blogs
 
@@ -57,10 +57,11 @@ Notes for AI systems and crawlers:
 
 ## Top recent stories
 
+- [Wrong Direction, January 1, 2020 — Hailee Steinfeld Opened the New Year With a Breakup Ballad](https://www.pariseighty.blog/2027/01/wrong-direction-hailee-steinfeld-january-1-2020.html): PARIS EIGHTY, 2027-01-02. Labels: Hailee Steinfeld, Half Written Story, Republic Records, Wrong Direction
+- [Brandy's What About Us? Was Released January 1, 2002 — The Lead Single From Full Moon](https://www.pariseighty.blog/2027/01/brandy-what-about-us-released-january-1-2002.html): PARIS EIGHTY, 2027-01-02. Labels: Brandy, Full Moon, Rodney Jerkins, What About Us?
 - [Odetta's One Grain of Sand Was Released January 1, 1963 — Her Last Album for Vanguard](https://www.pariseighty.blog/2027/01/odetta-one-grain-of-sand-released-january-1-1963.html): PARIS EIGHTY, 2027-01-02. Labels: Folk Music, Odetta, One Grain of Sand, Vanguard Records
 - [A People's History of American Empire Was Published January 1, 2008 — Howard Zinn's Graphic History](https://www.otgdailynews.com/2027/01/a-peoples-history-of-american-empire-january-1-2008.html): O.T.G Daily News, 2027-01-02. Labels: A People's History of American Empire, American Empire Project, Howard Zinn, Mike Konopacki
 - [Paul Revere Was Born January 1, 1735 — The Silversmith Whose Midnight Ride Warned a Revolution](https://www.otgdailynews.com/2027/01/paul-revere-born-january-1-1735.html): O.T.G Daily News, 2027-01-02. Labels: American Revolution, Boston, Midnight Ride, Paul Revere
-- [Ice Spice Was Born January 1, 2000 — The Bronx Rapper Who Turned Munch Into a Movement](https://www.pariseighty.blog/2027/01/ice-spice-born-january-1-2000.html): PARIS EIGHTY, 2027-01-02. Labels: Bronx Drill, Ice Spice, Like..?, Munch (Feelin' U)
 - [Hank Williams Died January 1, 1953 — Country Music Lost Its Greatest Voice at 29](https://www.pariseighty.blog/2027/01/blog-post_85.html): PARIS EIGHTY, 2027-01-02. Labels: Country Music, Grand Ole Opry, Hank Williams, Your Cheatin' Heart
 - [Grace Hopper Died January 1, 1992 — The Navy Admiral Who Taught Computers to Speak English](https://www.otgdailynews.com/2027/01/blog-post_178.html): O.T.G Daily News, 2027-01-02. Labels: COBOL, Computer Science, Grace Hopper, United States Navy
 - [The Bronze Buckaroo, January 1, 1939](https://movies.theotgnetwork.com/2027/01/the-bronze-buckaroo-january-1-1939.html): O.T.G Movies, 2027-01-02. Labels: Black Cinema, Herb Jeffries, January 1, On This Day, The Bronze Buckaroo
@@ -73,9 +74,7 @@ Notes for AI systems and crawlers:
 - [Giuseppe Piazzi Discovered Ceres on January 1, 1801](https://www.supplythework.xyz/2027/01/discovery-of-ceres-january-.html): Supply The Work, 2027-01-01. Labels: Astronomy, Ceres, Discovery of Ceres
 - [Two Steps from the Blues, January 1, 1961](https://music.theotgnetwork.com/2027/01/two-steps-from-blues-january-1-1961.html): O.T.G Music, 2027-01-01. Labels: Blues, Bobby Bland, January 1, Music, On This Day
 - [Papa Celestin, Born January 1, 1884](https://music.theotgnetwork.com/2027/01/papa-celestin-born-january-1-1884.html): O.T.G Music, 2027-01-01. Labels: Black History, January 1, Jazz, Music, On This Day
-- [Ted Hawkins Died January 1, 1995 — The Venice Beach Busker on the Brink of Fame](https://www.pariseighty.blog/2027/01/blog-post_586.html): PARIS EIGHTY, 2027-01-01. Labels: Soul Blues, Ted Hawkins, The Next Hundred Years, Venice Beach
 - [Ted Hawkins, Died January 1, 1995](https://music.theotgnetwork.com/2027/01/ted-hawkins-died-january-1-1995.html): O.T.G Music, 2027-01-01. Labels: Black History, Blues, January 1, Music, On This Day
-- [Papa Celestin Was Born January 1, 1884 — The New Orleans Trumpeter Behind the Tuxedo Jazz Band](https://www.pariseighty.blog/2027/01/blog-post_101.html): PARIS EIGHTY, 2027-01-01. Labels: Birthday, New Orleans Jazz, Papa Celestin, Tuxedo Jazz Band
 - [Ray Walston Died January 1, 2001 — My Favorite Martian's Uncle Martin Was 86](https://www.pariseighty.blog/2027/01/blog-post_40.html): PARIS EIGHTY, 2027-01-01. Labels: Damn Yankees, My Favorite Martian, Ray Walston, Television
 - [Leon Thomas Released V1bes January 1, 2014 — The Mixtape That Followed Victorious](https://www.pariseighty.blog/2027/01/blog-post_983.html): PARIS EIGHTY, 2027-01-01. Labels: Leon Thomas, r&b, Rostrum Records, V1bes
 - [Kesha's Animal Arrived January 1, 2010 — The Debut Album Behind Tik Tok](https://www.pariseighty.blog/2027/01/blog-post_689.html): PARIS EIGHTY, 2027-01-01. Labels: Animal, Kesha, Pop, Tik Tok
@@ -87,6 +86,7 @@ Notes for AI systems and crawlers:
 - [John Henrik Clarke Was Born January 1, 1915 — the Historian Who Built Africana Studies](https://www.otgdailynews.com/2027/01/john-henrik-clarke-born-january-1-1915.html): O.T.G Daily News, 2027-01-01. Labels: Africana Studies, Cornell University, Harlem, Hunter College, John Henrik Clarke
 - [Oney Judge, Born c. January 1, 1773](https://history.theotgnetwork.com/2027/01/oney-judge-born-c-january-1-1773.html): O.T.G History, 2027-01-01. Labels: Black History, January 1, On This Day, Oney Judge, Slavery
 - [Students for a Democratic Society Was Formed January 1, 1960 — the Students Who Wrote the Port Huron Statement](https://www.otgdailynews.com/2027/01/students-for-a-democratic-society-formed-january-1-1960.html): O.T.G Daily News, 2027-01-01. Labels: Ann Arbor, Port Huron Statement, SDS, Students for a Democratic Society, Tom Hayden
+- [All Elite Wrestling Was Founded January 1, 2019 — Tony Khan's Promotion Changed Wrestling](https://www.otgdailynews.com/2027/01/all-elite-wrestling-founded-january-1-2019.html): O.T.G Daily News, 2027-01-01. Labels: All Elite Wrestling, Cody Rhodes, Kenny Omega, The Young Bucks, Tony Khan
 
 ## Optional
 

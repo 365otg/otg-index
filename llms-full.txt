@@ -1,6 +1,6 @@
 # The O.T.G Network: Full Story Catalog
 
-> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T03:00:38Z.
+> The 300 newest stories across the 18 blogs of The O.T.G Network (Over Time Grind, established 2010, founded by Charles Paris / Paris Eighty), grouped by blog, newest first. Data timestamp: 2027-01-02T04:00:38Z.
 
 Directory and overview: [llms.txt](https://365otg.github.io/otg-index/llms.txt). Machine-readable: [latest.json](https://365otg.github.io/otg-index/latest.json), [manifest.json](https://365otg.github.io/otg-index/manifest.json).
 
@@ -41,19 +41,12 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [The General Premiered December 31, 1926 — Buster Keaton's Train Chase That Became a Classic](https://www.otgdailynews.com/2026/12/the-general-premiered-december-31-1926.html) | 2026-12-31 | Labels: Almanac, Buster Keaton, December 31, Movies, Silent Film, The General
 - [Paul Casanova Was Born December 31, 1941 — The Cuban Catcher Behind Baseball's Longest Night Game](https://www.otgdailynews.com/2026/12/paul-casanova-born-december-31-1941.html) | 2026-12-31 | Labels: Almanac, Baseball, December 31, Paul Casanova, Sports, Washington Senators
 - [Yosef Ben-Jochannan Was Born December 31, 1918 — The Historian They Called Dr. Ben](https://www.otgdailynews.com/2026/12/yosef-ben-jochannan-born-december-31-1918.html) | 2026-12-31 | Labels: African History, Almanac, Black History, December 31, Dr. Ben, History, Yosef Ben-Jochannan
-- [Theresa Harris Was Born December 31, 1906 — Hollywood's Most Seen Uncredited Actress](https://www.otgdailynews.com/2026/12/theresa-harris-born-december-31-1906.html) | 2026-12-31 | Labels: Actress, Almanac, Black History, December 31, Film, Movies, Theresa Harris
-- [Eddie Bernice Johnson Died December 31, 2023 — The Nurse Who Served 30 Years in Congress](https://www.otgdailynews.com/2026/12/eddie-bernice-johnson-died-december-31-2023.html) | 2026-12-31 | Labels: Almanac, Black History, Congress, December 31, Eddie Bernice Johnson, History, Texas
-- [Rosalind Cash Was Born December 31, 1938 — The Omega Man and General Hospital](https://www.otgdailynews.com/2026/12/blog-post_31.html) | 2026-12-31 | Labels: Actress, Almanac, Black History, December 31, Movies, Rosalind Cash, The Omega Man
 - [The Battle of Stones River Began December 31, 1862 — Bragg Struck First at Murfreesboro](https://www.otgdailynews.com/2026/12/battle-of-stones-river-began-december-31-1862.html) | 2026-12-31 | Labels: Almanac, Battle of Stones River, Black History, Civil War, December 31, Murfreesboro
 - [The McGuerins from Brooklyn: William Bendix's Taxi Comedy Opened December 31, 1942](https://www.otgdailynews.com/2026/12/mcguerins-from-brooklyn-december-31-1942.html) | 2026-12-31 | Labels: 1942, Almanac, December 31, Film, Movies, The McGuerins from Brooklyn, William Bendix
 - [The Kaseya Center Opened December 31, 1999 — Gloria Estefan Christened the Heat's New Home](https://www.otgdailynews.com/2026/12/kaseya-center-opened-december-31-1999.html) | 2026-12-31 | Labels: Almanac, December 31, Kaseya Center, Miami, Miami Heat, Sports
 - [The MGM Grand Garden Arena Opened December 31, 1993 — Barbra Streisand First, Then the Fights](https://www.otgdailynews.com/2026/12/mgm-grand-garden-arena-opened-december-31-1993.html) | 2026-12-31 | Labels: Almanac, boxing, December 31, Las Vegas, MGM Grand Garden Arena, Sports
 - [Viacom Split in Two on December 31, 2005 — Cable and Film Went One Way, CBS the Other](https://www.otgdailynews.com/2026/12/viacom-split-december-31-2005.html) | 2026-12-31 | Labels: Almanac, CBS, December 31, Media, Paramount, Viacom
 - [The East India Company Was Chartered December 31, 1600 — The Traders Who Became Rulers](https://www.otgdailynews.com/2026/12/east-india-company-chartered-december-31-1600.html) | 2026-12-31 | Labels: Almanac, December 31, East India Company, History, London, Trade
-- [Going Places Was Released December 31, 1938 — The Film That Gave the World Jeepers Creepers](https://www.otgdailynews.com/2026/12/going-places-released-december-31-1938.html) | 2026-12-31 | Labels: Almanac, December 31, Dick Powell, Going Places, Jeepers Creepers, Louis Armstrong, Movies, Warner Bros.
-- [Richie McCaw Was Born December 31, 1980 — The All Blacks Captain Who Won Two World Cups](https://www.otgdailynews.com/2026/12/richie-mccaw-born-december-31-1980.html) | 2026-12-31 | Labels: All Blacks, Almanac, Crusaders, December 31, New Zealand, Richie McCaw, Rugby World Cup, Sports
-- [Gabby Douglas Was Born December 31, 1995 — The First Black Gymnast to Win Olympic All-Around Gold](https://www.otgdailynews.com/2026/12/gabby-douglas-born-december-31-1995.html) | 2026-12-31 | Labels: Almanac, December 31, Fierce Five, Gabby Douglas, Gymnastics, London 2012, Olympics, Sports
-- [Alice Augusta Ball Died December 31, 1916 — The Chemist Behind the First Leprosy Treatment](https://www.otgdailynews.com/2026/12/alice-augusta-ball-died-december-31-1916.html) | 2026-12-31 | Labels: Alice Augusta Ball, Almanac, Ball Method, Black History, December 31, Leprosy, University of Hawaii
 - [Watch Night, December 31, 1862 — Freedom's Eve, When Enslaved People Waited for Emancipation](https://www.otgdailynews.com/2026/12/watch-night-december-31-1862-freedoms-eve.html) | 2026-12-31 | Labels: Abraham Lincoln, Almanac, Black Church, December 31, Emancipation Proclamation, Freedom's Eve, Watch Night
 - [The Ice Bowl Was Played December 31, 1967 — Packers Beat the Cowboys 21-17 in Minus 13 Degrees](https://www.otgdailynews.com/2026/12/ice-bowl-december-31-1967-packers-cowboys-.html) | 2026-12-31 | Labels: Almanac, Bart Starr, Dallas Cowboys, December 31, Green Bay Packers, The Ice Bowl, Vince Lombardi
 - [O.T.G Daily News Reports — December 31, 2026](https://www.otgdailynews.com/2026/12/otg-daily-news-reports-december-31-2026.html) | 2026-12-31 | Labels: Almanac, December 31, O.T.G Daily News, Podcast
@@ -63,16 +56,22 @@ News, stories and the O.T.G Wiki. Home: [https://www.otgdailynews.com/](https://
 - [Of Mice and Men Opened December 30, 1939 — Burgess Meredith and Lon Chaney Jr. in Steinbeck's Classic](https://www.otgdailynews.com/2026/12/of-mice-and-men-opened-december-30-1939-burgess-meredith.html) | 2026-12-30 | Labels: Almanac, Burgess Meredith, December 30, Film, Lon Chaney Jr., Movies, Of Mice and Men
 - [Leprechaun: Back 2 tha Hood Arrived December 30, 2003 — Warwick Davis's Last Turn as the Leprechaun](https://www.otgdailynews.com/2026/12/leprechaun-back-2-tha-hood-december-30-2003-warwick-davis.html) | 2026-12-30 | Labels: Almanac, December 30, Film, Leprechaun: Back 2 tha Hood, Movies, Sticky Fingaz, Warwick Davis
 - [Skeeter Davis Was Born December 30, 1931 — The Voice of 'The End of the World'](https://www.otgdailynews.com/2026/12/skeeter-davis-born-december-30-1931.html) | 2026-12-30 | Labels: Almanac, Country, Culture, December 30, Music, Skeeter Davis, The End of the World
+- [Saddam Hussein Was Executed December 30, 2006 — The Fall of Iraq's Fifth President](https://www.otgdailynews.com/2026/12/saddam-hussein-executed-december-30-2006.html) | 2026-12-30 | Labels: Almanac, Baghdad, Culture, December 30, History, Iraq, Saddam Hussein
+- [Patti Smith Was Born December 30, 1946 — The Godmother of Punk Turns 80](https://www.otgdailynews.com/2026/12/patti-smith-born-december-30-1946.html) | 2026-12-30 | Labels: Almanac, Culture, December 30, Horses, Music, Patti Smith, Punk
+- [Austin Osman Spare Was Born December 30, 1886 — The Artist Who Invented Sigil Magic](https://www.otgdailynews.com/2026/12/austin-osman-spare-born-december-30-1886.html) | 2026-12-30 | Labels: Almanac, Art, Austin Osman Spare, Culture, December 30, History, Occult
+- [Bobby Williams Died December 30, 1978 — The American Giants Shortstop Voted Among the Negro Leagues' Best](https://www.otgdailynews.com/2026/12/bobby-williams-died-december-30-1978.html) | 2026-12-30 | Labels: Almanac, Bobby Williams, Chicago American Giants, December 30, Negro Leagues, Sports
+- [Artie Shaw Died December 30, 2004 — The Clarinetist Behind ‘Begin the Beguine’](https://www.otgdailynews.com/2026/12/artie-shaw-died-december-30-2004.html) | 2026-12-30 | Labels: Almanac, Artie Shaw, Begin the Beguine, December 30, Jazz, Music
+- [Nir Felder Was Born December 30, 1982 — The Guitarist NPR Called the Next Big Thing](https://www.otgdailynews.com/2026/12/nir-felder-born-december-30-1982.html) | 2026-12-30 | Labels: Almanac, December 30, Guitar, Jazz, Music, Nir Felder
+- [Twist Around the Clock Opened December 30, 1961 — Chubby Checker Rides the Twist](https://www.otgdailynews.com/2026/12/twist-around-the-clock-opened-december-30-1961.html) | 2026-12-30 | Labels: Almanac, Chubby Checker, December 30, Dion, Film, Movies, Twist Around the Clock
 
 ## Paris Eighty (House blog)
 
-The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 41.
+The Paris Eighty brand home: music culture, producer guides and beat-making articles. Home: [https://www.pariseighty.blog/](https://www.pariseighty.blog/). [sitemap.xml](https://www.pariseighty.blog/sitemap.xml) | [atom.xml](https://www.pariseighty.blog/atom.xml). Stories listed here: 30.
 
+- [Wrong Direction, January 1, 2020 — Hailee Steinfeld Opened the New Year With a Breakup Ballad](https://www.pariseighty.blog/2027/01/wrong-direction-hailee-steinfeld-january-1-2020.html) | 2027-01-02 | Labels: Hailee Steinfeld, Half Written Story, Republic Records, Wrong Direction
+- [Brandy's What About Us? Was Released January 1, 2002 — The Lead Single From Full Moon](https://www.pariseighty.blog/2027/01/brandy-what-about-us-released-january-1-2002.html) | 2027-01-02 | Labels: Brandy, Full Moon, Rodney Jerkins, What About Us?
 - [Odetta's One Grain of Sand Was Released January 1, 1963 — Her Last Album for Vanguard](https://www.pariseighty.blog/2027/01/odetta-one-grain-of-sand-released-january-1-1963.html) | 2027-01-02 | Labels: Folk Music, Odetta, One Grain of Sand, Vanguard Records
-- [Ice Spice Was Born January 1, 2000 — The Bronx Rapper Who Turned Munch Into a Movement](https://www.pariseighty.blog/2027/01/ice-spice-born-january-1-2000.html) | 2027-01-02 | Labels: Bronx Drill, Ice Spice, Like..?, Munch (Feelin' U)
 - [Hank Williams Died January 1, 1953 — Country Music Lost Its Greatest Voice at 29](https://www.pariseighty.blog/2027/01/blog-post_85.html) | 2027-01-02 | Labels: Country Music, Grand Ole Opry, Hank Williams, Your Cheatin' Heart
-- [Ted Hawkins Died January 1, 1995 — The Venice Beach Busker on the Brink of Fame](https://www.pariseighty.blog/2027/01/blog-post_586.html) | 2027-01-01 | Labels: Soul Blues, Ted Hawkins, The Next Hundred Years, Venice Beach
-- [Papa Celestin Was Born January 1, 1884 — The New Orleans Trumpeter Behind the Tuxedo Jazz Band](https://www.pariseighty.blog/2027/01/blog-post_101.html) | 2027-01-01 | Labels: Birthday, New Orleans Jazz, Papa Celestin, Tuxedo Jazz Band
 - [Ray Walston Died January 1, 2001 — My Favorite Martian's Uncle Martin Was 86](https://www.pariseighty.blog/2027/01/blog-post_40.html) | 2027-01-01 | Labels: Damn Yankees, My Favorite Martian, Ray Walston, Television
 - [Leon Thomas Released V1bes January 1, 2014 — The Mixtape That Followed Victorious](https://www.pariseighty.blog/2027/01/blog-post_983.html) | 2027-01-01 | Labels: Leon Thomas, r&b, Rostrum Records, V1bes
 - [Kesha's Animal Arrived January 1, 2010 — The Debut Album Behind Tik Tok](https://www.pariseighty.blog/2027/01/blog-post_689.html) | 2027-01-01 | Labels: Animal, Kesha, Pop, Tik Tok
@@ -86,20 +85,10 @@ The Paris Eighty brand home: music culture, producer guides and beat-making arti
 - [Special Herbs, Vol. 2 Released January 1, 2002 — MF Doom's Instrumental Garden as Metal Fingers](https://www.pariseighty.blog/2027/01/blog-post_01.html) | 2027-01-01 | Labels: Hip-Hop, MF DOOM, Music, Special Herbs, Vol. 2
 - [Vol. 2: Vintage Released January 1, 2003 — Jay Dee's Unreleased Beats From 1995 to 1998](https://www.pariseighty.blog/2027/01/vol-2-vintage-jay-dee-2003.html) | 2027-01-01 | Labels: Hip-Hop, J Dilla, Music, Vol. 2: Vintage
 - [Xpectation Released January 1, 2003 — Prince's First Instrumental Album, a New Year's Day Surprise](https://www.pariseighty.blog/2027/01/xpectation-prince-2003-instrumental-album.html) | 2027-01-01 | Labels: Music, Prince, Xpectation
-- [Precious Lord Released January 1, 1973 — Thomas A. Dorsey's Gospel Songs, Sung Anew](https://www.pariseighty.blog/2027/01/precious-lord-thomas-a-dorsey-1973.html) | 2027-01-01 | Labels: Gospel, Music, Precious Lord, Thomas A. Dorsey
-- [Grandmaster Flash Born January 1, 1958 — The Bronx DJ Who Turned Turntables Into Instruments](https://www.pariseighty.blog/2027/01/grandmaster-flash-born-january-1-1958.html) | 2027-01-01 | Labels: Birthday, Black History, Grandmaster Flash, Hip-Hop
-- [Milt Jackson Born January 1, 1923 — Bags, the Vibraphone Voice of the Modern Jazz Quartet](https://www.pariseighty.blog/2027/01/milt-jackson-born-january-1-1923.html) | 2027-01-01 | Labels: Birthday, Black History, Jazz, Milt Jackson
 - [Interscope Geffen A&M Records Was Born January 1, 1999 — Three Labels, One Powerhouse](https://www.pariseighty.blog/2027/01/blog-post.html) | 2027-01-01 | Labels: Interscope Geffen A&M, Jimmy Iovine, Universal Music Group
-- [Gangsta Boo Died January 1, 2023 — The Queen of Memphis, Gone at 43](https://www.pariseighty.blog/2027/01/gangsta-boo-died-january-1-2023.html) | 2027-01-01 | Labels: Gangsta Boo, Hip-Hop, Lola Mitchell, Memphis, Three 6 Mafia
 - [Usher's Rhythm City Volume One: Caught Up Aired December 31, 2004](https://www.pariseighty.blog/2026/12/usher-rhythm-city-volume-one-caught-up-december-31-2004.html) | 2026-12-31 | Labels: Caught Up, Confessions, Rhythm City, Usher
-- [PSY Was Born December 31, 1977 — The 'Gangnam Style' Star Who Made History](https://www.pariseighty.blog/2026/12/psy-born-december-31-1977.html) | 2026-12-31 | Labels: Gangnam Style, K-Pop, PSY
-- [John Denver Was Born December 31, 1943 — The Voice of 'Country Roads'](https://www.pariseighty.blog/2026/12/john-denver-born-december-31-1943.html) | 2026-12-31 | Labels: Country Roads, John Denver, Music
-- [Ricky Nelson Died December 31, 1985 — The Teen Idol Lost on New Year's Eve](https://www.pariseighty.blog/2026/12/ricky-nelson-died-december-31-1985.html) | 2026-12-31 | Labels: Garden Party, Ozzie and Harriet, Rick Nelson, Ricky Nelson
-- [Hayden Thompson Died December 31, 2025 — The Rockabilly Voice of Love My Baby](https://www.pariseighty.blog/2026/12/hayden-thompson-died-december-31-2025.html) | 2026-12-31 | Labels: Hayden Thompson, Love My Baby, Phillips International, Rockabilly
-- [John Kirby Was Born December 31, 1908 — The Bassist Who Invented Chamber Jazz](https://www.pariseighty.blog/2026/12/john-kirby-born-december-31-1908.html) | 2026-12-31 | Labels: Buster Bailey, Chamber Jazz, Jazz, John Kirby
 - [Nipsey Hussle Released Mailbox Money on New Year's Eve 2014](https://www.pariseighty.blog/2026/12/nipsey-hussle-mailbox-money-new-years-eve-2014.html) | 2026-12-31 | Labels: Hip-Hop, Mailbox Money, Music, Nipsey Hussle
 - [Kendrick Lamar Released His Debut EP on December 31, 2009 — The Night K.Dot Became Kendrick](https://www.pariseighty.blog/2026/12/kendrick-lamar-ep-december-31-2009.html) | 2026-12-31 | Labels: Hip-Hop, Kendrick Lamar, Music
-- [Donna Summer Was Born December 31, 1948 — Boston's Queen of Disco](https://www.pariseighty.blog/2026/12/donna-summer-born-december-31-1948.html) | 2026-12-31 | Labels: Black History, Boston, Disco, Donna Summer
 - [Natalie Cole Died December 31, 2015 — The Voice Behind Unforgettable and This Will Be](https://www.pariseighty.blog/2026/12/natalie-cole-died-december-31-2015.html) | 2026-12-31 | Labels: Almanac, December 31, Grammy Awards, Music, Nat King Cole, Natalie Cole, r&b, Unforgettable
 - [Platinum Pyramids: Egyptian Lover's Album Released December 27, 2005](https://www.pariseighty.blog/2026/12/platinum-pyramids-egyptian-lover-released-december-27-2005.html) | 2026-12-28 | Labels: Egyptian Lover, HIP HOP, Music, Platinum Pyramids
 - [Hayley Williams Was Born December 27, 1988 — The Voice of Paramore](https://www.pariseighty.blog/2026/12/hayley-williams-born-december-27-1988.html) | 2026-12-28 | Labels: Hayley Williams, Music, Paramore
@@ -184,7 +173,7 @@ History by the date. Home: [https://history.theotgnetwork.com/](https://history.
 
 ## O.T.G Sports (Lane blog)
 
-Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 37.
+Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](https://sports.theotgnetwork.com/). [sitemap.xml](https://sports.theotgnetwork.com/sitemap.xml) | [atom.xml](https://sports.theotgnetwork.com/atom.xml). Stories listed here: 43.
 
 - [Carl Lewis, January 1, 1990](https://sports.theotgnetwork.com/2027/01/carl-lewis-january-1-1990.html) | 2027-01-01 | Labels: Black History, Carl Lewis, January 1, On This Day, Track and Field
 - [Willie Spearman, Born December 31, 1899](https://sports.theotgnetwork.com/2026/12/willie-spearman-born-december-31-1899.html) | 2026-12-31 | Labels: 1899, December 31, Sports, Willie Spearman
@@ -223,6 +212,12 @@ Athletes, games and sports history. Home: [https://sports.theotgnetwork.com/](ht
 - [Arthur Gilliard: Pitcher Died December 28, 1950](https://sports.theotgnetwork.com/2026/12/arthur-gilliard-died-december-1950.html) | 2026-12-28 | Labels: Alabama, Arthur Gilliard, Birmingham Giants, December 28, Negro Leagues, Sports
 - [Hipolito Arenas: Died December 28, 1995 in Tampa](https://sports.theotgnetwork.com/2026/12/hipolito-arenas-died-december-1995.html) | 2026-12-28 | Labels: Atlanta Black Crackers, December 28, Hipolito Arenas, Negro Leagues, Sports, Tampa
 - [Bo Jackson](https://sports.theotgnetwork.com/2026/12/bo-jackson.html) | 2026-12-27 | Labels: Bo Jackson
+- [Larisa Latynina: Born December 27, 1934](https://sports.theotgnetwork.com/2026/12/larisa-latynina-born-1934.html) | 2026-12-27 | Labels: December 27, Gymnastics, Larisa Latynina, Olympic Games, Soviet Union, Sports
+- [Bob Evans: Born December 27, 1910](https://sports.theotgnetwork.com/2026/12/bob-evans-born-december-1910.html) | 2026-12-27 | Labels: Baseball History, Bob Evans, December 27, Negro Leagues, Newark Eagles, Sports
+- [Connie Johnson: Born December 27, 1922](https://sports.theotgnetwork.com/2026/12/connie-johnson-born-december-1922.html) | 2026-12-27 | Labels: Baseball History, Chicago White Sox, Connie Johnson, Kansas City Monarchs, Negro Leagues
+- [George Mayo: Born December 27, 1893](https://sports.theotgnetwork.com/2026/12/george-mayo-born-december-1893.html) | 2026-12-27 | Labels: Baseball History, December 27, George Mayo, Hilldale Club, Negro Leagues, Sports
+- [Tom Young: Died December 27, 1964](https://sports.theotgnetwork.com/2026/12/tom-young-died-december-1964.html) | 2026-12-27 | Labels: Baseball History, December 27, Kansas City Monarchs, Negro Leagues, Sports, Tom Young
+- [Spot Poles: Born December 27, 1887 in Winchester, Virginia](https://sports.theotgnetwork.com/2026/12/spot-poles-born-december-27-1887-in.html) | 2026-12-27 | Labels: Baseball History, Black Baseball, December 27, Lincoln Giants, Negro Leagues, On This Day, Spot Poles
 
 ## O.T.G Travel (Lane blog)
 
@@ -238,7 +233,7 @@ Car culture and automotive history. Home: [https://cars.theotgnetwork.com/](http
 
 ## O.T.G Movies (Lane blog)
 
-Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 31.
+Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](https://movies.theotgnetwork.com/). [sitemap.xml](https://movies.theotgnetwork.com/sitemap.xml) | [atom.xml](https://movies.theotgnetwork.com/atom.xml). Stories listed here: 32.
 
 - [The Bronze Buckaroo, January 1, 1939](https://movies.theotgnetwork.com/2027/01/the-bronze-buckaroo-january-1-1939.html) | 2027-01-02 | Labels: Black Cinema, Herb Jeffries, January 1, On This Day, The Bronze Buckaroo
 - [Season 25: Oprah Behind the Scenes, January 1, 2011](https://movies.theotgnetwork.com/2027/01/season-25-oprah-behind-scenes-january-1.html) | 2027-01-02 | Labels: January 1, On This Day, Oprah Winfrey, Season 25, Television
@@ -271,6 +266,7 @@ Films, actors and cinema history. Home: [https://movies.theotgnetwork.com/](http
 - [The Burns-Johnson Fight: First Shown December 28, 1908](https://movies.theotgnetwork.com/2026/12/burns-johnson-fight-film-1908.html) | 2026-12-28 | Labels: Boxing, December 28, Documentary Film, Jack Johnson, Movies, The Burns-Johnson Fight
 - [O. J. Simpson: Juice on the Loose Aired December 28, 1974](https://movies.theotgnetwork.com/2026/12/juice-on-the-loose-1974.html) | 2026-12-28 | Labels: December 28, Documentary, George A. Romero, Juice on the Loose, Movies, O. J. Simpson
 - [Wake Up, Ron Burgundy: Released December 28, 2004](https://movies.theotgnetwork.com/2026/12/wake-up-ron-burgundy-2004.html) | 2026-12-28 | Labels: Anchorman, Comedy Films, December 28, Movies, Wake Up Ron Burgundy, Will Ferrell
+- [Traffic: Limited Release on December 27, 2000](https://movies.theotgnetwork.com/2026/12/traffic-limited-release-2000.html) | 2026-12-27 | Labels: Academy Awards, Benicio del Toro, December 27, Movies, Steven Soderbergh, Traffic
 
 ## The Journeyman Guild (Lane blog)
 
@@ -286,7 +282,7 @@ Comics. Home: [https://comics.theotgnetwork.com/](https://comics.theotgnetwork.c
 
 ## O.T.G Culture (Lane blog)
 
-Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 27.
+Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwork.com/). [sitemap.xml](https://culture.theotgnetwork.com/sitemap.xml) | [atom.xml](https://culture.theotgnetwork.com/atom.xml). Stories listed here: 31.
 
 - [Ice Spice, Born January 1, 2000](https://culture.theotgnetwork.com/2027/01/ice-spice-born-january-1-2000.html) | 2027-01-01 | Labels: Black History, Hip-Hop, Ice Spice, January 1, On This Day
 - [Patrick Kelly, Died January 1, 1990](https://culture.theotgnetwork.com/2027/01/patrick-kelly-died-january-1-1990.html) | 2027-01-01 | Labels: Black History, Fashion, January 1, On This Day, Patrick Kelly
@@ -315,6 +311,10 @@ Culture. Home: [https://culture.theotgnetwork.com/](https://culture.theotgnetwor
 - [Brigitte Bardot: French Screen Icon Died December 28, 2025](https://culture.theotgnetwork.com/2026/12/brigitte-bardot-died-december-2025.html) | 2026-12-28 | Labels: Animal Rights, Culture, December 28, Film History, French Cinema, O.T.G Culture
 - [Kim Coles](https://culture.theotgnetwork.com/2026/12/kim-coles.html) | 2026-12-27 | Labels: Kim Coles
 - [Timothée Chalamet: Born December 27, 1995](https://culture.theotgnetwork.com/2026/12/timothee-chalamet-born-1995.html) | 2026-12-27 | Labels: Call Me by Your Name, Culture, December 27, Dune, New York City, Timothée Chalamet
+- [Marlene Dietrich: Born December 27, 1901](https://culture.theotgnetwork.com/2026/12/marlene-dietrich-born-1901.html) | 2026-12-27 | Labels: Berlin, Culture, December 27, Hollywood, Marlene Dietrich, The Blue Angel
+- [Louis Pasteur: Born December 27, 1822](https://culture.theotgnetwork.com/2026/12/louis-pasteur-born-1822.html) | 2026-12-27 | Labels: Culture, December 27, France, Louis Pasteur, Microbiology, Science
+- [Hayley Williams: Born December 27, 1988](https://culture.theotgnetwork.com/2026/12/hayley-williams-born-1988.html) | 2026-12-27 | Labels: Culture, December 27, Hayley Williams, Mississippi, Paramore, Rock Music
+- [Carrie Fisher: Died December 27, 2016](https://culture.theotgnetwork.com/2026/12/carrie-fisher-died-2016.html) | 2026-12-27 | Labels: Carrie Fisher, Culture, December 27, Hollywood, Princess Leia, Star Wars
 
 ## O.T.G Games (Lane blog)
 
@@ -338,6 +338,7 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Tank, Born January 1, 1976](https://music.theotgnetwork.com/2027/01/tank-born-january-1-1976.html) | 2027-01-01 | Labels: Black History, January 1, Music, On This Day, r&b, Tank
 - [Gangsta Boo, Died January 1, 2023](https://music.theotgnetwork.com/2027/01/gangsta-boo-died-january-1-2023.html) | 2027-01-01 | Labels: Black History, Gangsta Boo, Hip-Hop, January 1, Music, On This Day
 - [Milt Jackson, Born January 1, 1923](https://music.theotgnetwork.com/2027/01/milt-jackson-born-january-1-1923.html) | 2027-01-01 | Labels: Black History, January 1, Jazz, Milt Jackson, Music, On This Day
+- [Grandmaster Flash, Born January 1, 1958](https://music.theotgnetwork.com/2027/01/grandmaster-flash-born-january-1-1958.html) | 2027-01-01 | Labels: Black History, Grandmaster Flash, Hip-Hop, January 1, Music, On This Day
 - [Roy Lee Johnson, Born December 31, 1938](https://music.theotgnetwork.com/2026/12/roy-lee-johnson-born-december-31-1938.html) | 2027-01-01 | Labels: 1938, Almanac, December 31, Music, Roy Lee Johnson
 - [Ricky Nelson, Died December 31, 1985](https://music.theotgnetwork.com/2026/12/ricky-nelson-died-december-31-1985.html) | 2027-01-01 | Labels: 1985, Almanac, December 31, Music, Ricky Nelson
 - [Rhythm City Volume One: Caught Up, Aired December 31, 2004](https://music.theotgnetwork.com/2026/12/rhythm-city-volume-one-caught-up-aired.html) | 2027-01-01 | Labels: 2004, Almanac, December 31, Music, Rhythm City Volume One Caught Up
@@ -380,7 +381,6 @@ Artists, albums and the record. Home: [https://music.theotgnetwork.com/](https:/
 - [Sam Levenson: Born December 28, 1911](https://music.theotgnetwork.com/2026/12/sam-levenson-born-december-1911.html) | 2026-12-28 | Labels: Apollo Records, Comedy, December 28, Music, Sam Levenson, Television
 - [Freddie Spruell: Born December 28, 1893](https://music.theotgnetwork.com/2026/12/freddie-spruell-born-december-1893.html) | 2026-12-28 | Labels: Blues, December 28, Delta Blues, Freddie Spruell, Music, Okeh Records
 - [Sarah Vaughan, Love Songs: Released December 28, 2004](https://music.theotgnetwork.com/2026/12/sarah-vaughan-love-songs-2004.html) | 2026-12-28 | Labels: Albums, December 28, Jazz, Legacy Recordings, Music, Sarah Vaughan
-- [George Michael, Father Figure: Released December 28, 1987](https://music.theotgnetwork.com/2026/12/george-michael-father-figure-1987.html) | 2026-12-28 | Labels: December 28, Faith, Father Figure, George Michael, Music, Pop Music
 
 ## O.T.G Shoes (Lane blog)
 
